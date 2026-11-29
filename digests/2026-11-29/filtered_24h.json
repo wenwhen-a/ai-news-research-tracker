@@ -1,0 +1,112 @@
+{
+  "as_of": "2026-11-29",
+  "cutoff": "2026-11-28",
+  "window_days": 1,
+  "summary": {
+    "input_items": 4,
+    "denied_source": 0,
+    "in_window": 4,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 4,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 4,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 3,
+    "previously_covered_count": 1
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "泄露画面曝光EA已取消的开放世界《星球大战》项目「Orca」",
+        "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
+        "date": "2026-11-29",
+        "section": 3,
+        "summary": "据Eurogamer报道，网络流出一段内部演示画面，显示EA此前代号「Orca」的开放世界《星球大战》游戏项目，该项目此前已被取消。"
+      },
+      "members": [
+        {
+          "title": "泄露画面曝光EA已取消的开放世界《星球大战》项目「Orca」",
+          "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
+          "date": "2026-11-29",
+          "section": 3,
+          "summary": "据Eurogamer报道，网络流出一段内部演示画面，显示EA此前代号「Orca」的开放世界《星球大战》游戏项目，该项目此前已被取消。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《ArcheAge Chronicles》开发商XL Games因销量不佳面临大规模裁员，公司存续存疑",
+        "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
+        "date": "2026-11-28",
+        "section": 3,
+        "summary": "据Eurogamer报道，韩国开发商XL Games因《ArcheAge Chronicles》销量未达预期，正面临大规模裁员，公司能否继续运营也存在不确定性。"
+      },
+      "members": [
+        {
+          "title": "《ArcheAge Chronicles》开发商XL Games因销量不佳面临大规模裁员，公司存续存疑",
+          "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
+          "date": "2026-11-28",
+          "section": 3,
+          "summary": "据Eurogamer报道，韩国开发商XL Games因《ArcheAge Chronicles》销量未达预期，正面临大规模裁员，公司能否继续运营也存在不确定性。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《MindsEye》开发商Build a Rocket Boy起诉YouTuber，后者称即使打赢官司也可能失去房产",
+        "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
+        "date": "2026-11-29",
+        "section": 3,
+        "summary": "《MindsEye》开发商Build a Rocket Boy起诉YouTuber「CyberBoi」，该YouTuber回应称，由于诉讼费用高昂，自己即便在法律上获胜，也很可能因此失去房产。"
+      },
+      "members": [
+        {
+          "title": "《MindsEye》开发商Build a Rocket Boy起诉YouTuber，后者称即使打赢官司也可能失去房产",
+          "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
+          "date": "2026-11-29",
+          "section": 3,
+          "summary": "《MindsEye》开发商Build a Rocket Boy起诉YouTuber「CyberBoi」，该YouTuber回应称，由于诉讼费用高昂，自己即便在法律上获胜，也很可能因此失去房产。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "《深海迷航2》首个重大更新将于下周上线，新增巨型机械装甲与深海巨兽",
+        "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
+        "date": "2026-11-28",
+        "section": 3,
+        "summary": "开发商宣布《深海迷航2》首个重大内容更新将于下周上线，将加入一只体型庞大的深海巨兽，以及一套水陆两用机械装甲。"
+      },
+      "members": [
+        {
+          "title": "《深海迷航2》首个重大更新将于下周上线，新增巨型机械装甲与深海巨兽",
+          "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
+          "date": "2026-11-28",
+          "section": 3,
+          "summary": "开发商宣布《深海迷航2》首个重大内容更新将于下周上线，将加入一只体型庞大的深海巨兽，以及一套水陆两用机械装甲。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

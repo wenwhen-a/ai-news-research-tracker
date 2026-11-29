@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-11-29",
+  "cutoff": "2026-11-22",
+  "window_days": 7,
+  "summary": {
+    "input_items": 0,
+    "denied_source": 0,
+    "in_window": 0,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 0,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 0,
+    "previously_covered_count": 0
+  },
+  "unique_items": [],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
