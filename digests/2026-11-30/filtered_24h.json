@@ -1,0 +1,292 @@
+{
+  "as_of": "2026-11-30",
+  "cutoff": "2026-11-29",
+  "window_days": 1,
+  "summary": {
+    "input_items": 13,
+    "denied_source": 0,
+    "in_window": 13,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 13,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 13,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 13,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Todd Howard谈《上古卷轴6：Sentinel》进度：\"符合我们原定计划\"，工作室多数人力已投入该项目",
+        "url": "https://www.videogameschronicle.com/news/todd-howard-says-the-elder-scrolls-6-sentinels-progress-is-where-we-planned-to-be-with-most-of-the-studio-now-on-it/",
+        "date": "2026-11-30",
+        "summary": "Bethesda执行制作人Todd Howard在接受《华盛顿邮报》采访时表示，《上古卷轴6：Sentinel》开发进度符合原计划，团队对现阶段效果满意，工作室多数人力已转投该项目，但仍未公布发售窗口或平台。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Todd Howard谈《上古卷轴6：Sentinel》进度：\"符合我们原定计划\"，工作室多数人力已投入该项目",
+          "url": "https://www.videogameschronicle.com/news/todd-howard-says-the-elder-scrolls-6-sentinels-progress-is-where-we-planned-to-be-with-most-of-the-studio-now-on-it/",
+          "date": "2026-11-30",
+          "summary": "Bethesda执行制作人Todd Howard在接受《华盛顿邮报》采访时表示，《上古卷轴6：Sentinel》开发进度符合原计划，团队对现阶段效果满意，工作室多数人力已转投该项目，但仍未公布发售窗口或平台。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《GTA 6》01.003.000号更新上线，修复约120个漏洞与问题",
+        "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues/",
+        "date": "2026-11-30",
+        "summary": "Rockstar为《GTA 6》推出新版本01.003.000，修复约120个任务、画面及其他问题，但部分玩家对其中修复第一人称视角相关漏洞表示不满。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《GTA 6》01.003.000号更新上线，修复约120个漏洞与问题",
+          "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues/",
+          "date": "2026-11-30",
+          "summary": "Rockstar为《GTA 6》推出新版本01.003.000，修复约120个任务、画面及其他问题，但部分玩家对其中修复第一人称视角相关漏洞表示不满。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "英国《每日邮报》旗下Metro关闭运营16年的游戏板块GameCentral",
+        "url": "https://www.videogameschronicle.com/news/metro-closes-gamecentral-after-16-years-of-coverage/",
+        "date": "2026-11-30",
+        "summary": "英国免费报纸Metro宣布旗下运营16年的游戏报道板块GameCentral将结束，官方未说明具体原因，VGC将此事置于游戏媒体行业持续裁员、关站大背景下看待。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "英国《每日邮报》旗下Metro关闭运营16年的游戏板块GameCentral",
+          "url": "https://www.videogameschronicle.com/news/metro-closes-gamecentral-after-16-years-of-coverage/",
+          "date": "2026-11-30",
+          "summary": "英国免费报纸Metro宣布旗下运营16年的游戏报道板块GameCentral将结束，官方未说明具体原因，VGC将此事置于游戏媒体行业持续裁员、关站大背景下看待。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《GTA6》PC版未上线，《荒野大镳客2》Steam同时在线人数创历史新高",
+        "url": "https://www.videogameschronicle.com/news/as-pc-players-continue-to-wait-for-gta-6-red-dead-redemption-hits-its-all-time-highest-steam-concurrent-player-count/",
+        "date": "2026-11-30",
+        "summary": "在PC玩家仍等待《GTA 6》PC版期间，R星旧作《荒野大镳客2》Steam同时在线人数创下历史新高，反映系列热度持续外溢。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《GTA6》PC版未上线，《荒野大镳客2》Steam同时在线人数创历史新高",
+          "url": "https://www.videogameschronicle.com/news/as-pc-players-continue-to-wait-for-gta-6-red-dead-redemption-hits-its-all-time-highest-steam-concurrent-player-count/",
+          "date": "2026-11-30",
+          "summary": "在PC玩家仍等待《GTA 6》PC版期间，R星旧作《荒野大镳客2》Steam同时在线人数创下历史新高，反映系列热度持续外溢。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Steam一度下架邪典射击游戏《You Are Empty》，原设计师索要版权引发争议",
+        "url": "https://kotaku.com/steam-temporarily-delists-cult-shooter-after-original-designer-demands-it-be-made-free-of-charge-2001001716",
+        "date": "2026-11-29",
+        "summary": "乌克兰工作室2006年邪典FPS《You Are Empty》今年10月由ZOOM Platform重新上架20周年纪念版，原设计师Denis Volchenko以版权合同已于2016年到期为由提出DMCA投诉致其一度下架，双方就授权归属互相指责，目前该页面已恢复。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Steam一度下架邪典射击游戏《You Are Empty》，原设计师索要版权引发争议",
+          "url": "https://kotaku.com/steam-temporarily-delists-cult-shooter-after-original-designer-demands-it-be-made-free-of-charge-2001001716",
+          "date": "2026-11-29",
+          "summary": "乌克兰工作室2006年邪典FPS《You Are Empty》今年10月由ZOOM Platform重新上架20周年纪念版，原设计师Denis Volchenko以版权合同已于2016年到期为由提出DMCA投诉致其一度下架，双方就授权归属互相指责，目前该页面已恢复。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "EA彻底关闭BioWare官网，粉丝自发存档其16年历史内容",
+        "url": "https://kotaku.com/bioware-website-mass-effect-save-archive-ea-concept-art-blogs-2001001910",
+        "date": "2026-11-30",
+        "summary": "随着BioWare工作室关闭、《质量效应：宇宙》项目被取消，其官网及近20年历史的BioWare Blog被EA整体下线并重定向至关站公告页；\"拯救质量效应\"粉丝团体We Are Mass Effect已自行备份该博客自2008年以来的大部分文字与图片内容。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "EA彻底关闭BioWare官网，粉丝自发存档其16年历史内容",
+          "url": "https://kotaku.com/bioware-website-mass-effect-save-archive-ea-concept-art-blogs-2001001910",
+          "date": "2026-11-30",
+          "summary": "随着BioWare工作室关闭、《质量效应：宇宙》项目被取消，其官网及近20年历史的BioWare Blog被EA整体下线并重定向至关站公告页；\"拯救质量效应\"粉丝团体We Are Mass Effect已自行备份该博客自2008年以来的大部分文字与图片内容。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《GTA6》原声大碟登顶Billboard 200，成史上首个夺冠的游戏原声专辑",
+        "url": "https://kotaku.com/grand-theft-auto-vi-gta6-billboard-top-200-album-soundtrack-2001001730",
+        "date": "2026-11-30",
+        "summary": "据Billboard统计，《GTA 6》官方原声大碟首周销量约16.5万单位（含约8.5万实体/数字专辑销量及8080万次点播流媒体），成为史上首个登顶Billboard 200的游戏原声专辑，也是继《一个明星的诞生》后多人合辑销量最高纪录。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《GTA6》原声大碟登顶Billboard 200，成史上首个夺冠的游戏原声专辑",
+          "url": "https://kotaku.com/grand-theft-auto-vi-gta6-billboard-top-200-album-soundtrack-2001001730",
+          "date": "2026-11-30",
+          "summary": "据Billboard统计，《GTA 6》官方原声大碟首周销量约16.5万单位（含约8.5万实体/数字专辑销量及8080万次点播流媒体），成为史上首个登顶Billboard 200的游戏原声专辑，也是继《一个明星的诞生》后多人合辑销量最高纪录。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "亚马逊一个月售出逾10万套Switch 2套装，黑五网一促销进一步冲击任天堂库存",
+        "url": "https://kotaku.com/amazon-just-offloaded-100k-switch-2-bundles-in-a-month-and-cyber-monday-is-making-it-worse-for-nintendo-2001001881",
+        "date": "2026-11-30",
+        "summary": "据报道，亚马逊上个月售出超过10万套Switch 2与《马里奥赛车 世界》套装，叠加网络星期一将套装价格从549美元降至499美元并附赠三个月会员的促销，销量进一步走高。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "亚马逊一个月售出逾10万套Switch 2套装，黑五网一促销进一步冲击任天堂库存",
+          "url": "https://kotaku.com/amazon-just-offloaded-100k-switch-2-bundles-in-a-month-and-cyber-monday-is-making-it-worse-for-nintendo-2001001881",
+          "date": "2026-11-30",
+          "summary": "据报道，亚马逊上个月售出超过10万套Switch 2与《马里奥赛车 世界》套装，叠加网络星期一将套装价格从549美元降至499美元并附赠三个月会员的促销，销量进一步走高。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "韩国电竞战队KRX完成Valorant阵容调整，新任主教练glow首次执掌",
+        "url": "https://news.17173.com/content/11302026/153916434.shtml",
+        "date": "2026-11-30",
+        "summary": "韩国Valorant战队KRX（KIWOOM DRX）签入三名DRX青训出身选手XoNs、apeX、NGen，并保留选手xeta与Flicker；此前离任主帅termi的教练组中，glow成为唯一留任成员并升任为其首个主教练职位。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "韩国电竞战队KRX完成Valorant阵容调整，新任主教练glow首次执掌",
+          "url": "https://news.17173.com/content/11302026/153916434.shtml",
+          "date": "2026-11-30",
+          "summary": "韩国Valorant战队KRX（KIWOOM DRX）签入三名DRX青训出身选手XoNs、apeX、NGen，并保留选手xeta与Flicker；此前离任主帅termi的教练组中，glow成为唯一留任成员并升任为其首个主教练职位。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "卡普空与腾讯天美合作手游《怪物猎人：旷野者》首月流水约2000万美元",
+        "url": "https://www.pocketgamer.biz/monster-hunter-outlanders-makes-20m-in-first-month/",
+        "date": "2026-11-30",
+        "summary": "据Pocketgamer.biz，卡普空与腾讯天美工作室群联合开发的手游专属新作《Monster Hunter Outlanders》自10月29日全球上线起首月（截至11月28日）玩家净消费约2000万美元，其中iOS贡献1520万美元，日本市场占比约64%。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "卡普空与腾讯天美合作手游《怪物猎人：旷野者》首月流水约2000万美元",
+          "url": "https://www.pocketgamer.biz/monster-hunter-outlanders-makes-20m-in-first-month/",
+          "date": "2026-11-30",
+          "summary": "据Pocketgamer.biz，卡普空与腾讯天美工作室群联合开发的手游专属新作《Monster Hunter Outlanders》自10月29日全球上线起首月（截至11月28日）玩家净消费约2000万美元，其中iOS贡献1520万美元，日本市场占比约64%。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Outfit7任命前Rovio高管Miika Tams领导\"汤姆猫大家族\"IP业务",
+        "url": "https://www.pocketgamer.biz/outfit7-appoints-miika-tams-to-lead-talking-tom-and-friends-franchise/",
+        "date": "2026-11-30",
+        "summary": "拥有27年行业经验、曾任Rovio益智游戏高级副总裁的Miika Tams加入Outfit7，担任\"汤姆猫大家族\"（Talking Tom & Friends）IP业务高级副总裁，负责游戏、动画及周边衍生品的拓展。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Outfit7任命前Rovio高管Miika Tams领导\"汤姆猫大家族\"IP业务",
+          "url": "https://www.pocketgamer.biz/outfit7-appoints-miika-tams-to-lead-talking-tom-and-friends-franchise/",
+          "date": "2026-11-30",
+          "summary": "拥有27年行业经验、曾任Rovio益智游戏高级副总裁的Miika Tams加入Outfit7，担任\"汤姆猫大家族\"（Talking Tom & Friends）IP业务高级副总裁，负责游戏、动画及周边衍生品的拓展。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "中东发行商Tamatem与Xsolla签约，探索将支付方案拓展至阿塞拜疆及中亚地区",
+        "url": "https://www.pocketgamer.biz/tamatem-signs-xsolla-deal-to-explore-payments-in-azerbaijan-and-central-asia/",
+        "date": "2026-11-30",
+        "summary": "手游发行商Tamatem与支付服务商Xsolla达成合作协议，计划探索将其Tamatem Plus支付方案引入阿塞拜疆与中亚市场，并考虑在当地设立分支机构，此前该公司已与万事达卡达成类似区域支付合作并收购了广告技术公司Playable Factory。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "中东发行商Tamatem与Xsolla签约，探索将支付方案拓展至阿塞拜疆及中亚地区",
+          "url": "https://www.pocketgamer.biz/tamatem-signs-xsolla-deal-to-explore-payments-in-azerbaijan-and-central-asia/",
+          "date": "2026-11-30",
+          "summary": "手游发行商Tamatem与支付服务商Xsolla达成合作协议，计划探索将其Tamatem Plus支付方案引入阿塞拜疆与中亚市场，并考虑在当地设立分支机构，此前该公司已与万事达卡达成类似区域支付合作并收购了广告技术公司Playable Factory。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "前BioWare制作人：EA收购BioWare主要为打造\"魔兽世界杀手\"，《质量效应》《龙腾世纪》团队只是\"附带收获\"",
+        "url": "https://gameworldobserver.com/2026/11/30/mark-darrah-ea-acquired-bioware-for-the-sake-of-a-world-of-warcraft-killer-with-the-mass-effect-and-dragon-age-teams-coming-along-as-a-bonus",
+        "date": "2026-11-30",
+        "summary": "据报道，前BioWare制作人Mark Darrah表示，EA当年收购BioWare的主要目的是获取其MMO研发能力以对抗《魔兽世界》，《质量效应》与《龙腾世纪》开发团队只是交易中的附带产物，为近期BioWare关站事件提供了新的历史解读角度。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "前BioWare制作人：EA收购BioWare主要为打造\"魔兽世界杀手\"，《质量效应》《龙腾世纪》团队只是\"附带收获\"",
+          "url": "https://gameworldobserver.com/2026/11/30/mark-darrah-ea-acquired-bioware-for-the-sake-of-a-world-of-warcraft-killer-with-the-mass-effect-and-dragon-age-teams-coming-along-as-a-bonus",
+          "date": "2026-11-30",
+          "summary": "据报道，前BioWare制作人Mark Darrah表示，EA当年收购BioWare的主要目的是获取其MMO研发能力以对抗《魔兽世界》，《质量效应》与《龙腾世纪》开发团队只是交易中的附带产物，为近期BioWare关站事件提供了新的历史解读角度。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

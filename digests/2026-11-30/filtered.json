@@ -1,0 +1,340 @@
+{
+  "as_of": "2026-11-30",
+  "cutoff": "2026-11-23",
+  "window_days": 7,
+  "summary": {
+    "input_items": 14,
+    "denied_source": 0,
+    "in_window": 14,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 14,
+    "duplicate_clusters": 0,
+    "section1_count": 6,
+    "section2_count": 8,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": true,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 13,
+    "previously_covered_count": 1
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Unity 为 CLI 新增 Asset Store 接入与 60 多种 AI 生成器，支持 Claude Code 等编程智能体直接调用",
+        "url": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
+        "date": "2026-11-23",
+        "summary": "Unity 官方博客宣布，其命令行工具（CLI）现已支持 Claude Code、Codex、Grok Build、Google Antigravity 等编程智能体直接搜索、下载并导入 Asset Store 资源，还可调用 60 多种 AI 生成器创建精灵图、3D 模型、音效等素材。新版 Asset Library 插件支持单独下载资源包中的某个预制件，生成内容会记录所用模型、提示词与花费以追溯来源；Asset Store CLI 访问面向所有用户开放测试，AI 生成器功能则随 Unity 付费订阅计划提供。",
+        "section": 1,
+        "depth_facts": "核心事实：11月23日Unity官方博客发布,CLI新增两项能力——(1)Asset Store资源库接入，智能体可按需只下载某资源所需文件，并显示面数、骨骼绑定等元数据判断资源是否可直接用于生产；(2)AI生成器接入，可生成精灵图、3D模型、音效，支持背景去除、放大等编辑，报价前免费显示所需积分，且每个生成文件都记录使用模型、提示词与成本。背景：这是Unity将AI开发工具进一步下沉到命令行/智能体工作流的举措，呼应游戏业AI工具链从GUI向智能体驱动转变的趋势，单一Unity ID账号即可同时管理Asset Store权益与AI生成额度。结果：目前Asset Store CLI访问处于公开测试阶段，面向所有开发者免费开放；AI生成器功能包含在Unity付费方案内，按方案内置点数计费。"
+      },
+      "members": [
+        {
+          "title": "Unity 为 CLI 新增 Asset Store 接入与 60 多种 AI 生成器，支持 Claude Code 等编程智能体直接调用",
+          "url": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
+          "date": "2026-11-23",
+          "summary": "Unity 官方博客宣布，其命令行工具（CLI）现已支持 Claude Code、Codex、Grok Build、Google Antigravity 等编程智能体直接搜索、下载并导入 Asset Store 资源，还可调用 60 多种 AI 生成器创建精灵图、3D 模型、音效等素材。新版 Asset Library 插件支持单独下载资源包中的某个预制件，生成内容会记录所用模型、提示词与花费以追溯来源；Asset Store CLI 访问面向所有用户开放测试，AI 生成器功能则随 Unity 付费订阅计划提供。",
+          "section": 1,
+          "depth_facts": "核心事实：11月23日Unity官方博客发布,CLI新增两项能力——(1)Asset Store资源库接入，智能体可按需只下载某资源所需文件，并显示面数、骨骼绑定等元数据判断资源是否可直接用于生产；(2)AI生成器接入，可生成精灵图、3D模型、音效，支持背景去除、放大等编辑，报价前免费显示所需积分，且每个生成文件都记录使用模型、提示词与成本。背景：这是Unity将AI开发工具进一步下沉到命令行/智能体工作流的举措，呼应游戏业AI工具链从GUI向智能体驱动转变的趋势，单一Unity ID账号即可同时管理Asset Store权益与AI生成额度。结果：目前Asset Store CLI访问处于公开测试阶段，面向所有开发者免费开放；AI生成器功能包含在Unity付费方案内，按方案内置点数计费。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Unity探讨“氛围编程”边界：何时该用AI生成代码，何时该依赖托管基础设施",
+        "url": "https://unity.com/blog/ai-vibe-coding-vs-buying-managed-infrastructure",
+        "date": "2026-11-23",
+        "summary": "Unity 官方博客发文讨论在实时3D开发中，何时适合用Unity CLI进行AI“氛围编程”（vibe coding），何时应购买托管基础设施。文章认为AI适合处理UI、原型和一次性脚本等“表层”工作，而专有CAD导入、资产管理、版本控制、安全与合规等“承重”需求仍应依赖成熟的托管基础设施，建议两者结合使用。",
+        "section": 2,
+        "depth_facts": ""
+      },
+      "members": [
+        {
+          "title": "Unity探讨“氛围编程”边界：何时该用AI生成代码，何时该依赖托管基础设施",
+          "url": "https://unity.com/blog/ai-vibe-coding-vs-buying-managed-infrastructure",
+          "date": "2026-11-23",
+          "summary": "Unity 官方博客发文讨论在实时3D开发中，何时适合用Unity CLI进行AI“氛围编程”（vibe coding），何时应购买托管基础设施。文章认为AI适合处理UI、原型和一次性脚本等“表层”工作，而专有CAD导入、资产管理、版本控制、安全与合规等“承重”需求仍应依赖成熟的托管基础设施，建议两者结合使用。",
+          "section": 2,
+          "depth_facts": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "NVIDIA对话《燕云十六声》开发商Everstone：DLSS 5神经渲染如何服务于武侠美学而非单纯堆砌视觉效果",
+        "url": "https://developer.nvidia.com/blog/qa-how-everstone-brings-where-winds-meet-to-life-with-nvidia-dlss-5/",
+        "date": "2026-11-24",
+        "summary": "NVIDIA开发者博客发布对《燕云十六声》（Where Winds Meet）开发商Everstone Studio的采访。工作室表示接入DLSS 5的3D引导神经渲染技术意在强化原有美术方向而非一味追求视觉冲击，江南场景的光影层次、木质与瓦片细节提升最明显；由于存在额外性能开销，玩家可自由开启/关闭该功能并选择具体模型。",
+        "section": 2,
+        "depth_facts": ""
+      },
+      "members": [
+        {
+          "title": "NVIDIA对话《燕云十六声》开发商Everstone：DLSS 5神经渲染如何服务于武侠美学而非单纯堆砌视觉效果",
+          "url": "https://developer.nvidia.com/blog/qa-how-everstone-brings-where-winds-meet-to-life-with-nvidia-dlss-5/",
+          "date": "2026-11-24",
+          "summary": "NVIDIA开发者博客发布对《燕云十六声》（Where Winds Meet）开发商Everstone Studio的采访。工作室表示接入DLSS 5的3D引导神经渲染技术意在强化原有美术方向而非一味追求视觉冲击，江南场景的光影层次、木质与瓦片细节提升最明显；由于存在额外性能开销，玩家可自由开启/关闭该功能并选择具体模型。",
+          "section": 2,
+          "depth_facts": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "前微软地缘战略顾问Kate Edwards谈游戏开发中的AI：警惕创作话语权旁落、呼吁开发者仍是“文化的作者”",
+        "url": "https://www.pocketgamer.biz/we-need-to-remain-the-authors-of-our-culture-why-former-microsoft-strategist-kate-edwards-is-wary-of-ai-in-games/",
+        "date": "2026-11-30",
+        "summary": "Geogrify CEO、曾参与《夺宝奇兵：大环》文化顾问工作三年以上的Kate Edwards在PocketGamer.biz访谈中表示，她并不反对AI、常用其辅助研究但会核实信源，真正担忧的是开发者若过度依赖同质化AI工具，可能导致游戏风格趋同、强势文化挤占小众文化表达空间。她强调开发者需保持对文化叙事的掌控权，建议独立团队多向了解相关文化的人求证，而非依赖AI或主观假设。",
+        "section": 2,
+        "depth_facts": ""
+      },
+      "members": [
+        {
+          "title": "前微软地缘战略顾问Kate Edwards谈游戏开发中的AI：警惕创作话语权旁落、呼吁开发者仍是“文化的作者”",
+          "url": "https://www.pocketgamer.biz/we-need-to-remain-the-authors-of-our-culture-why-former-microsoft-strategist-kate-edwards-is-wary-of-ai-in-games/",
+          "date": "2026-11-30",
+          "summary": "Geogrify CEO、曾参与《夺宝奇兵：大环》文化顾问工作三年以上的Kate Edwards在PocketGamer.biz访谈中表示，她并不反对AI、常用其辅助研究但会核实信源，真正担忧的是开发者若过度依赖同质化AI工具，可能导致游戏风格趋同、强势文化挤占小众文化表达空间。她强调开发者需保持对文化叙事的掌控权，建议独立团队多向了解相关文化的人求证，而非依赖AI或主观假设。",
+          "section": 2,
+          "depth_facts": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯游戏自研AI创作平台“游点灵”启动全国AI游戏创作大赛，奖池约百万元",
+        "url": "https://www.youxituoluo.com/535088.html",
+        "date": "2026-11-24",
+        "summary": "腾讯游戏AI游戏创作平台“游点灵”（原代号Craft）11月24日在深圳南山启动“2026游点灵全国AI游戏创作大赛”，用户仅凭文字描述即可生成可玩游戏原型，平台提供超4万种免费美术资产及内置AIGC工具。大赛设十大创作主题，奖池约100万元，报名截止12月8日。",
+        "section": 1,
+        "depth_facts": "核心事实：大赛由腾讯游戏AI游戏创作平台“游点灵”主办，深圳市南山区支持，主题为“筑梦南山·智创未来”；参赛者输入文字描述，AI即可生成2D/3D可玩游戏原型，无需编程基础；平台内置超4万种免费美术资产、AIGC工具及角色数值平衡可视化工具。背景：该平台前身为腾讯游戏2026年5月“SPARK”发布会上公布的“代号Craft”，2026年9月更名为“游点灵”并首次在湖南马栏山举办线下训练营，是腾讯“AI for Game”战略的落地产品之一，意在降低游戏开发门槛、对标心动公司“TapTap制造”等同类平台。结果与规模：大赛设十大主题（深圳印象、游戏电竞、鬼畜整活、二创同人等），奖励体系包括主题创作奖（80万元奖池，分金银铜奖，评选50%看平台真实人气、50%看专家评审）、全勤参与奖（10万元，100个名额）及B站、小红书传播奖（各5万元）；报名与提交截止12月8日17:00，传播奖参与期至12月10日24:00。此举延续了2026年国内游戏行业AI工具渗透率已超80%的大背景，是腾讯在C端用户生成内容（UGC）与AI创作结合上的最新尝试。"
+      },
+      "members": [
+        {
+          "title": "腾讯游戏自研AI创作平台“游点灵”启动全国AI游戏创作大赛，奖池约百万元",
+          "url": "https://www.youxituoluo.com/535088.html",
+          "date": "2026-11-24",
+          "summary": "腾讯游戏AI游戏创作平台“游点灵”（原代号Craft）11月24日在深圳南山启动“2026游点灵全国AI游戏创作大赛”，用户仅凭文字描述即可生成可玩游戏原型，平台提供超4万种免费美术资产及内置AIGC工具。大赛设十大创作主题，奖池约100万元，报名截止12月8日。",
+          "section": 1,
+          "depth_facts": "核心事实：大赛由腾讯游戏AI游戏创作平台“游点灵”主办，深圳市南山区支持，主题为“筑梦南山·智创未来”；参赛者输入文字描述，AI即可生成2D/3D可玩游戏原型，无需编程基础；平台内置超4万种免费美术资产、AIGC工具及角色数值平衡可视化工具。背景：该平台前身为腾讯游戏2026年5月“SPARK”发布会上公布的“代号Craft”，2026年9月更名为“游点灵”并首次在湖南马栏山举办线下训练营，是腾讯“AI for Game”战略的落地产品之一，意在降低游戏开发门槛、对标心动公司“TapTap制造”等同类平台。结果与规模：大赛设十大主题（深圳印象、游戏电竞、鬼畜整活、二创同人等），奖励体系包括主题创作奖（80万元奖池，分金银铜奖，评选50%看平台真实人气、50%看专家评审）、全勤参与奖（10万元，100个名额）及B站、小红书传播奖（各5万元）；报名与提交截止12月8日17:00，传播奖参与期至12月10日24:00。此举延续了2026年国内游戏行业AI工具渗透率已超80%的大背景，是腾讯在C端用户生成内容（UGC）与AI创作结合上的最新尝试。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "叠纸游戏《无限暖暖》3.0接入Arm神经超采样技术，手游画质获AI升级",
+        "url": "https://www.youxituoluo.com/535099.html",
+        "date": "2026-11-27",
+        "summary": "叠纸游戏旗下《无限暖暖》3.0版本于11月27日上线对Arm神经超采样技术（NSS）的支持，利用轻量级AI模型将低分辨率画面实时重建为高分辨率画面，在降低GPU渲染负载的同时提升服装纹理、远景植被等细节表现。该功能首批适配OPPO Find X10 Pro Max、vivo X500 Pro系列、小米18 Fold及小米平板9 Pro Max等搭载联发科天玑9600 Pro或小米玄戒O3芯片的机型。",
+        "section": 1,
+        "depth_facts": "核心事实：Arm NSS是Arm开源的神经网络超采样技术，模型体量约150KB，专为移动端的帧时间与带宽预算优化，运行在Arm Mali G2-Ultra NX GPU的专用神经网络加速单元上；接入后可减少服装亮片、金属配饰及远景植物的锯齿、闪烁与模糊，并在镜头或物体运动时保持画面更稳定。背景：此次合作由Arm边缘AI与智能终端计算副总裁James McNiven参与置评，是Arm NSS技术在中国头部手游中的落地案例之一，体现了芯片厂商（联发科、小米玄戒）、终端厂商（OPPO、vivo）与游戏研发商（叠纸）围绕移动端AI图形渲染的联合适配模式，延续了此前NVIDIA DLSS等AI超分技术向二次元开放世界手游渗透的行业趋势（如《燕云十六声》此前接入DLSS 5）。结果：目前支持机型覆盖OPPO Find X10 Pro Max、vivo X500 Pro、vivo X500 Pro Max、小米18 Fold、小米平板9 Pro Max共5款终端，是国产旗舰手机AI图形技术与头部二次元手游结合的又一案例。"
+      },
+      "members": [
+        {
+          "title": "叠纸游戏《无限暖暖》3.0接入Arm神经超采样技术，手游画质获AI升级",
+          "url": "https://www.youxituoluo.com/535099.html",
+          "date": "2026-11-27",
+          "summary": "叠纸游戏旗下《无限暖暖》3.0版本于11月27日上线对Arm神经超采样技术（NSS）的支持，利用轻量级AI模型将低分辨率画面实时重建为高分辨率画面，在降低GPU渲染负载的同时提升服装纹理、远景植被等细节表现。该功能首批适配OPPO Find X10 Pro Max、vivo X500 Pro系列、小米18 Fold及小米平板9 Pro Max等搭载联发科天玑9600 Pro或小米玄戒O3芯片的机型。",
+          "section": 1,
+          "depth_facts": "核心事实：Arm NSS是Arm开源的神经网络超采样技术，模型体量约150KB，专为移动端的帧时间与带宽预算优化，运行在Arm Mali G2-Ultra NX GPU的专用神经网络加速单元上；接入后可减少服装亮片、金属配饰及远景植物的锯齿、闪烁与模糊，并在镜头或物体运动时保持画面更稳定。背景：此次合作由Arm边缘AI与智能终端计算副总裁James McNiven参与置评，是Arm NSS技术在中国头部手游中的落地案例之一，体现了芯片厂商（联发科、小米玄戒）、终端厂商（OPPO、vivo）与游戏研发商（叠纸）围绕移动端AI图形渲染的联合适配模式，延续了此前NVIDIA DLSS等AI超分技术向二次元开放世界手游渗透的行业趋势（如《燕云十六声》此前接入DLSS 5）。结果：目前支持机型覆盖OPPO Find X10 Pro Max、vivo X500 Pro、vivo X500 Pro Max、小米18 Fold、小米平板9 Pro Max共5款终端，是国产旗舰手机AI图形技术与头部二次元手游结合的又一案例。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯ACE联合快手、金山等20余家企业发布AI时代游戏攻防实践，反外挂响应从1-2天缩至30分钟",
+        "url": "https://www.youxituoluo.com/535097.html",
+        "date": "2026-11-26",
+        "summary": "北京、广东两地游戏协会11月25日在京签署游戏安全跨区域协作备忘录，腾讯游戏安全ACE、快手、金山等20余家企业参会，聚焦AI时代的外挂攻防战。腾讯ACE披露其移动端已将画面可视性检测迁移至手机GPU本地运算，数据上传量从每分钟约540KB降至约650B，双端核验耗时由1-2天压缩至约30分钟；攻击方从初始入侵到横向渗透平均仅需29分钟。",
+        "section": 1,
+        "depth_facts": "核心事实：会议由北京市版权保护协会与广东省游戏产业协会联合主办、腾讯游戏安全ACE协办，双方签署备忘录建立信息共享、联合风险响应、标准制定与人才培养机制，小米游戏、金山、快手等20余家企业代表参会。腾讯ACE安全团队披露的具体技术指标：PC端强调“检测滞后于作弊发生”，故将重心转向提高作弊成本；移动端团队把回放检测的可视性计算下放到手机GPU本地完成，使数据上传量从每分钟约540KB降至约650B，双端核验时间由1-2天缩短到约30分钟。背景：与会者指出AI正在同时放大攻防两端能力——外挂已向硬件层渗透、黑产形成完整供应链，腾讯云方面则提出用AI Agent做关联威胁分析与分级封堵，并建议建立“变更即测试”的验证闭环；行业披露称攻击者从初始接入到横向移动平均仅需29分钟。结果与意义：这是国内游戏安全行业首次由京粤两地协会牵头、以“AI攻防”为主题的跨区域协作机制，体现出头部大厂（腾讯）与内容/直播平台（快手）、安全厂商（金山）在反作弊领域从单点检测转向AI驱动的体系化对抗。"
+      },
+      "members": [
+        {
+          "title": "腾讯ACE联合快手、金山等20余家企业发布AI时代游戏攻防实践，反外挂响应从1-2天缩至30分钟",
+          "url": "https://www.youxituoluo.com/535097.html",
+          "date": "2026-11-26",
+          "summary": "北京、广东两地游戏协会11月25日在京签署游戏安全跨区域协作备忘录，腾讯游戏安全ACE、快手、金山等20余家企业参会，聚焦AI时代的外挂攻防战。腾讯ACE披露其移动端已将画面可视性检测迁移至手机GPU本地运算，数据上传量从每分钟约540KB降至约650B，双端核验耗时由1-2天压缩至约30分钟；攻击方从初始入侵到横向渗透平均仅需29分钟。",
+          "section": 1,
+          "depth_facts": "核心事实：会议由北京市版权保护协会与广东省游戏产业协会联合主办、腾讯游戏安全ACE协办，双方签署备忘录建立信息共享、联合风险响应、标准制定与人才培养机制，小米游戏、金山、快手等20余家企业代表参会。腾讯ACE安全团队披露的具体技术指标：PC端强调“检测滞后于作弊发生”，故将重心转向提高作弊成本；移动端团队把回放检测的可视性计算下放到手机GPU本地完成，使数据上传量从每分钟约540KB降至约650B，双端核验时间由1-2天缩短到约30分钟。背景：与会者指出AI正在同时放大攻防两端能力——外挂已向硬件层渗透、黑产形成完整供应链，腾讯云方面则提出用AI Agent做关联威胁分析与分级封堵，并建议建立“变更即测试”的验证闭环；行业披露称攻击者从初始接入到横向移动平均仅需29分钟。结果与意义：这是国内游戏安全行业首次由京粤两地协会牵头、以“AI攻防”为主题的跨区域协作机制，体现出头部大厂（腾讯）与内容/直播平台（快手）、安全厂商（金山）在反作弊领域从单点检测转向AI驱动的体系化对抗。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "日本手游厂商KLab进军AI生成微短剧赛道，首部作品《魔法泥棒RAN》放出预告",
+        "url": "https://www.gamebusiness.jp/article/2026/11/30/28925.html",
+        "date": "2026-11-30",
+        "summary": "日本手游公司KLab（《LoveLive!》系列开发商）11月30日宣布进入AI生成竖屏微短剧（microdrama）赛道，首部作品为3DCG动画《魔法泥泥棒RAN》，计划制作六季，2026至2027年通过社交媒体及视频平台向100多个国家和地区发行。据Omdia数据，全球微短剧市场规模预计将从2025年约1.75万亿日元增长至2030年约4.13万亿日元。",
+        "section": 1,
+        "depth_facts": "核心事实：KLab宣布以自研AI技术“Actag.ai”结合人工角色设计，制作3DCG竖屏动画微短剧，首部作品《魔法泥棒RAN》走正邪对抗+恋爱+反转剧情路线，强调“影院级”画质并规划六季内容，片中加入滑板、音乐等适合社媒与电商联动的元素。背景：微短剧（1-3分钟竖屏连续剧）是继短视频之后的新兴内容形态，据Omdia预测全球市场将从2025年约1.75万亿日元增至2026年约2.23万亿日元、2030年约4.13万亿日元；KLab作为传统手游公司（旗下有《LoveLive!》系列等）因核心手游市场增长见顶，选择切入AI生成内容赛道以寻找第二增长曲线，这与中国游戏大厂（腾讯“火龙漫剧”、网易“羚羊漫剧”、字节“红果漫剧”）近期密集布局AI漫剧/短剧业务的思路相似，形成中日游戏公司同步押注AI生成叙事内容的产业现象。结果：KLab正在招募制片人、导演及编剧等岗位，并计划在首部作品之后继续拓展AI生成动画内容；2026至2027年计划通过社交媒体和视频平台向100多个国家和地区发行，具体商业模式（广告/订阅/内购）尚未公布。"
+      },
+      "members": [
+        {
+          "title": "日本手游厂商KLab进军AI生成微短剧赛道，首部作品《魔法泥棒RAN》放出预告",
+          "url": "https://www.gamebusiness.jp/article/2026/11/30/28925.html",
+          "date": "2026-11-30",
+          "summary": "日本手游公司KLab（《LoveLive!》系列开发商）11月30日宣布进入AI生成竖屏微短剧（microdrama）赛道，首部作品为3DCG动画《魔法泥泥棒RAN》，计划制作六季，2026至2027年通过社交媒体及视频平台向100多个国家和地区发行。据Omdia数据，全球微短剧市场规模预计将从2025年约1.75万亿日元增长至2030年约4.13万亿日元。",
+          "section": 1,
+          "depth_facts": "核心事实：KLab宣布以自研AI技术“Actag.ai”结合人工角色设计，制作3DCG竖屏动画微短剧，首部作品《魔法泥棒RAN》走正邪对抗+恋爱+反转剧情路线，强调“影院级”画质并规划六季内容，片中加入滑板、音乐等适合社媒与电商联动的元素。背景：微短剧（1-3分钟竖屏连续剧）是继短视频之后的新兴内容形态，据Omdia预测全球市场将从2025年约1.75万亿日元增至2026年约2.23万亿日元、2030年约4.13万亿日元；KLab作为传统手游公司（旗下有《LoveLive!》系列等）因核心手游市场增长见顶，选择切入AI生成内容赛道以寻找第二增长曲线，这与中国游戏大厂（腾讯“火龙漫剧”、网易“羚羊漫剧”、字节“红果漫剧”）近期密集布局AI漫剧/短剧业务的思路相似，形成中日游戏公司同步押注AI生成叙事内容的产业现象。结果：KLab正在招募制片人、导演及编剧等岗位，并计划在首部作品之后继续拓展AI生成动画内容；2026至2027年计划通过社交媒体和视频平台向100多个国家和地区发行，具体商业模式（广告/订阅/内购）尚未公布。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《赛马娘》遭AI仿冒围猎：海外Google Play上仿冒游戏持续增殖",
+        "url": "https://www.gamebusiness.jp/article/2026/11/29/28910.html",
+        "date": "2026-11-29",
+        "summary": "Cygames旗下人气IP《赛马娘 Pretty Derby》在海外Google Play商店遭遇AI生成角色图像的仿冒游戏持续增殖，原始仿冒作品被下架后，又有三款几乎相同的“克隆版”迅速上架，被形容为“管理真空地带”。报道指出这些仿冒游戏中角色形象疑似由AI生成，与原作角色“似而不同”。",
+        "section": 2,
+        "depth_facts": ""
+      },
+      "members": [
+        {
+          "title": "《赛马娘》遭AI仿冒围猎：海外Google Play上仿冒游戏持续增殖",
+          "url": "https://www.gamebusiness.jp/article/2026/11/29/28910.html",
+          "date": "2026-11-29",
+          "summary": "Cygames旗下人气IP《赛马娘 Pretty Derby》在海外Google Play商店遭遇AI生成角色图像的仿冒游戏持续增殖，原始仿冒作品被下架后，又有三款几乎相同的“克隆版”迅速上架，被形容为“管理真空地带”。报道指出这些仿冒游戏中角色形象疑似由AI生成，与原作角色“似而不同”。",
+          "section": 2,
+          "depth_facts": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "G-STAR主赞助商AI角色聊天应用Crack日本代表专访：过去一年营收增长约14-15倍",
+        "url": "https://www.4gamer.net/games/999/G999904/20261121004/",
+        "date": "2026-11-27",
+        "summary": "UPDATE：继G-STAR 2026开幕期间AI角色聊天应用Crack成为史上首个非游戏企业主赞助商的报道后，其日本版“キャラぷ”运营方代表增田良平在新专访中披露，Crack在韩、日、美三地综合营收过去一年增长约14至15倍，并透露其官方原创企划对单个角色/系列的创作者分成上限为1亿日元，且公司承诺不会偷偷更换为更廉价的底层模型。",
+        "section": 2,
+        "depth_facts": ""
+      },
+      "members": [
+        {
+          "title": "G-STAR主赞助商AI角色聊天应用Crack日本代表专访：过去一年营收增长约14-15倍",
+          "url": "https://www.4gamer.net/games/999/G999904/20261121004/",
+          "date": "2026-11-27",
+          "summary": "UPDATE：继G-STAR 2026开幕期间AI角色聊天应用Crack成为史上首个非游戏企业主赞助商的报道后，其日本版“キャラぷ”运营方代表增田良平在新专访中披露，Crack在韩、日、美三地综合营收过去一年增长约14至15倍，并透露其官方原创企划对单个角色/系列的创作者分成上限为1亿日元，且公司承诺不会偷偷更换为更廉价的底层模型。",
+          "section": 2,
+          "depth_facts": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "日本AI对话小说游戏《卡塔里斯》上线，玩家可用自己的话左右剧情",
+        "url": "https://www.4gamer.net/games/044/G104423/20261130018/",
+        "date": "2026-11-30",
+        "summary": "日本开发商Katarite推出AI对话型小说游戏《卡塔里斯（Kataris）》，11月30日起在iOS、iPad、安卓及浏览器端上线，玩家可用自己的语言直接与角色对话以改变剧情与关系走向，而非仅靠预设选项，每日可免费游玩一定次数。",
+        "section": 2,
+        "depth_facts": ""
+      },
+      "members": [
+        {
+          "title": "日本AI对话小说游戏《卡塔里斯》上线，玩家可用自己的话左右剧情",
+          "url": "https://www.4gamer.net/games/044/G104423/20261130018/",
+          "date": "2026-11-30",
+          "summary": "日本开发商Katarite推出AI对话型小说游戏《卡塔里斯（Kataris）》，11月30日起在iOS、iPad、安卓及浏览器端上线，玩家可用自己的语言直接与角色对话以改变剧情与关系走向，而非仅靠预设选项，每日可免费游玩一定次数。",
+          "section": 2,
+          "depth_facts": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Take-Two CEO“《GTA6》零生成式AI参与”旧论再引热议，玩家争论双重标准",
+        "url": "https://www.gamebusiness.jp/article/2026/11/30/28920.html",
+        "date": "2026-11-30",
+        "summary": "《GTA6》上线后，Take-Two CEO泽尔尼克此前关于游戏世界完全由开发者手工打造、未使用生成式AI的言论被重新翻出讨论。有玩家在Reddit等社区质疑这一说法是否存在“双重标准”——若认为玩家无法用视觉分辨，AI生成的贴图或动画是否也应被允许，部分玩家还怀疑游戏调试等环节是否真的完全没用到AI。",
+        "section": 2,
+        "depth_facts": ""
+      },
+      "members": [
+        {
+          "title": "Take-Two CEO“《GTA6》零生成式AI参与”旧论再引热议，玩家争论双重标准",
+          "url": "https://www.gamebusiness.jp/article/2026/11/30/28920.html",
+          "date": "2026-11-30",
+          "summary": "《GTA6》上线后，Take-Two CEO泽尔尼克此前关于游戏世界完全由开发者手工打造、未使用生成式AI的言论被重新翻出讨论。有玩家在Reddit等社区质疑这一说法是否存在“双重标准”——若认为玩家无法用视觉分辨，AI生成的贴图或动画是否也应被允许，部分玩家还怀疑游戏调试等环节是否真的完全没用到AI。",
+          "section": 2,
+          "depth_facts": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "2026腾讯游戏创作大赛公布获奖结果，AI游戏赛道参赛数同比暴增350%",
+        "url": "https://www.pingwest.com/a/320054",
+        "date": "2026-11-30",
+        "summary": "腾讯游戏学堂主办的“2026腾讯游戏创作大赛”11月27日在武汉举行闭幕颁奖典礼，面向全球94个国家和地区征集到超2800款完整游戏demo，其中AI游戏赛道报名360款，同比增长350%；国内主赛区报名1356款，同比增长87%，约65%的参赛作品披露使用了AI辅助制作或玩法设计。大赛总奖金池提升至401.1万元，并为选手提供价值超百万元的AI工具Credits补贴。",
+        "section": 1,
+        "depth_facts": "核心事实：大赛由腾讯游戏学堂主办，已举办11届，面向全球开发者、高校学生及游戏爱好者；本届共征集超2800款完整demo，来自94个国家和地区，国内主赛区1356款（同比+87%），GWB创意大赛征集1469款（同比+132%，来自90个国家和地区）；《和平精英》《三角洲行动》《元星》《洛克王国世界》四大共创赛区投稿达35938份，创历史新高。AI赛道详情：AI游戏赛道报名360款，同比暴增350%；获奖作品包括《亲爱的嫌疑人》（最佳AI原生游戏及最佳智能NPC设计，NPC具备独立人格、记忆与认知边界）、《共鸣计划》（最佳智能NPC设计，角色由大语言模型驱动的AI偶像养成游戏）、《曼德鸭效应》（最佳AI原生游戏，玩家用自然语言咒语实时生成3D物体，并把AI幻觉设计为游戏机制）及《就宠他吧》（最佳沙盒叙事，两名玩家共享同一AI智能体对话上下文进行博弈）。背景与评审变化：配套报道指出，评委已不再追问“用了哪个模型”，转而评估具体交互体验，并新增“最佳智能NPC设计”“最佳沙盒叙事”两个奖项；最低可玩demo时长从15分钟提高到30分钟，以检验玩法闭环而非单纯技术噱头；投资人视角也从“是否用了AI”转为“去掉AI后项目还剩下什么”。结果与意义：大赛总奖金池达401.1万元，并附带超百万元AI工具Credits补贴及专家陪跑；活动反映出中国游戏开发者（含非专业背景的医生、产品经理等）借助AI大幅降低开发门槛的行业趋势，与腾讯“游点灵”AI游戏创作大赛（同期启动）共同构成腾讯2026年底AI游戏创作生态的双线推进。"
+      },
+      "members": [
+        {
+          "title": "2026腾讯游戏创作大赛公布获奖结果，AI游戏赛道参赛数同比暴增350%",
+          "url": "https://www.pingwest.com/a/320054",
+          "date": "2026-11-30",
+          "summary": "腾讯游戏学堂主办的“2026腾讯游戏创作大赛”11月27日在武汉举行闭幕颁奖典礼，面向全球94个国家和地区征集到超2800款完整游戏demo，其中AI游戏赛道报名360款，同比增长350%；国内主赛区报名1356款，同比增长87%，约65%的参赛作品披露使用了AI辅助制作或玩法设计。大赛总奖金池提升至401.1万元，并为选手提供价值超百万元的AI工具Credits补贴。",
+          "section": 1,
+          "depth_facts": "核心事实：大赛由腾讯游戏学堂主办，已举办11届，面向全球开发者、高校学生及游戏爱好者；本届共征集超2800款完整demo，来自94个国家和地区，国内主赛区1356款（同比+87%），GWB创意大赛征集1469款（同比+132%，来自90个国家和地区）；《和平精英》《三角洲行动》《元星》《洛克王国世界》四大共创赛区投稿达35938份，创历史新高。AI赛道详情：AI游戏赛道报名360款，同比暴增350%；获奖作品包括《亲爱的嫌疑人》（最佳AI原生游戏及最佳智能NPC设计，NPC具备独立人格、记忆与认知边界）、《共鸣计划》（最佳智能NPC设计，角色由大语言模型驱动的AI偶像养成游戏）、《曼德鸭效应》（最佳AI原生游戏，玩家用自然语言咒语实时生成3D物体，并把AI幻觉设计为游戏机制）及《就宠他吧》（最佳沙盒叙事，两名玩家共享同一AI智能体对话上下文进行博弈）。背景与评审变化：配套报道指出，评委已不再追问“用了哪个模型”，转而评估具体交互体验，并新增“最佳智能NPC设计”“最佳沙盒叙事”两个奖项；最低可玩demo时长从15分钟提高到30分钟，以检验玩法闭环而非单纯技术噱头；投资人视角也从“是否用了AI”转为“去掉AI后项目还剩下什么”。结果与意义：大赛总奖金池达401.1万元，并附带超百万元AI工具Credits补贴及专家陪跑；活动反映出中国游戏开发者（含非专业背景的医生、产品经理等）借助AI大幅降低开发门槛的行业趋势，与腾讯“游点灵”AI游戏创作大赛（同期启动）共同构成腾讯2026年底AI游戏创作生态的双线推进。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "中国AI营销公司钛动科技与跨境支付风控平台SecureGo达成战略合作",
+        "url": "https://www.youxituoluo.com/535091.html",
+        "date": "2026-11-25",
+        "summary": "11月24日，AI驱动的出海营销公司钛动科技（Tec-Do）与跨境支付风险管理平台SecureGo在广州签署品牌战略合作协议，双方将结合AI营销与交易风控能力，服务游戏、电商等出海企业应对盗刷、重复扣款、虚拟道具拒付等纠纷。钛动科技以自研多模态大模型与Navos Pro智能体为核心技术，并称已与Google、Meta、TikTok、OpenAI建立合作。",
+        "section": 2,
+        "depth_facts": ""
+      },
+      "members": [
+        {
+          "title": "中国AI营销公司钛动科技与跨境支付风控平台SecureGo达成战略合作",
+          "url": "https://www.youxituoluo.com/535091.html",
+          "date": "2026-11-25",
+          "summary": "11月24日，AI驱动的出海营销公司钛动科技（Tec-Do）与跨境支付风险管理平台SecureGo在广州签署品牌战略合作协议，双方将结合AI营销与交易风控能力，服务游戏、电商等出海企业应对盗刷、重复扣款、虚拟道具拒付等纠纷。钛动科技以自研多模态大模型与Navos Pro智能体为核心技术，并称已与Google、Meta、TikTok、OpenAI建立合作。",
+          "section": 2,
+          "depth_facts": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
