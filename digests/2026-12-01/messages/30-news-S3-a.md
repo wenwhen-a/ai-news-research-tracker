@@ -1,0 +1,9 @@
+**第三部分：24 小时游戏与投资快讯（目标至少 10 条；不限 AI 主题）**
+- **任天堂确认《星之卡比：跃然世界》2027年3月4日登陆Switch 2，推出限定粉色Joy-Con 2**（2026-12-01）— 任天堂确认《星之卡比：跃然世界》将于2027年3月4日在Switch 2平台独占发售，并同步推出卡比主题粉色Joy-Con 2手柄。 <https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/>
+- **LEVEL-5公布系列第九作《雷顿教授与月咏之辉夜姬》，首次将故事舞台设在日本**（2026-12-01）— LEVEL-5公布《雷顿教授》系列第九部正统作品，这是该系列首次将故事舞台设在日本，也是此前公布三部曲计划中的第二部，暂未公布具体发售日期。 <https://www.videogameschronicle.com/news/the-ninth-professor-layton-game-has-been-announced-and-will-be-set-in-japan-for-the-first-time/>
+- **Huuuge Games公布2026财年Q3财报：广告与内购收入同比下滑，D2C渠道占比创历史新高**（2026-12-01）— 波兰手游厂商Huuuge Games公布2026财年Q3财报，营收5180万美元同比下滑7%，广告及内购收入均同比走低，但直接面向消费者（D2C）渠道收入占比创历史新高，9-10月已升至约48%。 <https://www.pocketgamer.biz/ad-revenue-and-player-spending-decline-at-huuuge-games-but-d2c-reaches-record-high/>
+- **《EVE Online》开发商Fenris Creations（原CCP Games）裁撤雷克雅未克团队，拟对伦敦工作室实施裁员**（2026-12-01）— Fenris Creations确认裁撤冰岛雷克雅未克工作室部分岗位，并已就伦敦工作室的裁员提案启动协商程序，公司称此举意在为2027年业务打下稳固基础，EVE系列既定发行计划不受影响。 <https://www.pocketgamer.biz/fenris-creations-cuts-reykjavk-team-and-proposes-london-layoffs/>
+- **Voodoo旗下广告网络Helix结束三年内部运营，正式向全行业移动游戏发行商开放**（2026-12-01）— 法国发行商Voodoo旗下运行三年的广告网络Helix正式对外开放，向所有移动游戏发行商提供接入，已与AppLovin MAX、Unity LevelPlay打通并接入超350款游戏，Voodoo称其可将玩家日收入提升最高15%。 <https://www.pocketgamer.biz/helix-opens-ad-network-to-mobile-game-publishers-after-three-years-at-voodoo/>
+- **《纪念碑谷3》《彩虹岛：经典》等7款进口网络游戏获批上线**（2026-12-01）— 据IT之家报道，相关部门近期批准了包括《纪念碑谷3》《彩虹岛：经典》等共7款进口网络游戏的版号，这些产品可在国内正式运营上线。 <https://www.ithome.com/1/035/166.htm>
+- **《我的世界：地下城II》首个付费DLC「哈布勒的觉醒」今日上线，同步推出免费更新**（2026-12-01）— Mojang官方宣布《我的世界：地下城II》首个付费扩展「哈布勒的觉醒」于12月1日正式上线，新增真菌孢原野、地下巢穴等区域及多件神器与护符，同日推出面向全体玩家的免费更新。 <https://www.minecraft.net/article/the-humblers-awaken>
+- **FuRyu公布魂类动作新作《ASTERCORD》，计划2027年登陆PC**（2026-12-01）— 据Famitsu报道，日本厂商FuRyu公布魂类（Soulslike）动作新作《ASTERCORD》，计划于2027年通过Steam登陆PC平台。 <https://www.famitsu.com/article/202612/95739>

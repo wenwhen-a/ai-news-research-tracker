@@ -1,0 +1,272 @@
+{
+  "as_of": "2026-12-01",
+  "cutoff": "2026-11-24",
+  "window_days": 7,
+  "summary": {
+    "input_items": 12,
+    "denied_source": 0,
+    "in_window": 12,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 12,
+    "duplicate_clusters": 0,
+    "section1_count": 5,
+    "section2_count": 7,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": true,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 7,
+    "previously_covered_count": 5
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Valve宣布取消2027年2月Steam Next Fest，因AI游戏投稿激增导致审核积压",
+        "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
+        "date": "2026-12-01",
+        "summary": "Valve cancels the February 2027 Steam Next Fest, citing a surge in submissions (widely tied to AI-made/vibe-coded games) that overwhelmed its review process; promises more review staff and tooling, no return date given.",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "Valve宣布取消2027年2月Steam Next Fest，因AI游戏投稿激增导致审核积压",
+          "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
+          "date": "2026-12-01",
+          "summary": "Valve cancels the February 2027 Steam Next Fest, citing a surge in submissions (widely tied to AI-made/vibe-coded games) that overwhelmed its review process; promises more review staff and tooling, no return date given.",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "NVIDIA发布GeForce RTX与RTX Spark Game Ready 621.47驱动，为《流放之路2》提供DLSS支持",
+        "url": "https://www.nvidia.com/en-us/geforce/news/path-of-exile-2-geforce-rtx-spark-game-ready-driver/",
+        "date": "2026-12-01",
+        "summary": "NVIDIA ships GeForce RTX/RTX Spark Game Ready driver 621.47 WHQL with day-one DLSS Super Resolution and Reflex for Path of Exile 2, plus DLSS 4.5 support for Assetto Corsa EVO.",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "NVIDIA发布GeForce RTX与RTX Spark Game Ready 621.47驱动，为《流放之路2》提供DLSS支持",
+          "url": "https://www.nvidia.com/en-us/geforce/news/path-of-exile-2-geforce-rtx-spark-game-ready-driver/",
+          "date": "2026-12-01",
+          "summary": "NVIDIA ships GeForce RTX/RTX Spark Game Ready driver 621.47 WHQL with day-one DLSS Super Resolution and Reflex for Path of Exile 2, plus DLSS 4.5 support for Assetto Corsa EVO.",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "NVIDIA GeForce NOW\"GFN Thursday\"：《战争雷霆》DLSS 5神经渲染支持扩展至云端Ultimate会员",
+        "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community/",
+        "date": "2026-11-26",
+        "summary": "NVIDIA's GFN Thursday post confirms War Thunder's DLSS 5 3D-Guided Neural Rendering is now available to GeForce NOW Ultimate cloud-streaming members, alongside a Black Friday membership discount and 12 new library games.",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "NVIDIA GeForce NOW\"GFN Thursday\"：《战争雷霆》DLSS 5神经渲染支持扩展至云端Ultimate会员",
+          "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community/",
+          "date": "2026-11-26",
+          "summary": "NVIDIA's GFN Thursday post confirms War Thunder's DLSS 5 3D-Guided Neural Rendering is now available to GeForce NOW Ultimate cloud-streaming members, alongside a Black Friday membership discount and 12 new library games.",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯光子\"造化工坊\"AI互动影游平台正式上线，一周内已覆盖661部作品",
+        "url": "https://www.ithome.com/1/035/315.htm",
+        "date": "2026-11-24",
+        "summary": "腾讯光子工作室群11月24日正式推出AI互动叙事创作与体验平台\"造化工坊\"，截至12月1日已上线661款互动影游类作品。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "腾讯光子\"造化工坊\"AI互动影游平台正式上线，一周内已覆盖661部作品",
+          "url": "https://www.ithome.com/1/035/315.htm",
+          "date": "2026-11-24",
+          "summary": "腾讯光子工作室群11月24日正式推出AI互动叙事创作与体验平台\"造化工坊\"，截至12月1日已上线661款互动影游类作品。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "米哈游《星布谷地》开启预下载，AI NPC咖啡店老板娘\"娜洛\"将随12月4日公测全量上线",
+        "url": "https://www.ithome.com/1/035/055.htm",
+        "date": "2026-12-01",
+        "summary": "米哈游首款生活模拟游戏《星布谷地》12月1日开启三端预下载、12月4日正式上线，游戏内置基于自研大模型、具备长期记忆的AI NPC系统。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "米哈游《星布谷地》开启预下载，AI NPC咖啡店老板娘\"娜洛\"将随12月4日公测全量上线",
+          "url": "https://www.ithome.com/1/035/055.htm",
+          "date": "2026-12-01",
+          "summary": "米哈游首款生活模拟游戏《星布谷地》12月1日开启三端预下载、12月4日正式上线，游戏内置基于自研大模型、具备长期记忆的AI NPC系统。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "字节跳动火山引擎推出新一代豆包语音合成模型Seed TTS 3.0",
+        "url": "https://www.ithome.com/1/034/953.htm",
+        "date": "2026-12-01",
+        "summary": "火山引擎12月1日发布Seed TTS 3.0，在情感控制、音色克隆与多语种方言支持上全面升级，已接入即梦、剪映等产品并开放API。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "字节跳动火山引擎推出新一代豆包语音合成模型Seed TTS 3.0",
+          "url": "https://www.ithome.com/1/034/953.htm",
+          "date": "2026-12-01",
+          "summary": "火山引擎12月1日发布Seed TTS 3.0，在情感控制、音色克隆与多语种方言支持上全面升级，已接入即梦、剪映等产品并开放API。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Epic Games确认Unreal Engine 6不再保留Blueprints可视化脚本，AI成为项目迁移核心方案",
+        "url": "https://www.pocketgamer.biz/epic-games-to-drop-blueprints-from-unreal-engine-6-as-ai-reshapes-migration-plans/",
+        "date": "2026-11-24",
+        "summary": "Epic Games宣布Unreal Engine 6将不再包含Blueprints可视化脚本与Actor Gameplay Framework，玩法逻辑改为完全基于Verse语言与新的Scene Graph构建；Epic已用AI将《堡垒之夜》大逃杀模式约2万个Blueprints转换为约300万行Verse代码的可运行原型，并计划用同样的AI方法帮助开发者将项目迁移到UE6。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "Epic Games确认Unreal Engine 6不再保留Blueprints可视化脚本，AI成为项目迁移核心方案",
+          "url": "https://www.pocketgamer.biz/epic-games-to-drop-blueprints-from-unreal-engine-6-as-ai-reshapes-migration-plans/",
+          "date": "2026-11-24",
+          "summary": "Epic Games宣布Unreal Engine 6将不再包含Blueprints可视化脚本与Actor Gameplay Framework，玩法逻辑改为完全基于Verse语言与新的Scene Graph构建；Epic已用AI将《堡垒之夜》大逃杀模式约2万个Blueprints转换为约300万行Verse代码的可运行原型，并计划用同样的AI方法帮助开发者将项目迁移到UE6。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "EA Sports FC 27用AI复刻已故解说员约翰·莫特森声音，家属称\"致敬\"引发部分球迷争议",
+        "url": "https://www.pcgamer.com/software/ai/deceased-bbc-football-commentator-resurrected-with-ai-for-ea-sports-fc-the-family-says-its-a-touching-tribute-but-some-fans-call-it-gross-and-bleak/",
+        "date": "2026-11-25",
+        "summary": "EA于11月25日宣布为《EA Sports FC 27》加入已故BBC足球解说员约翰·莫特森（2023年去世）的AI复刻解说声音，随11月26日更新上线；莫特森之子公开支持该项目为\"致敬\"，但部分球迷在社交媒体上称此举\"可耻\"\"令人不安\"，反AI克隆倡导者呼吁声音克隆须事先获得明确同意。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "EA Sports FC 27用AI复刻已故解说员约翰·莫特森声音，家属称\"致敬\"引发部分球迷争议",
+          "url": "https://www.pcgamer.com/software/ai/deceased-bbc-football-commentator-resurrected-with-ai-for-ea-sports-fc-the-family-says-its-a-touching-tribute-but-some-fans-call-it-gross-and-bleak/",
+          "date": "2026-11-25",
+          "summary": "EA于11月25日宣布为《EA Sports FC 27》加入已故BBC足球解说员约翰·莫特森（2023年去世）的AI复刻解说声音，随11月26日更新上线；莫特森之子公开支持该项目为\"致敬\"，但部分球迷在社交媒体上称此举\"可耻\"\"令人不安\"，反AI克隆倡导者呼吁声音克隆须事先获得明确同意。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "AI游戏工具商Ludo.ai推出Tileset Generator，可按文字描述自动生成2D地图拼贴素材",
+        "url": "https://www.pocketgamer.biz/ludoai-launches-ai-powered-tileset-generator-for-2d-game-development/",
+        "date": "2026-11-26",
+        "summary": "面向游戏开发者的AI工具平台Ludo.ai于11月26日推出Tileset Generator，可根据文字描述生成支持俯视角与等距视角的2D地形拼贴，每套过渡集含16张可无缝衔接贴图，并提供Godot 4与Tiled引擎的现成文件；该功能通过Ludo.ai平台、CLI、MCP服务器及REST API提供。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "AI游戏工具商Ludo.ai推出Tileset Generator，可按文字描述自动生成2D地图拼贴素材",
+          "url": "https://www.pocketgamer.biz/ludoai-launches-ai-powered-tileset-generator-for-2d-game-development/",
+          "date": "2026-11-26",
+          "summary": "面向游戏开发者的AI工具平台Ludo.ai于11月26日推出Tileset Generator，可根据文字描述生成支持俯视角与等距视角的2D地形拼贴，每套过渡集含16张可无缝衔接贴图，并提供Godot 4与Tiled引擎的现成文件；该功能通过Ludo.ai平台、CLI、MCP服务器及REST API提供。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "英国Innovate UK\"Next Wave\"创意科技试点公布1000万英镑拨款名单，5家游戏AI初创公司入选",
+        "url": "https://www.ukri.org/publications/next-wave-breakthrough-wave-1-winners-profiles/",
+        "date": "2026-11-25",
+        "summary": "英国研究与创新署（UKRI）旗下Innovate UK于11月25日公布\"Next Wave: Breakthrough Wave 1\"试点资助结果，40家创意科技企业共分享1000万英镑，其中游戏赛道的Huey Games（AI预测游戏跨平台运行表现）、Lurtis（AI辅助自适应剧情创作）、Ten24（AI从单张照片重建可编辑3D头像）、AUXA（AI生成游戏音效变体）及Parable Studios（训练可在玩家设备端运行的小型AI模型）均为游戏AI方向公司。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "英国Innovate UK\"Next Wave\"创意科技试点公布1000万英镑拨款名单，5家游戏AI初创公司入选",
+          "url": "https://www.ukri.org/publications/next-wave-breakthrough-wave-1-winners-profiles/",
+          "date": "2026-11-25",
+          "summary": "英国研究与创新署（UKRI）旗下Innovate UK于11月25日公布\"Next Wave: Breakthrough Wave 1\"试点资助结果，40家创意科技企业共分享1000万英镑，其中游戏赛道的Huey Games（AI预测游戏跨平台运行表现）、Lurtis（AI辅助自适应剧情创作）、Ten24（AI从单张照片重建可编辑3D头像）、AUXA（AI生成游戏音效变体）及Parable Studios（训练可在玩家设备端运行的小型AI模型）均为游戏AI方向公司。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Animoca Brands推出\"The Sandbox Studio\"，定位AI原生多人游戏创作发布平台",
+        "url": "https://www.pocketgamer.biz/the-sandbox-studio-launches-as-ai-native-multiplayer-game-creation-platform/",
+        "date": "2026-12-01",
+        "summary": "Animoca Brands于12月1日正式推出The Sandbox Studio平台，创作者可用自然语言、模板或自选AI编程与素材工具在TypeScript环境中开发游戏，平台统一处理多人联机同步、资产托管与云端扩展，游戏经单一URL即可在浏览器及Telegram小程序运行；上线首批收录超120款、由100余名创作者在四个月内测期间制作的社区游戏，2026年底前创作者可保留100%游戏收入（仅扣支付处理费）。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Animoca Brands推出\"The Sandbox Studio\"，定位AI原生多人游戏创作发布平台",
+          "url": "https://www.pocketgamer.biz/the-sandbox-studio-launches-as-ai-native-multiplayer-game-creation-platform/",
+          "date": "2026-12-01",
+          "summary": "Animoca Brands于12月1日正式推出The Sandbox Studio平台，创作者可用自然语言、模板或自选AI编程与素材工具在TypeScript环境中开发游戏，平台统一处理多人联机同步、资产托管与云端扩展，游戏经单一URL即可在浏览器及Telegram小程序运行；上线首批收录超120款、由100余名创作者在四个月内测期间制作的社区游戏，2026年底前创作者可保留100%游戏收入（仅扣支付处理费）。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "前微软地缘文化策略师Kate Edwards谈生成式AI对游戏文化本地化的风险",
+        "url": "https://www.pocketgamer.biz/we-need-to-remain-the-authors-of-our-culture-why-former-microsoft-strategist-kate-edwards-is-wary-of-ai-in-games/",
+        "date": "2026-11-30",
+        "summary": "PocketGamer.biz于11月30日发表对Geogrify公司CEO、前微软地缘文化策略师Kate Edwards的采访，她曾为《夺宝奇兵：大环》提供逾三年文化顾问工作；她表示自己会使用AI辅助研究但会核实来源，担忧开发者放弃创作把控可能导致游戏文化表达趋同，她将在2027年1月的Pocket Gamer Connects London大会上发表题为《Evidence of Us: Games, Culture and Generative AI》的演讲。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "前微软地缘文化策略师Kate Edwards谈生成式AI对游戏文化本地化的风险",
+          "url": "https://www.pocketgamer.biz/we-need-to-remain-the-authors-of-our-culture-why-former-microsoft-strategist-kate-edwards-is-wary-of-ai-in-games/",
+          "date": "2026-11-30",
+          "summary": "PocketGamer.biz于11月30日发表对Geogrify公司CEO、前微软地缘文化策略师Kate Edwards的采访，她曾为《夺宝奇兵：大环》提供逾三年文化顾问工作；她表示自己会使用AI辅助研究但会核实来源，担忧开发者放弃创作把控可能导致游戏文化表达趋同，她将在2027年1月的Pocket Gamer Connects London大会上发表题为《Evidence of Us: Games, Culture and Generative AI》的演讲。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

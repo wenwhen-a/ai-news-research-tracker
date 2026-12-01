@@ -1,145 +1,5 @@
 [
  {
-  "title": "百度文心发布 ERNIE 5.5 Flash Preview：专项训练支持游戏开发，适配 Unity、Unreal、Godot 等引擎",
-  "url": "https://www.xinhuanet.com/tech/20261111/183aa161e70b4942b622e10b5e3da605/c.html",
-  "date": "2026-11-11",
-  "section": 1,
-  "posted": "2026-11-16"
- },
- {
-  "title": "腾讯总办发文号召\"AI 时代再创业\"，提及游戏团队与混元模型协同设计",
-  "url": "https://www.ithome.com/1/027/509.htm",
-  "date": "2026-11-16",
-  "section": 2,
-  "posted": "2026-11-16"
- },
- {
-  "title": "字节跳动火山引擎全面开放 Seedance 2.5 4K 视频生成模型 API",
-  "url": "https://www.ithome.com/1/027/736.htm",
-  "date": "2026-11-16",
-  "section": 2,
-  "posted": "2026-11-16"
- },
- {
-  "title": "腾讯混元发布 Hy4 flash：单任务成本降至 Hy4 约 5%，已接入元宝、企业微信等场景",
-  "url": "https://www.ithome.com/1/027/630.htm",
-  "date": "2026-11-16",
-  "section": 2,
-  "posted": "2026-11-16"
- },
- {
-  "title": "腾讯混元发布 Hy Realtime 实时语音大模型，支持点歌演唱与工具调用",
-  "url": "https://www.ithome.com/1/026/825.htm",
-  "date": "2026-11-13",
-  "section": 2,
-  "posted": "2026-11-16"
- },
- {
-  "title": "触乐：中国小游戏市场上半年收入增长 35%，但买量成本飙升抵消 AI 降本效果",
-  "url": "http://www.chuapp.com/article/291756.html",
-  "date": "2026-11-14",
-  "section": 2,
-  "posted": "2026-11-16"
- },
- {
-  "title": "美股保险分销商元保跨界游戏，曝光自研 AI 乙女向游戏《星河与你》",
-  "url": "https://www.youxituoluo.com/535060.html",
-  "date": "2026-11-16",
-  "section": 2,
-  "posted": "2026-11-16"
- },
- {
-  "title": "Xbox 高管澄清 Project Helix 定位：\"是能玩 PC 游戏的主机，而非能玩主机游戏的 PC\"",
-  "url": "https://www.videogameschronicle.com/news/xbox-says-project-helix-is-a-console-that-can-play-pc-games-not-a-pc-that-can-play-console-games/",
-  "date": "2026-11-16",
-  "section": 3,
-  "posted": "2026-11-16"
- },
- {
-  "title": "《夺宝奇兵：大环》主创谈开发历程：做一款\"少用枪\"的 MachineGames 作品很难",
-  "url": "https://www.videogameschronicle.com/news/indiana-jones-and-the-great-circle-designer-says-it-was-very-tough-to-make-a-machinegames-title-that-didnt-focus-on-guns/",
-  "date": "2026-11-16",
-  "section": 3,
-  "posted": "2026-11-16"
- },
- {
-  "title": "2027 年格莱美最佳游戏配乐提名公布，《007：首次曝光》《金刚狼》等入围",
-  "url": "https://www.videogameschronicle.com/news/this-years-video-game-soundtrack-grammy-nominations-include-bond-star-wars-and-wolverine/",
-  "date": "2026-11-16",
-  "section": 3,
-  "posted": "2026-11-16"
- },
- {
-  "title": "Unity 推出\"Fellowship\"扶持计划，每年为 10 支独立团队提供 5 万美元无偿资助",
-  "url": "https://www.pocketgamer.biz/unity-launches-50000-fellowship-for-indie-game-studios/",
-  "date": "2026-11-16",
-  "section": 3,
-  "posted": "2026-11-16"
- },
- {
-  "title": "ASGC 统计：2022 年以来全球至少 170 家游戏工作室关闭，92% 集中在北美与欧洲",
-  "url": "https://www.pocketgamer.biz/asgc-tracks-170-game-studio-closures-since-2022-with-92-in-north-america-and-europe/",
-  "date": "2026-11-16",
-  "section": 3,
-  "posted": "2026-11-16"
- },
- {
-  "title": "Xbox 重组仍在持续：《黑色行动》系列 20 年老将编剧遭裁员",
-  "url": "https://kotaku.com/activision-treyarch-layoffs-call-of-duty-zombies-craig-houston-2000757439",
-  "date": "2026-11-16",
-  "section": 3,
-  "posted": "2026-11-16"
- },
- {
-  "title": "据报道：黄仁勋被曝正探索重返 NVIDIA CEO 职位，团队设\"作战室\"游说董事会",
-  "url": "https://kotaku.com/jesen-huang-reportedly-goes-from-calling-himself-a-piece-of-sht-to-exploring-a-return-to-nvidia-2000757422",
-  "date": "2026-11-16",
-  "section": 3,
-  "posted": "2026-11-16"
- },
- {
-  "title": "万代南梦宫披露自研引擎 SOL-AVES 细节：渲染速度\"对格斗游戏至关重要\"",
-  "url": "https://kotaku.com/bandai-namco-game-engine-sol-aves-tekken-fighting-games-2000757390",
-  "date": "2026-11-16",
-  "section": 3,
-  "posted": "2026-11-16"
- },
- {
-  "title": "网易《哈利波特：魔法觉醒》官宣停服，12 月 21 日停充值，明年 3 月关服",
-  "url": "https://www.ithome.com/1/027/738.htm",
-  "date": "2026-11-16",
-  "section": 3,
-  "posted": "2026-11-16"
- },
- {
-  "title": "加拿大 9 岁男孩充值约 2.8 万加元遭 Roblox 拒绝退款",
-  "url": "https://www.ithome.com/1/027/812.htm",
-  "date": "2026-11-16",
-  "section": 3,
-  "posted": "2026-11-16"
- },
- {
-  "title": "广东省首届电竞粤超总决赛定档 11 月 28-29 日深圳南山举行",
-  "url": "https://www.youxituoluo.com/535054.html",
-  "date": "2026-11-16",
-  "section": 3,
-  "posted": "2026-11-16"
- },
- {
-  "title": "Nexon 母公司 NXC 将回购并注销约 2900 亿韩元股份",
-  "url": "https://www.invenglobal.com/articles/28633/nxc-to-buy-back-and-cancel-290-billion-won-worth-of-shareholder-equity",
-  "date": "2026-11-15",
-  "section": 3,
-  "posted": "2026-11-16"
- },
- {
-  "title": "Krafton 同时聘任前韩国企划财政部官员与三星法务高管",
-  "url": "https://www.invenglobal.com/articles/28645/krafton-hires-former-moef-senior-official-and-samsung-legal-executive",
-  "date": "2026-11-16",
-  "section": 3,
-  "posted": "2026-11-16"
- },
- {
   "title": "说明：经严格验证并剔除与此前简报重复的事件后，本部分仅找到 3 条符合条件的新闻（低于 5 条的目标）。已对\"欧洲游戏从业者反生成式AI声明\"等多条候选线索（UE5.9 MegaJam预览版、GDC行业生成式AI调查、《巫师3》AI配音复刻、Krafton Q3财报及AI抄袭调查报道等）进行核查，但确认均为此前简报已报道过的事件，故予以剔除；经多轮补充检索（NVIDIA/AMD/Qualcomm硬件、EA/育碧/动视/任天堂/史克威尔艾尼克斯/世嘉/万代南梦宫、Steam/Epic平台政策、游戏AI领域融资并购、SAG-AFTRA等）均未找到额外的、真正属于过去7天且未被重复报道的游戏+AI深度新闻。",
   "url": "https://kotaku.com/video-game-union-manifesto-calls-on-consumers-to-support-games-made-without-genai-2000757423",
   "date": "2026-11-16",
@@ -2133,5 +1993,124 @@
   "date": "2026-11-30",
   "section": 3,
   "posted": "2026-11-30"
+ },
+ {
+  "title": "Valve宣布取消2027年2月Steam Next Fest，因AI游戏投稿激增导致审核积压",
+  "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
+  "date": "2026-12-01",
+  "section": 1,
+  "posted": "2026-12-01"
+ },
+ {
+  "title": "腾讯光子\"造化工坊\"AI互动影游平台正式上线，一周内已覆盖661部作品",
+  "url": "https://www.ithome.com/1/035/315.htm",
+  "date": "2026-11-24",
+  "section": 1,
+  "posted": "2026-12-01"
+ },
+ {
+  "title": "米哈游《星布谷地》开启预下载，AI NPC咖啡店老板娘\"娜洛\"将随12月4日公测全量上线",
+  "url": "https://www.ithome.com/1/035/055.htm",
+  "date": "2026-12-01",
+  "section": 1,
+  "posted": "2026-12-01"
+ },
+ {
+  "title": "更新】EA Sports FC 27 AI复刻解说员声音引发球迷反对AI语音克隆伦理争议",
+  "url": "https://www.pcgamer.com/software/ai/deceased-bbc-football-commentator-resurrected-with-ai-for-ea-sports-fc-the-family-says-its-a-touching-tribute-but-some-fans-call-it-gross-and-bleak/",
+  "date": "2026-11-25",
+  "section": 1,
+  "posted": "2026-12-01"
+ },
+ {
+  "title": "NVIDIA发布GeForce RTX与RTX Spark Game Ready 621.47驱动，为《流放之路2》提供DLSS支持",
+  "url": "https://www.nvidia.com/en-us/geforce/news/path-of-exile-2-geforce-rtx-spark-game-ready-driver/",
+  "date": "2026-12-01",
+  "section": 2,
+  "posted": "2026-12-01"
+ },
+ {
+  "title": "NVIDIA GeForce NOW\"GFN Thursday\"：《战争雷霆》DLSS 5神经渲染支持扩展至云端Ultimate会员",
+  "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community/",
+  "date": "2026-11-26",
+  "section": 2,
+  "posted": "2026-12-01"
+ },
+ {
+  "title": "字节跳动火山引擎推出新一代豆包语音合成模型Seed TTS 3.0",
+  "url": "https://www.ithome.com/1/034/953.htm",
+  "date": "2026-12-01",
+  "section": 2,
+  "posted": "2026-12-01"
+ },
+ {
+  "title": "英国Innovate UK\"Next Wave\"创意科技试点公布1000万英镑拨款名单，5家游戏AI初创公司入选",
+  "url": "https://www.ukri.org/publications/next-wave-breakthrough-wave-1-winners-profiles/",
+  "date": "2026-11-25",
+  "section": 2,
+  "posted": "2026-12-01"
+ },
+ {
+  "title": "Animoca Brands推出\"The Sandbox Studio\"，定位AI原生多人游戏创作发布平台",
+  "url": "https://www.pocketgamer.biz/the-sandbox-studio-launches-as-ai-native-multiplayer-game-creation-platform/",
+  "date": "2026-12-01",
+  "section": 2,
+  "posted": "2026-12-01"
+ },
+ {
+  "title": "任天堂确认《星之卡比：跃然世界》2027年3月4日登陆Switch 2，推出限定粉色Joy-Con 2",
+  "url": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/",
+  "date": "2026-12-01",
+  "section": 3,
+  "posted": "2026-12-01"
+ },
+ {
+  "title": "LEVEL-5公布系列第九作《雷顿教授与月咏之辉夜姬》，首次将故事舞台设在日本",
+  "url": "https://www.videogameschronicle.com/news/the-ninth-professor-layton-game-has-been-announced-and-will-be-set-in-japan-for-the-first-time/",
+  "date": "2026-12-01",
+  "section": 3,
+  "posted": "2026-12-01"
+ },
+ {
+  "title": "Huuuge Games公布2026财年Q3财报：广告与内购收入同比下滑，D2C渠道占比创历史新高",
+  "url": "https://www.pocketgamer.biz/ad-revenue-and-player-spending-decline-at-huuuge-games-but-d2c-reaches-record-high/",
+  "date": "2026-12-01",
+  "section": 3,
+  "posted": "2026-12-01"
+ },
+ {
+  "title": "《EVE Online》开发商Fenris Creations（原CCP Games）裁撤雷克雅未克团队，拟对伦敦工作室实施裁员",
+  "url": "https://www.pocketgamer.biz/fenris-creations-cuts-reykjavk-team-and-proposes-london-layoffs/",
+  "date": "2026-12-01",
+  "section": 3,
+  "posted": "2026-12-01"
+ },
+ {
+  "title": "Voodoo旗下广告网络Helix结束三年内部运营，正式向全行业移动游戏发行商开放",
+  "url": "https://www.pocketgamer.biz/helix-opens-ad-network-to-mobile-game-publishers-after-three-years-at-voodoo/",
+  "date": "2026-12-01",
+  "section": 3,
+  "posted": "2026-12-01"
+ },
+ {
+  "title": "《纪念碑谷3》《彩虹岛：经典》等7款进口网络游戏获批上线",
+  "url": "https://www.ithome.com/1/035/166.htm",
+  "date": "2026-12-01",
+  "section": 3,
+  "posted": "2026-12-01"
+ },
+ {
+  "title": "《我的世界：地下城II》首个付费DLC「哈布勒的觉醒」今日上线，同步推出免费更新",
+  "url": "https://www.minecraft.net/article/the-humblers-awaken",
+  "date": "2026-12-01",
+  "section": 3,
+  "posted": "2026-12-01"
+ },
+ {
+  "title": "FuRyu公布魂类动作新作《ASTERCORD》，计划2027年登陆PC",
+  "url": "https://www.famitsu.com/article/202612/95739",
+  "date": "2026-12-01",
+  "section": 3,
+  "posted": "2026-12-01"
  }
 ]

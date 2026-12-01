@@ -1,0 +1,272 @@
+{
+  "as_of": "2026-12-01",
+  "cutoff": "2026-11-30",
+  "window_days": 1,
+  "summary": {
+    "input_items": 12,
+    "denied_source": 0,
+    "in_window": 12,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 12,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 12,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 11,
+    "previously_covered_count": 1
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Valve取消2027年2月Steam Next Fest，因demo审核积压决定调整活动机制",
+        "url": "https://www.videogameschronicle.com/news/valve-has-cancelled-its-february-2027-steam-next-fest-so-it-can-take-time-to-improve-how-it-works/",
+        "date": "2026-12-01",
+        "summary": "Valve宣布取消原定2027年2月的Steam Next Fest，称近期提交的游戏及演示数量激增导致审核积压，且需重新设计活动的展示机制与新合作伙伴入驻流程，不会设替代活动，下一次预计为2027年6月。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Valve取消2027年2月Steam Next Fest，因demo审核积压决定调整活动机制",
+          "url": "https://www.videogameschronicle.com/news/valve-has-cancelled-its-february-2027-steam-next-fest-so-it-can-take-time-to-improve-how-it-works/",
+          "date": "2026-12-01",
+          "summary": "Valve宣布取消原定2027年2月的Steam Next Fest，称近期提交的游戏及演示数量激增导致审核积压，且需重新设计活动的展示机制与新合作伙伴入驻流程，不会设替代活动，下一次预计为2027年6月。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "任天堂确认《星之卡比：跃然世界》2027年3月4日登陆Switch 2，推出限定粉色Joy-Con 2",
+        "url": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/",
+        "date": "2026-12-01",
+        "summary": "任天堂确认《星之卡比：跃然世界》将于2027年3月4日在Switch 2平台独占发售，并同步推出卡比主题粉色Joy-Con 2手柄。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "任天堂确认《星之卡比：跃然世界》2027年3月4日登陆Switch 2，推出限定粉色Joy-Con 2",
+          "url": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/",
+          "date": "2026-12-01",
+          "summary": "任天堂确认《星之卡比：跃然世界》将于2027年3月4日在Switch 2平台独占发售，并同步推出卡比主题粉色Joy-Con 2手柄。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "LEVEL-5公布系列第九作《雷顿教授与月咏之辉夜姬》，首次将故事舞台设在日本",
+        "url": "https://www.videogameschronicle.com/news/the-ninth-professor-layton-game-has-been-announced-and-will-be-set-in-japan-for-the-first-time/",
+        "date": "2026-12-01",
+        "summary": "LEVEL-5公布《雷顿教授》系列第九部正统作品，这是该系列首次将故事舞台设定在日本，也是此前公布三部曲计划中的第二部，暂未公布具体发售日期。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "LEVEL-5公布系列第九作《雷顿教授与月咏之辉夜姬》，首次将故事舞台设在日本",
+          "url": "https://www.videogameschronicle.com/news/the-ninth-professor-layton-game-has-been-announced-and-will-be-set-in-japan-for-the-first-time/",
+          "date": "2026-12-01",
+          "summary": "LEVEL-5公布《雷顿教授》系列第九部正统作品，这是该系列首次将故事舞台设定在日本，也是此前公布三部曲计划中的第二部，暂未公布具体发售日期。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Huuuge Games公布2026财年Q3财报：广告与内购收入同比下滑，D2C渠道占比创历史新高",
+        "url": "https://www.pocketgamer.biz/ad-revenue-and-player-spending-decline-at-huuuge-games-but-d2c-reaches-record-high/",
+        "date": "2026-12-01",
+        "summary": "波兰手游厂商Huuuge Games公布2026财年第三季度财报，营收5180万美元同比下滑7%，广告及内购收入均同比走低，但直接面向消费者（D2C）渠道收入占比创历史新高，9-10月已升至约48%。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Huuuge Games公布2026财年Q3财报：广告与内购收入同比下滑，D2C渠道占比创历史新高",
+          "url": "https://www.pocketgamer.biz/ad-revenue-and-player-spending-decline-at-huuuge-games-but-d2c-reaches-record-high/",
+          "date": "2026-12-01",
+          "summary": "波兰手游厂商Huuuge Games公布2026财年第三季度财报，营收5180万美元同比下滑7%，广告及内购收入均同比走低，但直接面向消费者（D2C）渠道收入占比创历史新高，9-10月已升至约48%。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《EVE Online》开发商Fenris Creations（原CCP Games）裁撤雷克雅未克团队，拟对伦敦工作室实施裁员",
+        "url": "https://www.pocketgamer.biz/fenris-creations-cuts-reykjavk-team-and-proposes-london-layoffs/",
+        "date": "2026-12-01",
+        "summary": "《EVE Online》开发商Fenris Creations（原CCP Games）确认裁撤冰岛雷克雅未克工作室部分岗位，并已就伦敦工作室的裁员提案启动协商程序，公司称此举意在为2027年业务打下稳固基础，EVE系列既定发行计划不受影响。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《EVE Online》开发商Fenris Creations（原CCP Games）裁撤雷克雅未克团队，拟对伦敦工作室实施裁员",
+          "url": "https://www.pocketgamer.biz/fenris-creations-cuts-reykjavk-team-and-proposes-london-layoffs/",
+          "date": "2026-12-01",
+          "summary": "《EVE Online》开发商Fenris Creations（原CCP Games）确认裁撤冰岛雷克雅未克工作室部分岗位，并已就伦敦工作室的裁员提案启动协商程序，公司称此举意在为2027年业务打下稳固基础，EVE系列既定发行计划不受影响。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Voodoo旗下广告网络Helix结束三年内部运营，正式向全行业移动游戏发行商开放",
+        "url": "https://www.pocketgamer.biz/helix-opens-ad-network-to-mobile-game-publishers-after-three-years-at-voodoo/",
+        "date": "2026-12-01",
+        "summary": "法国发行商Voodoo旗下运行三年的广告网络Helix正式对外开放，向所有移动游戏发行商提供接入，该网络已与AppLovin MAX、Unity LevelPlay打通，已有超过350款游戏接入，Voodoo称其可将玩家日收入提升最高15%。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Voodoo旗下广告网络Helix结束三年内部运营，正式向全行业移动游戏发行商开放",
+          "url": "https://www.pocketgamer.biz/helix-opens-ad-network-to-mobile-game-publishers-after-three-years-at-voodoo/",
+          "date": "2026-12-01",
+          "summary": "法国发行商Voodoo旗下运行三年的广告网络Helix正式对外开放，向所有移动游戏发行商提供接入，该网络已与AppLovin MAX、Unity LevelPlay打通，已有超过350款游戏接入，Voodoo称其可将玩家日收入提升最高15%。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯光子上线AI互动影游App「造化工坊」，打通PC端创作与移动端游玩，已有661款作品上线",
+        "url": "https://www.ithome.com/1/035/315.htm",
+        "date": "2026-12-01",
+        "summary": "据IT之家报道，腾讯光子工作室群推出AI互动影游应用「造化工坊」，支持在PC端创作、移动端游玩，目前平台已上线661款由用户或团队制作的互动影游作品。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "腾讯光子上线AI互动影游App「造化工坊」，打通PC端创作与移动端游玩，已有661款作品上线",
+          "url": "https://www.ithome.com/1/035/315.htm",
+          "date": "2026-12-01",
+          "summary": "据IT之家报道，腾讯光子工作室群推出AI互动影游应用「造化工坊」，支持在PC端创作、移动端游玩，目前平台已上线661款由用户或团队制作的互动影游作品。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "米哈游首款生活模拟游戏《星布谷地》开启预下载，12月4日三端互通公测",
+        "url": "https://www.ithome.com/1/035/055.htm",
+        "date": "2026-12-01",
+        "summary": "据IT之家报道，米哈游首款生活模拟类游戏《星布谷地》已开启预下载，将于12月4日正式公测并实现PC、移动端等多端数据互通。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "米哈游首款生活模拟游戏《星布谷地》开启预下载，12月4日三端互通公测",
+          "url": "https://www.ithome.com/1/035/055.htm",
+          "date": "2026-12-01",
+          "summary": "据IT之家报道，米哈游首款生活模拟类游戏《星布谷地》已开启预下载，将于12月4日正式公测并实现PC、移动端等多端数据互通。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《纪念碑谷3》《彩虹岛：经典》等7款进口网络游戏获批上线",
+        "url": "https://www.ithome.com/1/035/166.htm",
+        "date": "2026-12-01",
+        "summary": "据IT之家报道，国家相关部门近期批准了包括《纪念碑谷3》《彩虹岛：经典》等共7款进口网络游戏的版号，这些产品可在国内正式运营上线。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《纪念碑谷3》《彩虹岛：经典》等7款进口网络游戏获批上线",
+          "url": "https://www.ithome.com/1/035/166.htm",
+          "date": "2026-12-01",
+          "summary": "据IT之家报道，国家相关部门近期批准了包括《纪念碑谷3》《彩虹岛：经典》等共7款进口网络游戏的版号，这些产品可在国内正式运营上线。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "TAITO经典RPG合集《雷霸龙 I&II：辛妥洛斯传说》官宣，2027年4月22日登陆PS5、Switch 2及PC",
+        "url": "https://www.gematsu.com/2026/12/lufia-i-ii-the-sinistrals-saga-launches-april-22-2027",
+        "date": "2026-12-01",
+        "summary": "发行商Clear River Games与开发商TAITO宣布复刻合集《雷霸龙 I&II：辛妥洛斯传说》，收录1993年《雷霸龙：厄运要塞》与1995年前传《雷霸龙II》，新增可调遭遇率、经验加成、快速存读档等便利功能，将于2027年4月22日登陆PS5、Switch 2、Switch及PC。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "TAITO经典RPG合集《雷霸龙 I&II：辛妥洛斯传说》官宣，2027年4月22日登陆PS5、Switch 2及PC",
+          "url": "https://www.gematsu.com/2026/12/lufia-i-ii-the-sinistrals-saga-launches-april-22-2027",
+          "date": "2026-12-01",
+          "summary": "发行商Clear River Games与开发商TAITO宣布复刻合集《雷霸龙 I&II：辛妥洛斯传说》，收录1993年《雷霸龙：厄运要塞》与1995年前传《雷霸龙II》，新增可调遭遇率、经验加成、快速存读档等便利功能，将于2027年4月22日登陆PS5、Switch 2、Switch及PC。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "《我的世界：地下城II》首个付费DLC「哈布勒的觉醒」今日上线，同步推出免费更新",
+        "url": "https://www.minecraft.net/article/the-humblers-awaken",
+        "date": "2026-12-01",
+        "summary": "Mojang官方宣布《我的世界：地下城II》首个付费扩展「哈布勒的觉醒」（The Humblers Awaken）于12月1日正式上线，新增真菌孢原野、地下巢穴等新区域及多件神器与护符，同日还推出面向全体玩家的免费更新。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《我的世界：地下城II》首个付费DLC「哈布勒的觉醒」今日上线，同步推出免费更新",
+          "url": "https://www.minecraft.net/article/the-humblers-awaken",
+          "date": "2026-12-01",
+          "summary": "Mojang官方宣布《我的世界：地下城II》首个付费扩展「哈布勒的觉醒」（The Humblers Awaken）于12月1日正式上线，新增真菌孢原野、地下巢穴等新区域及多件神器与护符，同日还推出面向全体玩家的免费更新。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "FuRyu公布魂类动作新作《ASTERCORD》，计划2027年登陆PC",
+        "url": "https://www.famitsu.com/article/202612/95739",
+        "date": "2026-12-01",
+        "summary": "据Famitsu报道，日本厂商FuRyu公布魂类（Soulslike）动作新作《ASTERCORD》，游戏计划于2027年通过Steam登陆PC平台。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "FuRyu公布魂类动作新作《ASTERCORD》，计划2027年登陆PC",
+          "url": "https://www.famitsu.com/article/202612/95739",
+          "date": "2026-12-01",
+          "summary": "据Famitsu报道，日本厂商FuRyu公布魂类（Soulslike）动作新作《ASTERCORD》，游戏计划于2027年通过Steam登陆PC平台。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
