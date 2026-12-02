@@ -1,0 +1,192 @@
+{
+  "as_of": "2026-12-02",
+  "cutoff": "2026-11-25",
+  "window_days": 7,
+  "summary": {
+    "input_items": 8,
+    "denied_source": 0,
+    "in_window": 8,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 8,
+    "duplicate_clusters": 0,
+    "section1_count": 1,
+    "section2_count": 7,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 8,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "《龙之信条2：黑暗觉者》Switch 2移植专访：随从(Pawn)AI决策与生物AI行为树全解析",
+        "url": "https://80.lv/articles/dragon-s-dogma-2-devs-on-switch-2-optimization-and-expanding-the-world-for-dark-arisen/",
+        "date": "2026-12-01",
+        "summary": "Capcom《龙之信条2：黑暗觉者》导演木下建人与制作人大山直人在采访中详细介绍了随从(Pawn)AI的决策机制、怪物AI行为树的制作流程，以及Switch 2移植版因大量自主AI角色导致的CPU瓶颈优化过程。该版本还首次为Capcom游戏加入了AMD FSR 3帧生成技术。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "《龙之信条2：黑暗觉者》Switch 2移植专访：随从(Pawn)AI决策与生物AI行为树全解析",
+          "url": "https://80.lv/articles/dragon-s-dogma-2-devs-on-switch-2-optimization-and-expanding-the-world-for-dark-arisen/",
+          "date": "2026-12-01",
+          "summary": "Capcom《龙之信条2：黑暗觉者》导演木下建人与制作人大山直人在采访中详细介绍了随从(Pawn)AI的决策机制、怪物AI行为树的制作流程，以及Switch 2移植版因大量自主AI角色导致的CPU瓶颈优化过程。该版本还首次为Capcom游戏加入了AMD FSR 3帧生成技术。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "【更新】Unity官方发布Unity Spark新手指南，AI游戏创作工具进入邀请制封闭测试阶段",
+        "url": "https://unity.com/blog/how-to-use-unity-spark",
+        "date": "2026-12-02",
+        "summary": "此前已公布的浏览器端AI游戏创作工具Unity Spark，于12月2日由Unity官方博客发布完整新手指南：用户通过聊天描述想做的游戏，AI代理会从Unity Asset Store调取或现场生成素材搭建场景，并支持多人协作编辑与一键发布到Unity Play/Playground。该工具目前仅限受邀的部分地区18岁以上创作者参与封闭测试。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "【更新】Unity官方发布Unity Spark新手指南，AI游戏创作工具进入邀请制封闭测试阶段",
+          "url": "https://unity.com/blog/how-to-use-unity-spark",
+          "date": "2026-12-02",
+          "summary": "此前已公布的浏览器端AI游戏创作工具Unity Spark，于12月2日由Unity官方博客发布完整新手指南：用户通过聊天描述想做的游戏，AI代理会从Unity Asset Store调取或现场生成素材搭建场景，并支持多人协作编辑与一键发布到Unity Play/Playground。该工具目前仅限受邀的部分地区18岁以上创作者参与封闭测试。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "古风AI互动影游《京门之下》定档12月4日登陆Steam",
+        "url": "https://www.gameres.com/901203757.html",
+        "date": "2026-12-01",
+        "summary": "杭州瀚文元境科技开发的古风探案AI互动影游《京门之下》（改编自橙光经典作品）定档12月4日登陆Steam，基于该公司自研VIAVIA互动影游编辑器制作，支持证据拼接、QTE战斗、剧情分支与隐藏结局等玩法。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "古风AI互动影游《京门之下》定档12月4日登陆Steam",
+          "url": "https://www.gameres.com/901203757.html",
+          "date": "2026-12-01",
+          "summary": "杭州瀚文元境科技开发的古风探案AI互动影游《京门之下》（改编自橙光经典作品）定档12月4日登陆Steam，基于该公司自研VIAVIA互动影游编辑器制作，支持证据拼接、QTE战斗、剧情分支与隐藏结局等玩法。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Supercell CEO谈AI：小团队也能做出更好游戏，但AI复刻品体验只有八成",
+        "url": "https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/",
+        "date": "2026-11-30",
+        "summary": "Supercell CEO伊尔卡·帕纳宁表示，AI将改变游戏制作方式，使更小团队能做出更好的游戏并减少繁琐流程，但他认为AI目前仍不具备人类的\"品味\"，AI复刻的游戏大约只能还原原作八成的体验。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Supercell CEO谈AI：小团队也能做出更好游戏，但AI复刻品体验只有八成",
+          "url": "https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/",
+          "date": "2026-11-30",
+          "summary": "Supercell CEO伊尔卡·帕纳宁表示，AI将改变游戏制作方式，使更小团队能做出更好的游戏并减少繁琐流程，但他认为AI目前仍不具备人类的\"品味\"，AI复刻的游戏大约只能还原原作八成的体验。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "GameMaker采纳Godot引擎AI贡献准则，限制AI生成代码与自动化提交",
+        "url": "https://www.gamesindustry.biz/gamemaker-adopts-godot-engine-projects-ai-contribution-guidelines-to-protect-the-ongoing-stability-and-maintainability-of-its-engine",
+        "date": "2026-12-02",
+        "summary": "游戏引擎GameMaker宣布在向外部贡献者开放更多源代码之际，采纳Godot引擎项目的AI贡献准则，禁止AI生成文本用于人际交流、禁止自治AI代理自动提交拉取请求，并限制AI生成的代码、图像和音频内容。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "GameMaker采纳Godot引擎AI贡献准则，限制AI生成代码与自动化提交",
+          "url": "https://www.gamesindustry.biz/gamemaker-adopts-godot-engine-projects-ai-contribution-guidelines-to-protect-the-ongoing-stability-and-maintainability-of-its-engine",
+          "date": "2026-12-02",
+          "summary": "游戏引擎GameMaker宣布在向外部贡献者开放更多源代码之际，采纳Godot引擎项目的AI贡献准则，禁止AI生成文本用于人际交流、禁止自治AI代理自动提交拉取请求，并限制AI生成的代码、图像和音频内容。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "AI操作系统公司IrisGo为宏碁掌机加入游戏内语音助手",
+        "url": "https://gamesbeat.com/irisgo-brings-in-game-ai-assistance-to-acers-handheld-gaming-devices/",
+        "date": "2026-12-01",
+        "summary": "AI操作系统公司IrisGo宣布其技术将整合进宏碁掌机Predator Atlas 8与Atlas 7，玩家游戏中可通过专属按键唤起语音助手截图、查看性能数据或调节音量而无需退出游戏。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "AI操作系统公司IrisGo为宏碁掌机加入游戏内语音助手",
+          "url": "https://gamesbeat.com/irisgo-brings-in-game-ai-assistance-to-acers-handheld-gaming-devices/",
+          "date": "2026-12-01",
+          "summary": "AI操作系统公司IrisGo宣布其技术将整合进宏碁掌机Predator Atlas 8与Atlas 7，玩家游戏中可通过专属按键唤起语音助手截图、查看性能数据或调节音量而无需退出游戏。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "游戏公司Entity CEO：AI正推动网页游戏分发模式迎来转折点",
+        "url": "https://gamesbeat.com/entity-ceo-richard-barnwell-says-web-gaming-is-reaching-a-tipping-point-as-ai-reshapes-distribution/",
+        "date": "2026-11-30",
+        "summary": "游戏公司Entity的CEO理查德·巴恩韦尔认为，网页技术与AI开发工具的进步让高品质PC游戏可直接在浏览器中运行，有望帮助发行商绕开平台分成直接触达玩家，但也警告AI辅助逆向工程可能让下载版游戏更容易被破解传播。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "游戏公司Entity CEO：AI正推动网页游戏分发模式迎来转折点",
+          "url": "https://gamesbeat.com/entity-ceo-richard-barnwell-says-web-gaming-is-reaching-a-tipping-point-as-ai-reshapes-distribution/",
+          "date": "2026-11-30",
+          "summary": "游戏公司Entity的CEO理查德·巴恩韦尔认为，网页技术与AI开发工具的进步让高品质PC游戏可直接在浏览器中运行，有望帮助发行商绕开平台分成直接触达玩家，但也警告AI辅助逆向工程可能让下载版游戏更容易被破解传播。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "休闲游戏公司Arkadium用上百款游戏打造\"认知能力排行榜\"评测AI模型",
+        "url": "https://gamesbeat.com/using-wwe-to-evaluate-how-good-ai-models-are-at-human-reasoning-arkadiums-kenny-rosenblatt/",
+        "date": "2026-11-30",
+        "summary": "休闲游戏公司Arkadium的CEO肯尼·罗森布拉特介绍，公司利用旗下上百款休闲游戏从七个认知维度测试AI模型能力并发布\"认知能力排行榜\"，结果显示AI在物理、空间与策略推理方面仍明显落后于人类。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "休闲游戏公司Arkadium用上百款游戏打造\"认知能力排行榜\"评测AI模型",
+          "url": "https://gamesbeat.com/using-wwe-to-evaluate-how-good-ai-models-are-at-human-reasoning-arkadiums-kenny-rosenblatt/",
+          "date": "2026-11-30",
+          "summary": "休闲游戏公司Arkadium的CEO肯尼·罗森布拉特介绍，公司利用旗下上百款休闲游戏从七个认知维度测试AI模型能力并发布\"认知能力排行榜\"，结果显示AI在物理、空间与策略推理方面仍明显落后于人类。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

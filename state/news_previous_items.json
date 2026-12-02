@@ -1,124 +1,5 @@
 [
  {
-  "title": "说明：经严格验证并剔除与此前简报重复的事件后，本部分仅找到 3 条符合条件的新闻（低于 5 条的目标）。已对\"欧洲游戏从业者反生成式AI声明\"等多条候选线索（UE5.9 MegaJam预览版、GDC行业生成式AI调查、《巫师3》AI配音复刻、Krafton Q3财报及AI抄袭调查报道等）进行核查，但确认均为此前简报已报道过的事件，故予以剔除；经多轮补充检索（NVIDIA/AMD/Qualcomm硬件、EA/育碧/动视/任天堂/史克威尔艾尼克斯/世嘉/万代南梦宫、Steam/Epic平台政策、游戏AI领域融资并购、SAG-AFTRA等）均未找到额外的、真正属于过去7天且未被重复报道的游戏+AI深度新闻。",
-  "url": "https://kotaku.com/video-game-union-manifesto-calls-on-consumers-to-support-games-made-without-genai-2000757423",
-  "date": "2026-11-16",
-  "section": 1,
-  "posted": "2026-11-17"
- },
- {
-  "title": "独立游戏《Big Walk》因使用AI引发IGF评委联署抗议，开发商公开说明使用细节",
-  "url": "https://kotaku.com/house-igf-awards-big-walk-gen-ai-llm-untitled-goose-game-2000755488",
-  "date": "2026-11-10",
-  "section": 1,
-  "posted": "2026-11-17"
- },
- {
-  "title": "米哈游公布通用视觉-语言-动作游玩基础模型Gamer，可自主通关《崩坏：星穹铁道》",
-  "url": "https://www.ithome.com/1/028/503.htm",
-  "date": "2026-11-17",
-  "section": 1,
-  "posted": "2026-11-17"
- },
- {
-  "title": "说明：经严格验证并剔除与此前简报重复的事件（Xbox CEO 25周年致辞、腾讯\"鹅次元\"内测动态、索尼QSSR扩展至更多游戏、Layer's Motion Designer Agent、Outfit7 GEO优化、Anorak融资、Krafton Q3财报等均已在此前日期报道过）后，本部分仅找到 5 条符合条件、过去7天内且未重复的新闻（远低于 20 条目标）。已用多轮额外检索尝试覆盖 NVIDIA/AMD/Qualcomm 硬件、西方主要发行商（EA、育碧、动视暴雪）、日厂（任天堂、史克威尔艾尼克斯、Capcom、世嘉）、Steam/Epic 平台AI政策、游戏AI领域融资并购及SAG-AFTRA等角度，但均未找到额外的、真正属于窗口期内且未被重复报道的候选新闻；本周游戏+AI新闻周期本身相对平淡，大量候选线索与近几日已发布简报重叠。",
-  "url": "https://www.pcgamer.com/software/ai/dont-like-ai-in-games-crimson-desert-studio-pearl-abyss-aint-care-its-expanding-ai-use-throughout-our-entire-development-pipeline/",
-  "date": "2026-11-13",
-  "section": 2,
-  "posted": "2026-11-17"
- },
- {
-  "title": "MIGS与PGC蒙特利尔峰会AI圆桌：\"AI转移价值而非创造价值\"",
-  "url": "https://www.pocketgamer.biz/key-takeaways-from-migs-and-pgc-montreal/",
-  "date": "2026-11-13",
-  "section": 2,
-  "posted": "2026-11-17"
- },
- {
-  "title": "美国一教育类游戏开发项目因学生提交全AI制作作品而被取消",
-  "url": "https://www.pcgamer.com/software/ai/educational-game-dev-program-cancelled-because-students-were-submitting-games-made-entirely-with-ai/",
-  "date": "2026-11-10",
-  "section": 2,
-  "posted": "2026-11-17"
- },
- {
-  "title": "Take-Two CEO泽尔尼克痛批Anthropic、OpenAI：一边靠知识产权赚钱一边放任用户克隆游戏",
-  "url": "https://www.ithome.com/1/028/287.htm",
-  "date": "2026-11-17",
-  "section": 2,
-  "posted": "2026-11-17"
- },
- {
-  "title": "百度文心5.5适配主流游戏引擎，三七互娱2D美术资产超八成由AI生成",
-  "url": "https://stock.10jqka.com.cn/20261114/c681821079.shtml",
-  "date": "2026-11-14",
-  "section": 2,
-  "posted": "2026-11-17"
- },
- {
-  "title": "索尼在英国近20亿英镑PlayStation定价诉讼中胜诉",
-  "url": "https://www.ithome.com/1/028/544.htm",
-  "date": "2026-11-17",
-  "section": 3,
-  "posted": "2026-11-17"
- },
- {
-  "title": "IEM北京将连续三年落地，ESL与北京电竞协会签约2027、2028赛事",
-  "url": "https://www.ithome.com/1/028/521.htm",
-  "date": "2026-11-17",
-  "section": 3,
-  "posted": "2026-11-17"
- },
- {
-  "title": "索尼紧急推送PS5固件14.23，意在封堵GTA 6破解移植漏洞",
-  "url": "https://www.ithome.com/1/028/500.htm",
-  "date": "2026-11-17",
-  "section": 3,
-  "posted": "2026-11-17"
- },
- {
-  "title": "Steam新一周销量榜：《欧卡2》折扣夺全球榜首，国区《影之刃零》连续霸榜",
-  "url": "https://www.ithome.com/1/028/540.htm",
-  "date": "2026-11-17",
-  "section": 3,
-  "posted": "2026-11-17"
- },
- {
-  "title": "任天堂宫本茂成为D.I.C.E.传奇奖首位得主",
-  "url": "https://www.ithome.com/1/028/517.htm",
-  "date": "2026-11-17",
-  "section": 3,
-  "posted": "2026-11-17"
- },
- {
-  "title": "Circana：《塞尔达传说：时之笛》重制版成美国2026年最畅销实体游戏",
-  "url": "https://www.ithome.com/1/028/284.htm",
-  "date": "2026-11-17",
-  "section": 3,
-  "posted": "2026-11-17"
- },
- {
-  "title": "Metacritic已下架GTA 6虚假用户评分",
-  "url": "https://www.videogameschronicle.com/news/metacritic-has-already-had-to-remove-fake-gta-6-user-reviews/",
-  "date": "2026-11-17",
-  "section": 3,
-  "posted": "2026-11-17"
- },
- {
-  "title": "《喷射战士：突袭小队》免费试玩版登陆Switch 2",
-  "url": "https://www.videogameschronicle.com/news/a-free-demo-for-splatoon-raiders-is-now-available-on-switch-2/",
-  "date": "2026-11-17",
-  "section": 3,
-  "posted": "2026-11-17"
- },
- {
-  "title": "《NBA 2K27》将推出罪恶都市主题版本，与GTA 6联动",
-  "url": "https://www.ithome.com/1/028/226.htm",
-  "date": "2026-11-17",
-  "section": 3,
-  "posted": "2026-11-17"
- },
- {
   "title": "NVIDIA公布2027财年第三季度财报，Vera Rubin平台拉动数据中心营收创纪录",
   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
   "date": "2026-11-17",
@@ -2112,5 +1993,152 @@
   "date": "2026-12-01",
   "section": 3,
   "posted": "2026-12-01"
+ },
+ {
+  "title": "《龙之信条2：黑暗觉者》Switch 2移植专访：随从(Pawn)AI决策与生物AI行为树全解析",
+  "url": "https://80.lv/articles/dragon-s-dogma-2-devs-on-switch-2-optimization-and-expanding-the-world-for-dark-arisen/",
+  "date": "2026-12-01",
+  "section": 1,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "更新】Unity官方发布Unity Spark新手指南，AI游戏创作工具进入邀请制封闭测试阶段",
+  "url": "https://unity.com/blog/how-to-use-unity-spark",
+  "date": "2026-12-02",
+  "section": 2,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "古风AI互动影游《京门之下》定档12月4日登陆Steam",
+  "url": "https://www.gameres.com/901203757.html",
+  "date": "2026-12-01",
+  "section": 2,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "Supercell CEO谈AI：小团队也能做出更好游戏，但AI复刻品体验只有八成",
+  "url": "https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/",
+  "date": "2026-11-30",
+  "section": 2,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "GameMaker采纳Godot引擎AI贡献准则，限制AI生成代码与自动化提交",
+  "url": "https://www.gamesindustry.biz/gamemaker-adopts-godot-engine-projects-ai-contribution-guidelines-to-protect-the-ongoing-stability-and-maintainability-of-its-engine",
+  "date": "2026-12-02",
+  "section": 2,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "AI操作系统公司IrisGo为宏碁掌机加入游戏内语音助手",
+  "url": "https://gamesbeat.com/irisgo-brings-in-game-ai-assistance-to-acers-handheld-gaming-devices/",
+  "date": "2026-12-01",
+  "section": 2,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "游戏公司Entity CEO：AI正推动网页游戏分发模式迎来转折点",
+  "url": "https://gamesbeat.com/entity-ceo-richard-barnwell-says-web-gaming-is-reaching-a-tipping-point-as-ai-reshapes-distribution/",
+  "date": "2026-11-30",
+  "section": 2,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "休闲游戏公司Arkadium用上百款游戏打造\"认知能力排行榜\"评测AI模型",
+  "url": "https://gamesbeat.com/using-wwe-to-evaluate-how-good-ai-models-are-at-human-reasoning-arkadiums-kenny-rosenblatt/",
+  "date": "2026-11-30",
+  "section": 2,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "微软为旗下Arkane里昂工作室寻得买家，据报道买家并非育碧",
+  "url": "https://gameworldobserver.com/2026/12/02/report-a-buyer-has-been-found-for-arkane-lyon-and-its-not-ubisoft",
+  "date": "2026-12-02",
+  "section": 3,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "社交赌场游戏商SciPlay任命Matt Labbat为新任CEO",
+  "url": "https://www.pocketgamer.biz/sciplay-names-matt-labbat-executive-vice-president-and-ceo/",
+  "date": "2026-12-02",
+  "section": 3,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "Roblox开启Chrome浏览器免下载玩游戏公测",
+  "url": "https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/",
+  "date": "2026-12-02",
+  "section": 3,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "Crunchyroll旗下手游《街头霸王：对决》将于2027年3月停服",
+  "url": "https://www.pocketgamer.biz/street-fighter-duel-to-end-service-in-march-2027/",
+  "date": "2026-12-02",
+  "section": 3,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "Meta将应用内购买价值优化窗口从7天延长至28天",
+  "url": "https://www.pocketgamer.biz/meta-extends-in-app-purchase-value-optimisation-window-to-28-days/",
+  "date": "2026-12-02",
+  "section": 3,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "Google Play与Unity联合培训500名非洲游戏开发者",
+  "url": "https://www.pocketgamer.biz/google-play-and-unity-partner-to-train-500-african-game-developers-via-gameup-academy/",
+  "date": "2026-12-01",
+  "section": 3,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "动视公布《使命召唤：现代战争4》第1赛季\"重装上线\"更新",
+  "url": "https://gamesbeat.com/activision-unveils-call-of-duty-modern-warfare-4-season-1-reloaded/",
+  "date": "2026-12-01",
+  "section": 3,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "生存建造游戏《Enshrouded》公布2027年路线图，将登陆Xbox",
+  "url": "https://gamesbeat.com/enshrouded-roadmap-sets-out-creative-mode-mounts-and-xbox-launch-for-2027/",
+  "date": "2026-12-01",
+  "section": 3,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "DreamHack公布2027年全球巡回赛程，美西安纳海姆回归、奥兰多首秀",
+  "url": "https://gamesbeat.com/dreamhack-announces-2027-global-tour-anaheim-returns-and-orlando-debuts/",
+  "date": "2026-12-01",
+  "section": 3,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "Fortnite手游孵化器Chartis向第二期创作者注资25万美元",
+  "url": "https://gamesbeat.com/chartis-will-back-creators-in-2nd-cohort-of-fortnite-mobile-game-incubator-with-250k-in-funding/",
+  "date": "2026-12-01",
+  "section": 3,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "Skillprint与PlayVS扩大合作，助力学生电竞选手对接大学机会",
+  "url": "https://gamesbeat.com/skillprint-and-playvs-partner-to-help-student-esports-players-discover-college-opportunities-through-gaming/",
+  "date": "2026-12-01",
+  "section": 3,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "Rovio将《愤怒的小鸟》拓展至Fortnite、Roblox与Nex Playground",
+  "url": "https://gamesbeat.com/angry-birds-enters-new-era-with-fortnite-roblox-and-nex-playground-games/",
+  "date": "2026-12-02",
+  "section": 3,
+  "posted": "2026-12-02"
+ },
+ {
+  "title": "Coinbase谈电竞国际增长机遇，与Riot Games赞助合作延续至2027年",
+  "url": "https://gamesbeat.com/why-coinbase-sees-esports-as-an-international-growth-opportunity/",
+  "date": "2026-12-02",
+  "section": 3,
+  "posted": "2026-12-02"
  }
 ]

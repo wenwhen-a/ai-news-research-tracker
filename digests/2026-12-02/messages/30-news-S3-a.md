@@ -1,0 +1,8 @@
+**第三部分：24 小时游戏与投资快讯（目标至少 10 条；不限 AI 主题）**
+- **微软为旗下Arkane里昂工作室寻得买家，据报道买家并非育碧**（2026-12-02）— 据The Verge报道，微软已为旗下Arkane里昂工作室找到买家（身份未公开，但非育碧），交易若达成将使工作室获得资源完成《Blade》并登陆Xbox Game Pass，微软需先与法国员工工会完成磋商程序。 <https://gameworldobserver.com/2026/12/02/report-a-buyer-has-been-found-for-arkane-lyon-and-its-not-ubisoft>
+- **社交赌场游戏商SciPlay任命Matt Labbat为新任CEO**（2026-12-02）— 社交赌场游戏公司SciPlay宣布Matt Labbat出任执行副总裁兼CEO，他此前任职于Aristocrat旗下移动游戏部门Product Madness，任内带领该部门营收从约4亿美元增长至超10亿美元。 <https://www.pocketgamer.biz/sciplay-names-matt-labbat-executive-vice-president-and-ceo/>
+- **Roblox开启Chrome浏览器免下载玩游戏公测**（2026-12-02）— Roblox上线公测功能，用户可在桌面及Android端的Chrome浏览器中点击链接直接玩游戏，无需下载App，公司表示未来数月将支持更多浏览器。 <https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/>
+- **Crunchyroll旗下手游《街头霸王：对决》将于2027年3月停服**（2026-12-02）— Crunchyroll Games运营的手游《街头霸王：对决》宣布将于2027年3月1日正式停服，内购和新账号注册将于2026年12月22日提前关闭，官方未说明具体停运原因。 <https://www.pocketgamer.biz/street-fighter-duel-to-end-service-in-march-2027/>
+- **Meta将应用内购买价值优化窗口从7天延长至28天**（2026-12-02）— Meta宣布广告主可将应用内购买价值优化窗口从7天延长至28天（原7天选项仍保留），据报道休闲游戏厂商Playrix测试显示新窗口下购买量提升约60%、单次购买成本降低约38%。 <https://www.pocketgamer.biz/meta-extends-in-app-purchase-value-optimisation-window-to-28-days/>
+- **Google Play与Unity联合培训500名非洲游戏开发者**（2026-12-01）— Google Play与Unity联合GameUp Academy项目，为尼日利亚、肯尼亚和南非共500名新人游戏开发者提供免费的五个月Unity培训并颁发认证，报名将于2026年12月13日截止，培训于2027年1月15日开始。 <https://www.pocketgamer.biz/google-play-and-unity-partner-to-train-500-african-game-developers-via-gameup-academy/>
+- **动视公布《使命召唤：现代战争4》第1赛季"重装上线"更新**（2026-12-01）— 动视宣布《使命召唤：现代战争4》第1赛季"重装上线"更新将于12月2日太平洋时间上午9点全平台上线，新增Ministry与Overflow地图、"反击"模式、"特种兵"模式回归，以及《战区》节日限时活动内容。 <https://gamesbeat.com/activision-unveils-call-of-duty-modern-warfare-4-season-1-reloaded/>

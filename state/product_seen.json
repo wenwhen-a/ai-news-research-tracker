@@ -841,10 +841,17 @@
  "https://devforum.roblox.com/t/sharper-web-play-rendering-with-webgpu/4996719": {
   "name": "Roblox Web Play — WebGPU rendering backend (Creator Beta)",
   "company": "Roblox",
-  "tier": "Public beta/preview (Creator Beta)",
+  "tier": "Public beta/preview (player-facing public beta)",
   "first_seen": "2026-11-20",
   "release_date": "2026-11-19",
-  "summary": "Roblox switched the renderer for its browser-based \"Web Play\" Creator Beta from WebGL to WebGPU, fixing missing grass/terrain-decoration rendering, color-pixel artifacts on Intel Macs, blurry UI/emissive surfaces, distorted avatars and lighting quality, while adding texture streaming and faster instancing."
+  "summary": "Roblox switched the renderer for its browser-based \"Web Play\" Creator Beta from WebGL to WebGPU, fixing missing grass/terrain-decoration rendering, color-pixel artifacts on Intel Macs, blurry UI/emissive surfaces, distorted avatars and lighting quality, while adding texture streaming and faster instancing.",
+  "last_update": "2026-12-01",
+  "updates": [
+   {
+    "date": "2026-12-01",
+    "change": "Web Play moved from a Creator-only Beta to a Public Beta any player can reach via a \"Play in browser\" button, rolling out gradually worldwide on Chrome (Windows, macOS, Android), per https://devforum.roblox.com/t/web-play-public-beta-now-rolling-out/5011667"
+   }
+  ]
  },
  "https://forums.unrealengine.com/t/semantic-search-is-now-live-in-uefn-v43-12": {
   "name": "UEFN Semantic Search (AI-powered Content Browser search)",

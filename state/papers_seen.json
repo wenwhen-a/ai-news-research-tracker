@@ -29727,5 +29727,551 @@
   "first_seen": "2026-12-01",
   "submitted": "2026-11-24",
   "title": "When Do Composition Errors Change Decisions? Order Effects in Frozen Representations and World Models"
+ },
+ "2612.02452": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models"
+ },
+ "2612.02450": {
+  "status": "near-miss",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions"
+ },
+ "2612.02445": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "CoRest: Multi-View Image Restoration with Geometric Guidance"
+ },
+ "2612.02444": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "What if ...? Interventional Resimulation of Physical Interactions from Video"
+ },
+ "2612.02443": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild"
+ },
+ "2612.02428": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond"
+ },
+ "2612.02403": {
+  "status": "qualified",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+  "affiliation": "Meta / Meta Superintelligence Labs — Jinfa Huang, Yusheng Xie, Junzhe Sun, Tan Wang, Quanzeng You, Mubarak Shah, Ali Thabet",
+  "url": "https://arxiv.org/abs/2612.02403",
+  "summary": "DominoPlanner trains a planner that composes code tools into executable plans to drive physically grounded video generation, with a \"PhyHarness\" component that executes each plan and checks it against event specifications before routing controls into frozen video generators."
+ },
+ "2612.02329": {
+  "status": "qualified",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation",
+  "affiliation": "Adobe Research — Hao Xu (secondary affiliation alongside Khalifa University)",
+  "url": "https://arxiv.org/abs/2612.02329",
+  "summary": "PhysGenHOI generates hand-object interaction videos that are physically valid rather than merely plausible-looking, by first producing a physics program checked in simulation, then retrieving and fitting a hand motion to the object, and combining the simulated object response with that hand motion a"
+ },
+ "2612.02267": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "VersoGS: Editing the Hidden Side of a 3D Gaussian Scene from a Single Image"
+ },
+ "2612.02234": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration"
+ },
+ "2612.02230": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "SAGE: Semantic-Aware Gesture gEneration from Multi-modal Encoders"
+ },
+ "2612.02196": {
+  "status": "near-miss",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "FoundationFlow: Simple, Direct, and Zero-Shot Scene Flow Estimation"
+ },
+ "2612.02105": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Benchmarking Corruption Robustness for Feed-forward 3D Reconstruction Models"
+ },
+ "2612.02100": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing"
+ },
+ "2612.02077": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training"
+ },
+ "2612.02072": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "CliffStop: How many steps do WAMs need?"
+ },
+ "2612.02040": {
+  "status": "qualified",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video",
+  "affiliation": "Meta Reality Labs — Dror Moran, Uri Patish, Itai Druker, Wojciech Zielonka, Egor Zakharov (all authors)",
+  "url": "https://arxiv.org/abs/2612.02040",
+  "summary": "The paper presents an online framework that jointly recovers SMPL-X human bodies, camera trajectories, and dense scene point clouds in a shared world coordinate system from monocular video, refining a dense 4D tracking backbone built on spatiotemporal features from a pretrained video model."
+ },
+ "2612.02018": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization"
+ },
+ "2612.02003": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "RIVEN: Reaction Intent Vector and Evidence Network for Egocentric Reaction Motion Generation"
+ },
+ "2612.01998": {
+  "status": "near-miss",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "GOCS: Gradient Backpropagation of One Chunk is All You Need for Streaming Video Generation"
+ },
+ "2612.01879": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Control Trajectory Learning for World Action Models via Hierarchical Action-Structured Predictive Alignment"
+ },
+ "2612.01869": {
+  "status": "near-miss",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Beyond Single Goal Images: Learning Goal Metrics for LeWorldModel Planning"
+ },
+ "2612.01845": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation"
+ },
+ "2612.01798": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation"
+ },
+ "2612.01686": {
+  "status": "qualified",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "One 4RROW, Every Target: Unified 4D Reconstruction and Recognition",
+  "affiliation": "Google DeepMind — all listed authors",
+  "url": "https://arxiv.org/abs/2612.01686",
+  "summary": "4RROW is a single feedforward model that jointly performs 4D reconstruction, 3D point tracking, and video instance segmentation from one monocular video, linking dense point trajectories with instance masks to isolate dynamic objects and aggregate their observations into multi-view 3D reconstruction"
+ },
+ "2612.01678": {
+  "status": "near-miss",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation"
+ },
+ "2612.01672": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling"
+ },
+ "2612.01651": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "World Models on Segmentation Features enable Mask-Guided Planning"
+ },
+ "2612.01632": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data"
+ },
+ "2612.01602": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "SteerSlider: Continuous Appearance Editing of 3D Assets"
+ },
+ "2612.01596": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Pace Motion Your Way: Decoupling Content and Timing in Motion Tokenization"
+ },
+ "2612.01566": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Make Diffusion Models Quasi-Autoregressive for 3D Reconstruction"
+ },
+ "2612.01530": {
+  "status": "qualified",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models",
+  "affiliation": "Huawei — Guo An, Honghua Dong (Yuhao Yan and Zijing Wu did internships at Huawei); FLAG: borderline",
+  "url": "https://arxiv.org/abs/2612.01530",
+  "summary": "ContextWorld is a benchmark checking whether action-conditioned latent world models adapt their predictions to interaction history without weight updates, using counterfactual evaluations that vary the history while holding the current observation and future actions fixed."
+ },
+ "2612.01495": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes"
+ },
+ "2612.01465": {
+  "status": "near-miss",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Memoria: Memory-Augmented Test-Time Prompt Repair for Compositional Video Generation"
+ },
+ "2612.01457": {
+  "status": "qualified",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Redraft, Don't Resample: When Test-Time Compute Scales in Generative 3D Reconstruction",
+  "affiliation": "NVIDIA (listed among the paper's affiliations — Durham University, Hello TransTech, NVIDIA, Newcastle University; the HTML markup does not cleanly map individual authors to institutions, but NVIDIA appears in the paper's own affiliation block)",
+  "url": "https://arxiv.org/abs/2612.01457",
+  "summary": "The paper studies whether generative 3D reconstruction benefits from more test-time inference compute, comparing resampling, selection, noise search, test-time alignment, and VLM judges at matched generator calls."
+ },
+ "2612.01444": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "GyroSplat: Direct and Differentiable Linear Representations of Plasma Turbulence"
+ },
+ "2612.01413": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities"
+ },
+ "2612.01411": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation"
+ },
+ "2612.01388": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Segmentation and quantification of surface defects in 3D reconstructions for damage assessment and inspection"
+ },
+ "2612.01380": {
+  "status": "near-miss",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding"
+ },
+ "2612.01376": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "CounterStrike-25K: A Large, Multi-View Gameplay Dataset for Multi-Agent Imitation Learning & Shared World Modeling"
+ },
+ "2612.01372": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images"
+ },
+ "2612.01364": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "PersistGS: Persistence-Aware Gaussian Mapping in Changing Environments"
+ },
+ "2612.01350": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Reinforcement Learning for Diverse Motion Tracking in Musculoskeletal Simulation with Biased Sampling"
+ },
+ "2612.01342": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation"
+ },
+ "2612.01307": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Anchorless Robot SLAM with UWB Radar: Per-Reflection AoA and Metric Loop Closure"
+ },
+ "2612.01299": {
+  "status": "qualified",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+  "affiliation": "Huawei Technologies Co., Ltd. (2012 Laboratories) — Wenhao Hong, Yi Wei, Siwei Liu (co-authors listed at HKUST as well); FLAG: borderline",
+  "url": "https://arxiv.org/abs/2612.01299",
+  "summary": "4K4World is a feed-forward 3D Gaussian Splatting framework that builds a 4K-resolution, novel-view scene from fewer than 10 forward-facing 4K images in about 2 seconds."
+ },
+ "2612.01249": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Code World Models: Architectures, Capabilities, and Evaluation"
+ },
+ "2612.01237": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts"
+ },
+ "2612.01229": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "MetaBioFab: towards a world model for self-building and self-planning biofoundries"
+ },
+ "2612.01211": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation"
+ },
+ "2612.01206": {
+  "status": "qualified",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Video-PiD: One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models",
+  "affiliation": "Alibaba Group — Xijun Wang, Yizhen Zhang, Zanwei Zhou, Yuchi Xu, Wenbo Su, Xin Li, Zhibo Chen, Bo Zheng (co-authors also listed at University of Science and Technology of China)",
+  "url": "https://arxiv.org/abs/2612.01206",
+  "summary": "Video-PiD is a pixel-space diffusion renderer for interactive video world models that converts generative latents directly into high-resolution, temporally consistent video in a single forward pass per chunk, replacing a separate VAE decoder plus refinement model."
+ },
+ "2612.01184": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "PGGR-Splat: Differentiable Polarization Guidance for Feed-Forward Gaussian Geometry Refinement"
+ },
+ "2612.01170": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting"
+ },
+ "2612.01144": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "FastCWM: Streaming Code World Models That Learn from Their Own Renders"
+ },
+ "2612.01123": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models"
+ },
+ "2612.01057": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "3D Manipulation Sketches Make Robot Data Generation Controllable"
+ },
+ "2612.00978": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents"
+ },
+ "2612.00969": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image"
+ },
+ "2612.00916": {
+  "status": "near-miss",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation"
+ },
+ "2612.00913": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Retail Merchandise Planning using Reinforcement Learning"
+ },
+ "2612.00802": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents"
+ },
+ "2612.00762": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "TweenGS: Supervising 4D Gaussians Between Captured Frames"
+ },
+ "2612.00753": {
+  "status": "near-miss",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views"
+ },
+ "2612.00716": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning"
+ },
+ "2612.00711": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "ReKAP: Residual Koopman Adaptation of Pretrained World Models"
+ },
+ "2612.00695": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Same Goal, Wrong Plan-Goal-Image Attacks on World-Model Planning"
+ },
+ "2612.00636": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-12-01",
+  "title": "Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation"
+ },
+ "2612.00552": {
+  "status": "near-miss",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-11-30",
+  "title": "Linearize the World: A Linear-Quadratic Control Framework for World Models"
+ },
+ "2612.00551": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-11-30",
+  "title": "Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot"
+ },
+ "2612.00535": {
+  "status": "qualified",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-11-30",
+  "title": "QUADify: Extracting Meshes with Pixel-level Details and Materials from Images",
+  "affiliation": "DisneyResearch|Studios — Hayko Riemenschneider, Markus Gross, Christopher Schroers (Maximilian Fruehauf also at ETH Zürich / DisneyResearch|Studios); FLAG: borderline",
+  "url": "https://arxiv.org/abs/2612.00535",
+  "summary": "QUADify extracts regular, quad-dominant meshes directly from posed images, learning shape and quad topology end-to-end through a neural implicit representation and a differentiable re-meshing objective."
+ },
+ "2612.00517": {
+  "status": "near-miss",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-11-30",
+  "title": "AdjointMimic: Hybrid Physics-Neural Adjoints for Generalizable Musculoskeletal Motion Imitation"
+ },
+ "2612.00484": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-11-30",
+  "title": "Order Sensitivity in Multiview Diffusion Models for Set-Novel View Synthesis"
+ },
+ "2612.00432": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-11-30",
+  "title": "Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence"
+ },
+ "2612.00420": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-11-30",
+  "title": "A Vision for Hierarchical World Models for City-Scale Intelligence"
+ },
+ "2612.00289": {
+  "status": "near-miss",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-11-30",
+  "title": "Proxy2Policy: From a Single Image to Robot Policies via a Proxy Scene"
+ },
+ "2612.00278": {
+  "status": "near-miss",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-11-30",
+  "title": "A Miniature Hybrid-Actuated Soft Manipulator with FBG-Based Shape Sensing for Confined Medical Procedures"
+ },
+ "2612.00270": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-11-30",
+  "title": "WM-TRUST: Beyond Perceptual Fidelity, Auditing World Model Trustworthiness and Causal Consistency"
+ },
+ "2612.00223": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-11-30",
+  "title": "Revisiting Rotary Frequencies for Multi-View Attention"
+ },
+ "2612.00215": {
+  "status": "near-miss",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-11-30",
+  "title": "GRAVITY: Physically Grounded Audio-Visual Object Removal"
+ },
+ "2612.00190": {
+  "status": "qualified",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-11-30",
+  "title": "Large Language and Vision-Language Models as World Models: A Survey",
+  "affiliation": "Microsoft AI Frontiers — Riashat Islam",
+  "url": "https://arxiv.org/abs/2612.00190",
+  "summary": "This survey organizes the literature on large language models (LLMs) and vision-language models (VLMs) as predictive \"world models\" able to capture state, causality, and dynamics, rather than only processing text or images."
+ },
+ "2612.00147": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-11-30",
+  "title": "TENON: Structured Co-Latents for Compositional 3D Generation"
+ },
+ "2612.00140": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-11-30",
+  "title": "World Turing Machine: Learning Read-Write Memory for 3D Worlds"
+ },
+ "2612.00098": {
+  "status": "screened-out",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-11-30",
+  "title": "EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation"
+ },
+ "2612.00084": {
+  "status": "near-miss",
+  "first_seen": "2026-12-02",
+  "submitted": "2026-11-30",
+  "title": "DramaFlow: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production"
  }
 }

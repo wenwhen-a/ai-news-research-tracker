@@ -1,0 +1,292 @@
+{
+  "as_of": "2026-12-02",
+  "cutoff": "2026-12-01",
+  "window_days": 1,
+  "summary": {
+    "input_items": 13,
+    "denied_source": 0,
+    "in_window": 13,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 13,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 13,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 13,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "微软为旗下Arkane里昂工作室寻得买家，据报道买家并非育碧",
+        "url": "https://gameworldobserver.com/2026/12/02/report-a-buyer-has-been-found-for-arkane-lyon-and-its-not-ubisoft",
+        "date": "2026-12-02",
+        "summary": "据The Verge报道，微软已为旗下Arkane里昂工作室找到买家（身份未公开，但非育碧），交易若达成将使工作室获得资源完成《Blade》并登陆Xbox Game Pass，微软需先与法国员工工会完成磋商程序。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "微软为旗下Arkane里昂工作室寻得买家，据报道买家并非育碧",
+          "url": "https://gameworldobserver.com/2026/12/02/report-a-buyer-has-been-found-for-arkane-lyon-and-its-not-ubisoft",
+          "date": "2026-12-02",
+          "summary": "据The Verge报道，微软已为旗下Arkane里昂工作室找到买家（身份未公开，但非育碧），交易若达成将使工作室获得资源完成《Blade》并登陆Xbox Game Pass，微软需先与法国员工工会完成磋商程序。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "社交赌场游戏商SciPlay任命Matt Labbat为新任CEO",
+        "url": "https://www.pocketgamer.biz/sciplay-names-matt-labbat-executive-vice-president-and-ceo/",
+        "date": "2026-12-02",
+        "summary": "社交赌场游戏公司SciPlay宣布Matt Labbat出任执行副总裁兼CEO，他此前任职于Aristocrat旗下移动游戏部门Product Madness。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "社交赌场游戏商SciPlay任命Matt Labbat为新任CEO",
+          "url": "https://www.pocketgamer.biz/sciplay-names-matt-labbat-executive-vice-president-and-ceo/",
+          "date": "2026-12-02",
+          "summary": "社交赌场游戏公司SciPlay宣布Matt Labbat出任执行副总裁兼CEO，他此前任职于Aristocrat旗下移动游戏部门Product Madness。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Roblox开启Chrome浏览器免下载玩游戏公测",
+        "url": "https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/",
+        "date": "2026-12-02",
+        "summary": "Roblox上线公测功能，用户可在桌面及Android端的Chrome浏览器中点击链接直接玩游戏，无需下载App，公司表示未来数月将支持更多浏览器。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Roblox开启Chrome浏览器免下载玩游戏公测",
+          "url": "https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/",
+          "date": "2026-12-02",
+          "summary": "Roblox上线公测功能，用户可在桌面及Android端的Chrome浏览器中点击链接直接玩游戏，无需下载App，公司表示未来数月将支持更多浏览器。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Crunchyroll旗下手游《街头霸王：对决》将于2027年3月停服",
+        "url": "https://www.pocketgamer.biz/street-fighter-duel-to-end-service-in-march-2027/",
+        "date": "2026-12-02",
+        "summary": "Crunchyroll Games运营的手游《街头霸王：对决》宣布将于2027年3月1日正式停服，内购和新账号注册将于2026年12月22日提前关闭。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Crunchyroll旗下手游《街头霸王：对决》将于2027年3月停服",
+          "url": "https://www.pocketgamer.biz/street-fighter-duel-to-end-service-in-march-2027/",
+          "date": "2026-12-02",
+          "summary": "Crunchyroll Games运营的手游《街头霸王：对决》宣布将于2027年3月1日正式停服，内购和新账号注册将于2026年12月22日提前关闭。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Meta将应用内购买价值优化窗口从7天延长至28天",
+        "url": "https://www.pocketgamer.biz/meta-extends-in-app-purchase-value-optimisation-window-to-28-days/",
+        "date": "2026-12-02",
+        "summary": "Meta宣布广告主可将应用内购买价值优化窗口从7天延长至28天，据报道休闲游戏厂商Playrix测试显示新窗口下购买量提升约60%、单次购买成本降低约38%。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Meta将应用内购买价值优化窗口从7天延长至28天",
+          "url": "https://www.pocketgamer.biz/meta-extends-in-app-purchase-value-optimisation-window-to-28-days/",
+          "date": "2026-12-02",
+          "summary": "Meta宣布广告主可将应用内购买价值优化窗口从7天延长至28天，据报道休闲游戏厂商Playrix测试显示新窗口下购买量提升约60%、单次购买成本降低约38%。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Google Play与Unity联合培训500名非洲游戏开发者",
+        "url": "https://www.pocketgamer.biz/google-play-and-unity-partner-to-train-500-african-game-developers-via-gameup-academy/",
+        "date": "2026-12-01",
+        "summary": "Google Play与Unity联合GameUp Academy项目，为尼日利亚、肯尼亚和南非共500名新人游戏开发者提供免费的五个月Unity培训并颁发认证，报名将于2026年12月13日截止。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Google Play与Unity联合培训500名非洲游戏开发者",
+          "url": "https://www.pocketgamer.biz/google-play-and-unity-partner-to-train-500-african-game-developers-via-gameup-academy/",
+          "date": "2026-12-01",
+          "summary": "Google Play与Unity联合GameUp Academy项目，为尼日利亚、肯尼亚和南非共500名新人游戏开发者提供免费的五个月Unity培训并颁发认证，报名将于2026年12月13日截止。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "动视公布《使命召唤：现代战争4》第1赛季\"重装上线\"更新",
+        "url": "https://gamesbeat.com/activision-unveils-call-of-duty-modern-warfare-4-season-1-reloaded/",
+        "date": "2026-12-01",
+        "summary": "动视宣布《使命召唤：现代战争4》第1赛季\"重装上线\"更新将于12月2日全平台上线，新增Ministry与Overflow地图、\"反击\"模式及《战区》节日限时活动内容。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "动视公布《使命召唤：现代战争4》第1赛季\"重装上线\"更新",
+          "url": "https://gamesbeat.com/activision-unveils-call-of-duty-modern-warfare-4-season-1-reloaded/",
+          "date": "2026-12-01",
+          "summary": "动视宣布《使命召唤：现代战争4》第1赛季\"重装上线\"更新将于12月2日全平台上线，新增Ministry与Overflow地图、\"反击\"模式及《战区》节日限时活动内容。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "生存建造游戏《Enshrouded》公布2027年路线图，将登陆Xbox",
+        "url": "https://gamesbeat.com/enshrouded-roadmap-sets-out-creative-mode-mounts-and-xbox-launch-for-2027/",
+        "date": "2026-12-01",
+        "summary": "开发商Keen Games公布《Enshrouded》2027年路线图，计划上半年推出免费创造模式、下半年加入免费坐骑系统，并于明年春季登陆Xbox Series X|S。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "生存建造游戏《Enshrouded》公布2027年路线图，将登陆Xbox",
+          "url": "https://gamesbeat.com/enshrouded-roadmap-sets-out-creative-mode-mounts-and-xbox-launch-for-2027/",
+          "date": "2026-12-01",
+          "summary": "开发商Keen Games公布《Enshrouded》2027年路线图，计划上半年推出免费创造模式、下半年加入免费坐骑系统，并于明年春季登陆Xbox Series X|S。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "DreamHack公布2027年全球巡回赛程，美西安纳海姆回归、奥兰多首秀",
+        "url": "https://gamesbeat.com/dreamhack-announces-2027-global-tour-anaheim-returns-and-orlando-debuts/",
+        "date": "2026-12-01",
+        "summary": "电竞游戏嘉年华DreamHack公布2027年四站巡回赛程（伯明翰、安纳海姆、斯德哥尔摩、奥兰多），安纳海姆站是该品牌自2023年以来首次重返美国西海岸。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "DreamHack公布2027年全球巡回赛程，美西安纳海姆回归、奥兰多首秀",
+          "url": "https://gamesbeat.com/dreamhack-announces-2027-global-tour-anaheim-returns-and-orlando-debuts/",
+          "date": "2026-12-01",
+          "summary": "电竞游戏嘉年华DreamHack公布2027年四站巡回赛程（伯明翰、安纳海姆、斯德哥尔摩、奥兰多），安纳海姆站是该品牌自2023年以来首次重返美国西海岸。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Fortnite手游孵化器Chartis向第二期创作者注资25万美元",
+        "url": "https://gamesbeat.com/chartis-will-back-creators-in-2nd-cohort-of-fortnite-mobile-game-incubator-with-250k-in-funding/",
+        "date": "2026-12-01",
+        "summary": "专注移动端Fortnite创作者的孵化器Chartis宣布向第二期入选团队投入共25万美元资金，每款游戏可按里程碑分阶段获得最高5万美元。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Fortnite手游孵化器Chartis向第二期创作者注资25万美元",
+          "url": "https://gamesbeat.com/chartis-will-back-creators-in-2nd-cohort-of-fortnite-mobile-game-incubator-with-250k-in-funding/",
+          "date": "2026-12-01",
+          "summary": "专注移动端Fortnite创作者的孵化器Chartis宣布向第二期入选团队投入共25万美元资金，每款游戏可按里程碑分阶段获得最高5万美元。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Skillprint与PlayVS扩大合作，助力学生电竞选手对接大学机会",
+        "url": "https://gamesbeat.com/skillprint-and-playvs-partner-to-help-student-esports-players-discover-college-opportunities-through-gaming/",
+        "date": "2026-12-01",
+        "summary": "游戏化人才评估公司Skillprint与北美学生电竞平台PlayVS扩大合作，旨在帮助学生电竞选手发现自身认知优势并对接大学机会。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Skillprint与PlayVS扩大合作，助力学生电竞选手对接大学机会",
+          "url": "https://gamesbeat.com/skillprint-and-playvs-partner-to-help-student-esports-players-discover-college-opportunities-through-gaming/",
+          "date": "2026-12-01",
+          "summary": "游戏化人才评估公司Skillprint与北美学生电竞平台PlayVS扩大合作，旨在帮助学生电竞选手发现自身认知优势并对接大学机会。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Rovio将《愤怒的小鸟》拓展至Fortnite、Roblox与Nex Playground",
+        "url": "https://gamesbeat.com/angry-birds-enters-new-era-with-fortnite-roblox-and-nex-playground-games/",
+        "date": "2026-12-02",
+        "summary": "Rovio宣布将《愤怒的小鸟》IP拓展至多个平台：12月16日Fortnite上线《Angry Birds: Egg Wars》，Roblox推出《Angry Birds Tower Defense》，此举配合电影《愤怒的小鸟3》12月23日上映造势。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Rovio将《愤怒的小鸟》拓展至Fortnite、Roblox与Nex Playground",
+          "url": "https://gamesbeat.com/angry-birds-enters-new-era-with-fortnite-roblox-and-nex-playground-games/",
+          "date": "2026-12-02",
+          "summary": "Rovio宣布将《愤怒的小鸟》IP拓展至多个平台：12月16日Fortnite上线《Angry Birds: Egg Wars》，Roblox推出《Angry Birds Tower Defense》，此举配合电影《愤怒的小鸟3》12月23日上映造势。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Coinbase谈电竞国际增长机遇，与Riot Games赞助合作延续至2027年",
+        "url": "https://gamesbeat.com/why-coinbase-sees-esports-as-an-international-growth-opportunity/",
+        "date": "2026-12-02",
+        "summary": "加密货币交易所Coinbase表示电竞是其触达亚洲等地快速增长用户群的重要渠道，其与拳头游戏(Riot Games)的赞助合作将持续至2027年。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Coinbase谈电竞国际增长机遇，与Riot Games赞助合作延续至2027年",
+          "url": "https://gamesbeat.com/why-coinbase-sees-esports-as-an-international-growth-opportunity/",
+          "date": "2026-12-02",
+          "summary": "加密货币交易所Coinbase表示电竞是其触达亚洲等地快速增长用户群的重要渠道，其与拳头游戏(Riot Games)的赞助合作将持续至2027年。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
