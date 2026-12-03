@@ -1,0 +1,345 @@
+{
+  "as_of": "2026-12-03",
+  "cutoff": "2026-12-02",
+  "window_days": 1,
+  "summary": {
+    "input_items": 17,
+    "denied_source": 0,
+    "in_window": 13,
+    "out_of_window": 4,
+    "invalid_date": 0,
+    "unique_after_dedup": 13,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 13,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 11,
+    "previously_covered_count": 2
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "报道：微软旗下Arkane里昂工作室出售交易接近达成，《Blade》开发有望延续",
+        "url": "https://www.videogameschronicle.com/news/xbox-is-reportedly-close-to-selling-arkane-lyon-saving-the-studio-and-its-blade-game/",
+        "date": "2026-12-02",
+        "summary": "据The Verge报道并经VGC转述，微软正接近完成对法国工作室Arkane里昂（《羞辱》《死亡循环》开发商）的出售交易，买家身份尚未公开（据报道并非育碧，也非管理层收购）。此前该工作室若找不到买家将面临关闭，交易预计要等本月内与工会完成协商程序后才会正式签署公布，旗下新作《Blade》开发有望因此延续。",
+        "section": 3,
+        "facts": null
+      },
+      "members": [
+        {
+          "title": "报道：微软旗下Arkane里昂工作室出售交易接近达成，《Blade》开发有望延续",
+          "url": "https://www.videogameschronicle.com/news/xbox-is-reportedly-close-to-selling-arkane-lyon-saving-the-studio-and-its-blade-game/",
+          "date": "2026-12-02",
+          "summary": "据The Verge报道并经VGC转述，微软正接近完成对法国工作室Arkane里昂（《羞辱》《死亡循环》开发商）的出售交易，买家身份尚未公开（据报道并非育碧，也非管理层收购）。此前该工作室若找不到买家将面临关闭，交易预计要等本月内与工会完成协商程序后才会正式签署公布，旗下新作《Blade》开发有望因此延续。",
+          "section": 3,
+          "facts": null
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Xbox公布12月Game Pass第二波阵容，加入《星空》《毁灭战士：永恒》等贝塞斯达多款付费DLC",
+        "url": "https://www.videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games/",
+        "date": "2026-12-02",
+        "summary": "为纪念贝塞斯达40周年，Xbox将于12月17日为Game Pass加入《星空：破碎空间》、《毁灭战士：永恒》远古之神DLC、《德军总部2》自由纪事季票、《掠食：月崖》等多部贝塞斯达付费扩展内容，同期还有《The Outlast Trials》《The Outer Worlds 2》等新作加入。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Xbox公布12月Game Pass第二波阵容，加入《星空》《毁灭战士：永恒》等贝塞斯达多款付费DLC",
+          "url": "https://www.videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games/",
+          "date": "2026-12-02",
+          "summary": "为纪念贝塞斯达40周年，Xbox将于12月17日为Game Pass加入《星空：破碎空间》、《毁灭战士：永恒》远古之神DLC、《德军总部2》自由纪事季票、《掠食：月崖》等多部贝塞斯达付费扩展内容，同期还有《The Outlast Trials》《The Outer Worlds 2》等新作加入。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "索尼公布2026年度PlayStation Partner Awards日本亚洲区获奖名单",
+        "url": "https://www.gematsu.com/2026/12/playstation-partner-awards-2026-japan-asia-winners-announced",
+        "date": "2026-12-03",
+        "summary": "索尼互动娱乐日本亚洲公布2026年度PlayStation Partner Awards获奖名单，《ARC Raiders》《黑色沙漠2》《生化危机：安魂曲》获大奖，《明日方舟：终末地》《仁王3》《幻影：刃心》等获Partner Award，评选基于2025年10月至2026年9月的全球销量与玩家活跃数据。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "索尼公布2026年度PlayStation Partner Awards日本亚洲区获奖名单",
+          "url": "https://www.gematsu.com/2026/12/playstation-partner-awards-2026-japan-asia-winners-announced",
+          "date": "2026-12-03",
+          "summary": "索尼互动娱乐日本亚洲公布2026年度PlayStation Partner Awards获奖名单，《ARC Raiders》《黑色沙漠2》《生化危机：安魂曲》获大奖，《明日方舟：终末地》《仁王3》《幻影：刃心》等获Partner Award，评选基于2025年10月至2026年9月的全球销量与玩家活跃数据。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Xbox公布12月开发者更新：开放AI智能体友好的Xbox CLI工具，并简化游戏上架审核流程",
+        "url": "https://www.gematsu.com/2026/12/xbox-announces-developer-updates-for-performance-shipping-and-testing",
+        "date": "2026-12-02",
+        "summary": "Xbox面向开发者公布一批性能、上架与测试工具更新，包括接入AMD FSR 4.1.2升频技术、新实验性着色器编译器、取消前置概念审批环节（最多节省14个工作日）、Playtest可面向最多1万名玩家分享私有测试版，以及在GitHub公开预览的Xbox CLI工具，用于自动化Partner Center任务并支持\"智能体友好型工作流\"。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Xbox公布12月开发者更新：开放AI智能体友好的Xbox CLI工具，并简化游戏上架审核流程",
+          "url": "https://www.gematsu.com/2026/12/xbox-announces-developer-updates-for-performance-shipping-and-testing",
+          "date": "2026-12-02",
+          "summary": "Xbox面向开发者公布一批性能、上架与测试工具更新，包括接入AMD FSR 4.1.2升频技术、新实验性着色器编译器、取消前置概念审批环节（最多节省14个工作日）、Playtest可面向最多1万名玩家分享私有测试版，以及在GitHub公开预览的Xbox CLI工具，用于自动化Partner Center任务并支持\"智能体友好型工作流\"。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "EA与Motive公布《钢铁侠》游戏确定登陆PS5、Xbox Series与PC，完整预告12月3日公布",
+        "url": "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc",
+        "date": "2026-12-02",
+        "summary": "EA与开发商Motive公布旗下单人第三人称动作冒险游戏《钢铁侠》正式确认将登陆PS5、Xbox Series与PC平台，但尚未公布具体发售日期；完整预告片已于12月3日公布，该项目最早于2022年由EA与漫威游戏达成长期合作时首次确认在研。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "EA与Motive公布《钢铁侠》游戏确定登陆PS5、Xbox Series与PC，完整预告12月3日公布",
+          "url": "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc",
+          "date": "2026-12-02",
+          "summary": "EA与开发商Motive公布旗下单人第三人称动作冒险游戏《钢铁侠》正式确认将登陆PS5、Xbox Series与PC平台，但尚未公布具体发售日期；完整预告片已于12月3日公布，该项目最早于2022年由EA与漫威游戏达成长期合作时首次确认在研。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "行业分析：2026年游戏业并购回暖，第三季度交易额达640亿美元，移动与亚洲市场是焦点",
+        "url": "https://www.pocketgamer.biz/who-is-buying-and-investing-and-who-isnt-in-games-in-2026/",
+        "date": "2026-12-03",
+        "summary": "据Aream & Co.在Wiggin Games Summit上的分析，2026年游戏行业并购活动较2024、2025年明显回暖，第三季度交易总额达640亿美元；1亿美元以上内容收购交易数量同比翻倍，移动游戏与亚洲市场（如Nexon旗下NC收购JustPlay七成股权、印度Nazara收购Bluetile与BestPlay）成为并购活跃领域，但纯开发工作室的风险投资额仍处于历史低位（今年约7.5亿美元，较2021年的61亿美元大幅萎缩）。",
+        "section": 3,
+        "facts": ""
+      },
+      "members": [
+        {
+          "title": "行业分析：2026年游戏业并购回暖，第三季度交易额达640亿美元，移动与亚洲市场是焦点",
+          "url": "https://www.pocketgamer.biz/who-is-buying-and-investing-and-who-isnt-in-games-in-2026/",
+          "date": "2026-12-03",
+          "summary": "据Aream & Co.在Wiggin Games Summit上的分析，2026年游戏行业并购活动较2024、2025年明显回暖，第三季度交易总额达640亿美元；1亿美元以上内容收购交易数量同比翻倍，移动游戏与亚洲市场（如Nexon旗下NC收购JustPlay七成股权、印度Nazara收购Bluetile与BestPlay）成为并购活跃领域，但纯开发工作室的风险投资额仍处于历史低位（今年约7.5亿美元，较2021年的61亿美元大幅萎缩）。",
+          "section": 3,
+          "facts": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《糖果传奇》生涯内购收入突破150亿美元",
+        "url": "https://www.pocketgamer.biz/candy-crush-saga-crosses-15bn-in-lifetime-in-app-revenue/",
+        "date": "2026-12-03",
+        "summary": "据Sensor Tower统计，King旗下《糖果传奇》App Store与Google Play生涯内购毛收入已于11月23日突破150亿美元，耗时约14.1年，是继TikTok、《王者荣耀》、YouTube、Google One之后第五款达到该量级的应用，也是其中唯一的西方游戏产品；该作月活跃用户约1.2亿，为全球第二高的解谜品类游戏。",
+        "section": 3,
+        "facts": null
+      },
+      "members": [
+        {
+          "title": "《糖果传奇》生涯内购收入突破150亿美元",
+          "url": "https://www.pocketgamer.biz/candy-crush-saga-crosses-15bn-in-lifetime-in-app-revenue/",
+          "date": "2026-12-03",
+          "summary": "据Sensor Tower统计，King旗下《糖果传奇》App Store与Google Play生涯内购毛收入已于11月23日突破150亿美元，耗时约14.1年，是继TikTok、《王者荣耀》、YouTube、Google One之后第五款达到该量级的应用，也是其中唯一的西方游戏产品；该作月活跃用户约1.2亿，为全球第二高的解谜品类游戏。",
+          "section": 3,
+          "facts": null
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Twitch CEO Dan Clancy宣布卸任，执掌近四年后离职",
+        "url": "https://www.pocketgamer.biz/twitch-ceo-dan-clancy-to-step-down-after-nearly-four-years/",
+        "date": "2026-12-03",
+        "summary": "亚马逊旗下直播平台Twitch CEO Dan Clancy在12月2日的官方博文中宣布将卸任，在任近四年（入职该公司七年）。他表示将在继任者到位并完成交接后离职，希望把更多精力投入科技与社会关系等个人关注领域，并计划继续以主播身份留在Twitch平台。继任者尚未公布。",
+        "section": 3,
+        "facts": null
+      },
+      "members": [
+        {
+          "title": "Twitch CEO Dan Clancy宣布卸任，执掌近四年后离职",
+          "url": "https://www.pocketgamer.biz/twitch-ceo-dan-clancy-to-step-down-after-nearly-four-years/",
+          "date": "2026-12-03",
+          "summary": "亚马逊旗下直播平台Twitch CEO Dan Clancy在12月2日的官方博文中宣布将卸任，在任近四年（入职该公司七年）。他表示将在继任者到位并完成交接后离职，希望把更多精力投入科技与社会关系等个人关注领域，并计划继续以主播身份留在Twitch平台。继任者尚未公布。",
+          "section": 3,
+          "facts": null
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "沙特游戏加速器Exel by Merak开放第四期申请，单个团队最高可获30万美元支持",
+        "url": "https://www.pocketgamer.biz/exel-by-merak-opens-applications-for-fourth-gaming-accelerator-cohort/",
+        "date": "2026-12-03",
+        "summary": "由Merak Capital旗下8000万美元游戏基金支持的沙特游戏加速器项目Exel by Merak开放第四期申请（截止12月31日），入选团队最高可获15万美元现金投资及15万美元战略性实物支持（合计最高30万美元），需经两周线上训练营及14周利雅得线下加速，前三期已培育57家游戏初创团队。",
+        "section": 3,
+        "facts": null
+      },
+      "members": [
+        {
+          "title": "沙特游戏加速器Exel by Merak开放第四期申请，单个团队最高可获30万美元支持",
+          "url": "https://www.pocketgamer.biz/exel-by-merak-opens-applications-for-fourth-gaming-accelerator-cohort/",
+          "date": "2026-12-03",
+          "summary": "由Merak Capital旗下8000万美元游戏基金支持的沙特游戏加速器项目Exel by Merak开放第四期申请（截止12月31日），入选团队最高可获15万美元现金投资及15万美元战略性实物支持（合计最高30万美元），需经两周线上训练营及14周利雅得线下加速，前三期已培育57家游戏初创团队。",
+          "section": 3,
+          "facts": null
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《王者荣耀世界》S2赛季“剑心不灭”12月3日开启，新英雄李白上线",
+        "url": "https://world.qq.com/",
+        "date": "2026-12-03",
+        "summary": "腾讯《王者荣耀世界》第二赛季“剑心不灭”于12月3日正式开启，新增英雄李白及其醉剑玩法，推出首个12人团本“剑心三问”，并加入渔场养殖等生活化内容。触乐评测认为本赛季更注重打磨核心体验而非堆砌内容量。",
+        "section": 3,
+        "facts": ""
+      },
+      "members": [
+        {
+          "title": "《王者荣耀世界》S2赛季“剑心不灭”12月3日开启，新英雄李白上线",
+          "url": "https://world.qq.com/",
+          "date": "2026-12-03",
+          "summary": "腾讯《王者荣耀世界》第二赛季“剑心不灭”于12月3日正式开启，新增英雄李白及其醉剑玩法，推出首个12人团本“剑心三问”，并加入渔场养殖等生活化内容。触乐评测认为本赛季更注重打磨核心体验而非堆砌内容量。",
+          "section": 3,
+          "facts": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《王者荣耀》S46赛季预告直播破10万人观看，新英雄伏鹤上线、赵怀真玩法重做",
+        "url": "https://www.youxituoluo.com/535109.html",
+        "date": "2026-12-02",
+        "summary": "腾讯《王者荣耀》S46赛季预告直播于12月1日播出，同时在线观看人数突破10万，#王者荣耀新赛季#话题登上热搜。新赛季将上线新英雄伏鹤，赵怀真基于24万条玩家共创方案的重做玩法正式实装，并推出支持自定义规则的“创意峡谷”模式。",
+        "section": 3,
+        "facts": ""
+      },
+      "members": [
+        {
+          "title": "《王者荣耀》S46赛季预告直播破10万人观看，新英雄伏鹤上线、赵怀真玩法重做",
+          "url": "https://www.youxituoluo.com/535109.html",
+          "date": "2026-12-02",
+          "summary": "腾讯《王者荣耀》S46赛季预告直播于12月1日播出，同时在线观看人数突破10万，#王者荣耀新赛季#话题登上热搜。新赛季将上线新英雄伏鹤，赵怀真基于24万条玩家共创方案的重做玩法正式实装，并推出支持自定义规则的“创意峡谷”模式。",
+          "section": 3,
+          "facts": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "蛮啾《蓝色星原：旅谣》公测两日流水破亿，PC端贡献超六成收入",
+        "url": "http://www.chuapp.com/article/291805.html",
+        "date": "2026-12-02",
+        "summary": "蛮啾网络开放世界游戏《蓝色星原：旅谣》公测后制作人“鱼丸”在内部信中透露，上线第二天项目流水已突破1亿元，首日PC端贡献超65%、安卓端约30%。制作人称这是团队首个完全自研项目，并将其定位为面向十年运营的长线产品。",
+        "section": 3,
+        "facts": ""
+      },
+      "members": [
+        {
+          "title": "蛮啾《蓝色星原：旅谣》公测两日流水破亿，PC端贡献超六成收入",
+          "url": "http://www.chuapp.com/article/291805.html",
+          "date": "2026-12-02",
+          "summary": "蛮啾网络开放世界游戏《蓝色星原：旅谣》公测后制作人“鱼丸”在内部信中透露，上线第二天项目流水已突破1亿元，首日PC端贡献超65%、安卓端约30%。制作人称这是团队首个完全自研项目，并将其定位为面向十年运营的长线产品。",
+          "section": 3,
+          "facts": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "库洛游戏首曝第三款自研新作《不完全燃烧》，首次尝试多人共斗玩法",
+        "url": "https://www.youxituoluo.com/535113.html",
+        "date": "2026-12-03",
+        "summary": "《鸣潮》开发商库洛游戏12月3日公开第三款自研游戏《不完全燃烧》，首次涉足多人动作共斗品类，四名拥有不同定位的“燃烧者”角色需组队挑战巨型Boss。游戏预约评分在TapTap达9.9分、好游快爆9.4分，暂未公布平台与上线时间。",
+        "section": 3,
+        "facts": ""
+      },
+      "members": [
+        {
+          "title": "库洛游戏首曝第三款自研新作《不完全燃烧》，首次尝试多人共斗玩法",
+          "url": "https://www.youxituoluo.com/535113.html",
+          "date": "2026-12-03",
+          "summary": "《鸣潮》开发商库洛游戏12月3日公开第三款自研游戏《不完全燃烧》，首次涉足多人动作共斗品类，四名拥有不同定位的“燃烧者”角色需组队挑战巨型Boss。游戏预约评分在TapTap达9.9分、好游快爆9.4分，暂未公布平台与上线时间。",
+          "section": 3,
+          "facts": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [
+    {
+      "title": "任天堂确认《星之卡比：异界》2027年3月4日登陆Switch 2，推出联动特别版Joy-Con",
+      "url": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/",
+      "date": "2026-12-01",
+      "summary": "任天堂确认3D卡比新作《星之卡比：异界（Kirby and the World Beyond）》将于2027年3月4日独占登陆Switch 2，同步发售粉色星星图案的卡比主题Joy-Con 2控制器套装。",
+      "section": 3,
+      "_date_parsed": "2026-12-01"
+    },
+    {
+      "title": "世嘉连续第八年获日本\"Pride Index\"LGBTQ+职场最高评级",
+      "url": "https://www.videogameschronicle.com/news/sega-has-earned-the-top-rating-in-japans-pride-index-for-the-eighth-year-in-a-row-for-its-lgbtq-workplace-initiatives/",
+      "date": "2026-12-01",
+      "summary": "世嘉万代控股公司旗下世嘉与Sammy再度获评日本\"Pride Index 2026\"金牌评级，连续第八年保持最高评级；该指数由非营利组织Work With Pride自2016年起评选，今年共有936家日本企业参评，世嘉方面公司为同性伴侣提供与已婚员工同等的福利待遇，并为变性手术与激素治疗提供就业支持。",
+      "section": 3,
+      "_date_parsed": "2026-12-01"
+    },
+    {
+      "title": "谷歌Play与Unity联合GameUp Academy，培训非洲500名游戏开发者",
+      "url": "https://www.pocketgamer.biz/google-play-and-unity-partner-to-train-500-african-game-developers-via-gameup-academy/",
+      "date": "2026-12-01",
+      "summary": "谷歌Play与Unity宣布联合GameUp Academy，面向尼日利亚、肯尼亚与南非招募并培训、认证500名游戏开发者，该五个月项目免费，无需从业经验即可申请，报名截止12月13日，2027年1月15日开课；此前谷歌Play曾以100万美元\"独立游戏基金\"支持10家非洲工作室。",
+      "section": 3,
+      "facts": null,
+      "_date_parsed": "2026-12-01"
+    },
+    {
+      "title": "11月国产游戏版号发放212款，网易《雾海之下》、B站《三国火凤燎原》过审",
+      "url": "https://www.youxituoluo.com/535105.html",
+      "date": "2026-12-01",
+      "summary": "国家新闻出版署11月30日发放的游戏版号中，国产游戏205款、进口游戏7款，合计212款。网易雷霆旗下自制Studio开发的搜打撤手游《雾海之下》、B站《三国火凤燎原》及《坎哩坎哩农场》等产品获批，三七互娱、巨人网络、世纪华通等公司亦有产品过审。",
+      "section": 3,
+      "facts": "",
+      "_date_parsed": "2026-12-01"
+    }
+  ],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

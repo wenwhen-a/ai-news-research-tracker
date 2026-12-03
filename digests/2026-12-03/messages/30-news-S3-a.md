@@ -1,0 +1,9 @@
+**第三部分：24 小时游戏与投资快讯（目标至少 10 条；不限 AI 主题）**
+- **索尼公布2026年度PlayStation Partner Awards日本亚洲区获奖名单**（2026-12-03）— 索尼互动娱乐日本亚洲公布获奖名单，《ARC Raiders》《黑色沙漠2》《生化危机：安魂曲》获大奖，评选基于2025年10月至2026年9月的全球销量与玩家活跃数据。 <https://www.gematsu.com/2026/12/playstation-partner-awards-2026-japan-asia-winners-announced>
+- **Xbox公布12月开发者更新：接入AMD FSR 4.1.2、新着色器编译器，开放"智能体友好"Xbox CLI工具预览**（2026-12-02）— Xbox面向开发者公布性能、上架与测试工具更新，包括取消前置概念审批环节（最多节省14个工作日）、Playtest可面向最多1万名玩家分享私有测试版，以及在GitHub开放预览用于自动化Partner Center任务的Xbox CLI工具。 <https://www.gematsu.com/2026/12/xbox-announces-developer-updates-for-performance-shipping-and-testing>
+- **EA与Motive公布《钢铁侠》确认登陆PS5、Xbox Series与PC，完整预告12月3日公布**（2026-12-02）— 该单人第三人称动作冒险游戏尚未公布具体发售日期，项目最早于2022年EA与漫威游戏达成长期合作时首次确认在研。 <https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc>
+- **行业分析：2026年游戏业并购活动回暖，第三季度交易额达640亿美元，移动与亚洲市场成焦点**（2026-12-03）— 据Aream & Co.在Wiggin Games Summit的分析，1亿美元以上内容收购交易数量同比翻倍，但纯开发工作室风险投资额仍处历史低位（约7.5亿美元，较2021年61亿美元大幅萎缩）。 <https://www.pocketgamer.biz/who-is-buying-and-investing-and-who-isnt-in-games-in-2026/>
+- **《糖果传奇》生涯内购收入突破150亿美元**（2026-12-03）— 据Sensor Tower统计，King旗下该作App Store与Google Play生涯内购毛收入已于11月23日突破150亿美元，耗时约14.1年，是第五款达到该量级的应用、唯一的西方游戏产品，月活跃用户约1.2亿。 <https://www.pocketgamer.biz/candy-crush-saga-crosses-15bn-in-lifetime-in-app-revenue/>
+- **Twitch CEO Dan Clancy宣布卸任，在任近四年**（2026-12-03）— 亚马逊旗下直播平台CEO在12月2日官方博文中宣布将在继任者到位并完成交接后离职，继任者尚未公布，他表示计划继续以主播身份留在Twitch平台。 <https://www.pocketgamer.biz/twitch-ceo-dan-clancy-to-step-down-after-nearly-four-years/>
+- **《王者荣耀世界》S2赛季"剑心不灭"12月3日开启，新英雄李白上线**（2026-12-03）— 腾讯为该作推出第二赛季，新增英雄李白及醉剑玩法，加入首个12人团本"剑心三问"及渔场养殖等生活化内容。 <https://world.qq.com/>
+- **《王者荣耀》S46赛季预告直播破10万人观看，新英雄伏鹤上线、赵怀真玩法重做**（2026-12-02）— 腾讯该作S46赛季预告直播于12月1日播出，新赛季上线新英雄伏鹤，赵怀真基于24万条玩家共创方案的重做玩法正式实装，并推出"创意峡谷"自定义规则模式。 <https://www.youxituoluo.com/535109.html>

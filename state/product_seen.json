@@ -706,10 +706,17 @@
  "https://devforum.roblox.com/t/early-access-program-build-2d-games-with-animatedimages/4960734": {
   "name": "Roblox AnimatedImages (2D sprite/character animation system)",
   "company": "Roblox",
-  "tier": "Announced only",
+  "tier": "Public beta/preview (Studio Beta)",
   "first_seen": "2026-10-29",
   "release_date": "2026-10-27",
-  "summary": "Roblox opened an Early Access Program for AnimatedImages, a frame-based 2D animation system (AnimatedImage asset type, Aseprite import, AnimationPlayer, AnimatedImageService), limited to selected creators in Studio only; \"you cannot publish places with these features yet.\""
+  "summary": "Roblox opened an Early Access Program for AnimatedImages, a frame-based 2D animation system (AnimatedImage asset type, Aseprite import, AnimationPlayer, AnimatedImageService), limited to selected creators in Studio only; \"you cannot publish places with these features yet.\"",
+  "last_update": "2026-12-02",
+  "updates": [
+   {
+    "date": "2026-12-02",
+    "change": "Roblox closed the invitation-gated Early Access Program and relaunched AnimatedImage as a self-serve, opt-in Studio Beta (tier change from Announced-only to Public beta/preview), adding a new AnimationClipProvider API for building clips at runtime; per https://devforum.roblox.com/t/studio-beta-animatedimage-bring-your-2d-animations-to-roblox/5012654 — publishing live games with AnimatedImage is still blocked during the beta."
+   }
+  ]
  },
  "https://devforum.roblox.com/t/studio-beta-generate-game-characters-with-prompt-to-avatar/4964945": {
   "name": "Roblox Studio — Prompt-to-Avatar (Generate Game Characters)",
@@ -924,5 +931,21 @@
   "first_seen": "2026-12-01",
   "release_date": "2026-11-24",
   "summary": "Roblox added a new \"Pixelated\" resampling mode (ResampleMode = Enum.ResamplerMode.Pixelated) for SurfaceAppearance, Decal, and Texture instances, rendering each source pixel as a crisp square on 3D surfaces instead of the previous default bilinear blur, so pixel art can be uploaded at its original resolution and stay sharp on meshes; opt-in, with mipmaps still applied at a distance."
+ },
+ "https://www.prnewswire.com/news-releases/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation-302952420.html": {
+  "name": "Tencent Hy3D 3.6",
+  "company": "Tencent",
+  "tier": "GA",
+  "first_seen": "2026-12-03",
+  "release_date": "2026-11-30",
+  "summary": "Tencent released Hy3D 3.6 on November 30, 2026, a 3D-asset generation model upgrade aimed at professional workflows, adding higher-fidelity high-poly geometry with clearer component boundaries and physically-based-rendering (PBR) texture generation for skin, fabric, metal, wood and leather."
+ },
+ "https://devforum.roblox.com/t/studio-beta-next-generation-physics-solver-a-more-stable-foundation-for-physics/5012672": {
+  "name": "Roblox Studio — Next Generation Physics Solver",
+  "company": "Roblox",
+  "tier": "Public beta/preview (Studio Beta, opt-in)",
+  "first_seen": "2026-12-03",
+  "release_date": "2026-12-02",
+  "summary": "Roblox's Physics Team shipped a Studio Beta of a ground-up replacement for its rigid-body physics solver, targeting stability problems in part stacks, high mass-ratio setups, long constraint chains, stiff systems, and aerodynamic mechanisms."
  }
 }

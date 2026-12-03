@@ -1,201 +1,5 @@
 [
  {
-  "title": "NVIDIA公布2027财年第三季度财报，Vera Rubin平台拉动数据中心营收创纪录",
-  "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
-  "date": "2026-11-17",
-  "section": 1,
-  "posted": "2026-11-18"
- },
- {
-  "title": "---",
-  "url": "https://about.roblox.com/newsroom/2026/11/building-the-next-era-of-creation-on-roblox",
-  "date": "2026-11-13",
-  "section": 1,
-  "posted": "2026-11-18"
- },
- {
-  "title": "---",
-  "url": "https://digitalproduction.com/2026/11/16/unreal-engine-5-9-preview-agents-canvas-and-a-browser-sized-ambition/",
-  "date": "2026-11-16",
-  "section": 1,
-  "posted": "2026-11-18"
- },
- {
-  "title": "---",
-  "url": "https://www.ithome.com/1/029/110.htm",
-  "date": "2026-11-18",
-  "section": 1,
-  "posted": "2026-11-18"
- },
- {
-  "title": "---",
-  "url": "https://www.ithome.com/1/028/701.htm",
-  "date": "2026-11-18",
-  "section": 1,
-  "posted": "2026-11-18"
- },
- {
-  "title": "NVIDIA新一代Vera Rubin平台在MLPerf Training v6.1基准测试中创纪录",
-  "url": "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1/",
-  "date": "2026-11-16",
-  "section": 2,
-  "posted": "2026-11-18"
- },
- {
-  "title": "微信AI助理「小微」日活跃用户达3000万，计划部分推理任务端侧运行",
-  "url": "https://www.ithome.com/1/029/018.htm",
-  "date": "2026-11-18",
-  "section": 2,
-  "posted": "2026-11-18"
- },
- {
-  "title": "腾讯：芯片供应限制将拉长下一代大模型训练周期",
-  "url": "https://www.ithome.com/1/029/066.htm",
-  "date": "2026-11-18",
-  "section": 2,
-  "posted": "2026-11-18"
- },
- {
-  "title": "字节跳动AI办公产品「豆包工作」上线三个月日活破800万，接入第三方大模型",
-  "url": "https://www.ithome.com/1/029/064.htm",
-  "date": "2026-11-18",
-  "section": 2,
-  "posted": "2026-11-18"
- },
- {
-  "title": "彭博社：字节跳动计划数周内推出类似Meta Muse的AI助手，张一鸣称追赶顶尖AI实验室至少还需三年",
-  "url": "https://tech.ifeng.com/c/8xyFW6aGucn",
-  "date": "2026-11-11",
-  "section": 2,
-  "posted": "2026-11-18"
- },
- {
-  "title": "PlayStation官方博客预告《GTA VI》明日发售",
-  "url": "https://blog.playstation.com/2026/11/18/grand-theft-auto-vi-launches-tomorrow-november-19/",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
-  "title": "《GTA 6》成《The Game Awards 2026》最多提名作品，入围年度游戏等多项大奖",
-  "url": "https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/",
-  "date": "2026-11-17",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
-  "title": "媒体评分出炉：《GTA 6》登顶Metacritic历史最高分游戏榜首",
-  "url": "https://www.videogameschronicle.com/news/grand-theft-auto-6-is-currently-the-highest-scoring-video-game-of-all-time-according-to-metacritic/",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
-  "title": "Rockstar称PS5 Pro性能不足以让《GTA VI》运行在60帧",
-  "url": "https://www.videogameschronicle.com/news/rockstar-says-ps5-pro-cant-handle-gta-6-at-60-fps/",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
-  "title": "Xbox公布11月Game Pass第二波阵容",
-  "url": "https://news.xbox.com/en-us/2026/11/17/xbox-game-pass-november-2026-wave-2/",
-  "date": "2026-11-17",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
-  "title": "Xbox公布The Game Awards 2026提名作品，呼吁玩家在Xbox平台体验50款提名游戏",
-  "url": "https://news.xbox.com/en-us/2026/11/17/the-game-awards-2026-nominees-on-xbox/",
-  "date": "2026-11-17",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
-  "title": "AMD重申「热爱玩家」，数周前刚称公司将以数据中心业务为先",
-  "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-it-loves-gamers-only-weeks-after-proclaiming-it-is-a-datacenter-first-company/",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
-  "title": "Netflix证实游戏部门裁员，距上次全公司千人裁员计划不到一个月",
-  "url": "https://www.pocketgamer.biz/netflix-confirms-games-division-layoffs/",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
-  "title": "Take-Two旗下Zynga将免费虚拟工作室体验Access All Areas扩展至印度、加拿大和美国",
-  "url": "https://www.pocketgamer.biz/zynga-expands-access-all-areas-virtual-studio-to-india-canada-and-us/",
-  "date": "2026-11-17",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
-  "title": "Google Play公布2026年度最佳游戏榜单，《明日方舟：终末地》夺得年度最佳游戏",
-  "url": "https://www.pocketgamer.biz/google-plays-best-of-play-2026-winners-arknights-endfield-subway-surfers-city-sea-of-stars-and-more/",
-  "date": "2026-11-17",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
-  "title": "《王者荣耀》职业联赛KPL十周年：总决赛B站直播峰值超230万人观看",
-  "url": "https://www.chuapp.com/article/291766.html",
-  "date": "2026-11-17",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
-  "title": "NC《永恒之塔2》获韩国游戏大赏优秀奖与人气奖",
-  "url": "https://www.invenglobal.com/articles/28772/aion-2-wins-two-awards-at-korea-game-awards-takes-home-excellence-award-and-popular-game-award",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
-  "title": "Nexon为新作《蔚蓝档案：普罗米利亚》在首尔展开大规模户外广告攻势",
-  "url": "https://www.invenglobal.com/articles/28767/azur-promilia-launches-out-of-home-advertising-campaign-across-seoul",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
-  "title": "Konami《合金装备合集Vol.2》《寂静岭：小镇陷落》特别版首次上线8折促销",
-  "url": "https://www.famitsu.com/article/202611/94422",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
-  "title": "Capcom《生化危机：安魂曲》获The Game Awards 2026多项提名",
-  "url": "https://www.4gamer.net/games/916/G091663/20261118006/",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
-  "title": "《崩坏：星穹铁道》主创访谈畅谈「二相乐园」剧情设计思路",
-  "url": "https://www.famitsu.com/article/202611/90026",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
-  "title": "米哈游《绝区零》3.4版本「终有漫长一日之终」预告节目定档11月20日",
-  "url": "https://www.4gamer.net/games/421/G042182/20261116028/",
-  "date": "2026-11-17",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
-  "title": "Bandai Namco《铁拳8》开放新角色「小罗杰」，同步推出NIKE联动道具",
-  "url": "https://www.4gamer.net/games/657/G065722/20261117005/",
-  "date": "2026-11-17",
-  "section": 3,
-  "posted": "2026-11-18"
- },
- {
   "title": "腾讯\"元启\"（Eciyuan）AI游戏陪伴应用开启内测",
   "url": "https://80.lv/articles/tencent-launches-ai-gaming-companions-that-watch-you-play-offer-advice/",
   "date": "2026-11-12",
@@ -2140,5 +1944,96 @@
   "date": "2026-12-02",
   "section": 3,
   "posted": "2026-12-02"
+ },
+ {
+  "title": "Playtika再裁员约15%（约400人），CEO称AI工具与智能体正重塑公司运营方式",
+  "url": "https://www.pocketgamer.biz/playtika-to-lay-off-15-of-employees/",
+  "date": "2026-12-03",
+  "section": 1,
+  "posted": "2026-12-03"
+ },
+ {
+  "title": "腾讯混元发布3D生成大模型Hy3D 3.6，接入腾讯游戏资产平台LAP",
+  "url": "https://cloud.tencent.com/act/pro/hy3d-3.6",
+  "date": "2026-11-27",
+  "section": 1,
+  "posted": "2026-12-03"
+ },
+ {
+  "title": "更新】《GTA 6》PC移植\"玄学提示词\"大战升级：AI辅助移植者相继退出，Take-Two持续关停相关Discord",
+  "url": "https://kotaku.com/gta-6-vibecoders-are-yelling-at-ai-chatbots-to-port-the-game-to-pc-faster-and-smarter-with-unhinged-prompts-2001003295",
+  "date": "2026-12-03",
+  "section": 2,
+  "posted": "2026-12-03"
+ },
+ {
+  "title": "索尼公布2026年度PlayStation Partner Awards日本亚洲区获奖名单",
+  "url": "https://www.gematsu.com/2026/12/playstation-partner-awards-2026-japan-asia-winners-announced",
+  "date": "2026-12-03",
+  "section": 3,
+  "posted": "2026-12-03"
+ },
+ {
+  "title": "Xbox公布12月开发者更新：接入AMD FSR 4.1.2、新着色器编译器，开放\"智能体友好\"Xbox CLI工具预览",
+  "url": "https://www.gematsu.com/2026/12/xbox-announces-developer-updates-for-performance-shipping-and-testing",
+  "date": "2026-12-02",
+  "section": 3,
+  "posted": "2026-12-03"
+ },
+ {
+  "title": "EA与Motive公布《钢铁侠》确认登陆PS5、Xbox Series与PC，完整预告12月3日公布",
+  "url": "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc",
+  "date": "2026-12-02",
+  "section": 3,
+  "posted": "2026-12-03"
+ },
+ {
+  "title": "行业分析：2026年游戏业并购活动回暖，第三季度交易额达640亿美元，移动与亚洲市场成焦点",
+  "url": "https://www.pocketgamer.biz/who-is-buying-and-investing-and-who-isnt-in-games-in-2026/",
+  "date": "2026-12-03",
+  "section": 3,
+  "posted": "2026-12-03"
+ },
+ {
+  "title": "《糖果传奇》生涯内购收入突破150亿美元",
+  "url": "https://www.pocketgamer.biz/candy-crush-saga-crosses-15bn-in-lifetime-in-app-revenue/",
+  "date": "2026-12-03",
+  "section": 3,
+  "posted": "2026-12-03"
+ },
+ {
+  "title": "Twitch CEO Dan Clancy宣布卸任，在任近四年",
+  "url": "https://www.pocketgamer.biz/twitch-ceo-dan-clancy-to-step-down-after-nearly-four-years/",
+  "date": "2026-12-03",
+  "section": 3,
+  "posted": "2026-12-03"
+ },
+ {
+  "title": "《王者荣耀世界》S2赛季\"剑心不灭\"12月3日开启，新英雄李白上线",
+  "url": "https://world.qq.com/",
+  "date": "2026-12-03",
+  "section": 3,
+  "posted": "2026-12-03"
+ },
+ {
+  "title": "《王者荣耀》S46赛季预告直播破10万人观看，新英雄伏鹤上线、赵怀真玩法重做",
+  "url": "https://www.youxituoluo.com/535109.html",
+  "date": "2026-12-02",
+  "section": 3,
+  "posted": "2026-12-03"
+ },
+ {
+  "title": "蛮啾《蓝色星原：旅谣》公测两日流水破亿，PC端贡献超六成收入",
+  "url": "http://www.chuapp.com/article/291805.html",
+  "date": "2026-12-02",
+  "section": 3,
+  "posted": "2026-12-03"
+ },
+ {
+  "title": "库洛游戏首曝第三款自研新作《不完全燃烧》，首次尝试多人共斗玩法",
+  "url": "https://www.youxituoluo.com/535113.html",
+  "date": "2026-12-03",
+  "section": 3,
+  "posted": "2026-12-03"
  }
 ]

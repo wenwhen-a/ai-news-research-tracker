@@ -1,0 +1,186 @@
+{
+  "as_of": "2026-12-03",
+  "cutoff": "2026-11-26",
+  "window_days": 7,
+  "summary": {
+    "input_items": 7,
+    "denied_source": 0,
+    "in_window": 7,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 7,
+    "duplicate_clusters": 0,
+    "section1_count": 3,
+    "section2_count": 4,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 4,
+    "previously_covered_count": 3
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Playtika CEO称AI正重塑业务，宣布年内第二轮裁员约15%（约400人）",
+        "url": "https://www.pocketgamer.biz/playtika-to-lay-off-15-of-employees/",
+        "date": "2026-12-03",
+        "summary": "以色列手游公司Playtika宣布将裁减约15%的员工（约400人），这是该公司2026年内第二次大规模裁员（此前1月已裁减约500人）。CEO Robert Antokol表示\"AI正在改变我们的世界与业务\"，公司将转向更小、更敏捷的团队，同时部分老游戏业绩不均也是裁员原因。",
+        "section": 1,
+        "facts": "• 事件：Playtika宣布裁员约15%（约400人），是继2026年1月裁减约500人后年内第二次大规模裁员。\n• 原因（AI角度）：CEO Robert Antokol公开表示，AI工具与AI agent正在改变公司运营方式，公司正转向规模更小、更敏捷的团队结构。\n• 原因（业绩角度）：旗下SuperPlay、June's Journey等表现强劲，但原有游戏组合中多款产品表现不佳，管理层称裁员意在使支出与各产品实际表现匹配。\n• 具体数据：Disney Solitaire收入同比增长88.4%；Bingo Blitz第三季度收入同比下滑18.2%。\n• 背景：此前Playtika曾就出售/私有化等战略选项进行评估，最终决定保持独立上市公司身份，此次裁员被视为后续成本结构调整的一部分。"
+      },
+      "members": [
+        {
+          "title": "Playtika CEO称AI正重塑业务，宣布年内第二轮裁员约15%（约400人）",
+          "url": "https://www.pocketgamer.biz/playtika-to-lay-off-15-of-employees/",
+          "date": "2026-12-03",
+          "summary": "以色列手游公司Playtika宣布将裁减约15%的员工（约400人），这是该公司2026年内第二次大规模裁员（此前1月已裁减约500人）。CEO Robert Antokol表示\"AI正在改变我们的世界与业务\"，公司将转向更小、更敏捷的团队，同时部分老游戏业绩不均也是裁员原因。",
+          "section": 1,
+          "facts": "• 事件：Playtika宣布裁员约15%（约400人），是继2026年1月裁减约500人后年内第二次大规模裁员。\n• 原因（AI角度）：CEO Robert Antokol公开表示，AI工具与AI agent正在改变公司运营方式，公司正转向规模更小、更敏捷的团队结构。\n• 原因（业绩角度）：旗下SuperPlay、June's Journey等表现强劲，但原有游戏组合中多款产品表现不佳，管理层称裁员意在使支出与各产品实际表现匹配。\n• 具体数据：Disney Solitaire收入同比增长88.4%；Bingo Blitz第三季度收入同比下滑18.2%。\n• 背景：此前Playtika曾就出售/私有化等战略选项进行评估，最终决定保持独立上市公司身份，此次裁员被视为后续成本结构调整的一部分。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "更新】《GTA 6》PC移植\"玄学提示词\"大战升级：AI辅助移植者相继退出，Take-Two持续关停相关Discord",
+        "url": "https://kotaku.com/gta-6-vibecoders-are-yelling-at-ai-chatbots-to-port-the-game-to-pc-faster-and-smarter-with-unhinged-prompts-2001003295",
+        "date": "2026-12-03",
+        "summary": "继Take-Two与Rockstar此前打击AI\"vibe-coded\"《GTA 6》PC移植项目后，追踪网站GTA Portwatch VI称移植进度已达79%，大量参与者为青少年或依赖AI聊天机器人编程的业余玩家，直播间屡遭嘲讽；早期参与者Hyphennn以遭骚扰、\"doxxing\"为由退出，另一移植分支负责人fatalgeck0则因用尽公司每周Claude用量额度而终止项目并转交他人，报道称Take-Two仍在持续关停相关Discord服务器。",
+        "section": 2,
+        "facts": "- 事件：民间《GTA 6》PC移植热潮持续，追踪站GTA Portwatch VI将\"可玩\"标准调整后，进度升至79%；多名参与者使用AI聊天机器人（如Claude）辅助编程移植代码，并在Discord、Kick、Rumble等平台直播。\n- 新进展：早期参与者Hyphennn以遭骚扰/\"doxxing\"为由退出项目（报道未提供证据佐证）；另一名反编译分支负责人fatalgeck0因用尽所在公司每周Claude用量额度而终止项目并移交他人；多数移植团队已停止公开直播。\n- 结果：报道称Take-Two正积极关停相关项目的Discord服务器，延续此前（11月25日）Take-Two与Rockstar打击AI\"vibe-coded\"移植项目的既有行动，但未获得Rockstar/Take-Two官方置评。"
+      },
+      "members": [
+        {
+          "title": "更新】《GTA 6》PC移植\"玄学提示词\"大战升级：AI辅助移植者相继退出，Take-Two持续关停相关Discord",
+          "url": "https://kotaku.com/gta-6-vibecoders-are-yelling-at-ai-chatbots-to-port-the-game-to-pc-faster-and-smarter-with-unhinged-prompts-2001003295",
+          "date": "2026-12-03",
+          "summary": "继Take-Two与Rockstar此前打击AI\"vibe-coded\"《GTA 6》PC移植项目后，追踪网站GTA Portwatch VI称移植进度已达79%，大量参与者为青少年或依赖AI聊天机器人编程的业余玩家，直播间屡遭嘲讽；早期参与者Hyphennn以遭骚扰、\"doxxing\"为由退出，另一移植分支负责人fatalgeck0则因用尽公司每周Claude用量额度而终止项目并转交他人，报道称Take-Two仍在持续关停相关Discord服务器。",
+          "section": 2,
+          "facts": "- 事件：民间《GTA 6》PC移植热潮持续，追踪站GTA Portwatch VI将\"可玩\"标准调整后，进度升至79%；多名参与者使用AI聊天机器人（如Claude）辅助编程移植代码，并在Discord、Kick、Rumble等平台直播。\n- 新进展：早期参与者Hyphennn以遭骚扰/\"doxxing\"为由退出项目（报道未提供证据佐证）；另一名反编译分支负责人fatalgeck0因用尽所在公司每周Claude用量额度而终止项目并移交他人；多数移植团队已停止公开直播。\n- 结果：报道称Take-Two正积极关停相关项目的Discord服务器，延续此前（11月25日）Take-Two与Rockstar打击AI\"vibe-coded\"移植项目的既有行动，但未获得Rockstar/Take-Two官方置评。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Steam宣布暂停2027年2月Next Fest，称AI游戏提交量激增压垮审核流程",
+        "url": "https://store.steampowered.com/news/group/4145017/view/696530069632320391",
+        "date": "2026-12-01",
+        "summary": "Valve在Steamworks开发者博客宣布，原定2027年2月举行的Steam Next Fest暂停举办，原因是近期demo提交量大幅增加（其中大量由生成式AI快速制作），导致人工审核与QA流程不堪重负。Valve表示将增聘审核人员、改进审核工具，并调整提交规则以减少反复返工。",
+        "section": 1,
+        "facts": "• 事件：Valve在Steam官方开发者博客发文，宣布取消/暂停原定2027年2月的季度性demo活动Steam Next Fest，并表示正在重新设计提交与审核流程。\n• 原因：博客未直接点名\"AI\"，但承认提交量激增是主因；多家媒体（Game Developer等）调查指出，激增的提交中相当一部分是借助生成式AI快速制作的demo，使人工审核团队工作量骤增、通过率下降。\n• 具体措施：Valve计划增加审核团队人力、添加新的审核工具，并考虑调整提交机制，让开发者的构建版本更容易一次性通过审核。\n• 影响：Next Fest是Steam吸引独立开发者曝光新demo的旗舰活动之一，此次暂停意味着2027年2月窗口期内开发者将失去这一关键曝光渠道，凸显AI工具降低游戏/demo制作门槛后对平台审核体系造成的现实冲击。"
+      },
+      "members": [
+        {
+          "title": "Steam宣布暂停2027年2月Next Fest，称AI游戏提交量激增压垮审核流程",
+          "url": "https://store.steampowered.com/news/group/4145017/view/696530069632320391",
+          "date": "2026-12-01",
+          "summary": "Valve在Steamworks开发者博客宣布，原定2027年2月举行的Steam Next Fest暂停举办，原因是近期demo提交量大幅增加（其中大量由生成式AI快速制作），导致人工审核与QA流程不堪重负。Valve表示将增聘审核人员、改进审核工具，并调整提交规则以减少反复返工。",
+          "section": 1,
+          "facts": "• 事件：Valve在Steam官方开发者博客发文，宣布取消/暂停原定2027年2月的季度性demo活动Steam Next Fest，并表示正在重新设计提交与审核流程。\n• 原因：博客未直接点名\"AI\"，但承认提交量激增是主因；多家媒体（Game Developer等）调查指出，激增的提交中相当一部分是借助生成式AI快速制作的demo，使人工审核团队工作量骤增、通过率下降。\n• 具体措施：Valve计划增加审核团队人力、添加新的审核工具，并考虑调整提交机制，让开发者的构建版本更容易一次性通过审核。\n• 影响：Next Fest是Steam吸引独立开发者曝光新demo的旗舰活动之一，此次暂停意味着2027年2月窗口期内开发者将失去这一关键曝光渠道，凸显AI工具降低游戏/demo制作门槛后对平台审核体系造成的现实冲击。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Animoca Brands推出AI原生多人游戏创作平台The Sandbox Studio",
+        "url": "https://www.pocketgamer.biz/the-sandbox-studio-launches-as-ai-native-multiplayer-game-creation-platform/",
+        "date": "2026-12-01",
+        "summary": "Animoca Brands正式上线The Sandbox Studio，一个\"AI原生\"的多人游戏创作平台，创作者可用自然语言、模板或自选的AI编程/美术工具快速制作游戏，平台统一处理联机同步、资产托管与云端服务器扩容，发布即可通过单一网址在桌面、平板、手机浏览器及Telegram小程序内运行，无需应用商店审核或下载安装。",
+        "section": 2,
+        "facts": null
+      },
+      "members": [
+        {
+          "title": "Animoca Brands推出AI原生多人游戏创作平台The Sandbox Studio",
+          "url": "https://www.pocketgamer.biz/the-sandbox-studio-launches-as-ai-native-multiplayer-game-creation-platform/",
+          "date": "2026-12-01",
+          "summary": "Animoca Brands正式上线The Sandbox Studio，一个\"AI原生\"的多人游戏创作平台，创作者可用自然语言、模板或自选的AI编程/美术工具快速制作游戏，平台统一处理联机同步、资产托管与云端服务器扩容，发布即可通过单一网址在桌面、平板、手机浏览器及Telegram小程序内运行，无需应用商店审核或下载安装。",
+          "section": 2,
+          "facts": null
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "《流亡黎明2》登陆GeForce RTX、GeForce NOW与RTX Spark，支持DLSS与Reflex",
+        "url": "https://www.nvidia.com/en-us/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/",
+        "date": "2026-12-03",
+        "summary": "NVIDIA宣布Grinding Gear Games旗下《流亡黎明2》将于12月11日结束抢先体验正式发售，在GeForce RTX、GeForce NOW及RTX Spark平台支持DLSS超分辨率、DLAA及NVIDIA Reflex技术，官方称Reflex最高可将PC端延迟降低57%；GeForce NOW会员可在云端体验DLSS 4.5版本。",
+        "section": 2,
+        "facts": null
+      },
+      "members": [
+        {
+          "title": "《流亡黎明2》登陆GeForce RTX、GeForce NOW与RTX Spark，支持DLSS与Reflex",
+          "url": "https://www.nvidia.com/en-us/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/",
+          "date": "2026-12-03",
+          "summary": "NVIDIA宣布Grinding Gear Games旗下《流亡黎明2》将于12月11日结束抢先体验正式发售，在GeForce RTX、GeForce NOW及RTX Spark平台支持DLSS超分辨率、DLAA及NVIDIA Reflex技术，官方称Reflex最高可将PC端延迟降低57%；GeForce NOW会员可在云端体验DLSS 4.5版本。",
+          "section": 2,
+          "facts": null
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "腾讯混元发布3D生成大模型Hy3D 3.6，已接入腾讯游戏资产平台LAP",
+        "url": "https://cloud.tencent.com/act/pro/hy3d-3.6",
+        "date": "2026-11-27",
+        "summary": "腾讯混元发布新一代专业3D资产生成大模型Hy3D 3.6，几何面数上限提升至200万面、支持8K PBR材质贴图与骨骼绑定，官方称已接入腾讯游戏专业资产生成平台LAP、AI创意智能体Miora及影视平台WorkRally。腾讯称内部组织数百名专业3D美术与建模师盲测，综合几何与材质质量优于同类模型，Hy3D系列模型社区累计下载量已超653万次。",
+        "section": 2,
+        "facts": "- 腾讯混元于11月27日发布Hy3D 3.6，是面向专业3D创作（含游戏、影视等）的升级版生成大模型；\n- 技术指标：几何面数上限由150万面提升至200万面、生成水密网格，支持AutoUV展开、最高8K分辨率PBR材质贴图（金属度/粗糙度/法线），PartGen 2.0可将模型拆分为50+个部件，PolyGen 2.0可做四边面为主的重新拓扑，并支持骨骼绑定与动作生成；\n- 原因/定位：此前模型在高模细节、材质一致性上仍有差距，此次重点优化角色、生物、服装与复杂道具的生成质量；\n- 落地结果：已通过腾讯云Token Hub提供API，并接入腾讯游戏资产平台LAP、Tencent Design Miora创意智能体、影视制作平台WorkRally；官方称内部组织数百名专业3D美术/建模师盲测，几何与材质质量评价优于同类模型，Hy3D系列模型社区累计下载量超653万次。"
+      },
+      "members": [
+        {
+          "title": "腾讯混元发布3D生成大模型Hy3D 3.6，已接入腾讯游戏资产平台LAP",
+          "url": "https://cloud.tencent.com/act/pro/hy3d-3.6",
+          "date": "2026-11-27",
+          "summary": "腾讯混元发布新一代专业3D资产生成大模型Hy3D 3.6，几何面数上限提升至200万面、支持8K PBR材质贴图与骨骼绑定，官方称已接入腾讯游戏专业资产生成平台LAP、AI创意智能体Miora及影视平台WorkRally。腾讯称内部组织数百名专业3D美术与建模师盲测，综合几何与材质质量优于同类模型，Hy3D系列模型社区累计下载量已超653万次。",
+          "section": 2,
+          "facts": "- 腾讯混元于11月27日发布Hy3D 3.6，是面向专业3D创作（含游戏、影视等）的升级版生成大模型；\n- 技术指标：几何面数上限由150万面提升至200万面、生成水密网格，支持AutoUV展开、最高8K分辨率PBR材质贴图（金属度/粗糙度/法线），PartGen 2.0可将模型拆分为50+个部件，PolyGen 2.0可做四边面为主的重新拓扑，并支持骨骼绑定与动作生成；\n- 原因/定位：此前模型在高模细节、材质一致性上仍有差距，此次重点优化角色、生物、服装与复杂道具的生成质量；\n- 落地结果：已通过腾讯云Token Hub提供API，并接入腾讯游戏资产平台LAP、Tencent Design Miora创意智能体、影视制作平台WorkRally；官方称内部组织数百名专业3D美术/建模师盲测，几何与材质质量评价优于同类模型，Hy3D系列模型社区累计下载量超653万次。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "米哈游首款生活模拟游戏《星布谷地》将于12月4日上线，接入自研大模型打造有记忆的AI NPC",
+        "url": "http://www.chuapp.com/article/291801.html",
+        "date": "2026-12-01",
+        "summary": "米哈游首款3D生活模拟游戏《星布谷地》将于12月4日正式上线，核心团队在触乐专访中披露，游戏引入基于米哈游自研大模型打造的AI NPC（如咖啡店老板娘“娜洛”），具备完整人设、价值观与记忆能力，能记住玩家告知的信息并拒绝越出人设的请求，上线后计划尝试更大胆的AI玩法。官方预约人数已破千万，商业化仅限外观、不做角色抽卡。",
+        "section": 1,
+        "facts": "- 事件：米哈游《星布谷地》将于2026年12月4日正式上线，此前已历经三次测试，官方预约人数突破1000万；\n- AI NPC技术细节：游戏内AI NPC基于米哈游自研大语言模型打造，首个测试的AI角色为咖啡店老板娘“娜洛”，玩家反馈良好；NPC被赋予完整背景故事、人设与价值观，能记住玩家此前提及的信息，并会拒绝越出既定人设的请求；星街区还设有AI向导与讲故事的兔子角色；\n- 为何这么做：制作团队希望让NPC成为“有记忆的朋友”，以社交设计温和、非强制为基础，用AI增强生活模拟游戏的沉浸感和陪伴感；\n- 商业模式与结果：游戏免费，付费仅限外观类内容（服装、家具等，首发超千件免费装扮），团队明确不会把NPC伴侣做成抽卡付费点；团队表示上线后会尝试更大胆的AI功能，Switch 2版本计划2027年推出。"
+      },
+      "members": [
+        {
+          "title": "米哈游首款生活模拟游戏《星布谷地》将于12月4日上线，接入自研大模型打造有记忆的AI NPC",
+          "url": "http://www.chuapp.com/article/291801.html",
+          "date": "2026-12-01",
+          "summary": "米哈游首款3D生活模拟游戏《星布谷地》将于12月4日正式上线，核心团队在触乐专访中披露，游戏引入基于米哈游自研大模型打造的AI NPC（如咖啡店老板娘“娜洛”），具备完整人设、价值观与记忆能力，能记住玩家告知的信息并拒绝越出人设的请求，上线后计划尝试更大胆的AI玩法。官方预约人数已破千万，商业化仅限外观、不做角色抽卡。",
+          "section": 1,
+          "facts": "- 事件：米哈游《星布谷地》将于2026年12月4日正式上线，此前已历经三次测试，官方预约人数突破1000万；\n- AI NPC技术细节：游戏内AI NPC基于米哈游自研大语言模型打造，首个测试的AI角色为咖啡店老板娘“娜洛”，玩家反馈良好；NPC被赋予完整背景故事、人设与价值观，能记住玩家此前提及的信息，并会拒绝越出既定人设的请求；星街区还设有AI向导与讲故事的兔子角色；\n- 为何这么做：制作团队希望让NPC成为“有记忆的朋友”，以社交设计温和、非强制为基础，用AI增强生活模拟游戏的沉浸感和陪伴感；\n- 商业模式与结果：游戏免费，付费仅限外观类内容（服装、家具等，首发超千件免费装扮），团队明确不会把NPC伴侣做成抽卡付费点；团队表示上线后会尝试更大胆的AI功能，Switch 2版本计划2027年推出。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

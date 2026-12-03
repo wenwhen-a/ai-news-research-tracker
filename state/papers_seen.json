@@ -28557,18 +28557,18 @@
   "first_seen": "2026-12-01",
   "submitted": "2026-11-30",
   "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
-  "affiliation": "Kuaishou (KlingAI Research) — Pengfei Wan (paper lists KlingAI Research among author affiliations and notes an author's internship there; the HTML author block does not preserve per-author superscript mapping, so exact individual attribution beyond this is not independently confirmable)",
+  "affiliation": "KlingAI Research (Kuaishou) — listed among the group affiliations (Tsinghua University, KlingAI Research, Nanjing University, CUHK, UCAS); one footnote states part of the work was done during an internship at KlingAI.",
   "url": "https://arxiv.org/abs/2611.41909",
-  "summary": "The paper proposes Semantic Forcing, a method for streaming, instruction-driven video generation that adds high-level semantic evolution modeling on top of causal video diffusion."
+  "summary": "Semantic Forcing adds explicit semantic planning to causal video diffusion for streaming, text-instruction-driven interactive video generation."
  },
  "2611.41905": {
   "status": "qualified",
   "first_seen": "2026-12-01",
   "submitted": "2026-11-30",
   "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
-  "affiliation": "Microsoft — Marc Pollefeys (listed with dual ETH Zurich / Microsoft affiliation markers)",
+  "affiliation": "Microsoft — Marc Pollefeys (listed as ETH Zurich and Microsoft).",
   "url": "https://arxiv.org/abs/2611.41905",
-  "summary": "Scaffold3D injects structure-from-motion (SfM) point tokens, aligned to image patches, into a pairwise pointmap predictor for feed-forward multi-view 3D reconstruction."
+  "summary": "Scaffold3D conditions a pairwise pointmap predictor (built on the MASt3R architecture) on a structure-from-motion \"scaffold\" of camera poses and triangulated points, then fuses pairwise outputs with an SfM-anchored global alignment extending DUSt3R's method."
  },
  "2611.41903": {
   "status": "screened-out",
@@ -28581,18 +28581,18 @@
   "first_seen": "2026-12-01",
   "submitted": "2026-11-30",
   "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
-  "affiliation": "Google — Dor Verbin (listed affiliation: Google DeepMind)",
+  "affiliation": "Google DeepMind — Dor Verbin.",
   "url": "https://arxiv.org/abs/2611.41893",
-  "summary": "FlowSplat is a feed-forward model for 3D Gaussian-splat scene reconstruction that uses normalizing flows to model a scene-conditioned continuous distribution over 3D space, sampling Gaussian primitive positions from it rather than tying placement to pixels or a fixed query budget."
+  "summary": "FlowSplat is a feed-forward Gaussian Splatting reconstruction model that samples primitive positions from a scene-conditioned continuous distribution modeled with normalizing flows, trained end-to-end from rendering losses without direct 3D supervision."
  },
  "2611.41827": {
   "status": "qualified",
   "first_seen": "2026-12-01",
   "submitted": "2026-11-30",
   "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
-  "affiliation": "Microsoft — Qi Dai (listed affiliation: Microsoft Research)",
+  "affiliation": "Microsoft Research — Qi Dai.",
   "url": "https://arxiv.org/abs/2611.41827",
-  "summary": "The paper introduces the Reciprocal World Model (RecWM), in which planning and imagination refine each other within a single rollout step rather than fixing the action before generating its imagined outcome."
+  "summary": "Reciprocal World Model (RecWM) lets planning and imagination mutually refine each other within a single rollout step, instead of generating an action and then letting its imagined outcome unfold unchanged."
  },
  "2611.41803": {
   "status": "screened-out",
@@ -28623,18 +28623,18 @@
   "first_seen": "2026-12-01",
   "submitted": "2026-11-30",
   "title": "Anchor the Man, Move the Camera",
-  "affiliation": "Adobe — Zhixin Shu (listed affiliation: Adobe Research)",
+  "affiliation": "Adobe Research — Zhixin Shu.",
   "url": "https://arxiv.org/abs/2611.41760",
-  "summary": "AnchorMan is a video-to-video camera-control method that treats the human body as a fixed geometric reference: it fits a body mesh to the first frame and renders it along both source and target camera paths so paired renders capture the viewpoint change relative to the subject."
+  "summary": "AnchorMan is a video-to-video camera-control method for footage where a person is the main subject, using the reconstructed human body mesh as a geometric anchor so the generated camera motion stays coherent relative to the person."
  },
  "2611.41757": {
   "status": "qualified",
   "first_seen": "2026-12-01",
   "submitted": "2026-11-30",
   "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
-  "affiliation": "Alibaba Group — Zeyu Zhang (TRE), Jiasheng Tang (DAMO Academy), Yinghao Yu (TRE), Bohan Zhuang (DAMO Academy, corresponding author)",
+  "affiliation": "Alibaba Group — Zeyu Zhang (TRE, project lead), Jiasheng Tang (DAMO Academy), Yinghao Yu (TRE), Bohan Zhuang (DAMO Academy, corresponding author). Note: the initial company lead for this paper said \"Apple,\" which is incorrect — the verified affiliation is Alibaba.",
   "url": "https://arxiv.org/abs/2611.41757",
-  "summary": "WorldOlympiad 2.0 is a framework for evaluating embodied world models, pairing a self-evolving evaluation harness that generates and refines physics-checked reference tasks with Continuous Action Evaluation (CAE), which recovers continuous action trajectories directly from RGB video without action h"
+  "summary": "WorldOlympiad 2.0 pairs a self-evolving evaluation harness with \"Continuous Action Evaluation\" (CAE) to benchmark embodied world models across a three-track framework (Physical Faithfulness, Geometric Consistency, Interaction Fidelity)."
  },
  "2611.41753": {
   "status": "screened-out",
@@ -28659,9 +28659,9 @@
   "first_seen": "2026-12-01",
   "submitted": "2026-11-30",
   "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
-  "affiliation": "Alibaba Group — Hang Zhang, Mu Xu (listed affiliation: AMAP, Alibaba); acknowledgments note Jincheng Xiong's work was done during an internship at AMAP, Alibaba",
+  "affiliation": "AMAP, Alibaba — Hang Zhang, Mu Xu.",
   "url": "https://arxiv.org/abs/2611.41722",
-  "summary": "Stable3R addresses instability in streaming 3D reconstruction, where offline feedforward models adapted with causal attention and KV-caching develop irreversible bias from early frames."
+  "summary": "Stable3R targets instability in streaming 3D reconstruction methods built on causal attention and KV-caching, which the authors attribute to an \"irreversible bias\" from early frames having little information and pose constraints anchored to the first frame."
  },
  "2611.41697": {
   "status": "screened-out",
@@ -28680,9 +28680,9 @@
   "first_seen": "2026-12-01",
   "submitted": "2026-11-30",
   "title": "HoloMotion-2 Technical Report",
-  "affiliation": "Horizon Robotics (all authors, \"Horizon Robotics HoloMotion Team\") — Zhizhong Su (corresponding author) and team; FLAG: borderline — Horizon Robotics",
+  "affiliation": "Horizon Robotics (HoloMotion Team) — all listed authors. **FLAG: borderline** — Horizon Robotics is a Chinese robotics/AI chip company, not on the core tracked list, but is a comparable top-tier industry lab for humanoid/embodied AI research.",
   "url": "https://arxiv.org/abs/2611.41643",
-  "summary": "HoloMotion-2 is a generative behavior foundation model aiming for a single \"universal wholebody controller\" for humanoid robots, accepting commands from sparse pose targets and task goals to natural language."
+  "summary": "HoloMotion-2 is a generative whole-body humanoid controller designed to accept multiple command types — dense motion references, sparse pose targets, and eventually natural language."
  },
  "2611.41627": {
   "status": "screened-out",
@@ -28779,9 +28779,9 @@
   "first_seen": "2026-12-01",
   "submitted": "2026-11-30",
   "title": "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
-  "affiliation": "Tencent — Hongli Xu, Weilong Yan, Chunyu Zou, Siyu Hong, Zhiyuan Zhang, Jingwei Huang; and Anbang Wang (dual HKUST/Tencent)",
+  "affiliation": "Tencent — Anbang Wang (joint w/ HKUST), Hongli Xu, Weilong Yan, Chunyu Zou, Siyu Hong, Zhiyuan Zhang, Jingwei Huang",
   "url": "https://arxiv.org/abs/2611.41277",
-  "summary": "Ref-Renderer targets \"code world models,\" where coding agents or 3D programs build a scene and explore it along a camera path, by combining time-varying structural proxies into a geometry flow paired with a separate bank of cached appearance assets, each anchored to its proxy in a single frame."
+  "summary": "The paper addresses \"code world models,\" where a coding agent or 3D program builds a scene and a camera explores it, and asks how to keep object appearance consistent once exploration reveals regions outside the opening frame."
  },
  "2611.41273": {
   "status": "screened-out",
@@ -29013,9 +29013,9 @@
   "first_seen": "2026-12-01",
   "submitted": "2026-11-30",
   "title": "Acting on Recorded Events: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction",
-  "affiliation": "ByteDance Inc. — Liangqiong Qu",
+  "affiliation": "ByteDance Inc. — Hongbin Xu, Gang Xu, Liangqiong Qu (also list Guangming Laboratory and University of Hong Kong)",
   "url": "https://arxiv.org/abs/2611.40544",
-  "summary": "The paper tackles intent-driven viewpoint authoring: given a monocular video and a filming instruction, an agent produces a camera trajectory and a new rendered video of the same event."
+  "summary": "The paper studies \"intent-driven viewpoint authoring\": given a monocular recording and a filming instruction, an agent must choose a camera trajectory and synthesize a new view of the same event using a 4D world model."
  },
  "2611.40543": {
   "status": "near-miss",
@@ -29027,10 +29027,10 @@
   "status": "qualified",
   "first_seen": "2026-12-01",
   "submitted": "2026-11-30",
-  "title": "WoRld As a Program: Programmable Spatial Reasoning for Multimodal LLMs",
+  "title": "World As a Program: Programmable Spatial Reasoning for Multimodal LLMs",
   "affiliation": "Alibaba Group — Liang Ding",
   "url": "https://arxiv.org/abs/2611.40532",
-  "summary": "WRAP (WoRld As a Program) turns ordinary video into an executable 3D scene state for multimodal LLMs by building candidate object point clouds and exposing them as \"Grounded Variables\" with persistent visual identifiers."
+  "summary": "The paper targets spatial reasoning in multimodal LLMs (MLLMs), which the authors say remains limited because current models rely on implicit, geometrically unconstrained representations, while explicit-geometry alternatives can produce incomplete or inaccurate object shapes."
  },
  "2611.40523": {
   "status": "screened-out",
@@ -29055,9 +29055,9 @@
   "first_seen": "2026-12-01",
   "submitted": "2026-11-30",
   "title": "VMEdit: Zero-Shot Video Motion Editing via Proxy-to-Real Transfer",
-  "affiliation": "Tencent Video Solar System — Ran Zhang, Jinxu Xiang, Alan Zhao",
+  "affiliation": "Tencent — all four authors (affiliation listed as \"Tencent Video Solar System\")",
   "url": "https://arxiv.org/abs/2611.40463",
-  "summary": "VMEdit is a zero-shot video motion editing framework that changes human actions in a video according to a text instruction, without paired real-video training data or a cascaded pipeline."
+  "summary": "The paper presents VMEdit, a zero-shot framework for editing a person's motion in a video from a text instruction (e.g., changing timing, magnitude, or type of an action) while preserving appearance, scene, and unaffected motion."
  },
  "2611.40451": {
   "status": "screened-out",
@@ -29229,9 +29229,9 @@
   "first_seen": "2026-12-01",
   "submitted": "2026-11-29",
   "title": "DFM-WAM: Discrete Flow Matching World-Action Models from Pretraining to Post-Training",
-  "affiliation": "Baidu AI Cloud — Wenjie Xu, Sheng Zhang, Zhongshan Liu, Yinan Mao, Ran Zheng",
+  "affiliation": "Baidu AI Cloud — Wenjie Xu, Sheng Zhang, Zhongshan Liu, Yinan Mao, Ran Zheng; FLAG: generic \"borderline\" lead on the original screen resolved to a confirmed Baidu affiliation, not borderline",
   "url": "https://arxiv.org/abs/2611.39651",
-  "summary": "DFM-WAM is a 2.3B-parameter World-Action Model pairing a 1.7B discrete flow matching video expert with a 0.6B action expert, trained jointly with cross-entropy loss, spanning pretraining through post-training."
+  "summary": "The paper presents DFM-WAM, a 2.3B-parameter discrete world-action model for robot manipulation that pairs a 1.7B discrete flow-matching video expert with a 0.6B action expert, trained jointly."
  },
  "2611.39573": {
   "status": "near-miss",
@@ -29393,7 +29393,7 @@
   "title": "Bootstrap Once, Then Update Conservatively: Simplifying State-based Online 3D Reconstruction",
   "affiliation": "Amazon — Haoyu Wu",
   "url": "https://arxiv.org/abs/2611.39108",
-  "summary": "The paper studies state-based online 3D reconstruction models that keep a persistent memory combining multi-view information from past frames to predict the current one."
+  "summary": "The paper proposes BootCon, a simple fixed-weight memory-update rule for state-based online 3D reconstruction models, and shows it matches or exceeds the reported gains of more complex adaptive update methods (TTT3R, FILT3R) on six benchmarks without any retraining."
  },
  "2611.39092": {
   "status": "screened-out",
@@ -29505,9 +29505,9 @@
   "first_seen": "2026-12-01",
   "submitted": "2026-11-28",
   "title": "GauBlend: Dynamic Gaussian Blending Bases via One-Step Diffusion for One-Shot Animatable Head Avatars",
-  "affiliation": "Ant Group — Shuling Zhao, Boyao Zhou; FLAG: borderline — Ant Group",
+  "affiliation": "Ant Group — Shuling Zhao (dual-affiliated with HKUST), Boyao Zhou. FLAG: borderline (Ant Group is not on the main tracked list; comparable top-tier lab).",
   "url": "https://arxiv.org/abs/2611.38753",
-  "summary": "The paper addresses reconstructing an animatable 3D head avatar from a single image."
+  "summary": "GauBlend reconstructs an animatable 3D Gaussian head avatar from a single image, using a one-step diffusion model paired with a dynamic \"Gaussian blending basis\" that produces expression-dependent appearance such as wrinkles and shadows in a single inference step."
  },
  "2611.38748": {
   "status": "screened-out",
@@ -29538,9 +29538,9 @@
   "first_seen": "2026-12-01",
   "submitted": "2026-11-28",
   "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
-  "affiliation": "Alibaba Group — Jingyang Ou (internship at Alibaba Group), Bo Zheng and co-authors per the paper's \"Alibaba Group\" affiliation listing",
+  "affiliation": "Alibaba Group — Ziheng Chen, Wenbo Su, Bo Zheng (per the author-affiliation superscripts on the paper's first page). Jingyang Ou's contribution was done during an internship at Alibaba Group.",
   "url": "https://arxiv.org/abs/2611.38678",
-  "summary": "The paper addresses distillation of few-step autoregressive (causal) video world models, which are usually distilled via Distribution Matching Distillation (DMD) from bidirectional teachers that don't match the causal student's generation order."
+  "summary": "The paper proposes Causal Self Forcing (CSF), a distillation method for few-step autoregressive/interactive video world models, built on Wan2.2-5B, which the authors report outperforms matched distillation baselines that use either bidirectional or causal teachers."
  },
  "2611.38675": {
   "status": "screened-out",
@@ -29553,9 +29553,9 @@
   "first_seen": "2026-12-01",
   "submitted": "2026-11-28",
   "title": "Scaling to Adapt: Amortized In-Context Dynamics Adaptation in Visual World Models",
-  "affiliation": "Huawei — Honghua Dong, Guo An, Qi Tian (Yuhao Yan's internship was at Huawei); FLAG: borderline — Huawei",
+  "affiliation": "Huawei — Honghua Dong, Guo An, Qi Tian. FLAG: borderline (Huawei is not on the main tracked list; comparable top-tier lab). Note: first author Yuhao Yan (Zhejiang University) did the work during an internship at Huawei.",
   "url": "https://arxiv.org/abs/2611.38657",
-  "summary": "The paper studies how visual world models can adapt when deployment dynamics differ from training, since changed dynamics can alter an action's outcome without being visible in the current observation."
+  "summary": "The paper studies whether a frozen, pretrained visual world model can adapt to unseen deployment dynamics purely from a small set of observed transitions given as context (\"amortized in-context adaptation\"), extending the LeWM latent world model with a transition encoder and cross-attention."
  },
  "2611.38651": {
   "status": "screened-out",
@@ -29598,9 +29598,9 @@
   "first_seen": "2026-12-01",
   "submitted": "2026-11-28",
   "title": "BFA-WAM: Bridging Future Motion and Robot Action Generation",
-  "affiliation": "Horizon Robotics — Shaoyu Chen, Hui Sun, Qian Zhang; FLAG: borderline — Horizon Robotics",
+  "affiliation": "Horizon Robotics — Shaoyu Chen, Hui Sun, Qian Zhang. FLAG: borderline (Horizon Robotics is not on the main tracked list; comparable top-tier robotics lab).",
   "url": "https://arxiv.org/abs/2611.38496",
-  "summary": "The paper proposes BFA-WAM, a world-action model (WAM) for robot action generation that adds explicit future-motion supervision and world-conditioned action refinement on top of standard appearance-focused world-model prediction."
+  "summary": "The paper proposes BFA-WAM, a world action model for robot manipulation that fuses current RGB observations with predicted future optical flow via action-query attention, and reuses world-model features as layer-wise modulation shared across action-generation layers."
  },
  "2611.38492": {
   "status": "near-miss",
@@ -29769,18 +29769,18 @@
   "first_seen": "2026-12-02",
   "submitted": "2026-12-01",
   "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
-  "affiliation": "Meta / Meta Superintelligence Labs — Jinfa Huang, Yusheng Xie, Junzhe Sun, Tan Wang, Quanzeng You, Mubarak Shah, Ali Thabet",
+  "affiliation": "Meta / Meta Superintelligence Labs — Jinfa Huang, Yusheng Xie, Junzhe Sun, Tan Wang, Quanzeng You, Ali Thabet (Mubarak Shah also lists Meta); other co-authors list University of Rochester, USC, and University of Maryland",
   "url": "https://arxiv.org/abs/2612.02403",
-  "summary": "DominoPlanner trains a planner that composes code tools into executable plans to drive physically grounded video generation, with a \"PhyHarness\" component that executes each plan and checks it against event specifications before routing controls into frozen video generators."
+  "summary": "DominoPlanner is a framework that plans physical interactions before handing control signals to a frozen video generator, rather than letting the generator predict physics implicitly from pixels."
  },
  "2612.02329": {
   "status": "qualified",
   "first_seen": "2026-12-02",
   "submitted": "2026-12-01",
-  "title": "PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation",
-  "affiliation": "Adobe Research — Hao Xu (secondary affiliation alongside Khalifa University)",
+  "title": "PhysGenHOI: Physics-Conditioned Hand–Object Interaction Video Generation",
+  "affiliation": "Adobe Research — Hao Xu (also lists Khalifa University); other co-authors list The Chinese University of Hong Kong",
   "url": "https://arxiv.org/abs/2612.02329",
-  "summary": "PhysGenHOI generates hand-object interaction videos that are physically valid rather than merely plausible-looking, by first producing a physics program checked in simulation, then retrieving and fitting a hand motion to the object, and combining the simulated object response with that hand motion a"
+  "summary": "PhysGenHOI generates hand–object interaction videos that are conditioned on simulated physics rather than appearance alone, arguing that \"visual plausibility does not imply physical validity.\" It converts physical reasoning into a physics program checked in simulation, then retrieves and fits a matc"
  },
  "2612.02267": {
   "status": "screened-out",
@@ -29835,9 +29835,9 @@
   "first_seen": "2026-12-02",
   "submitted": "2026-12-01",
   "title": "Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video",
-  "affiliation": "Meta Reality Labs — Dror Moran, Uri Patish, Itai Druker, Wojciech Zielonka, Egor Zakharov (all authors)",
+  "affiliation": "Meta Reality Labs — all five authors (Dror Moran also lists the Weizmann Institute of Science)",
   "url": "https://arxiv.org/abs/2612.02040",
-  "summary": "The paper presents an online framework that jointly recovers SMPL-X human bodies, camera trajectories, and dense scene point clouds in a shared world coordinate system from monocular video, refining a dense 4D tracking backbone built on spatiotemporal features from a pretrained video model."
+  "summary": "The paper presents an online framework that jointly recovers global SMPL-X human body meshes, camera trajectories, and dense scene point clouds from monocular video, in a single consistent world coordinate frame."
  },
  "2612.02018": {
   "status": "screened-out",
@@ -29886,9 +29886,9 @@
   "first_seen": "2026-12-02",
   "submitted": "2026-12-01",
   "title": "One 4RROW, Every Target: Unified 4D Reconstruction and Recognition",
-  "affiliation": "Google DeepMind — all listed authors",
+  "affiliation": "Google DeepMind — all eight authors",
   "url": "https://arxiv.org/abs/2612.01686",
-  "summary": "4RROW is a single feedforward model that jointly performs 4D reconstruction, 3D point tracking, and video instance segmentation from one monocular video, linking dense point trajectories with instance masks to isolate dynamic objects and aggregate their observations into multi-view 3D reconstruction"
+  "summary": "4RROW is a single feedforward model that jointly performs 4D reconstruction, 3D point tracking, and video instance segmentation from one monocular video, unifying tasks the authors say prior work addressed separately."
  },
  "2612.01678": {
   "status": "near-miss",
@@ -29937,9 +29937,9 @@
   "first_seen": "2026-12-02",
   "submitted": "2026-12-01",
   "title": "ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models",
-  "affiliation": "Huawei — Guo An, Honghua Dong (Yuhao Yan and Zijing Wu did internships at Huawei); FLAG: borderline",
+  "affiliation": "Huawei — Guo An, Honghua Dong; FLAG: borderline (Huawei is not on the main tracked list but is a comparable top-tier industry lab). Other co-authors list Zhejiang University, University of Science and Technology of China (internships at Huawei), and the Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ).",
   "url": "https://arxiv.org/abs/2612.01530",
-  "summary": "ContextWorld is a benchmark checking whether action-conditioned latent world models adapt their predictions to interaction history without weight updates, using counterfactual evaluations that vary the history while holding the current observation and future actions fixed."
+  "summary": "ContextWorld is a benchmark testing whether action-conditioned latent world models actually adapt predictions to interaction history, rather than just achieving low prediction error."
  },
  "2612.01495": {
   "status": "screened-out",
@@ -29958,9 +29958,9 @@
   "first_seen": "2026-12-02",
   "submitted": "2026-12-01",
   "title": "Redraft, Don't Resample: When Test-Time Compute Scales in Generative 3D Reconstruction",
-  "affiliation": "NVIDIA (listed among the paper's affiliations — Durham University, Hello TransTech, NVIDIA, Newcastle University; the HTML markup does not cleanly map individual authors to institutions, but NVIDIA appears in the paper's own affiliation block)",
+  "affiliation": "NVIDIA — Su Wang; other co-authors list Durham University, Hello TransTech, and Newcastle University, UK (confirmed from the paper's PDF title page)",
   "url": "https://arxiv.org/abs/2612.01457",
-  "summary": "The paper studies whether generative 3D reconstruction benefits from more test-time inference compute, comparing resampling, selection, noise search, test-time alignment, and VLM judges at matched generator calls."
+  "summary": "The paper studies test-time compute scaling for generative 3D reconstruction, comparing resampling, selection, noise search, test-time alignment, and VLM judges under matched generator calls against ground-truth geometry."
  },
  "2612.01444": {
   "status": "screened-out",
@@ -30033,9 +30033,9 @@
   "first_seen": "2026-12-02",
   "submitted": "2026-12-01",
   "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
-  "affiliation": "Huawei Technologies Co., Ltd. (2012 Laboratories) — Wenhao Hong, Yi Wei, Siwei Liu (co-authors listed at HKUST as well); FLAG: borderline",
+  "affiliation": "Huawei (2012 Laboratories, Huawei Technologies Co., Ltd.) — Weiyi Xue, Jialiang Chen, Jiahao Lu, Yuanhao Su, Siqi Li, Yulou Liu, Yiheng Zhang, Wenhao Hong, Yi Wei, Siwei Liu; FLAG: borderline (Huawei is not on the main tracked list but is a comparable top-tier industry lab). Remaining co-authors' affiliation (possibly Hong Kong University of Science and Technology) could not be mapped precisely from the retrieved page.",
   "url": "https://arxiv.org/abs/2612.01299",
-  "summary": "4K4World is a feed-forward 3D Gaussian Splatting framework that builds a 4K-resolution, novel-view scene from fewer than 10 forward-facing 4K images in about 2 seconds."
+  "summary": "4K4World is a feed-forward 3D Gaussian Splatting framework that reconstructs a 4K-renderable 3D Gaussian scene from fewer than 10 forward-facing 4K images in about 2 seconds."
  },
  "2612.01249": {
   "status": "screened-out",
@@ -30066,9 +30066,9 @@
   "first_seen": "2026-12-02",
   "submitted": "2026-12-01",
   "title": "Video-PiD: One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models",
-  "affiliation": "Alibaba Group — Xijun Wang, Yizhen Zhang, Zanwei Zhou, Yuchi Xu, Wenbo Su, Xin Li, Zhibo Chen, Bo Zheng (co-authors also listed at University of Science and Technology of China)",
+  "affiliation": "Alibaba Group — Xijun Wang, Yizhen Zhang, Zanwei Zhou, Yuchi Xu, Wenbo Su, Xin Li, Zhibo Chen, Bo Zheng (jointly with University of Science and Technology of China); Liangyu Yuan and Yicheng Ji list Shanghai Jiao Tong University and Zhejiang University",
   "url": "https://arxiv.org/abs/2612.01206",
-  "summary": "Video-PiD is a pixel-space diffusion renderer for interactive video world models that converts generative latents directly into high-resolution, temporally consistent video in a single forward pass per chunk, replacing a separate VAE decoder plus refinement model."
+  "summary": "Video-PiD is a streaming video renderer, built for video world models, that converts generative latents directly into high-resolution, temporally coherent pixel video in a single forward pass per chunk — combining decoding, upsampling, and detail synthesis that are normally separate stages."
  },
  "2612.01184": {
   "status": "screened-out",
@@ -30183,15 +30183,18 @@
   "first_seen": "2026-12-02",
   "submitted": "2026-11-30",
   "title": "QUADify: Extracting Meshes with Pixel-level Details and Materials from Images",
-  "affiliation": "DisneyResearch|Studios — Hayko Riemenschneider, Markus Gross, Christopher Schroers (Maximilian Fruehauf also at ETH Zürich / DisneyResearch|Studios); FLAG: borderline",
+  "affiliation": "DisneyResearch|Studios — Frühauf, Riemenschneider, Gross, Schroers (all also/or ETH Zürich for Frühauf and Gross). **FLAG: borderline** — Disney Research is not on the core tracked list but is a comparable top-tier industry lab.",
   "url": "https://arxiv.org/abs/2612.00535",
-  "summary": "QUADify extracts regular, quad-dominant meshes directly from posed images, learning shape and quad topology end-to-end through a neural implicit representation and a differentiable re-meshing objective."
+  "summary": "The paper presents QUADify, a method that extracts quad-dominant meshes with pixel-level displacement detail and decomposed materials/lighting directly from posed images."
  },
  "2612.00517": {
-  "status": "near-miss",
+  "status": "qualified",
   "first_seen": "2026-12-02",
   "submitted": "2026-11-30",
-  "title": "AdjointMimic: Hybrid Physics-Neural Adjoints for Generalizable Musculoskeletal Motion Imitation"
+  "title": "AdjointMimic: Hybrid Physics-Neural Adjoints for Generalizable Musculoskeletal Motion Imitation",
+  "affiliation": "Nokia — Mayank Darbari, Liang Wu (Sunnyvale, CA); Pingchuan Ma is affiliated with Arizona State University but the paper notes the work was done during an internship at Nokia. **FLAG: borderline** — Nokia is not on the core tracked list and is not primarily known for 3D/game/animation research, but is a large, comparable-stature industrial research organization.",
+  "url": "https://arxiv.org/abs/2612.00517",
+  "summary": "AdjointMimic is a hybrid physics-neural method for training motion-imitation policies on musculoskeletal humanoids, where many muscles drive far fewer joints, making control high-dimensional and underdetermined."
  },
  "2612.00484": {
   "status": "screened-out",
@@ -30236,19 +30239,22 @@
   "title": "Revisiting Rotary Frequencies for Multi-View Attention"
  },
  "2612.00215": {
-  "status": "near-miss",
+  "status": "qualified",
   "first_seen": "2026-12-02",
   "submitted": "2026-11-30",
-  "title": "GRAVITY: Physically Grounded Audio-Visual Object Removal"
+  "title": "GRAVITY: Physically Grounded Audio-Visual Object Removal",
+  "affiliation": "Adobe Research — Sayan Nag, Kuldeep Kulkarni (listed as equal advisors).",
+  "url": "https://arxiv.org/abs/2612.00215",
+  "summary": "GRAVITY addresses physically grounded audio-visual object removal: deleting an object from a video should also change the downstream motion, contacts, and sounds of remaining objects, not just erase pixels."
  },
  "2612.00190": {
   "status": "qualified",
   "first_seen": "2026-12-02",
   "submitted": "2026-11-30",
   "title": "Large Language and Vision-Language Models as World Models: A Survey",
-  "affiliation": "Microsoft AI Frontiers — Riashat Islam",
+  "affiliation": "Microsoft AI Frontiers — Riashat Islam.",
   "url": "https://arxiv.org/abs/2612.00190",
-  "summary": "This survey organizes the literature on large language models (LLMs) and vision-language models (VLMs) as predictive \"world models\" able to capture state, causality, and dynamics, rather than only processing text or images."
+  "summary": "This is a survey of large language models (LLMs) and vision-language models (VLMs) treated as world models — predictive systems for state, causality, and dynamics."
  },
  "2612.00147": {
   "status": "screened-out",
@@ -30273,5 +30279,133 @@
   "first_seen": "2026-12-02",
   "submitted": "2026-11-30",
   "title": "DramaFlow: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production"
+ },
+ "2612.04354": {
+  "status": "qualified",
+  "first_seen": "2026-12-03",
+  "submitted": "2026-12-02",
+  "title": "Rover: Interaction-Preserving Video Reshooting",
+  "affiliation": "NVIDIA (Tianshi Cao, Kangxue Yin, Shengyu Huang, Tianchang Shen, Zan Gojcic, Jiawei Ren; listed as an NVIDIA Technical Report); Chaoyue Song and Guosheng Lin also list Nanyang Technological University, Fayao Liu lists A*STAR",
+  "url": "https://arxiv.org/abs/2612.04354",
+  "summary": "The authors present Rover, a video diffusion model for reshooting videos of object interactions from new camera viewpoints while preserving contact, motion, and object state."
+ },
+ "2612.04350": {
+  "status": "qualified",
+  "first_seen": "2026-12-03",
+  "submitted": "2026-12-02",
+  "title": "ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait",
+  "affiliation": "FLAG: borderline — Huawei Noah's Ark Lab, London, UK (per paper's affiliation list, alongside Technical University of Munich and the Munich Center for Machine Learning)",
+  "url": "https://arxiv.org/abs/2612.04350",
+  "summary": "The authors introduce ActiveBench, a simulation benchmark for indoor active 3D reconstruction that imposes unknown scene bounds, explicit sensor constraints, moving distractors, and a shared clock so the environment keeps changing while the system computes and moves."
+ },
+ "2612.04263": {
+  "status": "qualified",
+  "first_seen": "2026-12-03",
+  "submitted": "2026-12-02",
+  "title": "SparkStreamer: A unified acceleration framework for streaming audio-visual generation",
+  "affiliation": "Alibaba Group (paper lists \"Peking University, Melon Group\" and \"Alibaba Group\" as the two author affiliations)",
+  "url": "https://arxiv.org/abs/2612.04263",
+  "summary": "SparkStreamer adapts MiniMax-H3, a 33B-parameter diffusion model that generates offline video with stereo audio, into a streaming, chunk-by-chunk generator conditioned on a text prompt, first frame, and camera trajectory, for videos up to 20 seconds."
+ },
+ "2612.04228": {
+  "status": "qualified",
+  "first_seen": "2026-12-03",
+  "submitted": "2026-12-02",
+  "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+  "affiliation": "Adobe Research; Roblox (paper lists UNC Chapel Hill, Adobe Research, and Roblox as the three author affiliations)",
+  "url": "https://arxiv.org/abs/2612.04228",
+  "summary": "Synchro is a video world model that unifies single-player, multi-player, and source-video world exploration through \"view-time autoregression,\" generating one video chunk for any view at a time conditioned on a shared memory of all given and generated observations."
+ },
+ "2612.04174": {
+  "status": "qualified",
+  "first_seen": "2026-12-03",
+  "submitted": "2026-12-02",
+  "title": "Fast and Adaptive Visual Memory for Video and World Models",
+  "affiliation": "NVIDIA (Liyuan Zhu, Chao Liu, Julius Berner, Ying Shen, Shengyu Huang, Tianye Li, Amrita Mazumdar, Rafał Karp, Enting Liu, Haithem Turki, Shalini De Mello, Alex Trevithick); other authors list Stanford University / UIUC",
+  "url": "https://arxiv.org/abs/2612.04174",
+  "summary": "The authors present CodecMem, a motion-compensated \"tubelet\" codec for compressing long-context memory in video and world models, described as running at over 100 fps."
+ },
+ "2612.03822": {
+  "status": "qualified",
+  "first_seen": "2026-12-03",
+  "submitted": "2026-12-02",
+  "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+  "affiliation": "Unity China; Kuaishou Technology (paper's affiliation list includes Peking University, NTU, Northeastern University, SJTU, Institute of Automation CAS, Nanjing University, Unity China, and Kuaishou Technology)",
+  "url": "https://arxiv.org/abs/2612.03822",
+  "summary": "The authors frame VFX creation as an inverse problem: given a text description (and optionally reference video frames), recover an \"effect tree\" — a program in a fixed vocabulary — that a deterministic executor renders as a native effect in Unreal Engine, Unity, or Godot."
+ },
+ "2612.03722": {
+  "status": "qualified",
+  "first_seen": "2026-12-03",
+  "submitted": "2026-12-02",
+  "title": "Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos",
+  "affiliation": "KlingAI Research (Kuaishou's generative video research team; paper's affiliation list includes Peking University, KlingAI Research, and Shanghai Jiao Tong University). Note: the batch's company lead \"Meta\" was not found in the paper's actual affiliations — a false positive, likely from the title's \"Meta-\" prefix, not the company.",
+  "url": "https://arxiv.org/abs/2612.03722",
+  "summary": "The authors propose a test-time training (TTT) framework for motion diffusion that exploits the fact that a limb occluded in one part of a monocular video may be clearly visible elsewhere in the same video."
+ },
+ "2612.03543": {
+  "status": "qualified",
+  "first_seen": "2026-12-03",
+  "submitted": "2026-12-02",
+  "title": "Meta-Learned Test-Time Adaptation of Latent World Models via Counterfactual Supervision",
+  "affiliation": "FLAG: borderline — NTT, Inc. (Riku Inoue, Yu Mitsuzumi, Tomoyasu Shimada, Shogo Sato, Kazuhiko Murasaki); Riku Inoue and Hideo Saito also list Keio University. Note: the batch's \"Meta\" company lead is a false positive — the title's \"Meta-Learned\" refers to meta-learning, not the company Meta; no Meta affiliation appears in the paper.",
+  "url": "https://arxiv.org/abs/2612.03543",
+  "summary": "The authors study test-time adaptation (TTA) of latent world models used for closed-loop planning, observing that adapting on recently executed transitions reduces prediction error on average but the benefit shrinks (and more predictions worsen) as candidate actions diverge from the executed one and"
+ },
+ "2612.03521": {
+  "status": "qualified",
+  "first_seen": "2026-12-03",
+  "submitted": "2026-12-02",
+  "title": "VideoSGR: Joint Semantic-Geometric Reinforcement for 3D-Consistent Video Generation",
+  "affiliation": "FLAG: borderline — Horizon Robotics (paper's affiliation list includes The University of Hong Kong, 2D-Robotics, Horizon Robotics, and Sun Yat-sen University)",
+  "url": "https://arxiv.org/abs/2612.03521",
+  "summary": "VideoSGR is a post-training framework that uses Group Relative Policy Optimization (GRPO) to improve 3D consistency in video generators, which the authors say otherwise emphasize visual realism at the cost of object deformation, semantic drift, and unstable scene structure."
+ },
+ "2612.03356": {
+  "status": "qualified",
+  "first_seen": "2026-12-03",
+  "submitted": "2026-12-02",
+  "title": "GeoDYN: 4D Geometry-Grounded Video Diffusion for Dynamic View Synthesis",
+  "affiliation": "FLAG: borderline — Luma AI (paper's affiliation list includes KAIST, Luma AI, and Hanyang University, with a footnote \"Work done while at Luma AI\")",
+  "url": "https://arxiv.org/abs/2612.03356",
+  "summary": "GeoDYN targets dynamic novel view synthesis, which requires geometric consistency with observed video while also synthesizing regions never observed."
+ },
+ "2612.03058": {
+  "status": "qualified",
+  "first_seen": "2026-12-03",
+  "submitted": "2026-12-02",
+  "title": "CrashTransfer: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models",
+  "affiliation": "NVIDIA (Wenhao Ding, Ran Tian, Apoorva Sharma, Boris Ivanovic, Marco Pavone, Sushant Veer all list NVIDIA alongside Carnegie Mellon University; Kensuke Nakamura's footnote states \"Work done during an internship at NVIDIA\")",
+  "url": "https://arxiv.org/abs/2612.03058",
+  "summary": "CrashTransfer uses unstructured dashcam crash footage to build reusable, safety-critical driving scenarios via a reference-conditioned video world model that transfers unsafe interactions from dashcam footage into counterfactual continuations of initially safe fleet-driving scenes."
+ },
+ "2612.02942": {
+  "status": "qualified",
+  "first_seen": "2026-12-03",
+  "submitted": "2026-12-02",
+  "title": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory",
+  "affiliation": "Tencent (paper's affiliation list includes Tencent, National University of Singapore, and The Hong Kong Polytechnic University; footnote states the work was \"done during internships at Tencent, supervised by Yeying Jin\")",
+  "url": "https://arxiv.org/abs/2612.02942",
+  "summary": "UnboundRun is a real-time world model for playable, procedurally generated parkour environments that targets \"interactive appearance persistence\" — keeping previously rendered surfaces visually consistent when a user revisits them after long gaps during exploration."
+ },
+ "2612.04244": {
+  "status": "near-miss",
+  "first_seen": "2026-12-03",
+  "title": "Beyond Text Scripts: MMScript for Evidence-Grounded Video-to-Multimodal-Script Generation"
+ },
+ "2612.04158": {
+  "status": "near-miss",
+  "first_seen": "2026-12-03",
+  "title": "Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models"
+ },
+ "2612.03708": {
+  "status": "near-miss",
+  "first_seen": "2026-12-03",
+  "title": "DriveForge: An Open Foundation for Multi-Camera Driving Video Synthesis and Real-Time Simulation"
+ },
+ "2612.02624": {
+  "status": "near-miss",
+  "first_seen": "2026-12-03",
+  "title": "Skip Now, Correct Later: Hindsight Integration for Step-Skipping Diffusion Caching"
  }
 }
