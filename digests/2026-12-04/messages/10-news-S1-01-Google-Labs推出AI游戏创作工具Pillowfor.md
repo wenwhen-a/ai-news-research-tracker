@@ -1,0 +1,15 @@
+**[新闻 1] Google Labs推出AI游戏创作工具Pillowfort，基于Gemini 4构建可玩2D/3D游戏**
+- **日期：** 2026-12-03
+- **来源链接：** <https://labs.google.com/pillowfort/about> （次要来源：<https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort>）
+- **核心事实：**
+  - Google Labs发布实验性生成式AI工具Pillowfort，定位为用于构建、迭代和导出可玩2D/3D游戏的创作画布，基于Gemini 4构建
+  - 用户可在实时游玩中暂停，用圈注、草图或评论标记问题，再通过对话式指令直接修改游戏
+  - 支持通过浏览器链接直接游玩，也可将项目导出为ZIP文件供线下继续开发
+  - Google称用户上传的数据不会被用于训练其模型；目前为限量预览，面向18岁以上特定地区用户，存在每周/每次生成次数限制
+  - Ustwo Studios等合作方正在平台上制作示例游戏以展示能力
+- **背景与起因：**
+  - Pillowfort是Google继数周前上线的AI游戏试玩/创作平台Google Playground之后，在AI原生游戏创作工具赛道上的又一产品，被视为对标Unity Spark、Meta Horizon Create等竞品的动作
+  - 产品方向由Google Labs产品经理Elliott Breece对外介绍，并称Google Labs与专业及独立开发者共同打磨产品方向
+- **结果与进展：**
+  - 工具已在labs.google/pillowfort开放免费预览
+  - Elliott Breece表示："Pillowfort fits directly into your creative process, and it's designed for hands-on co-creation"

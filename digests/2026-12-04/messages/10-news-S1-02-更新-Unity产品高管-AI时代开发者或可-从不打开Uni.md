@@ -1,0 +1,15 @@
+**[新闻 2] 更新】Unity产品高管：AI时代开发者或可"从不打开Unity编辑器"即可做游戏**
+- **日期：** 2026-12-04
+- **来源链接：** <https://kotaku.com/unity-promises-ai-vibecoding-tools-that-would-let-anyone-make-a-game-without-even-booting-its-engine-2001003448>
+- **核心事实：**
+  - Kotaku援引Unity产品高级副总裁Adam Smith接受日本媒体4Gamer采访时的表态：原话为"In the age of AI game development, there's a possibility developers may not ever have to actively launch Unity"
+  - AI智能体（如Claude）可被指示自主选择Unity引擎、配置插件，并通过Unity命令行工具（CLI）搭建开发管线
+  - AI智能体可直接从Unity素材库（Asset Library）调取美术资源，意味着人类可能不再主导游戏视觉方向
+  - Smith称，无论游戏是否由AI自动构建，Unity仍可通过构建报告（build reports）追踪使用情况，并据此收取授权费用
+  - 报道同时提及Unity据称正与沙特PIF就潜在收购事宜进行谈判
+- **背景与起因：**
+  - 此表态延续自Unity此前在Unite Tokyo 2026主题演讲中披露的AI开发路线图，包括Unity CLI 1.0上线、收购Synty Studios、Unity 7路线图等已被报道的内容；本次为该主题演讲之后，4Gamer对Unity高管的后续专访，新增了AI智能体完全替代人工操作引擎的具体愿景与许可费商业模式细节
+  - 与此同时，Epic Games也在推动Unreal Engine 6向AI优先方向转型
+- **结果与进展：**
+  - 报道引发评论担忧，认为该愿景可能导致人类创作成就感流失、同质化"克隆游戏"泛滥
+  - 多位游戏行业人士已将AI列为导致行业裁员的因素之一

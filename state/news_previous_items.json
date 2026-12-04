@@ -1,131 +1,5 @@
 [
  {
-  "title": "腾讯\"元启\"（Eciyuan）AI游戏陪伴应用开启内测",
-  "url": "https://80.lv/articles/tencent-launches-ai-gaming-companions-that-watch-you-play-offer-advice/",
-  "date": "2026-11-12",
-  "section": 1,
-  "posted": "2026-11-19"
- },
- {
-  "title": "《黑色沙漠2》开发商Pearl Abyss确认AI已用于开发多个环节，此前曾因AI美术道歉",
-  "url": "https://www.videogameschronicle.com/news/crimson-desert-studio-pearl-abyss-says-it-now-uses-ai-across-various-stages-of-development/",
-  "date": "2026-11-16",
-  "section": 1,
-  "posted": "2026-11-19"
- },
- {
-  "title": "NVIDIA驱动疑致SSD异常损耗，玩家怀疑AI编写代码是祸根",
-  "url": "https://kotaku.com/nvidia-update-degrading-ssds-ai-coding-jenson-huang-geforce-2000758372",
-  "date": "2026-11-19",
-  "section": 2,
-  "posted": "2026-11-19"
- },
- {
-  "title": "更新】Epic\"AI MegaJam\"游戏开发赛中，未用AI制作的作品反夺人气榜首",
-  "url": "https://kotaku.com/epic-ai-megajam-game-jam-slop-lsd-fih-aura-farming-tim-sweeney-2000758352",
-  "date": "2026-11-19",
-  "section": 2,
-  "posted": "2026-11-19"
- },
- {
-  "title": "Embark Studios为《The Finals》视频用AI配音替代真人解说员致歉并删除视频",
-  "url": "https://www.pcgamer.com/software/ai/embark-studios-apologizes-for-replacing-esports-casters-with-ai-voices-in-now-deleted-the-finals-video/",
-  "date": "2026-11-18",
-  "section": 2,
-  "posted": "2026-11-19"
- },
- {
-  "title": "SteamDB：2026年Steam新游戏中40.4%标注使用AI，创历史新高",
-  "url": "https://steamdb.com/en/ai",
-  "date": "2026-11-16",
-  "section": 2,
-  "posted": "2026-11-19"
- },
- {
-  "title": "《GTA 6》首日成绩出炉：预售超16.5亿美元，直播同时观看人数破790万",
-  "url": "https://www.pocketgamer.biz/the-big-data-behind-gta-6s-blockbuster-launch/",
-  "date": "2026-11-19",
-  "section": 3,
-  "posted": "2026-11-19"
- },
- {
-  "title": "Xbox Series S版《GTA 6》成为首个采用AMD FSR 4.1超分辨率技术的作品",
-  "url": "https://www.videogameschronicle.com/news/the-xbox-series-s-version-of-gta-6-is-seemingly-the-first-to-use-amds-fsr-4-1-upscaling/",
-  "date": "2026-11-19",
-  "section": 3,
-  "posted": "2026-11-19"
- },
- {
-  "title": "Ubisoft蒙特利尔与魁北克城办公室裁员166人",
-  "url": "https://www.videogameschronicle.com/news/ubisoft-is-laying-off-166-staff-in-its-montreal-and-quebec-city-offices/",
-  "date": "2026-11-19",
-  "section": 3,
-  "posted": "2026-11-19"
- },
- {
-  "title": "Unity收购低多边形资产工作室Synty Studios，并入AI原生创作平台Unity Spark",
-  "url": "https://www.pocketgamer.biz/unity-acquires-synty-studios-to-bring-its-asset-library-to-unity-spark/",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-19"
- },
- {
-  "title": "索尼在英国约26亿美元数字垄断集体诉讼中胜诉",
-  "url": "https://www.gamedeveloper.com/console/playstation-emerges-victorious-in-a-2-6-billion-lawsuit-alleging-a-digital-monopoly",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-19"
- },
- {
-  "title": "据报道，约1600名Rockstar员工在《GTA 6》发售前夕投票决定是否成立工会",
-  "url": "https://www.pcgamer.com/gaming-industry/we-need-to-come-together-on-the-eve-of-gta-6-1-600-rockstar-workers-are-voting-on-unionization/",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-19"
- },
- {
-  "title": "Rockstar\"打压工会\"听证案结束审理，等待裁决",
-  "url": "https://www.videogameschronicle.com/news/rockstars-union-busting-tribunal-comes-to-an-end-pending-verdict/",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-19"
- },
- {
-  "title": "《MindsEye》开发商Build A Rocket Boy称将起诉\"破坏者\"以偿还6200万英镑债务",
-  "url": "https://www.videogameschronicle.com/news/mindseye-studio-wants-to-sue-saboteurs-to-pay-off-62-million-debt/",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-19"
- },
- {
-  "title": "调查：过去一年欧洲游戏行业30%从业者经历过裁员",
-  "url": "https://www.pocketgamer.biz/report-30-of-european-games-workers-laid-off-as-loyalty-hits-record-low/",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-19"
- },
- {
-  "title": "《Clair Obscur: Expedition 33》叙事主创确认已离开开发商Sandfall",
-  "url": "https://www.videogameschronicle.com/news/clair-obscur-expedition-33-writer-has-parted-ways-with-sandfall/",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-19"
- },
- {
-  "title": "中国与日本厂商霸榜游戏大奖\"最佳移动游戏\"提名名单",
-  "url": "https://www.pocketgamer.biz/china-and-japan-dominate-the-game-awards-best-mobile-game-nominees/",
-  "date": "2026-11-18",
-  "section": 3,
-  "posted": "2026-11-19"
- },
- {
-  "title": "休闲游戏平台PlayDucky创始人回购股份，成为公司多数股东",
-  "url": "https://www.pocketgamer.biz/playducky-founders-buy-out-initial-investor-to-become-majority-owners/",
-  "date": "2026-11-19",
-  "section": 3,
-  "posted": "2026-11-19"
- },
- {
   "title": "G-STAR 2026｜《剑星》金亨泰对谈三上真司：AI已令怪物3D建模耗时从一个月缩短至20分钟",
   "url": "https://www.4gamer.net/games/991/G999110/20261120014/",
   "date": "2026-11-20",
@@ -2035,5 +1909,159 @@
   "date": "2026-12-03",
   "section": 3,
   "posted": "2026-12-03"
+ },
+ {
+  "title": "Google Labs推出AI游戏创作工具Pillowfort，基于Gemini 4构建可玩2D/3D游戏",
+  "url": "https://labs.google.com/pillowfort/about",
+  "date": "2026-12-03",
+  "section": 1,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "更新】Unity产品高管：AI时代开发者或可\"从不打开Unity编辑器\"即可做游戏",
+  "url": "https://kotaku.com/unity-promises-ai-vibecoding-tools-that-would-let-anyone-make-a-game-without-even-booting-its-engine-2001003448",
+  "date": "2026-12-04",
+  "section": 1,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "动视QA测试员工会批准首份合同，设定AI部署\"护栏\"条款",
+  "url": "https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract",
+  "date": "2026-12-03",
+  "section": 1,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "腾讯游戏学堂举办「初光2026 AI游戏论坛」：GIGA团队公布FPS智能体突破，GNPC AI教练长会话准确率从30%提升至80%以上",
+  "url": "https://qbitai.com/2026/12/514008.html",
+  "date": "2026-12-01",
+  "section": 1,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "更新】Steam\"AI游戏泛滥\"最新数据：11月新游戏数暴增至5820款，近三成标注使用AI",
+  "url": "https://kotaku.com/steams-ai-slop-problem-is-up-500-percent-even-if-nobodys-playing-2001002633",
+  "date": "2026-12-02",
+  "section": 2,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "Krafton拟投资527亿韩元（约3.98亿美元）自建AI数据中心，设立全资子公司Krafton Grid",
+  "url": "https://www.koreatimes.co.kr/business/companies/20261201/pubg-developer-krafton-bets-3976-mil-to-build-own-ai-data-center",
+  "date": "2026-12-01",
+  "section": 2,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "行业观察：AI从\"可选工具\"变为游戏业\"研运基础设施\"，三七互娱、巨人网络、恺英网络最新AI投入数据曝光",
+  "url": "https://wap.stockstar.com/detail/IG2026120100020394",
+  "date": "2026-12-01",
+  "section": 2,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "游族网络三季度由盈转亏：42.25亿元GPU采购合同叠加AI转型投入拖累单季利润",
+  "url": "https://stock.10jqka.com.cn/20261202/c682428592.shtml",
+  "date": "2026-12-02",
+  "section": 2,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "更新】AI互动影游《京门之下》今日正式登陆Steam发售，此前已于12月1日定档公告",
+  "url": "https://www.gameres.com/901203790.html",
+  "date": "2026-12-04",
+  "section": 2,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "Activision揭晓新工作室Methodical Games，将主导下一部《光环》游戏开发",
+  "url": "https://www.videogameschronicle.com/news/activision-reveals-new-studio-to-lead-next-halo-game/",
+  "date": "2026-12-03",
+  "section": 3,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "分析：上月Steam新发行游戏中83%未能达到10名同时在线玩家",
+  "url": "https://www.videogameschronicle.com/news/83-of-steam-games-released-last-month-failed-to-hit-10-concurrent-players-analysis-finds/",
+  "date": "2026-12-03",
+  "section": 3,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "索尼六周内第四次更新PS5固件，持续打击解锁破解",
+  "url": "https://www.videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks/",
+  "date": "2026-12-03",
+  "section": 3,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "《异形三部曲：决定版》公布，登陆PS5、Xbox Series、Switch 2等多平台",
+  "url": "https://www.gematsu.com/2026/12/alien-trilogy-definitive-edition-announced-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc",
+  "date": "2026-12-03",
+  "section": 3,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "《Dispatch》第二季正式公布",
+  "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced",
+  "date": "2026-12-04",
+  "section": 3,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "《监狱建筑师2》定档2027年春季发售",
+  "url": "https://www.gematsu.com/2026/12/prison-architect-2-launches-in-spring-2027",
+  "date": "2026-12-03",
+  "section": 3,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "仅5家游戏企业回应欧盟《数字公平法案》意见征集",
+  "url": "https://www.pocketgamer.biz/just-five-games-developers-and-publishers-responded-to-the-digital-fairness-act-consultation/",
+  "date": "2026-12-04",
+  "section": 3,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "米哈游旗下HoYoverse《Petit Planet》全球上线",
+  "url": "https://www.pocketgamer.biz/hoyoverse-launches-petit-planet-worldwide/",
+  "date": "2026-12-04",
+  "section": 3,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "苹果公布2026年App Store年度大奖获奖名单",
+  "url": "https://www.pocketgamer.biz/apple-reveals-winners-of-the-2026-app-store-awards/",
+  "date": "2026-12-04",
+  "section": 3,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "《2026年中国电子竞技产业报告》发布：实际销售收入300.61亿元，用户规模近5亿",
+  "url": "https://www.ithome.com/1/036/924.htm",
+  "date": "2026-12-04",
+  "section": 3,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "itch.io宣布接手独立游戏新品节活动，明确禁止批量提交低质AI作品",
+  "url": "https://www.ithome.com/1/036/891.htm",
+  "date": "2026-12-04",
+  "section": 3,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "据报道《GTA6》累计收入已超50亿美元，PS5平台贡献超七成",
+  "url": "https://www.ithome.com/1/036/686.htm",
+  "date": "2026-12-04",
+  "section": 3,
+  "posted": "2026-12-04"
+ },
+ {
+  "title": "《旅行青蛙》中国版官宣不关服，三个月停运风波落幕",
+  "url": "https://www.youxituoluo.com/535117.html",
+  "date": "2026-12-04",
+  "section": 3,
+  "posted": "2026-12-04"
  }
 ]

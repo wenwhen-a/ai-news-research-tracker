@@ -1,0 +1,292 @@
+{
+  "as_of": "2026-12-04",
+  "cutoff": "2026-12-03",
+  "window_days": 1,
+  "summary": {
+    "input_items": 13,
+    "denied_source": 0,
+    "in_window": 13,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 13,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 13,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 13,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Activision reveals new studio Methodical Games to lead next Halo game",
+        "url": "https://www.videogameschronicle.com/news/activision-reveals-new-studio-to-lead-next-halo-game/",
+        "date": "2026-12-03",
+        "summary": "Activision/Microsoft announced that development of the next Halo game is being led by a newly revealed studio, Methodical Games, rather than 343 Industries/Halo Studios alone.",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Activision reveals new studio Methodical Games to lead next Halo game",
+          "url": "https://www.videogameschronicle.com/news/activision-reveals-new-studio-to-lead-next-halo-game/",
+          "date": "2026-12-03",
+          "summary": "Activision/Microsoft announced that development of the next Halo game is being led by a newly revealed studio, Methodical Games, rather than 343 Industries/Halo Studios alone.",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "83% of Steam games released last month failed to hit 10 concurrent players, analysis finds",
+        "url": "https://www.videogameschronicle.com/news/83-of-steam-games-released-last-month-failed-to-hit-10-concurrent-players-analysis-finds/",
+        "date": "2026-12-03",
+        "summary": "A new analysis of Steam releases found that 83% of games launched on the platform last month never reached 10 concurrent players, underscoring continued market saturation and discoverability problems for new releases.",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "83% of Steam games released last month failed to hit 10 concurrent players, analysis finds",
+          "url": "https://www.videogameschronicle.com/news/83-of-steam-games-released-last-month-failed-to-hit-10-concurrent-players-analysis-finds/",
+          "date": "2026-12-03",
+          "summary": "A new analysis of Steam releases found that 83% of games launched on the platform last month never reached 10 concurrent players, underscoring continued market saturation and discoverability problems for new releases.",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Sony updates PS5 firmware for the fourth time in six weeks as it continues to fight jailbreaks",
+        "url": "https://www.videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks/",
+        "date": "2026-12-03",
+        "summary": "Sony shipped another PS5 system software update, its fourth in six weeks, aimed at closing jailbreak and exploit methods that have been circulating for the console.",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Sony updates PS5 firmware for the fourth time in six weeks as it continues to fight jailbreaks",
+          "url": "https://www.videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks/",
+          "date": "2026-12-03",
+          "summary": "Sony shipped another PS5 system software update, its fourth in six weeks, aimed at closing jailbreak and exploit methods that have been circulating for the console.",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Alien Trilogy: Definitive Edition announced for PS5, Xbox Series, Switch 2, PS4, Xbox One, Switch, and PC",
+        "url": "https://www.gematsu.com/2026/12/alien-trilogy-definitive-edition-announced-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc",
+        "date": "2026-12-03",
+        "summary": "Nightdive Studios announced a remaster of the 1996 PS1 shooter Alien Trilogy, titled Alien Trilogy: Definitive Edition, coming to current and last-gen consoles plus PC in 2027 with all 30 original levels retained.",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Alien Trilogy: Definitive Edition announced for PS5, Xbox Series, Switch 2, PS4, Xbox One, Switch, and PC",
+          "url": "https://www.gematsu.com/2026/12/alien-trilogy-definitive-edition-announced-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc",
+          "date": "2026-12-03",
+          "summary": "Nightdive Studios announced a remaster of the 1996 PS1 shooter Alien Trilogy, titled Alien Trilogy: Definitive Edition, coming to current and last-gen consoles plus PC in 2027 with all 30 original levels retained.",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Dispatch Season 2 announced",
+        "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced",
+        "date": "2026-12-04",
+        "summary": "AdHoc Studio confirmed that a second season of its interactive series Dispatch is in development, following up on the first season's release.",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Dispatch Season 2 announced",
+          "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced",
+          "date": "2026-12-04",
+          "summary": "AdHoc Studio confirmed that a second season of its interactive series Dispatch is in development, following up on the first season's release.",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Prison Architect 2 launches in spring 2027",
+        "url": "https://www.gematsu.com/2026/12/prison-architect-2-launches-in-spring-2027",
+        "date": "2026-12-03",
+        "summary": "A release window of spring 2027 was announced for Prison Architect 2, the sequel to the prison management simulation game.",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Prison Architect 2 launches in spring 2027",
+          "url": "https://www.gematsu.com/2026/12/prison-architect-2-launches-in-spring-2027",
+          "date": "2026-12-03",
+          "summary": "A release window of spring 2027 was announced for Prison Architect 2, the sequel to the prison management simulation game.",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Just five games developers and publishers responded to the Digital Fairness Act consultation",
+        "url": "https://www.pocketgamer.biz/just-five-games-developers-and-publishers-responded-to-the-digital-fairness-act-consultation/",
+        "date": "2026-12-04",
+        "summary": "Only five games companies submitted responses to the EU's Digital Fairness Act public consultation on consumer protection rules for digital markets, a notably low turnout from the games industry on a policy that could affect it directly.",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Just five games developers and publishers responded to the Digital Fairness Act consultation",
+          "url": "https://www.pocketgamer.biz/just-five-games-developers-and-publishers-responded-to-the-digital-fairness-act-consultation/",
+          "date": "2026-12-04",
+          "summary": "Only five games companies submitted responses to the EU's Digital Fairness Act public consultation on consumer protection rules for digital markets, a notably low turnout from the games industry on a policy that could affect it directly.",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "HoYoverse launches Petit Planet worldwide",
+        "url": "https://www.pocketgamer.biz/hoyoverse-launches-petit-planet-worldwide/",
+        "date": "2026-12-04",
+        "summary": "HoYoverse released its new title Petit Planet globally, expanding the publisher's mobile game portfolio beyond its existing live-service titles.",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "HoYoverse launches Petit Planet worldwide",
+          "url": "https://www.pocketgamer.biz/hoyoverse-launches-petit-planet-worldwide/",
+          "date": "2026-12-04",
+          "summary": "HoYoverse released its new title Petit Planet globally, expanding the publisher's mobile game portfolio beyond its existing live-service titles.",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Apple reveals winners of the 2026 App Store Awards",
+        "url": "https://www.pocketgamer.biz/apple-reveals-winners-of-the-2026-app-store-awards/",
+        "date": "2026-12-04",
+        "summary": "Apple announced the winning apps and games from its 2026 App Store Awards, following the finalist list it published earlier in November.",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Apple reveals winners of the 2026 App Store Awards",
+          "url": "https://www.pocketgamer.biz/apple-reveals-winners-of-the-2026-app-store-awards/",
+          "date": "2026-12-04",
+          "summary": "Apple announced the winning apps and games from its 2026 App Store Awards, following the finalist list it published earlier in November.",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "2026年中国电子竞技产业报告发布：实际销售收入300.61亿元，用户规模近5亿",
+        "url": "https://www.ithome.com/1/036/924.htm",
+        "date": "2026-12-04",
+        "summary": "一份2026年中国电子竞技产业报告显示，中国电竞产业实际销售收入达300.61亿元人民币，用户规模接近5亿人。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "2026年中国电子竞技产业报告发布：实际销售收入300.61亿元，用户规模近5亿",
+          "url": "https://www.ithome.com/1/036/924.htm",
+          "date": "2026-12-04",
+          "summary": "一份2026年中国电子竞技产业报告显示，中国电竞产业实际销售收入达300.61亿元人民币，用户规模接近5亿人。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "itch.io平台宣布接手独立游戏新品节活动，明确禁止开发者发布大量低质AI作品",
+        "url": "https://www.ithome.com/1/036/891.htm",
+        "date": "2026-12-04",
+        "summary": "独立游戏分发平台itch.io宣布接手运营一项独立游戏新品节活动，并明确规定禁止开发者批量提交低质量的AI生成作品参与活动。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "itch.io平台宣布接手独立游戏新品节活动，明确禁止开发者发布大量低质AI作品",
+          "url": "https://www.ithome.com/1/036/891.htm",
+          "date": "2026-12-04",
+          "summary": "独立游戏分发平台itch.io宣布接手运营一项独立游戏新品节活动，并明确规定禁止开发者批量提交低质量的AI生成作品参与活动。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "据报道《GTA6》收入已超50亿美元，PS5平台贡献超七成",
+        "url": "https://www.ithome.com/1/036/686.htm",
+        "date": "2026-12-04",
+        "summary": "据报道，《GTA6》累计收入已突破50亿美元，其中PS5平台贡献了超过七成的收入份额，这是该游戏发售以来披露的最新营收里程碑。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "据报道《GTA6》收入已超50亿美元，PS5平台贡献超七成",
+          "url": "https://www.ithome.com/1/036/686.htm",
+          "date": "2026-12-04",
+          "summary": "据报道，《GTA6》累计收入已突破50亿美元，其中PS5平台贡献了超过七成的收入份额，这是该游戏发售以来披露的最新营收里程碑。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《旅行青蛙》官宣不关服：距\"停服\"仅剩4天，三个月停运风波落幕",
+        "url": "https://www.youxituoluo.com/535117.html",
+        "date": "2026-12-04",
+        "summary": "手游《旅行青蛙》中国版官方宣布游戏将继续运营，距离此前公告的停服日期仅剩4天，全平台下载、新用户注册及充值功能同步恢复，为期三个月的停运风波就此落幕。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《旅行青蛙》官宣不关服：距\"停服\"仅剩4天，三个月停运风波落幕",
+          "url": "https://www.youxituoluo.com/535117.html",
+          "date": "2026-12-04",
+          "summary": "手游《旅行青蛙》中国版官方宣布游戏将继续运营，距离此前公告的停服日期仅剩4天，全平台下载、新用户注册及充值功能同步恢复，为期三个月的停运风波就此落幕。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

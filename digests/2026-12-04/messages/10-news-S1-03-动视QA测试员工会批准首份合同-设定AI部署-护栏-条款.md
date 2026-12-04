@@ -1,0 +1,13 @@
+**[新闻 3] 动视QA测试员工会批准首份合同，设定AI部署"护栏"条款**
+- **日期：** 2026-12-03
+- **来源链接：** <https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract>
+- **核心事实：**
+  - 动视（Activision）质量保证测试员工会AQAU-CWA在历时两年谈判后，正式批准与公司的首份集体合同，为期三年，覆盖260名QA测试员
+  - 合同设定了"对工作场所单方面部署AI的广泛护栏"（extensive guardrails on unilateral AI implementations），首次明确要求公司在单方面实施AI技术前须与工会协商
+  - 合同同时新增涨薪、限制强制性加班（crunch）、建立正式申诉机制，以及裁员后的召回权
+  - 工会称该协议使公司与员工避免了罢工
+- **背景与起因：**
+  - 此前暴雪（Blizzard）工会已于2026年9月批准首份含AI协商条款的全公司合同
+  - 动视所属微软Xbox部门近期持续推进约3200人规模的裁员与业务重组，AI相关劳资议题在游戏行业持续升温
+- **结果与进展：**
+  - 合同已获批准生效，为动视QA团队首份正式劳资协议

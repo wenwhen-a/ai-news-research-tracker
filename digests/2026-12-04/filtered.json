@@ -1,0 +1,221 @@
+{
+  "as_of": "2026-12-04",
+  "cutoff": "2026-11-27",
+  "window_days": 7,
+  "summary": {
+    "input_items": 10,
+    "denied_source": 0,
+    "in_window": 9,
+    "out_of_window": 1,
+    "invalid_date": 0,
+    "unique_after_dedup": 9,
+    "duplicate_clusters": 0,
+    "section1_count": 4,
+    "section2_count": 5,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 8,
+    "previously_covered_count": 1
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Google Labs推出AI游戏创作工具Pillowfort，基于Gemini 4构建可玩2D/3D游戏",
+        "url": "https://labs.google.com/pillowfort/about",
+        "date": "2026-12-03",
+        "summary": "Google Labs发布实验性生成式AI工具Pillowfort，被描述为用于构建、迭代和导出可玩2D/3D游戏的创作画布，基于Gemini 4构建，是继数周前上线的Google Playground之后的新产品。用户可暂停游玩并用草图/批注结合对话式指令实时修改游戏，并可将项目导出为ZIP文件。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "Google Labs推出AI游戏创作工具Pillowfort，基于Gemini 4构建可玩2D/3D游戏",
+          "url": "https://labs.google.com/pillowfort/about",
+          "date": "2026-12-03",
+          "summary": "Google Labs发布实验性生成式AI工具Pillowfort，被描述为用于构建、迭代和导出可玩2D/3D游戏的创作画布，基于Gemini 4构建，是继数周前上线的Google Playground之后的新产品。用户可暂停游玩并用草图/批注结合对话式指令实时修改游戏，并可将项目导出为ZIP文件。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "【更新】Unity产品高管：AI时代开发者或可\"从不打开Unity编辑器\"即可做游戏",
+        "url": "https://kotaku.com/unity-promises-ai-vibecoding-tools-that-would-let-anyone-make-a-game-without-even-booting-its-engine-2001003448",
+        "date": "2026-12-04",
+        "summary": "Kotaku援引Unity产品高级副总裁Adam Smith接受日本媒体4Gamer采访时的新表态：在AI游戏开发时代，开发者可能完全不必主动启动Unity编辑器，而是向Claude等AI智能体下达指令，由其自主选择Unity、安装插件并通过Unity命令行工具（CLI）搭建管线、调用Unity素材库资产完成游戏。Smith同时表示，无论是否由AI自动构建，Unity仍可通过构建报告追踪使用情况从而收取授权费用。此前Unity已在Unite Tokyo 2026主题演讲中公布Unity CLI 1.0上线、收购Synty Studios等内容，此次为该事件后续的高管采访新增细节。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "【更新】Unity产品高管：AI时代开发者或可\"从不打开Unity编辑器\"即可做游戏",
+          "url": "https://kotaku.com/unity-promises-ai-vibecoding-tools-that-would-let-anyone-make-a-game-without-even-booting-its-engine-2001003448",
+          "date": "2026-12-04",
+          "summary": "Kotaku援引Unity产品高级副总裁Adam Smith接受日本媒体4Gamer采访时的新表态：在AI游戏开发时代，开发者可能完全不必主动启动Unity编辑器，而是向Claude等AI智能体下达指令，由其自主选择Unity、安装插件并通过Unity命令行工具（CLI）搭建管线、调用Unity素材库资产完成游戏。Smith同时表示，无论是否由AI自动构建，Unity仍可通过构建报告追踪使用情况从而收取授权费用。此前Unity已在Unite Tokyo 2026主题演讲中公布Unity CLI 1.0上线、收购Synty Studios等内容，此次为该事件后续的高管采访新增细节。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "动视QA测试员工会批准首份合同，设定AI部署\"护栏\"条款",
+        "url": "https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract",
+        "date": "2026-12-03",
+        "summary": "动视（Activision）质量保证测试员工会AQAU-CWA在历时两年谈判后，正式批准与公司的首份为期三年的集体合同，覆盖260名QA测试员。合同包含涨薪、限制强制加班、建立正式申诉流程及裁员后召回权等条款，并首次明确要求公司在单方面实施AI技术前须与工会协商。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "动视QA测试员工会批准首份合同，设定AI部署\"护栏\"条款",
+          "url": "https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract",
+          "date": "2026-12-03",
+          "summary": "动视（Activision）质量保证测试员工会AQAU-CWA在历时两年谈判后，正式批准与公司的首份为期三年的集体合同，覆盖260名QA测试员。合同包含涨薪、限制强制加班、建立正式申诉流程及裁员后召回权等条款，并首次明确要求公司在单方面实施AI技术前须与工会协商。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "【更新】Steam\"AI游戏泛滥\"最新数据：11月新游戏数暴增至5820款，近三成标注使用AI",
+        "url": "https://kotaku.com/steams-ai-slop-problem-is-up-500-percent-even-if-nobodys-playing-2001002633",
+        "date": "2026-12-02",
+        "summary": "Kotaku援引SteamDB、GamesRadar及分析机构Alinea Analytics的数据报道，Steam新游戏上架数量持续暴增：2026年11月新上架游戏达5820款（10月为3764款，去年同期为2153款），2026年至今已有12573款游戏标注使用了AI（占全年约29846款总发行量的相当比例，2024年为2217款、2025年为4676款）；上月上线的11127款游戏/演示/DLC中，约83%未能达到10名同时在线玩家。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "【更新】Steam\"AI游戏泛滥\"最新数据：11月新游戏数暴增至5820款，近三成标注使用AI",
+          "url": "https://kotaku.com/steams-ai-slop-problem-is-up-500-percent-even-if-nobodys-playing-2001002633",
+          "date": "2026-12-02",
+          "summary": "Kotaku援引SteamDB、GamesRadar及分析机构Alinea Analytics的数据报道，Steam新游戏上架数量持续暴增：2026年11月新上架游戏达5820款（10月为3764款，去年同期为2153款），2026年至今已有12573款游戏标注使用了AI（占全年约29846款总发行量的相当比例，2024年为2217款、2025年为4676款）；上月上线的11127款游戏/演示/DLC中，约83%未能达到10名同时在线玩家。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Krafton拟投资527亿韩元（约3.98亿美元）自建AI数据中心，设立全资子公司Krafton Grid",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261201/pubg-developer-krafton-bets-3976-mil-to-build-own-ai-data-center",
+        "date": "2026-12-01",
+        "summary": "PUBG发行商Krafton宣布投资527亿韩元（约3.976亿美元）用于AI基础设施建设，其中250亿韩元用于设立全资子公司Krafton Grid，277亿韩元用于采购GPU；Krafton Grid将负责建设和运营公司的AI数据中心。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Krafton拟投资527亿韩元（约3.98亿美元）自建AI数据中心，设立全资子公司Krafton Grid",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261201/pubg-developer-krafton-bets-3976-mil-to-build-own-ai-data-center",
+          "date": "2026-12-01",
+          "summary": "PUBG发行商Krafton宣布投资527亿韩元（约3.976亿美元）用于AI基础设施建设，其中250亿韩元用于设立全资子公司Krafton Grid，277亿韩元用于采购GPU；Krafton Grid将负责建设和运营公司的AI数据中心。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯游戏学堂举办「初光2026 AI游戏论坛」：GIGA团队公布FPS智能体突破，GNPC AI教练长会话准确率从30%提升至80%以上",
+        "url": "https://qbitai.com/2026/12/514008.html",
+        "date": "2026-12-01",
+        "summary": "12月1日，腾讯游戏学堂在武汉举办「初光2026 AI游戏论坛」，腾讯GIGA、GNPC、ARC Lab等多个内部团队首次公开披露游戏AI智能体与NPC系统的具体技术指标和基准测试结果。论坛同期披露了腾讯2026游戏创作大赛AI赛道的参赛数据。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "腾讯游戏学堂举办「初光2026 AI游戏论坛」：GIGA团队公布FPS智能体突破，GNPC AI教练长会话准确率从30%提升至80%以上",
+          "url": "https://qbitai.com/2026/12/514008.html",
+          "date": "2026-12-01",
+          "summary": "12月1日，腾讯游戏学堂在武汉举办「初光2026 AI游戏论坛」，腾讯GIGA、GNPC、ARC Lab等多个内部团队首次公开披露游戏AI智能体与NPC系统的具体技术指标和基准测试结果。论坛同期披露了腾讯2026游戏创作大赛AI赛道的参赛数据。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "行业观察：AI从\"可选工具\"变为游戏业\"研运基础设施\"，三七互娱、巨人网络、恺英网络最新AI投入数据曝光",
+        "url": "https://wap.stockstar.com/detail/IG2026120100020394",
+        "date": "2026-12-01",
+        "summary": "12月1日，一篇引用多家券商研报与协会调研数据的行业分析文章指出，AI已从游戏公司的可选营销工具转变为核心研运基础设施，并披露了三七互娱、巨人网络、恺英网络等公司具体的AI渗透率与财务数据。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "行业观察：AI从\"可选工具\"变为游戏业\"研运基础设施\"，三七互娱、巨人网络、恺英网络最新AI投入数据曝光",
+          "url": "https://wap.stockstar.com/detail/IG2026120100020394",
+          "date": "2026-12-01",
+          "summary": "12月1日，一篇引用多家券商研报与协会调研数据的行业分析文章指出，AI已从游戏公司的可选营销工具转变为核心研运基础设施，并披露了三七互娱、巨人网络、恺英网络等公司具体的AI渗透率与财务数据。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "游族网络三季度由盈转亏：42.25亿元GPU采购合同叠加AI转型投入拖累单季利润",
+        "url": "https://stock.10jqka.com.cn/20261202/c682428592.shtml",
+        "date": "2026-12-02",
+        "summary": "12月2日的报道显示，中国游戏发行商游族网络第三季度营收同比增长但净利润转亏，市场普遍将其解读为公司AI算力投入（含一笔42.25亿元GPU采购合同）带来的短期代价。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "游族网络三季度由盈转亏：42.25亿元GPU采购合同叠加AI转型投入拖累单季利润",
+          "url": "https://stock.10jqka.com.cn/20261202/c682428592.shtml",
+          "date": "2026-12-02",
+          "summary": "12月2日的报道显示，中国游戏发行商游族网络第三季度营收同比增长但净利润转亏，市场普遍将其解读为公司AI算力投入（含一笔42.25亿元GPU采购合同）带来的短期代价。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "【更新】AI互动影游《京门之下》今日正式登陆Steam发售，此前已于12月1日定档公告",
+        "url": "https://www.gameres.com/901203790.html",
+        "date": "2026-12-04",
+        "summary": "杭州瀚文元境科技旗下AI互动影游《京门之下》（改编自古风悬疑网文IP）于12月4日正式在Steam发售上线。此前12月1日的报道仅公布了\"定档12月4日\"的消息，本次发售公布了具体定价、分支结构与玩法细节，属于该事件的实质性新进展。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "【更新】AI互动影游《京门之下》今日正式登陆Steam发售，此前已于12月1日定档公告",
+          "url": "https://www.gameres.com/901203790.html",
+          "date": "2026-12-04",
+          "summary": "杭州瀚文元境科技旗下AI互动影游《京门之下》（改编自古风悬疑网文IP）于12月4日正式在Steam发售上线。此前12月1日的报道仅公布了\"定档12月4日\"的消息，本次发售公布了具体定价、分支结构与玩法细节，属于该事件的实质性新进展。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [
+    {
+      "title": "NVIDIA发布Kimodo动作生成AI模型，成虚幻引擎5.9首个内置AI动画模型",
+      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools-2/",
+      "date": "2026-11-24",
+      "summary": "NVIDIA在其面向游戏开发者的月度\"What's New\"技术博客中发布Kimodo，称其为首个集成进《虚幻引擎》5.9预览版\"引导式动画框架\"的AI动作生成模型，动画师可在Sequencer中通过文本提示、样条路径与目标姿态直接生成角色动作；同期博客还更新了NVIDIA游戏内推理SDK、RTX动态光照、RTX路径追踪、RTX全局光照及Nsight系列开发者工具。",
+      "section": 1,
+      "_date_parsed": "2026-11-24"
+    }
+  ],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
