@@ -947,5 +947,29 @@
   "first_seen": "2026-12-03",
   "release_date": "2026-12-02",
   "summary": "Roblox's Physics Team shipped a Studio Beta of a ground-up replacement for its rigid-body physics solver, targeting stability problems in part stacks, high mass-ratio setups, long constraint chains, stiff systems, and aerodynamic mechanisms."
+ },
+ "https://dev.epicgames.com/documentation/en-us/fortnite/44-00-fortnite-ecosystem-updates-and-release-notes": {
+  "name": "Fortnite / UEFN v44.00 — Unreal Canvas (AI 3D/character generation), Custom Playable Characters, Rig Mapper/CrossRig",
+  "company": "Epic Games",
+  "tier": "GA",
+  "first_seen": "2026-12-05",
+  "release_date": "2026-12-05",
+  "summary": "Epic's v44.00 release notes state Unreal Canvas is a new AI-assisted workspace inside UEFN that generates characters, props and environment assets from text prompts or reference images without leaving the editor, shipping alongside production-ready Custom Playable Characters that let players replace their equipped Fortnite outfit with one fitted to the Fortnite skeleton."
+ },
+ "https://devforum.roblox.com/t/studio-beta-fitting-maps-keep-your-layered-clothings-shape-on-every-body/5014752": {
+  "name": "Roblox Studio — Layered Clothing Fitting Maps (Studio Beta)",
+  "company": "Roblox",
+  "tier": "Public beta/preview",
+  "first_seen": "2026-12-05",
+  "release_date": "2026-12-04",
+  "summary": "Roblox added Fitting Maps, a grayscale-map authoring tool for layered clothing letting creators mark which parts of an accessory keep their authored shape versus deform to match the wearer's avatar body, shipped now as an opt-in Studio Beta."
+ },
+ "https://devforum.roblox.com/t/studio-beta-particleemitter-secondary-detail-texture-warp-and-alpha-erosion-effects/5016333": {
+  "name": "Roblox Studio — ParticleEmitter Secondary Detail Texture, Warp, and Alpha Erosion Effects (Studio Beta)",
+  "company": "Roblox",
+  "tier": "Public beta/preview",
+  "first_seen": "2026-12-05",
+  "release_date": "2026-12-04",
+  "summary": "Roblox's Rendering Team added three new rendering layers to ParticleEmitter and ParticleEmitter2D: a scrolling secondary Detail texture, a UV-distorting Warp layer, and Alpha Erosion that dissolves a particle's alpha over its lifetime."
  }
 }
