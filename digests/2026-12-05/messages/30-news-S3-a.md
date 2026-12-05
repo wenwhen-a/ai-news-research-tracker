@@ -1,0 +1,6 @@
+**第三部分：24 小时游戏与投资快讯（目标至少 10 条；不限 AI 主题）**
+- **Twitch任命Stephen Gillett为新任CEO，现任CEO Dan Clancy将卸任**（2026-12-04）— Twitch宣布任命Stephen Gillett为新任CEO，将于2027年1月接替已任职近四年的Dan Clancy；Gillett此前任职于Verily，并担任Discord董事会主席六年。 <https://www.pocketgamer.biz/twitch-names-stephen-gillett-as-new-ceo/>
+- **《怪物猎人：荒野》正式登陆Nintendo Switch 2**（2026-12-04）— 卡普空《怪物猎人：荒野》Switch 2版12月4日正式发售，支持本地与跨平台联机，标准版定价39.99美元；扩展内容"Ascendance"计划2027年推出。 <https://www.nintendo.com/games/detail/monster-hunter-wilds-switch-2>
+- **Nightdive Studios公布经典PS1射击游戏《Alien Trilogy》重制版**（2026-12-04）— Nightdive Studios宣布将用其KEX引擎重制1996年PS1/Saturn/PC射击游戏《Alien Trilogy》，定名《Alien Trilogy: Definitive Edition》，计划2027年登陆PS5、Switch 2、Xbox Series X/S及PC，支持原版与重制画面切换。 <https://www.videogameschronicle.com/news/classic-ps1-shooter-alien-trilogy-is-getting-a-remaster-by-nightdive-studios/>
+- **亚马逊公布12月Prime会员六款免费游戏，含《战锤40000：星际战士》**（2026-12-04）— 亚马逊Prime Gaming（现更名Luna）公布12月六款免费PC游戏，包括《战锤40000：星际战士 大师制作版》和《Construction Simulator 3》等，玩家可通过Epic Games Store或GOG兑换码永久保留。 <https://www.videogameschronicle.com/news/amazon-primes-six-free-games-for-december-include-warhammer-40000-space-marine/>
+- **土耳其手游工作室Machina Games完成525万美元种子轮融资**（2026-12-04）— 伊斯坦布尔及伦敦双基地手游工作室Machina Games完成525万美元种子轮融资，由E2VC、Arcadia和Play Ventures投资，用于开发新款益智类手游并推进原型到上线及长线运营。 <https://www.pocketgamer.biz/machina-games-raises-525m-seed-round-to-develop-puzzle-games/>

@@ -1,0 +1,15 @@
+**[新闻 3] 字节跳动PICO发布Space Pro头显，AI生成式拍摄工具Seedance Space同步上线**
+- **日期：** 2026-12-02
+- **来源链接：** <https://vr.org/articles/pico-space-pro-china-launch-15999-yuan-264-grams-no-us-date-2026> （另见 <https://technode.com/2026/12/04/bytedances-pico-launches-space-pro-headset-with-separate-computing-unit/>）
+- **核心事实：**
+  - 字节跳动旗下PICO于12月2日在中国正式开售VR/MR头显Space Pro，采用分离式计算单元设计，头显部分仅264克，处理器与7000mAh电池集中在390克的独立运算单元中（含连接线总重约654克）
+  - 规格：双1.35英寸Micro-OLED屏，单眼分辨率3840×3552（3875 PPI），默认90Hz刷新率，105°水平×85°垂直视场角，瞳距可调58-72mm，16GB内存，256GB/512GB存储可选，续航2-2.5小时
+  - 售价：256GB版本首发价13499元（常规价15999元）；512GB版本首发价14999元（常规价17499元）
+  - 支持通过DisplayPort/HDMI/USB-C连接PC、游戏主机与掌机，最高4K 90Hz输出
+  - 配套创作应用PICO Story由字节跳动Seed团队的Seedance Space模型驱动，可根据提示词或实拍环境生成180度视野的立体视频内容，并提供桌面版Studio供团队协作制作
+- **背景与起因：**
+  - 字节跳动与PICO曾于今年3月以代号"Project Swan"预告该机型，原计划9月2日在北京举行发布会，但8月24日突然取消发布会并将发布推迟至第四季度以完成软件升级
+  - Space Pro被普遍视为对标Apple Vision Pro的产品；Vision Pro在中国官方售价31999元，约为Space Pro的两倍
+- **结果与进展：**
+  - Space Pro已于12月2日在中国开售，京东等渠道开放预订，首批已到货
+  - 全球其他地区暂无发售日期，PICO开发者FAQ仍只表示将"在2026年内全球发布"，具体硬件发布日期尚未公布

@@ -1,0 +1,15 @@
+**[新闻 1] 《王国风云3》总监承认用AI撰写新DLC文本且未经审核，引发玩家不满**
+- **日期：** 2026-12-05
+- **来源链接：** <https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/>
+- **核心事实：**
+  - Paradox旗下《Crusader Kings III》游戏总监Alexander Oltner在官方论坛发帖承认，他本人为上月上线的"Silk & Silver" DLC撰写部分事件文本时借助了AI辅助构思与措辞
+  - 因总监签字即视为"已审核"，Oltner跳过了公司常规内部复核流程
+  - 该DLC上线后因文本风格酷似AI生成，在Steam上遭遇"大多差评"
+  - Oltner坦承"部分事件的文本质量显著低于我们的标准"
+- **背景与起因：**
+  - Oltner自述其个人写作品味本就与AI文本风格接近（简洁、"机智"、带有轻描淡写的场景设定并遵循可预测套路），这是玩家能察觉异常的部分原因
+  - Paradox通常会对加入产品的每一处美术或文本进行内部复核，但Oltner为"Silk & Silver"亲自撰写部分场景时，既使用了AI又跳过了验证流程，他称"能够直接签核内容意味着当审核出错时也要承担责任，而这次我确实错了"
+- **结果与进展：**
+  - Paradox承诺将重写该DLC中由AI生成的事件文本，并通过"无捷径的完整审核流程"
+  - 截至报道时，"Silk & Silver"的Steam商店页面仍未添加AI使用披露
+  - Oltner表示公司仍会继续探索AI对研发的辅助作用，但强调"让游戏显得真实可信的视角与意图，始终必须来自塑造它的人"

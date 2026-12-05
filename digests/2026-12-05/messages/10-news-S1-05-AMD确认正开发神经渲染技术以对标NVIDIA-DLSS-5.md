@@ -1,0 +1,12 @@
+**[新闻 5] AMD确认正开发神经渲染技术以对标NVIDIA DLSS 5**
+- **日期：** 2026-12-04
+- **来源链接：** <https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/>
+- **核心事实：**
+  - AMD高级副总裁兼计算与图形业务总经理Jack Huynh证实，公司正在研发可与NVIDIA DLSS 5神经渲染技术竞争的方案
+  - 目标是在保持沉浸式、照片级画质的同时维持玩家期待的帧率；神经渲染区别于传统升频与帧生成技术，专注于提升画面材质与光照质量而非帧率本身
+  - AMD并未公布其神经渲染方案的具体发布时间表
+- **背景与起因：**
+  - 此前Radeon用户若想体验类似DLSS 5的效果，只能依赖性能表现不佳的第三方注入mod，官方方案被视为更可靠的替代
+  - Huynh还表示AMD将把FSR技术下放支持到更多产品，包括把FSR回溯支持到RDNA 2、RDNA 3等玩家已购买的旧硬件上，称"我们是出于对玩家的情义这么做的，因为他们已经买了产品"
+- **结果与进展：**
+  - 目前方案仍处于研发阶段，无具体发布时间表；FSR回溯支持被定位为对现有用户的承诺延伸
