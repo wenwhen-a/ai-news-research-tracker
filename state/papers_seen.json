@@ -31241,5 +31241,23 @@
   "first_seen": "2026-12-04",
   "submitted": "2026-11-30",
   "title": "Short Paper: Rendering the Field, Obeying the Physics: Scene-Aware 3D Gaussian Splatting for Wireless Radiation Fields"
+ },
+ "2612.06219": {
+  "status": "screened-out",
+  "first_seen": "2026-12-05",
+  "submitted": "2026-12-03",
+  "title": "DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response"
+ },
+ "2612.04796": {
+  "status": "screened-out",
+  "first_seen": "2026-12-05",
+  "submitted": "2026-12-03",
+  "title": "Repair2Skill: A Vision-Language-Action Framework for Robotic Furniture Repair"
+ },
+ "2612.03948": {
+  "status": "screened-out",
+  "first_seen": "2026-12-05",
+  "submitted": "2026-12-02",
+  "title": "EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands"
  }
 }
