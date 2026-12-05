@@ -1,0 +1,406 @@
+{
+  "as_of": "2026-12-05",
+  "cutoff": "2026-11-28",
+  "window_days": 7,
+  "summary": {
+    "input_items": 13,
+    "denied_source": 0,
+    "in_window": 13,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 13,
+    "duplicate_clusters": 0,
+    "section1_count": 7,
+    "section2_count": 6,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": true,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 6,
+    "previously_covered_count": 7
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Valve因AI游戏泛滥取消2027年2月Steam Next Fest",
+        "url": "https://store.steampowered.com/news/group/4145017/view/696530069632320391",
+        "date": "2026-11-30",
+        "summary": "Valve于11月30日在Steamworks官方新闻中宣布取消原定2027年2月22日至3月1日举行的Steam Next Fest,官方说明仅称平台游戏提交量“大幅增加”导致审核积压,但多家媒体及业内人士指出根源是生成式AI快速制作的demo大量涌入;下一届活动改期至2027年6月14日至21日。",
+        "section": 1,
+        "facts": [
+          "Valve官方声明未直接点名AI,只表示近期游戏提交数量及新注册开发者“大幅增加”导致内部审核延迟,因此取消本届而非照常举办",
+          "Game Developer等媒体报道称,此次积压与大量使用生成式AI快速制作的低质量demo提交潮直接相关,此前几届Next Fest中带有AI使用披露的参展游戏占比已明显上升",
+          "Valve表示将利用这段时间增聘审核人员、开发新的审核工具,并探索调整提交流程以提高首次提交即通过审核的比例,预计2027年初公布更新",
+          "在Steam仍未释疑数日后,itch.io率先宣布自办替代性新游/demo节,要求参赛作品接受人工审核并履行AI使用披露,被视为对Valve应对迟缓的直接回应",
+          "GamesIndustry.biz专栏指出,此次取消让Steam作为默认PC游戏发行平台的“不可替代性”首次面临现实的可替代性压力,因为竞争对手已迅速填补这一讨论空缺"
+        ]
+      },
+      "members": [
+        {
+          "title": "Valve因AI游戏泛滥取消2027年2月Steam Next Fest",
+          "url": "https://store.steampowered.com/news/group/4145017/view/696530069632320391",
+          "date": "2026-11-30",
+          "summary": "Valve于11月30日在Steamworks官方新闻中宣布取消原定2027年2月22日至3月1日举行的Steam Next Fest,官方说明仅称平台游戏提交量“大幅增加”导致审核积压,但多家媒体及业内人士指出根源是生成式AI快速制作的demo大量涌入;下一届活动改期至2027年6月14日至21日。",
+          "section": 1,
+          "facts": [
+            "Valve官方声明未直接点名AI,只表示近期游戏提交数量及新注册开发者“大幅增加”导致内部审核延迟,因此取消本届而非照常举办",
+            "Game Developer等媒体报道称,此次积压与大量使用生成式AI快速制作的低质量demo提交潮直接相关,此前几届Next Fest中带有AI使用披露的参展游戏占比已明显上升",
+            "Valve表示将利用这段时间增聘审核人员、开发新的审核工具,并探索调整提交流程以提高首次提交即通过审核的比例,预计2027年初公布更新",
+            "在Steam仍未释疑数日后,itch.io率先宣布自办替代性新游/demo节,要求参赛作品接受人工审核并履行AI使用披露,被视为对Valve应对迟缓的直接回应",
+            "GamesIndustry.biz专栏指出,此次取消让Steam作为默认PC游戏发行平台的“不可替代性”首次面临现实的可替代性压力,因为竞争对手已迅速填补这一讨论空缺"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "谷歌Labs推出AI游戏创作工具Pillowfort",
+        "url": "https://labs.google.com/pillowfort/about",
+        "date": "2026-12-03",
+        "summary": "谷歌Labs于12月3日发布实验性网页工具Pillowfort,由Gemini驱动,让用户以自然语言和简单绘图在分钟级时间内构思、搭建、迭代并导出可玩的2D/3D游戏,是谷歌今年第二款面向大众的生成式游戏创作产品。",
+        "section": 1,
+        "facts": [
+          "谷歌Labs产品经理Elliott Breece表示,该工具基于与专业及独立开发者的交流设计而成,旨在解决传统引擎需要“数小时样板代码”才能验证简单想法、以及纯文本AI生成器做小幅修改时容易破坏已有成果这两大痛点",
+          "用户可暂停正在运行的游戏,用圈选、草图或标注评论配合对话式指令进行修改,并能随时在“测试”与“编辑”模式间切换",
+          "Ustwo Studios和plai等工作室已使用该工具制作原创游戏,以验证工具在真实项目中的效果",
+          "谷歌表示用户上传的数据不会被用于训练其模型;免费预览阶段设有每周及单次会话生成次数限制,高峰期可能排队或限流",
+          "目前仅面向美国、印度、日本、墨西哥、尼日利亚、巴基斯坦及菲律宾18岁以上用户开放,其他地区用户可加入等待名单;该工具是继10月推出的浏览器游戏创作平台Google Playground之后,谷歌在生成式游戏领域的又一实验产品"
+        ]
+      },
+      "members": [
+        {
+          "title": "谷歌Labs推出AI游戏创作工具Pillowfort",
+          "url": "https://labs.google.com/pillowfort/about",
+          "date": "2026-12-03",
+          "summary": "谷歌Labs于12月3日发布实验性网页工具Pillowfort,由Gemini驱动,让用户以自然语言和简单绘图在分钟级时间内构思、搭建、迭代并导出可玩的2D/3D游戏,是谷歌今年第二款面向大众的生成式游戏创作产品。",
+          "section": 1,
+          "facts": [
+            "谷歌Labs产品经理Elliott Breece表示,该工具基于与专业及独立开发者的交流设计而成,旨在解决传统引擎需要“数小时样板代码”才能验证简单想法、以及纯文本AI生成器做小幅修改时容易破坏已有成果这两大痛点",
+            "用户可暂停正在运行的游戏,用圈选、草图或标注评论配合对话式指令进行修改,并能随时在“测试”与“编辑”模式间切换",
+            "Ustwo Studios和plai等工作室已使用该工具制作原创游戏,以验证工具在真实项目中的效果",
+            "谷歌表示用户上传的数据不会被用于训练其模型;免费预览阶段设有每周及单次会话生成次数限制,高峰期可能排队或限流",
+            "目前仅面向美国、印度、日本、墨西哥、尼日利亚、巴基斯坦及菲律宾18岁以上用户开放,其他地区用户可加入等待名单;该工具是继10月推出的浏览器游戏创作平台Google Playground之后,谷歌在生成式游戏领域的又一实验产品"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "《王国风云3》总监承认用AI撰写新DLC文本且未经审核引发玩家不满",
+        "url": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+        "date": "2026-12-05",
+        "summary": "Paradox旗下《Crusader Kings III》游戏总监Alexander Oltner在官方论坛发帖承认,他本人为上月上线的“Silk & Silver”DLC撰写部分事件文本时借助了AI辅助构思与措辞,且因总监签字即视为“已审核”而跳过了公司常规内部复核流程;该DLC上线后因文本风格酷似AI生成,在Steam上遭遇“大多差评”。",
+        "section": 1,
+        "facts": [
+          "Oltner表示“我个人的写作品味非常接近AI文本的风格——简洁、‘机智’、带有轻描淡写的场景设定并遵循可预测的套路”,这是玩家能察觉异常的部分原因",
+          "他坦承更大的问题在于“部分事件的文本质量显著低于我们的标准”,并强调这是他个人的判断失误,“能够直接签核内容意味着当审核出错时也要承担责任,而这次我确实错了”",
+          "Paradox通常会对加入产品的每一处美术或文本进行内部复核,但Oltner为“Silk & Silver”亲自撰写部分场景时,既使用AI辅助又跳过了验证流程",
+          "Paradox承诺将重写该DLC中由AI生成的事件文本,并通过“无捷径的完整审核流程”;截至报道时,“Silk & Silver”的Steam商店页面仍未添加AI使用披露",
+          "Oltner表示公司仍会继续探索AI对研发的辅助作用,但“让游戏显得真实可信的视角与意图,始终必须来自塑造它的人”"
+        ]
+      },
+      "members": [
+        {
+          "title": "《王国风云3》总监承认用AI撰写新DLC文本且未经审核引发玩家不满",
+          "url": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+          "date": "2026-12-05",
+          "summary": "Paradox旗下《Crusader Kings III》游戏总监Alexander Oltner在官方论坛发帖承认,他本人为上月上线的“Silk & Silver”DLC撰写部分事件文本时借助了AI辅助构思与措辞,且因总监签字即视为“已审核”而跳过了公司常规内部复核流程;该DLC上线后因文本风格酷似AI生成,在Steam上遭遇“大多差评”。",
+          "section": 1,
+          "facts": [
+            "Oltner表示“我个人的写作品味非常接近AI文本的风格——简洁、‘机智’、带有轻描淡写的场景设定并遵循可预测的套路”,这是玩家能察觉异常的部分原因",
+            "他坦承更大的问题在于“部分事件的文本质量显著低于我们的标准”,并强调这是他个人的判断失误,“能够直接签核内容意味着当审核出错时也要承担责任,而这次我确实错了”",
+            "Paradox通常会对加入产品的每一处美术或文本进行内部复核,但Oltner为“Silk & Silver”亲自撰写部分场景时,既使用AI辅助又跳过了验证流程",
+            "Paradox承诺将重写该DLC中由AI生成的事件文本,并通过“无捷径的完整审核流程”;截至报道时,“Silk & Silver”的Steam商店页面仍未添加AI使用披露",
+            "Oltner表示公司仍会继续探索AI对研发的辅助作用,但“让游戏显得真实可信的视角与意图,始终必须来自塑造它的人”"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "手游公司Playtika今年第二次裁员15%,CEO称转向AI驱动的精简团队",
+        "url": "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
+        "date": "2026-12-04",
+        "summary": "移动游戏公司Playtika于12月4日宣布年内第二轮裁员,预计影响约375个职位(占员工总数15%);CEO Robert Antokol在内部信中将原因归结为核心产品组合收入持续承压,以及公司正将AI整合进运营模式、推动团队转向更小型且更自主的形态。",
+        "section": 1,
+        "facts": [
+          "Antokol在内部信中表示“AI正在改变我们的世界和业务……几乎每一位员工都在每天使用AI”,公司正通过将先进AI能力整合进工作流程,推动团队向更小、更敏捷、更自主的方向演进",
+          "公司指出2024年以7亿美元收购的SuperPlay仍保持强劲增长,《June's Journey》仍是最稳定的休闲游戏产品之一,但其余自有产品组合收入面临较大挑战",
+          "Playtika第三季度营收同比持平为6.738亿美元,环比下降7.8%;净利润同比增长3%至4040万美元,直面消费者收入同比增长31.4%",
+          "此次为Playtika自2022年6月以来第五轮裁员:今年1月已有超过450名员工(约15%)被裁,预计重组成本1200万至1500万美元;2023年12月曾裁员600余人并取消三款游戏"
+        ]
+      },
+      "members": [
+        {
+          "title": "手游公司Playtika今年第二次裁员15%,CEO称转向AI驱动的精简团队",
+          "url": "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
+          "date": "2026-12-04",
+          "summary": "移动游戏公司Playtika于12月4日宣布年内第二轮裁员,预计影响约375个职位(占员工总数15%);CEO Robert Antokol在内部信中将原因归结为核心产品组合收入持续承压,以及公司正将AI整合进运营模式、推动团队转向更小型且更自主的形态。",
+          "section": 1,
+          "facts": [
+            "Antokol在内部信中表示“AI正在改变我们的世界和业务……几乎每一位员工都在每天使用AI”,公司正通过将先进AI能力整合进工作流程,推动团队向更小、更敏捷、更自主的方向演进",
+            "公司指出2024年以7亿美元收购的SuperPlay仍保持强劲增长,《June's Journey》仍是最稳定的休闲游戏产品之一,但其余自有产品组合收入面临较大挑战",
+            "Playtika第三季度营收同比持平为6.738亿美元,环比下降7.8%;净利润同比增长3%至4040万美元,直面消费者收入同比增长31.4%",
+            "此次为Playtika自2022年6月以来第五轮裁员:今年1月已有超过450名员工(约15%)被裁,预计重组成本1200万至1500万美元;2023年12月曾裁员600余人并取消三款游戏"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "AMD确认正开发神经渲染技术以对标NVIDIA DLSS 5",
+        "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
+        "date": "2026-12-04",
+        "summary": "AMD高级副总裁兼计算与图形业务总经理Jack Huynh证实,公司正在研发可与NVIDIA DLSS 5神经渲染技术竞争的方案,目标是在保持沉浸式、照片级画质的同时维持玩家期待的帧率;此前Radeon用户若想体验类似效果,只能依赖性能表现不佳的第三方注入mod。",
+        "section": 1,
+        "facts": [
+          "Huynh表示AMD的目标是“如何在保持沉浸式、照片级真实体验的同时,维持玩家期待的帧率”;神经渲染区别于传统升频与帧生成技术,专注于提升画面材质与光照质量而非帧率本身",
+          "Huynh还表示AMD将把FSR技术下放支持到更多产品,包括把FSR回溯支持到RDNA 2、RDNA 3等玩家已购买的旧硬件上,称“我们是出于对玩家的情义这么做的,因为他们已经买了产品”,并承诺未来会把FSR带给更多新老产品",
+          "报道指出,目前AMD显卡用户若想获得类似DLSS 5的神经渲染效果,只能通过性能损耗明显的第三方注入mod实现,官方方案被视为更可靠的替代",
+          "AMD并未公布其神经渲染方案的具体发布时间表"
+        ]
+      },
+      "members": [
+        {
+          "title": "AMD确认正开发神经渲染技术以对标NVIDIA DLSS 5",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
+          "date": "2026-12-04",
+          "summary": "AMD高级副总裁兼计算与图形业务总经理Jack Huynh证实,公司正在研发可与NVIDIA DLSS 5神经渲染技术竞争的方案,目标是在保持沉浸式、照片级画质的同时维持玩家期待的帧率;此前Radeon用户若想体验类似效果,只能依赖性能表现不佳的第三方注入mod。",
+          "section": 1,
+          "facts": [
+            "Huynh表示AMD的目标是“如何在保持沉浸式、照片级真实体验的同时,维持玩家期待的帧率”;神经渲染区别于传统升频与帧生成技术,专注于提升画面材质与光照质量而非帧率本身",
+            "Huynh还表示AMD将把FSR技术下放支持到更多产品,包括把FSR回溯支持到RDNA 2、RDNA 3等玩家已购买的旧硬件上,称“我们是出于对玩家的情义这么做的,因为他们已经买了产品”,并承诺未来会把FSR带给更多新老产品",
+            "报道指出,目前AMD显卡用户若想获得类似DLSS 5的神经渲染效果,只能通过性能损耗明显的第三方注入mod实现,官方方案被视为更可靠的替代",
+            "AMD并未公布其神经渲染方案的具体发布时间表"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "跨平台引擎GameMaker采纳Godot的AI贡献准则以保护引擎稳定性",
+        "url": "https://www.gamesindustry.biz/gamemaker-adopts-godot-engine-projects-ai-contribution-guidelines-to-protect-the-ongoing-stability-and-maintainability-of-its-engine",
+        "date": "2026-12-02",
+        "summary": "在逐步开放引擎源代码及运行时的同时,跨平台游戏引擎GameMaker宣布采纳Godot引擎项目今年6月制定的AI贡献准则,禁止自治AI代理提交拉取请求、禁止“vibe coding”,并限制AI生成代码及图像、音频等用户可见内容,以保护核心代码库的稳定性与可维护性。",
+        "section": 2,
+        "facts": []
+      },
+      "members": [
+        {
+          "title": "跨平台引擎GameMaker采纳Godot的AI贡献准则以保护引擎稳定性",
+          "url": "https://www.gamesindustry.biz/gamemaker-adopts-godot-engine-projects-ai-contribution-guidelines-to-protect-the-ongoing-stability-and-maintainability-of-its-engine",
+          "date": "2026-12-02",
+          "summary": "在逐步开放引擎源代码及运行时的同时,跨平台游戏引擎GameMaker宣布采纳Godot引擎项目今年6月制定的AI贡献准则,禁止自治AI代理提交拉取请求、禁止“vibe coding”,并限制AI生成代码及图像、音频等用户可见内容,以保护核心代码库的稳定性与可维护性。",
+          "section": 2,
+          "facts": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "《庄园领主》独立开发者说明为何未使用AI配音演员",
+        "url": "https://www.pcgamer.com/games/city-builder/manor-lords-developer-reveals-that-he-doesnt-use-ai-voice-actors-because-theres-a-better-option-and-it-turned-out-really-well/",
+        "date": "2026-12-01",
+        "summary": "《Manor Lords》开发者Greg Styczeń(Slavic Magic)在社交媒体回应“独立开发者是否该用AI配音省钱”的提问时表示,他在独立开发阶段通过Fiverr平台找到真人配音演员并保留了全部录音,效果“非常好”,借此说明中小团队无需依赖AI配音也能控制成本。",
+        "section": 2,
+        "facts": []
+      },
+      "members": [
+        {
+          "title": "《庄园领主》独立开发者说明为何未使用AI配音演员",
+          "url": "https://www.pcgamer.com/games/city-builder/manor-lords-developer-reveals-that-he-doesnt-use-ai-voice-actors-because-theres-a-better-option-and-it-turned-out-really-well/",
+          "date": "2026-12-01",
+          "summary": "《Manor Lords》开发者Greg Styczeń(Slavic Magic)在社交媒体回应“独立开发者是否该用AI配音省钱”的提问时表示,他在独立开发阶段通过Fiverr平台找到真人配音演员并保留了全部录音,效果“非常好”,借此说明中小团队无需依赖AI配音也能控制成本。",
+          "section": 2,
+          "facts": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《PC Gamer》母公司财报亏损2.02亿英镑,称正减少对谷歌流量的依赖",
+        "url": "https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss",
+        "date": "2026-12-03",
+        "summary": "《PC Gamer》《GamesRadar+》母公司英国媒体集团Future PLC公布全年业绩,亏损达2.022亿英镑,并将旗下游戏品牌定位为“转型期”;公司称由于谷歌搜索引荐流量持续下滑,正推动品牌转向“人工原创专业内容”及多平台布局,以减少对谷歌的依赖。",
+        "section": 2,
+        "facts": []
+      },
+      "members": [
+        {
+          "title": "《PC Gamer》母公司财报亏损2.02亿英镑,称正减少对谷歌流量的依赖",
+          "url": "https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss",
+          "date": "2026-12-03",
+          "summary": "《PC Gamer》《GamesRadar+》母公司英国媒体集团Future PLC公布全年业绩,亏损达2.022亿英镑,并将旗下游戏品牌定位为“转型期”;公司称由于谷歌搜索引荐流量持续下滑,正推动品牌转向“人工原创专业内容”及多平台布局,以减少对谷歌的依赖。",
+          "section": 2,
+          "facts": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "AWS re:Invent 2026:亚马逊称AI已成游戏制作常规环节,举Roblox为例",
+        "url": "https://www.iphoneincanada.ca/2026/12/02/aws-ai-games-get-made/",
+        "date": "2026-12-02",
+        "summary": "在11月30日至12月1日举行的AWS re:Invent游戏业简报会上,亚马逊云服务高管Nina Walsh与Jason Dvorkin表示AI已从实验阶段进入游戏生产的实际环节;两人以Roblox为例,称其已将AI整合进开发流程用于代码测试,并探索生成式AI虚拟形象与玩家角色。",
+        "section": 2,
+        "facts": []
+      },
+      "members": [
+        {
+          "title": "AWS re:Invent 2026:亚马逊称AI已成游戏制作常规环节,举Roblox为例",
+          "url": "https://www.iphoneincanada.ca/2026/12/02/aws-ai-games-get-made/",
+          "date": "2026-12-02",
+          "summary": "在11月30日至12月1日举行的AWS re:Invent游戏业简报会上,亚马逊云服务高管Nina Walsh与Jason Dvorkin表示AI已从实验阶段进入游戏生产的实际环节;两人以Roblox为例,称其已将AI整合进开发流程用于代码测试,并探索生成式AI虚拟形象与玩家角色。",
+          "section": 2,
+          "facts": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "米哈游《星布谷地》全球公测,AI NPC“娜洛”成焦点",
+        "url": "https://planet.hoyoverse.com/en-us/news",
+        "date": "2026-12-04",
+        "summary": "米哈游(海外品牌HoYoverse)生活模拟游戏《星布谷地》(Petit Planet)于2026年12月4日正式全球公测,登陆PC、iOS和Android(Switch 2版本计划2027年推出)。游戏最受关注的技术亮点是咖啡馆NPC“娜洛”,她由米哈游自研AI大模型基底驱动,拥有设定的身份、家庭与人格,能自主判断该记住哪些信息,并会拒绝玩家引导其做出不良行为的请求。",
+        "section": 1,
+        "facts": [
+          "官方信息:游戏12月1日开启预下载,12月4日全球上线,官方新闻页(planet.hoyoverse.com)当天发布多条上线相关公告。",
+          "背景:娜洛在游戏二测期间就已亮相并引发玩家热议,是该作在生活模拟品类中差异化的关键技术卖点之一。",
+          "技术细节(据36氪2026年12月1日报道):开发团队为娜洛自研了AI大模型基底,设定其身份、家庭、成长经历和人格,她\"不认为自己在扮演AI\",会自行判断哪些对话内容值得记住;若玩家引导她做不好的事,她会果断拒绝且态度转冷。",
+          "风险/争议:此前测试阶段曾出现玩家通过反复输入特定内容\"投喂\"娜洛记忆、影响其对其他玩家的回复的情况,暴露出大模型驱动NPC易被操纵的风险。",
+          "游戏陀螺2026年12月1日的制作团队专访中,文章也将\"AI NPC娜洛\"列为游戏帮助内向玩家克服社交障碍的设计元素之一。",
+          "海外媒体(如IGN经授权转载报道)指出游戏中实际包含两类AI聊天功能——场外的AI帮助助手和咖啡馆AI barista娜洛,均可通过开关选择不使用,不影响游戏进度与成就。"
+        ]
+      },
+      "members": [
+        {
+          "title": "米哈游《星布谷地》全球公测,AI NPC“娜洛”成焦点",
+          "url": "https://planet.hoyoverse.com/en-us/news",
+          "date": "2026-12-04",
+          "summary": "米哈游(海外品牌HoYoverse)生活模拟游戏《星布谷地》(Petit Planet)于2026年12月4日正式全球公测,登陆PC、iOS和Android(Switch 2版本计划2027年推出)。游戏最受关注的技术亮点是咖啡馆NPC“娜洛”,她由米哈游自研AI大模型基底驱动,拥有设定的身份、家庭与人格,能自主判断该记住哪些信息,并会拒绝玩家引导其做出不良行为的请求。",
+          "section": 1,
+          "facts": [
+            "官方信息:游戏12月1日开启预下载,12月4日全球上线,官方新闻页(planet.hoyoverse.com)当天发布多条上线相关公告。",
+            "背景:娜洛在游戏二测期间就已亮相并引发玩家热议,是该作在生活模拟品类中差异化的关键技术卖点之一。",
+            "技术细节(据36氪2026年12月1日报道):开发团队为娜洛自研了AI大模型基底,设定其身份、家庭、成长经历和人格,她\"不认为自己在扮演AI\",会自行判断哪些对话内容值得记住;若玩家引导她做不好的事,她会果断拒绝且态度转冷。",
+            "风险/争议:此前测试阶段曾出现玩家通过反复输入特定内容\"投喂\"娜洛记忆、影响其对其他玩家的回复的情况,暴露出大模型驱动NPC易被操纵的风险。",
+            "游戏陀螺2026年12月1日的制作团队专访中,文章也将\"AI NPC娜洛\"列为游戏帮助内向玩家克服社交障碍的设计元素之一。",
+            "海外媒体(如IGN经授权转载报道)指出游戏中实际包含两类AI聊天功能——场外的AI帮助助手和咖啡馆AI barista娜洛,均可通过开关选择不使用,不影响游戏进度与成就。"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "腾讯游戏学堂公开AI游戏技术进展:对话NPC准确率从30%提升到80%以上",
+        "url": "https://qbitai.com/2026/12/514008.html",
+        "date": "2026-12-01",
+        "summary": "量子位2026年12月1日报道,腾讯游戏学堂在武汉举办的“初光2026 AI游戏论坛”上披露多项AI游戏技术进展,包括让《洛克王国:世界》长对话AI教练的多轮事实准确率从不到30%提升到80%以上、无需规则硬编码的FPS游戏智能体GIGA,以及与高校合作搭建的长时域规划评测集ASIWorld。",
+        "section": 1,
+        "facts": [
+          "核心技术:腾讯GNPC团队通过架构改进(非替换底座模型)将《洛克王国:世界》长对话AI教练的多轮事实准确率从不到30%提升至80%以上。",
+          "核心技术:腾讯GIGA团队训练出通过强化学习自主学习战术的FPS游戏智能体,不依赖人工编写走位规则或获取隐藏信息。",
+          "核心技术:腾讯ARC Lab展示世界模型研究成果GAE、WorldCrafter、VerseCrafter,并探索用通用大模型操作Blender进行精细3D资产制作。",
+          "工具与平台:腾讯在会上展示或开放了混元3D、MagicLomix、造化工坊等工具平台。",
+          "评测基准:腾讯光子工作室与混元团队联合高校推出生存沙盒评测集ASIWorld,用于测试大模型的长时域规划能力。",
+          "行业数据:论坛披露,Steam上标注使用AI的游戏占比从2024年的10.9%升至2025年的19.9%,2026年年中已超过30%;2026上半年TapTap上有超4000款游戏由AI辅助制作完成。",
+          "背景(关联活动):该论坛与同期举办的2026腾讯游戏创作大赛相呼应——大赛主赛区AI游戏赛道作品360份,同比增长350%,65%的参赛作品披露使用AI辅助创作或玩法设计;团队为参赛者提供价值超百万元的Token补贴(PingWest 2026年11月30日报道)。",
+          "一线案例(PingWest 2026年11月30日报道):参赛团队总结了AI原生游戏开发的具体经验,例如《亲爱的嫌疑人》团队为AI角色引入\"情景记忆\"机制与\"六层嫌疑人约束流水线\"以防止玩家靠闲聊套话通关;《黑箱:无限构筑》团队为云端实时生成的技能设计了数值上下限等三层防崩框架,以避免AI生成内容破坏关卡平衡。"
+        ]
+      },
+      "members": [
+        {
+          "title": "腾讯游戏学堂公开AI游戏技术进展:对话NPC准确率从30%提升到80%以上",
+          "url": "https://qbitai.com/2026/12/514008.html",
+          "date": "2026-12-01",
+          "summary": "量子位2026年12月1日报道,腾讯游戏学堂在武汉举办的“初光2026 AI游戏论坛”上披露多项AI游戏技术进展,包括让《洛克王国:世界》长对话AI教练的多轮事实准确率从不到30%提升到80%以上、无需规则硬编码的FPS游戏智能体GIGA,以及与高校合作搭建的长时域规划评测集ASIWorld。",
+          "section": 1,
+          "facts": [
+            "核心技术:腾讯GNPC团队通过架构改进(非替换底座模型)将《洛克王国:世界》长对话AI教练的多轮事实准确率从不到30%提升至80%以上。",
+            "核心技术:腾讯GIGA团队训练出通过强化学习自主学习战术的FPS游戏智能体,不依赖人工编写走位规则或获取隐藏信息。",
+            "核心技术:腾讯ARC Lab展示世界模型研究成果GAE、WorldCrafter、VerseCrafter,并探索用通用大模型操作Blender进行精细3D资产制作。",
+            "工具与平台:腾讯在会上展示或开放了混元3D、MagicLomix、造化工坊等工具平台。",
+            "评测基准:腾讯光子工作室与混元团队联合高校推出生存沙盒评测集ASIWorld,用于测试大模型的长时域规划能力。",
+            "行业数据:论坛披露,Steam上标注使用AI的游戏占比从2024年的10.9%升至2025年的19.9%,2026年年中已超过30%;2026上半年TapTap上有超4000款游戏由AI辅助制作完成。",
+            "背景(关联活动):该论坛与同期举办的2026腾讯游戏创作大赛相呼应——大赛主赛区AI游戏赛道作品360份,同比增长350%,65%的参赛作品披露使用AI辅助创作或玩法设计;团队为参赛者提供价值超百万元的Token补贴(PingWest 2026年11月30日报道)。",
+            "一线案例(PingWest 2026年11月30日报道):参赛团队总结了AI原生游戏开发的具体经验,例如《亲爱的嫌疑人》团队为AI角色引入\"情景记忆\"机制与\"六层嫌疑人约束流水线\"以防止玩家靠闲聊套话通关;《黑箱:无限构筑》团队为云端实时生成的技能设计了数值上下限等三层防崩框架,以避免AI生成内容破坏关卡平衡。"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "2026腾讯游戏创作大赛颁奖:AI游戏赛道作品同比暴涨350%",
+        "url": "https://tech.ifeng.com/c/8yTedCBwrdY",
+        "date": "2026-11-30",
+        "summary": "2026腾讯游戏创作大赛于11月27日在武汉举行闭幕颁奖仪式,主赛区共征集超2800份完整游戏demo,覆盖94个国家和地区;其中国内主赛区作品同比增长87%,专设的AI游戏赛道作品达360份,同比增长350%,65%的参赛作品披露使用了AI进行创作提效或玩法设计。",
+        "section": 2,
+        "facts": []
+      },
+      "members": [
+        {
+          "title": "2026腾讯游戏创作大赛颁奖:AI游戏赛道作品同比暴涨350%",
+          "url": "https://tech.ifeng.com/c/8yTedCBwrdY",
+          "date": "2026-11-30",
+          "summary": "2026腾讯游戏创作大赛于11月27日在武汉举行闭幕颁奖仪式,主赛区共征集超2800份完整游戏demo,覆盖94个国家和地区;其中国内主赛区作品同比增长87%,专设的AI游戏赛道作品达360份,同比增长350%,65%的参赛作品披露使用了AI进行创作提效或玩法设计。",
+          "section": 2,
+          "facts": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "字节跳动PICO发布Space Pro头显,搭载AI生成式拍摄工具",
+        "url": "https://technode.com/2026/12/04/bytedances-pico-launches-space-pro-headset-with-separate-computing-unit/",
+        "date": "2026-12-04",
+        "summary": "字节跳动旗下PICO于2026年12月4日在中国发布VR头显Space Pro,采用分离式计算单元设计,头显部分仅264克,支持连接PC、游戏主机与掌机;配套创作应用PICO Story由字节跳动Seedance Space模型驱动,可根据提示词或实拍环境生成180度视野的立体视频内容。",
+        "section": 2,
+        "facts": []
+      },
+      "members": [
+        {
+          "title": "字节跳动PICO发布Space Pro头显,搭载AI生成式拍摄工具",
+          "url": "https://technode.com/2026/12/04/bytedances-pico-launches-space-pro-headset-with-separate-computing-unit/",
+          "date": "2026-12-04",
+          "summary": "字节跳动旗下PICO于2026年12月4日在中国发布VR头显Space Pro,采用分离式计算单元设计,头显部分仅264克,支持连接PC、游戏主机与掌机;配套创作应用PICO Story由字节跳动Seedance Space模型驱动,可根据提示词或实拍环境生成180度视野的立体视频内容。",
+          "section": 2,
+          "facts": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

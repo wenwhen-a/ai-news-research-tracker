@@ -1,201 +1,5 @@
 [
  {
-  "title": "G-STAR 2026｜《剑星》金亨泰对谈三上真司：AI已令怪物3D建模耗时从一个月缩短至20分钟",
-  "url": "https://www.4gamer.net/games/991/G999110/20261120014/",
-  "date": "2026-11-20",
-  "section": 1,
-  "posted": "2026-11-20"
- },
- {
-  "title": "G-STAR 2026｜AI内容平台Wrtn首次以非游戏企业身份担纲主赞助商，提出\"AI超个性化叙事\"",
-  "url": "https://www.4gamer.net/games/991/G999104/20261120011/",
-  "date": "2026-11-20",
-  "section": 1,
-  "posted": "2026-11-20"
- },
- {
-  "title": "Nexon领衔产学联合体公布AI游戏分级分类研究：AI初筛定位场景，人工终审定级",
-  "url": "https://www.invenglobal.com/articles/28903/ai-evaluates-humans-decide-the-next-step-in-game-rating-classification",
-  "date": "2026-11-20",
-  "section": 1,
-  "posted": "2026-11-20"
- },
- {
-  "title": "Ubisoft正式确认成立生成式AI子公司\"Motherbrain\"",
-  "url": "https://staticctf.ubisoft.com/8aefmxkxpxwl/4rjH83tyAju38erlDGV0sm/5f6d973ac0db88ac2bef4d21fe1a4835/Ubisoft_FY27_H1_Earnings_PR_EN_vF.pdf",
-  "date": "2026-11-19",
-  "section": 1,
-  "posted": "2026-11-20"
- },
- {
-  "title": "腾讯Q3财报披露游戏AI全链路布局：灵宝AI《王者万象棋》日活超95%，自研天工引擎开启测试",
-  "url": "https://www.donews.com/news/detail/8/6774948.html",
-  "date": "2026-11-18",
-  "section": 1,
-  "posted": "2026-11-20"
- },
- {
-  "title": "G-STAR 2026开幕：AI角色聊天应用Crack成史上首个非游戏类主赞助商",
-  "url": "https://www.invenglobal.com/articles/28742/what-to-see-at-g-star-2026-what-to-watch-from-home",
-  "date": "2026-11-17",
-  "section": 2,
-  "posted": "2026-11-20"
- },
- {
-  "title": "Unity联合OpenAI、Meshy举办AI游戏创作赛，三支团队在G-STAR开幕前夜摘冠",
-  "url": "https://www.invenglobal.com/articles/28843/three-winning-games-selected-at-unity-ai-game-jam-joined-by-unity-openai-and-meshy",
-  "date": "2026-11-19",
-  "section": 2,
-  "posted": "2026-11-20"
- },
- {
-  "title": "Wrtn创始人：AI聊天应用Crack原创IP或联合专业团队进军游戏领域",
-  "url": "https://www.invenglobal.com/articles/28850/wrtn-ceo-seyoung-lee-crack-ip-can-expand-into-games-with-specialized-partners",
-  "date": "2026-11-19",
-  "section": 2,
-  "posted": "2026-11-20"
- },
- {
-  "title": "3D生成AI平台Tripo AI登陆G-STAR大众展区，拓展独立开发者与学生用户",
-  "url": "https://www.invenglobal.com/articles/28886/making-3d-modeling-easy-for-everyone-tripo-ai-expands-reach-to-b2c",
-  "date": "2026-11-19",
-  "section": 2,
-  "posted": "2026-11-20"
- },
- {
-  "title": "G-CON对谈：导演张伉准、李炳宪谈AI时代的台词创作——\"成败都要靠自己\"",
-  "url": "https://www.invenglobal.com/articles/28849/whether-it-succeeds-or-flops-its-by-my-own-hand-jang-hang-jun-and-lee-byeong-heon-on-the-flavor-of-dialogue-in-the-ai-era",
-  "date": "2026-11-19",
-  "section": 2,
-  "posted": "2026-11-20"
- },
- {
-  "title": "阿里云发布旗舰模型Qwen4-Max，官方称支持游戏开发与3D建模场景",
-  "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max",
-  "date": "2026-11-16",
-  "section": 2,
-  "posted": "2026-11-20"
- },
- {
-  "title": "miHoYo发布通用游戏AI智能体\"Gamer\"：读屏操作键鼠，自动化测试《崩坏：星穹铁道》",
-  "url": "https://arxiv.org/abs/2611.18397",
-  "date": "2026-11-13",
-  "section": 2,
-  "posted": "2026-11-20"
- },
- {
-  "title": "传奇设计师约翰·罗梅洛谈AI：移动平台充斥AI生成\"垃圾\"游戏，设计质量比以往更重要",
-  "url": "https://www.videogameschronicle.com/news/now-more-than-ever-its-about-design-john-romero-loves-that-games-are-easier-to-make-but-warns-most-are-trash/",
-  "date": "2026-11-20",
-  "section": 2,
-  "posted": "2026-11-20"
- },
- {
-  "title": "独立开发者将樱井政博257期游戏开发讲解视频字幕打造成AI智能体技能包",
-  "url": "https://www.ithome.com/1/030/228.htm",
-  "date": "2026-11-20",
-  "section": 2,
-  "posted": "2026-11-20"
- },
- {
-  "title": "釜山游戏法学研讨会聚焦AI聊天应用监管空白：Crack、zeta或游离于游戏用户保护之外",
-  "url": "https://www.invenglobal.com/articles/28894/legal-experts-re-examine-boundaries-of-games-surrounding-ai-chat-apps-and-private-server-users",
-  "date": "2026-11-20",
-  "section": 2,
-  "posted": "2026-11-20"
- },
- {
-  "title": "韩国游戏赠品禁令推高营销成本逾1.4万亿韩元，AI聊天应用用户保护现空白",
-  "url": "https://www.invenglobal.com/articles/28895/butterfly-effect-of-giveaway-regulations-from-14-trillion-won-in-ad-costs-to-ai-protection-gaps",
-  "date": "2026-11-20",
-  "section": 2,
-  "posted": "2026-11-20"
- },
- {
-  "title": "《极限竞速：地平线6》玩家偶遇已故好友的Drivatar AI车手，再度\"并肩驾车\"",
-  "url": "https://www.ithome.com/1/030/231.htm",
-  "date": "2026-11-20",
-  "section": 2,
-  "posted": "2026-11-20"
- },
- {
-  "title": "据报道】Sensor Tower估算：《GTA 6》首日卖出约2458万份，收入达23.6亿美元",
-  "url": "https://www.videogameschronicle.com/news/gta-6-sold-around-25-million-copies-and-made-2-36-billion-in-its-first-day-estimates-suggest/",
-  "date": "2026-11-20",
-  "section": 3,
-  "posted": "2026-11-20"
- },
- {
-  "title": "美国参议院就Roblox儿童安全问题举行听证，多名自称遭诱骗受害者出席作证",
-  "url": "https://www.pocketgamer.biz/roblox-faces-senate-hearing-as-alleged-grooming-survivors-testify/",
-  "date": "2026-11-20",
-  "section": 3,
-  "posted": "2026-11-20"
- },
- {
-  "title": "香港独立工作室猫见茶财务告急：公司账户仅余552元，靠创始人垫款度日",
-  "url": "https://www.chuapp.com/article/291775.html",
-  "date": "2026-11-20",
-  "section": 3,
-  "posted": "2026-11-20"
- },
- {
-  "title": "育碧财报：《刺客信条：黑旗重制版》销量超预期，诺兰新片带动《奥德赛》回暖",
-  "url": "https://www.videogameschronicle.com/news/ubisoft-pins-strong-assassins-creed-sales-on-black-flag-resynced-and-nolans-odyssey/",
-  "date": "2026-11-19",
-  "section": 3,
-  "posted": "2026-11-20"
- },
- {
-  "title": "《怪物猎人：崛起》将于11月24日通过Netflix Games登陆手机",
-  "url": "https://www.pocketgamer.biz/monster-hunter-rise-coming-to-mobile-via-netflix-games-on-november-24th/",
-  "date": "2026-11-19",
-  "section": 3,
-  "posted": "2026-11-20"
- },
- {
-  "title": "苹果公布2026年App Store年度大奖45强，《明日方舟：终末地》《燕云十六声》入围iPad游戏类",
-  "url": "https://www.pocketgamer.biz/apple-reveals-45-finalists-for-2026-app-store-awards/",
-  "date": "2026-11-19",
-  "section": 3,
-  "posted": "2026-11-20"
- },
- {
-  "title": "网易三季报：《燕云十六声》全球玩家破1亿，《无限大》定档2027年1月15日",
-  "url": "https://www.youxituoluo.com/535078.html",
-  "date": "2026-11-19",
-  "section": 3,
-  "posted": "2026-11-20"
- },
- {
-  "title": "腾讯Q3财报：游戏收入665亿元，《三角洲行动》日活跃账户数创纪录突破5800万",
-  "url": "https://www.youxituoluo.com/535077.html",
-  "date": "2026-11-19",
-  "section": 3,
-  "posted": "2026-11-20"
- },
- {
-  "title": "欧盟《数字公平法案》草案公开征求意见，征询期至2027年1月14日",
-  "url": "https://www.pocketgamer.biz/have-your-say-feedback-on-the-eus-digital-fairness-act-proposal-is-open-until-january-14th/",
-  "date": "2026-11-19",
-  "section": 3,
-  "posted": "2026-11-20"
- },
- {
-  "title": "TIGA游戏产业大奖2026揭晓，IO Interactive《007：第一道光》获年度游戏",
-  "url": "https://www.pocketgamer.biz/dovetail-games-wins-four-awards-at-tiga-games-industry-awards-2026/",
-  "date": "2026-11-19",
-  "section": 3,
-  "posted": "2026-11-20"
- },
- {
-  "title": "前Take-Two CEO费德：《GTA 6》将是AI时代前夜最后一部\"传统\"3A大作",
-  "url": "https://www.ithome.com/1/030/238.htm",
-  "date": "2026-11-20",
-  "section": 1,
-  "posted": "2026-11-20"
- },
- {
   "title": "欧洲多国游戏工会联合发布宣言，警告生成式AI\"失控使用\"正在伤害行业",
   "url": "https://www.gamedeveloper.com/production/europe-s-game-worker-unions-publish-a-manifesto-warning-against-unchecked-ai-usage",
   "date": "2026-11-17",
@@ -2063,5 +1867,96 @@
   "date": "2026-12-04",
   "section": 3,
   "posted": "2026-12-04"
+ },
+ {
+  "title": "《王国风云3》总监承认用AI撰写新DLC文本且未经审核，引发玩家不满",
+  "url": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+  "date": "2026-12-05",
+  "section": 1,
+  "posted": "2026-12-05"
+ },
+ {
+  "title": "手游公司Playtika今年第二次裁员15%，CEO称转向AI驱动的精简团队",
+  "url": "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
+  "date": "2026-12-04",
+  "section": 1,
+  "posted": "2026-12-05"
+ },
+ {
+  "title": "字节跳动PICO发布Space Pro头显，AI生成式拍摄工具Seedance Space同步上线",
+  "url": "https://vr.org/articles/pico-space-pro-china-launch-15999-yuan-264-grams-no-us-date-2026",
+  "date": "2026-12-02",
+  "section": 1,
+  "posted": "2026-12-05"
+ },
+ {
+  "title": "更新】米哈游《星布谷地》全球公测上线，AI NPC\"娜洛\"成焦点（此前仅为预下载）",
+  "url": "https://planet.hoyoverse.com/en-us/news",
+  "date": "2026-12-04",
+  "section": 1,
+  "posted": "2026-12-05"
+ },
+ {
+  "title": "AMD确认正开发神经渲染技术以对标NVIDIA DLSS 5",
+  "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
+  "date": "2026-12-04",
+  "section": 1,
+  "posted": "2026-12-05"
+ },
+ {
+  "title": "《庄园领主》独立开发者说明为何未使用AI配音演员",
+  "url": "https://www.pcgamer.com/games/city-builder/manor-lords-developer-reveals-that-he-doesnt-use-ai-voice-actors-because-theres-a-better-option-and-it-turned-out-really-well/",
+  "date": "2026-12-01",
+  "section": 2,
+  "posted": "2026-12-05"
+ },
+ {
+  "title": "《PC Gamer》母公司Future财报亏损2.02亿英镑，称正减少对谷歌流量依赖",
+  "url": "https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss",
+  "date": "2026-12-03",
+  "section": 2,
+  "posted": "2026-12-05"
+ },
+ {
+  "title": "AWS re:Invent 2026：亚马逊称AI已成游戏制作常规环节，举Roblox为例",
+  "url": "https://www.iphoneincanada.ca/2026/12/02/aws-ai-games-get-made/",
+  "date": "2026-12-02",
+  "section": 2,
+  "posted": "2026-12-05"
+ },
+ {
+  "title": "Twitch任命Stephen Gillett为新任CEO，现任CEO Dan Clancy将卸任",
+  "url": "https://www.pocketgamer.biz/twitch-names-stephen-gillett-as-new-ceo/",
+  "date": "2026-12-04",
+  "section": 3,
+  "posted": "2026-12-05"
+ },
+ {
+  "title": "《怪物猎人：荒野》正式登陆Nintendo Switch 2",
+  "url": "https://www.nintendo.com/games/detail/monster-hunter-wilds-switch-2",
+  "date": "2026-12-04",
+  "section": 3,
+  "posted": "2026-12-05"
+ },
+ {
+  "title": "Nightdive Studios公布经典PS1射击游戏《Alien Trilogy》重制版",
+  "url": "https://www.videogameschronicle.com/news/classic-ps1-shooter-alien-trilogy-is-getting-a-remaster-by-nightdive-studios/",
+  "date": "2026-12-04",
+  "section": 3,
+  "posted": "2026-12-05"
+ },
+ {
+  "title": "亚马逊公布12月Prime会员六款免费游戏，含《战锤40000：星际战士》",
+  "url": "https://www.videogameschronicle.com/news/amazon-primes-six-free-games-for-december-include-warhammer-40000-space-marine/",
+  "date": "2026-12-04",
+  "section": 3,
+  "posted": "2026-12-05"
+ },
+ {
+  "title": "土耳其手游工作室Machina Games完成525万美元种子轮融资",
+  "url": "https://www.pocketgamer.biz/machina-games-raises-525m-seed-round-to-develop-puzzle-games/",
+  "date": "2026-12-04",
+  "section": 3,
+  "posted": "2026-12-05"
  }
 ]

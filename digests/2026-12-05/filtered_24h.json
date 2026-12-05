@@ -1,0 +1,216 @@
+{
+  "as_of": "2026-12-05",
+  "cutoff": "2026-12-04",
+  "window_days": 1,
+  "summary": {
+    "input_items": 9,
+    "denied_source": 0,
+    "in_window": 9,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 8,
+    "duplicate_clusters": 1,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 8,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 4,
+    "previously_covered_count": 4
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "HoYoverse《星生纪》（Petit Planet）正式全球上线",
+        "url": "https://www.pocketgamer.biz/hoyoverse-launches-petit-planet-worldwide/",
+        "date": "2026-12-04",
+        "summary": "HoYoverse 首款“宇宙田园生活”模拟游戏 Petit Planet 已在 PC、iOS 和 Android 平台全球同步上线，支持跨平台联机，免费游玩，并计划登陆 Nintendo Switch 2（2027年）。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "HoYoverse《星生纪》（Petit Planet）正式全球上线",
+          "url": "https://www.pocketgamer.biz/hoyoverse-launches-petit-planet-worldwide/",
+          "date": "2026-12-04",
+          "summary": "HoYoverse 首款“宇宙田园生活”模拟游戏 Petit Planet 已在 PC、iOS 和 Android 平台全球同步上线，支持跨平台联机，免费游玩，并计划登陆 Nintendo Switch 2（2027年）。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Twitch任命Stephen Gillett为新任CEO，现任CEO Dan Clancy将卸任",
+        "url": "https://www.pocketgamer.biz/twitch-names-stephen-gillett-as-new-ceo/",
+        "date": "2026-12-04",
+        "summary": "Twitch宣布任命Stephen Gillett为新任CEO，将于2027年1月接替已任职近四年的Dan Clancy；Gillett此前任职于Verily，并担任Discord董事会主席六年。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Twitch任命Stephen Gillett为新任CEO，现任CEO Dan Clancy将卸任",
+          "url": "https://www.pocketgamer.biz/twitch-names-stephen-gillett-as-new-ceo/",
+          "date": "2026-12-04",
+          "summary": "Twitch宣布任命Stephen Gillett为新任CEO，将于2027年1月接替已任职近四年的Dan Clancy；Gillett此前任职于Verily，并担任Discord董事会主席六年。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "《怪物猎人：荒野》正式登陆Nintendo Switch 2",
+        "url": "https://www.nintendo.com/games/detail/monster-hunter-wilds-switch-2",
+        "date": "2026-12-04",
+        "summary": "卡普空《怪物猎人：荒野》Switch 2版于12月4日正式发售，支持本地与跨平台联机，标准版定价39.99美元；扩展内容“Ascendance”计划2027年推出。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《怪物猎人：荒野》正式登陆Nintendo Switch 2",
+          "url": "https://www.nintendo.com/games/detail/monster-hunter-wilds-switch-2",
+          "date": "2026-12-04",
+          "summary": "卡普空《怪物猎人：荒野》Switch 2版于12月4日正式发售，支持本地与跨平台联机，标准版定价39.99美元；扩展内容“Ascendance”计划2027年推出。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《旅行青蛙·中国之旅》取消停运计划，与版权方达成新合作",
+        "url": "https://www.chuapp.com/article/291817.html",
+        "date": "2026-12-04",
+        "summary": "此前因IP授权到期宣布将于12月8日停服的《旅行青蛙·中国之旅》，运营方12月4日官宣与版权方达成新合作，取消停运安排，玩家账号数据保留，下载、注册及充值功能恢复。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《旅行青蛙·中国之旅》取消停运计划，与版权方达成新合作",
+          "url": "https://www.chuapp.com/article/291817.html",
+          "date": "2026-12-04",
+          "summary": "此前因IP授权到期宣布将于12月8日停服的《旅行青蛙·中国之旅》，运营方12月4日官宣与版权方达成新合作，取消停运安排，玩家账号数据保留，下载、注册及充值功能恢复。",
+          "section": 3
+        },
+        {
+          "title": "2026年度中国电竞产业年会发布年度报告：收入300.61亿元，用户超4.96亿",
+          "url": "https://www.chuapp.com/article/291817.html",
+          "date": "2026-12-04",
+          "summary": "2026年度中国电竞产业年会12月4日在北京召开，发布《2026年中国电子竞技产业报告》：全年电竞产业实际销售收入300.61亿元，用户规模超4.96亿人，用户增速放缓，直播收入占比达80.49%，行业提出从流量规模导向转向质量效益优先。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 2,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "AdHoc Studio确认《Dispatch》第二季开发中",
+        "url": "https://www.videogameschronicle.com/news/dispatch-season-2-is-in-development-adhoc-studio-has-confirmed/",
+        "date": "2026-12-04",
+        "summary": "AdHoc Studio在洛杉矶《Dispatch: Night Shift》音乐会上由主演Aaron Paul宣布，超级英雄职场喜剧游戏《Dispatch》第二季已进入开发，玩家在第一季中的选择将延续；该作首季上线10天销量突破100万份，至今已超500万份。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "AdHoc Studio确认《Dispatch》第二季开发中",
+          "url": "https://www.videogameschronicle.com/news/dispatch-season-2-is-in-development-adhoc-studio-has-confirmed/",
+          "date": "2026-12-04",
+          "summary": "AdHoc Studio在洛杉矶《Dispatch: Night Shift》音乐会上由主演Aaron Paul宣布，超级英雄职场喜剧游戏《Dispatch》第二季已进入开发，玩家在第一季中的选择将延续；该作首季上线10天销量突破100万份，至今已超500万份。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Nightdive Studios公布经典PS1射击游戏《Alien Trilogy》重制版",
+        "url": "https://www.videogameschronicle.com/news/classic-ps1-shooter-alien-trilogy-is-getting-a-remaster-by-nightdive-studios/",
+        "date": "2026-12-04",
+        "summary": "Nightdive Studios宣布将用其KEX引擎重制1996年PS1/Saturn/PC射击游戏《Alien Trilogy》，定名《Alien Trilogy: Definitive Edition》，计划2027年登陆PS5、Switch 2、Xbox Series X/S及PC等平台，支持原版与重制画面切换。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Nightdive Studios公布经典PS1射击游戏《Alien Trilogy》重制版",
+          "url": "https://www.videogameschronicle.com/news/classic-ps1-shooter-alien-trilogy-is-getting-a-remaster-by-nightdive-studios/",
+          "date": "2026-12-04",
+          "summary": "Nightdive Studios宣布将用其KEX引擎重制1996年PS1/Saturn/PC射击游戏《Alien Trilogy》，定名《Alien Trilogy: Definitive Edition》，计划2027年登陆PS5、Switch 2、Xbox Series X/S及PC等平台，支持原版与重制画面切换。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "亚马逊公布12月Prime会员六款免费游戏，含《战锤40K：星际战士》",
+        "url": "https://www.videogameschronicle.com/news/amazon-primes-six-free-games-for-december-include-warhammer-40000-space-marine/",
+        "date": "2026-12-04",
+        "summary": "亚马逊Prime Gaming（现更名Luna）公布12月六款免费PC游戏，包括《战锤40000：星际战士 大师制作版》和《Construction Simulator 3》等，玩家可通过Epic Games Store或GOG兑换码永久保留。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "亚马逊公布12月Prime会员六款免费游戏，含《战锤40K：星际战士》",
+          "url": "https://www.videogameschronicle.com/news/amazon-primes-six-free-games-for-december-include-warhammer-40000-space-marine/",
+          "date": "2026-12-04",
+          "summary": "亚马逊Prime Gaming（现更名Luna）公布12月六款免费PC游戏，包括《战锤40000：星际战士 大师制作版》和《Construction Simulator 3》等，玩家可通过Epic Games Store或GOG兑换码永久保留。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "土耳其手游工作室Machina Games完成525万美元种子轮融资",
+        "url": "https://www.pocketgamer.biz/machina-games-raises-525m-seed-round-to-develop-puzzle-games/",
+        "date": "2026-12-04",
+        "summary": "伊斯坦布尔及伦敦双基地手游工作室Machina Games完成525万美元种子轮融资，由E2VC、Arcadia和Play Ventures投资，用于开发新款益智类手游并推进原型到上线及长线运营。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "土耳其手游工作室Machina Games完成525万美元种子轮融资",
+          "url": "https://www.pocketgamer.biz/machina-games-raises-525m-seed-round-to-develop-puzzle-games/",
+          "date": "2026-12-04",
+          "summary": "伊斯坦布尔及伦敦双基地手游工作室Machina Games完成525万美元种子轮融资，由E2VC、Arcadia和Play Ventures投资，用于开发新款益智类手游并推进原型到上线及长线运营。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [
+    [
+      {
+        "title": "《旅行青蛙·中国之旅》取消停运计划，与版权方达成新合作",
+        "url": "https://www.chuapp.com/article/291817.html",
+        "date": "2026-12-04",
+        "summary": "此前因IP授权到期宣布将于12月8日停服的《旅行青蛙·中国之旅》，运营方12月4日官宣与版权方达成新合作，取消停运安排，玩家账号数据保留，下载、注册及充值功能恢复。",
+        "section": 3
+      },
+      {
+        "title": "2026年度中国电竞产业年会发布年度报告：收入300.61亿元，用户超4.96亿",
+        "url": "https://www.chuapp.com/article/291817.html",
+        "date": "2026-12-04",
+        "summary": "2026年度中国电竞产业年会12月4日在北京召开，发布《2026年中国电子竞技产业报告》：全年电竞产业实际销售收入300.61亿元，用户规模超4.96亿人，用户增速放缓，直播收入占比达80.49%，行业提出从流量规模导向转向质量效益优先。",
+        "section": 3
+      }
+    ]
+  ],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
