@@ -1,0 +1,232 @@
+{
+  "as_of": "2026-12-06",
+  "cutoff": "2026-11-29",
+  "window_days": 7,
+  "summary": {
+    "input_items": 7,
+    "denied_source": 0,
+    "in_window": 7,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 7,
+    "duplicate_clusters": 0,
+    "section1_count": 2,
+    "section2_count": 5,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 6,
+    "previously_covered_count": 1
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Epic Games在《堡垒之夜》UEFN v44.00中上线AI生成工具\"Unreal Canvas\"，可一键生成可玩角色",
+        "url": "https://dev.epicgames.com/documentation/en-us/fortnite/44-00-fortnite-ecosystem-updates-and-release-notes",
+        "date": "2026-12-05",
+        "summary": "Epic Games于12月5日随UEFN（Unreal Editor for Fortnite）v44.00版本正式上线\"Unreal Canvas\"，这是一个内嵌于编辑器的AI生成工作区，创作者可用文字提示或参考图直接生成角色、道具与环境素材，无需切换到外部工具。同一版本还推出\"自定义可玩角色\"功能，导入的网格体会自动适配《堡垒之夜》骨骼，官方称\"无需手动建模或绑骨\"。",
+        "section": 1,
+        "facts": [
+          "UEFN/《堡垒之夜》v44.00版本于2026年12月5日全球上线，Unreal Canvas是其核心新功能之一",
+          "Unreal Canvas默认集成的生成模型为第三方模型：图像生成使用Google的Nano Banana 2，3D网格生成使用Tripo（VAST）的Tripo3D；创作者也可接入自己的API密钥使用其他模型",
+          "官方默认模型额度为\"每位创作者每月生成配额\"，具体数额未披露",
+          "同版本推出\"自定义可玩角色\"（Custom Playable Characters）功能，基于新的Fort Player Template与Cosmetic API，生成/导入的网格体自动适配并绑定到《堡垒之夜》标准骨骼",
+          "自定义角色作为玩家主控角色的功能已\"生产就绪\"（production-ready）；但将自定义装扮应用于NPC守卫模板仍为\"实验性\"（Experimental）功能，使用该功能的创意岛屿暂无法发布",
+          "官方说明使用自定义玩家角色的岛屿，其Engagement Payout（参与度分成）资格会发生变化，具体细则另见Epic博客文章",
+          "该版本动画工具同步更新Rig Mapper与CrossRig（面部表情绑定自动映射工具），但release notes未将其与自定义角色功能直接关联"
+        ],
+        "background": "此前Epic已多次表态要把生成式AI\"深度集成\"进Unreal Engine 6与UEFN创作流程（包括此前宣布将Claude、Gemini等大模型嵌入引擎、放弃Blueprints转向AI辅助开发），Unreal Canvas是这一战略在《堡垒之夜》创作者生态中的首次大规模落地，目的是让没有3D建模/绑骨技能的创作者也能自制可玩角色资产，以扩充UEFN创意岛屿的内容供给。",
+        "results": "功能已在UEFN v44.00中全球正式上线（非测试版），自定义玩家角色功能被列为\"生产就绪\"，但应用于NPC的分支仍处实验阶段且无法发布；市场反馈与具体使用量尚无披露数据。"
+      },
+      "members": [
+        {
+          "title": "Epic Games在《堡垒之夜》UEFN v44.00中上线AI生成工具\"Unreal Canvas\"，可一键生成可玩角色",
+          "url": "https://dev.epicgames.com/documentation/en-us/fortnite/44-00-fortnite-ecosystem-updates-and-release-notes",
+          "date": "2026-12-05",
+          "summary": "Epic Games于12月5日随UEFN（Unreal Editor for Fortnite）v44.00版本正式上线\"Unreal Canvas\"，这是一个内嵌于编辑器的AI生成工作区，创作者可用文字提示或参考图直接生成角色、道具与环境素材，无需切换到外部工具。同一版本还推出\"自定义可玩角色\"功能，导入的网格体会自动适配《堡垒之夜》骨骼，官方称\"无需手动建模或绑骨\"。",
+          "section": 1,
+          "facts": [
+            "UEFN/《堡垒之夜》v44.00版本于2026年12月5日全球上线，Unreal Canvas是其核心新功能之一",
+            "Unreal Canvas默认集成的生成模型为第三方模型：图像生成使用Google的Nano Banana 2，3D网格生成使用Tripo（VAST）的Tripo3D；创作者也可接入自己的API密钥使用其他模型",
+            "官方默认模型额度为\"每位创作者每月生成配额\"，具体数额未披露",
+            "同版本推出\"自定义可玩角色\"（Custom Playable Characters）功能，基于新的Fort Player Template与Cosmetic API，生成/导入的网格体自动适配并绑定到《堡垒之夜》标准骨骼",
+            "自定义角色作为玩家主控角色的功能已\"生产就绪\"（production-ready）；但将自定义装扮应用于NPC守卫模板仍为\"实验性\"（Experimental）功能，使用该功能的创意岛屿暂无法发布",
+            "官方说明使用自定义玩家角色的岛屿，其Engagement Payout（参与度分成）资格会发生变化，具体细则另见Epic博客文章",
+            "该版本动画工具同步更新Rig Mapper与CrossRig（面部表情绑定自动映射工具），但release notes未将其与自定义角色功能直接关联"
+          ],
+          "background": "此前Epic已多次表态要把生成式AI\"深度集成\"进Unreal Engine 6与UEFN创作流程（包括此前宣布将Claude、Gemini等大模型嵌入引擎、放弃Blueprints转向AI辅助开发），Unreal Canvas是这一战略在《堡垒之夜》创作者生态中的首次大规模落地，目的是让没有3D建模/绑骨技能的创作者也能自制可玩角色资产，以扩充UEFN创意岛屿的内容供给。",
+          "results": "功能已在UEFN v44.00中全球正式上线（非测试版），自定义玩家角色功能被列为\"生产就绪\"，但应用于NPC的分支仍处实验阶段且无法发布；市场反馈与具体使用量尚无披露数据。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《PUBG》创作者工作室PlayerUnknown Productions确认已破产，机器学习\"地球级\"世界生成项目夭折",
+        "url": "https://kotaku.com/pubg-creators-independent-studio-has-filed-for-bankruptcy-2001003374",
+        "date": "2026-12-03",
+        "summary": "《PUBG》创作者Brendan Greene的独立工作室PlayerUnknown Productions已于8月18日依荷兰法律正式宣告破产并基本停止运营，Kotaku于12月3日独家确认此事。该工作室旗下《Preface: Undiscovered World》曾是展示\"地球级\"机器学习世界生成技术的技术演示，其第二作《Prologue: Go Wayback!》因销量不及预期、2025年全年未能引入新投资而耗尽资金；第三部作品、30%完成度的\"3D互联网\"项目《Artemis》随之夭折。",
+        "section": 2,
+        "facts": [],
+        "background": "",
+        "results": ""
+      },
+      "members": [
+        {
+          "title": "《PUBG》创作者工作室PlayerUnknown Productions确认已破产，机器学习\"地球级\"世界生成项目夭折",
+          "url": "https://kotaku.com/pubg-creators-independent-studio-has-filed-for-bankruptcy-2001003374",
+          "date": "2026-12-03",
+          "summary": "《PUBG》创作者Brendan Greene的独立工作室PlayerUnknown Productions已于8月18日依荷兰法律正式宣告破产并基本停止运营，Kotaku于12月3日独家确认此事。该工作室旗下《Preface: Undiscovered World》曾是展示\"地球级\"机器学习世界生成技术的技术演示，其第二作《Prologue: Go Wayback!》因销量不及预期、2025年全年未能引入新投资而耗尽资金；第三部作品、30%完成度的\"3D互联网\"项目《Artemis》随之夭折。",
+          "section": 2,
+          "facts": [],
+          "background": "",
+          "results": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "【更新】NVIDIA公布《流放之路2》12月11日正式版上线日期，新增多款游戏DLSS支持",
+        "url": "https://www.nvidia.com/en-us/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/",
+        "date": "2026-12-03",
+        "summary": "NVIDIA官方博客确认《流放之路2》将于12月11日结束抢先体验并转为正式版（同时免费开放），支持DLSS超分辨率、DLAA及NVIDIA Reflex（宣称可降低PC端延迟最高57%）；此前NVIDIA已于12月1日发布专门适配该作的621.47 Game Ready驱动。同一篇官方公告还新增多款游戏DLSS支持：《雷曼：传奇携手合作版重制》支持DLSS多帧生成，《NBA 2K27》接入DLSS 5的3D引导神经渲染技术，《沙丘：觉醒》免费资料片同样支持动态多帧生成。",
+        "section": 2,
+        "facts": [],
+        "background": "",
+        "results": ""
+      },
+      "members": [
+        {
+          "title": "【更新】NVIDIA公布《流放之路2》12月11日正式版上线日期，新增多款游戏DLSS支持",
+          "url": "https://www.nvidia.com/en-us/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/",
+          "date": "2026-12-03",
+          "summary": "NVIDIA官方博客确认《流放之路2》将于12月11日结束抢先体验并转为正式版（同时免费开放），支持DLSS超分辨率、DLAA及NVIDIA Reflex（宣称可降低PC端延迟最高57%）；此前NVIDIA已于12月1日发布专门适配该作的621.47 Game Ready驱动。同一篇官方公告还新增多款游戏DLSS支持：《雷曼：传奇携手合作版重制》支持DLSS多帧生成，《NBA 2K27》接入DLSS 5的3D引导神经渲染技术，《沙丘：觉醒》免费资料片同样支持动态多帧生成。",
+          "section": 2,
+          "facts": [],
+          "background": "",
+          "results": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《桌面模拟器》开发商回应\"AI开发\"质疑：2.0版本\"零AI资产\"",
+        "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+        "date": "2026-12-06",
+        "summary": "《桌面模拟器》（Tabletop Simulator）开发商Berserk Games在其大型2.0更新（界面重做、付费模组市场等）发布后引发部分社区成员怀疑该更新用AI\"糊弄\"制作，开发者随后公开声明游戏\"零AI资产\"。该报道由PC Gamer记者Rick Lane于12月6日发布，是本周内生成式AI引发的又一起开发者与玩家社区信任摩擦事件。",
+        "section": 2,
+        "facts": [],
+        "background": "",
+        "results": ""
+      },
+      "members": [
+        {
+          "title": "《桌面模拟器》开发商回应\"AI开发\"质疑：2.0版本\"零AI资产\"",
+          "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+          "date": "2026-12-06",
+          "summary": "《桌面模拟器》（Tabletop Simulator）开发商Berserk Games在其大型2.0更新（界面重做、付费模组市场等）发布后引发部分社区成员怀疑该更新用AI\"糊弄\"制作，开发者随后公开声明游戏\"零AI资产\"。该报道由PC Gamer记者Rick Lane于12月6日发布，是本周内生成式AI引发的又一起开发者与玩家社区信任摩擦事件。",
+          "section": 2,
+          "facts": [],
+          "background": "",
+          "results": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯游戏公共技术线亮相SIGGRAPH Asia 2026：发布AI原生3DGS游戏引擎MagicLomix",
+        "url": "https://news.bjd.com.cn/2026/12/04/12054761.shtml",
+        "date": "2026-12-04",
+        "summary": "SIGGRAPH Asia 2026于12月2日至4日在吉隆坡举行，腾讯游戏公共技术线前沿渲染团队负责人李超介绍了自研的AI原生3D高斯泼溅（3DGS）游戏引擎MagicLomix。团队从零重建渲染架构，原生支持高斯泼溅并兼容传统三角网格、材质光影系统，在消费级显卡上可实现百帧级实时渲染，支持数千万级高斯球的大场景；配套美术工具链可从照片、视频重建资产，并支持自然语言指令调用智能体完成编辑。腾讯将其定位为整合传统引擎、DCC工具与生成式AI模型的端到端游戏研发工作台。",
+        "section": 1,
+        "facts": [
+          "会议时间地点：2026年12月2日至4日，马来西亚吉隆坡会展中心。",
+          "演讲者：腾讯游戏前沿渲染团队负责人李超，演讲题为《Making Gaussian Splats Playable: The First AI-Native Game Engine for 3DGS》。",
+          "技术架构：从零重建渲染架构，支持硬件光栅化与计算着色器双渲染路径，支持HDR输出，可将三角网格与高斯泼溅资产混合渲染于同一场景。",
+          "性能：据报道在消费级GPU上可达到约百帧实时渲染，并能承载数千万级高斯球的大场景。",
+          "工具链：提供面向美术人员的3DGS工具链，可从照片、视频等重建资产，支持清理、调色、分层编辑与撤销/重做；美术人员还可用自然语言指令调用MagicLomix Agent完成编辑。",
+          "同场腾讯游戏公共技术线还就角色动画（Motus管线）、实时渲染、三维表达、场景推演等方向进行了多场技术分享。"
+        ],
+        "background": "腾讯游戏此前已在GDC 2026展示渲染方案MagicDawn，并在ChinaJoy 2026上集中展出MagicDawn、MagicLomix、Code Craft（代号Craft）和LAP拉普四款自研AI工具，覆盖渲染、3D创作、游戏生成、资产生产等环节，MagicLomix当时被定位为面向高质量3D游戏的创作交流平台。此次SIGGRAPH Asia亮相进一步明确了其作为AI原生3DGS游戏引擎的技术路线，解决了高斯泼溅资产难以融入传统游戏开发管线（材质、光照、阴影系统）的行业痛点。",
+        "results": "媒体报道称该引擎已具备在消费级硬件上流畅运行3DGS内容的能力，并可与现有工作室开发流程协同，标志着腾讯游戏在把「能看」的高斯泼溅技术转化为「能玩」的游戏内容方面取得阶段性进展；具体商用化时间表尚未公布。"
+      },
+      "members": [
+        {
+          "title": "腾讯游戏公共技术线亮相SIGGRAPH Asia 2026：发布AI原生3DGS游戏引擎MagicLomix",
+          "url": "https://news.bjd.com.cn/2026/12/04/12054761.shtml",
+          "date": "2026-12-04",
+          "summary": "SIGGRAPH Asia 2026于12月2日至4日在吉隆坡举行，腾讯游戏公共技术线前沿渲染团队负责人李超介绍了自研的AI原生3D高斯泼溅（3DGS）游戏引擎MagicLomix。团队从零重建渲染架构，原生支持高斯泼溅并兼容传统三角网格、材质光影系统，在消费级显卡上可实现百帧级实时渲染，支持数千万级高斯球的大场景；配套美术工具链可从照片、视频重建资产，并支持自然语言指令调用智能体完成编辑。腾讯将其定位为整合传统引擎、DCC工具与生成式AI模型的端到端游戏研发工作台。",
+          "section": 1,
+          "facts": [
+            "会议时间地点：2026年12月2日至4日，马来西亚吉隆坡会展中心。",
+            "演讲者：腾讯游戏前沿渲染团队负责人李超，演讲题为《Making Gaussian Splats Playable: The First AI-Native Game Engine for 3DGS》。",
+            "技术架构：从零重建渲染架构，支持硬件光栅化与计算着色器双渲染路径，支持HDR输出，可将三角网格与高斯泼溅资产混合渲染于同一场景。",
+            "性能：据报道在消费级GPU上可达到约百帧实时渲染，并能承载数千万级高斯球的大场景。",
+            "工具链：提供面向美术人员的3DGS工具链，可从照片、视频等重建资产，支持清理、调色、分层编辑与撤销/重做；美术人员还可用自然语言指令调用MagicLomix Agent完成编辑。",
+            "同场腾讯游戏公共技术线还就角色动画（Motus管线）、实时渲染、三维表达、场景推演等方向进行了多场技术分享。"
+          ],
+          "background": "腾讯游戏此前已在GDC 2026展示渲染方案MagicDawn，并在ChinaJoy 2026上集中展出MagicDawn、MagicLomix、Code Craft（代号Craft）和LAP拉普四款自研AI工具，覆盖渲染、3D创作、游戏生成、资产生产等环节，MagicLomix当时被定位为面向高质量3D游戏的创作交流平台。此次SIGGRAPH Asia亮相进一步明确了其作为AI原生3DGS游戏引擎的技术路线，解决了高斯泼溅资产难以融入传统游戏开发管线（材质、光照、阴影系统）的行业痛点。",
+          "results": "媒体报道称该引擎已具备在消费级硬件上流畅运行3DGS内容的能力，并可与现有工作室开发流程协同，标志着腾讯游戏在把「能看」的高斯泼溅技术转化为「能玩」的游戏内容方面取得阶段性进展；具体商用化时间表尚未公布。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯光子AI互动影游平台「造化工坊」上线一周已有661款作品",
+        "url": "https://tech.ifeng.com/c/8yVZCSlMa9z",
+        "date": "2026-12-01",
+        "summary": "腾讯光子工作室群于11月24日推出AI互动叙事创作与体验平台「造化工坊」，截至12月1日已上线661款互动影游类作品，题材涵盖恋爱、悬疑、科幻、古风等。移动端采用短视频信息流式浏览，关键节点由玩家选择走向不同支线与结局；PC端支持创作者发布与互相推荐作品，平台还设有肉鸽、卡牌、竞速、射击等小游戏。报道将其与腾讯11月初开源的AI原生引擎「天工引擎」、网易同期上线的「网易天马」互动剧App并列，视为国内大厂争相布局AI互动影游创作生态的最新动作。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "腾讯光子AI互动影游平台「造化工坊」上线一周已有661款作品",
+          "url": "https://tech.ifeng.com/c/8yVZCSlMa9z",
+          "date": "2026-12-01",
+          "summary": "腾讯光子工作室群于11月24日推出AI互动叙事创作与体验平台「造化工坊」，截至12月1日已上线661款互动影游类作品，题材涵盖恋爱、悬疑、科幻、古风等。移动端采用短视频信息流式浏览，关键节点由玩家选择走向不同支线与结局；PC端支持创作者发布与互相推荐作品，平台还设有肉鸽、卡牌、竞速、射击等小游戏。报道将其与腾讯11月初开源的AI原生引擎「天工引擎」、网易同期上线的「网易天马」互动剧App并列，视为国内大厂争相布局AI互动影游创作生态的最新动作。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "中国新兴职业观察：「AI陪伴游戏制作人」浮现，预计2028年中国AI情感陪伴市场将超595亿元",
+        "url": "https://www.chinanews.com/sh/2026/12-02/10741420.shtml",
+        "date": "2026-12-02",
+        "summary": "中新网报道了「AI陪伴游戏制作人」这一新兴职业，以在研游戏《代号如意》制作人木鱼为例，介绍其兼具项目负责人与AI产品经理双重角色的工作方式，涉及语音选角、Unity实测、版本规划及AI生成的「玲珑镜」内心独白玩法设计等。报道引用中研普华产业研究院数据称，中国AI情感陪伴市场规模预计2028年将突破595亿元，年复合增长率最高达148.74%，反映出AI陪伴类游戏正在中国催生新的职业形态与市场预期。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "中国新兴职业观察：「AI陪伴游戏制作人」浮现，预计2028年中国AI情感陪伴市场将超595亿元",
+          "url": "https://www.chinanews.com/sh/2026/12-02/10741420.shtml",
+          "date": "2026-12-02",
+          "summary": "中新网报道了「AI陪伴游戏制作人」这一新兴职业，以在研游戏《代号如意》制作人木鱼为例，介绍其兼具项目负责人与AI产品经理双重角色的工作方式，涉及语音选角、Unity实测、版本规划及AI生成的「玲珑镜」内心独白玩法设计等。报道引用中研普华产业研究院数据称，中国AI情感陪伴市场规模预计2028年将突破595亿元，年复合增长率最高达148.74%，反映出AI陪伴类游戏正在中国催生新的职业形态与市场预期。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

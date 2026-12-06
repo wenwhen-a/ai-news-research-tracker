@@ -1,0 +1,197 @@
+{
+  "as_of": "2026-12-06",
+  "cutoff": "2026-12-05",
+  "window_days": 1,
+  "summary": {
+    "input_items": 19,
+    "denied_source": 0,
+    "in_window": 1,
+    "out_of_window": 18,
+    "invalid_date": 0,
+    "unique_after_dedup": 1,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 1,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 1,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Sensor Tower:2026年11月全球手游玩家消费约60亿美元,环比下降3.8%",
+        "url": "https://sensortower.com/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-november-2026",
+        "date": "2026-12-05",
+        "summary": "据Sensor Tower最新月报,2026年11月全球App Store及Google Play手游玩家消费总额约60亿美元,环比下降3.8%,Roblox继续保持全球手游收入榜首位置,Free Fire为下载量冠军。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Sensor Tower:2026年11月全球手游玩家消费约60亿美元,环比下降3.8%",
+          "url": "https://sensortower.com/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-november-2026",
+          "date": "2026-12-05",
+          "summary": "据Sensor Tower最新月报,2026年11月全球App Store及Google Play手游玩家消费总额约60亿美元,环比下降3.8%,Roblox继续保持全球手游收入榜首位置,Free Fire为下载量冠军。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [
+    {
+      "title": "Twitch任命前谷歌高管Stephen Gillett为新任CEO,接替将卸任的Dan Clancy",
+      "url": "https://www.pocketgamer.biz/twitch-names-stephen-gillett-as-new-ceo/",
+      "date": "2026-12-03",
+      "summary": "亚马逊旗下游戏直播平台Twitch宣布任命前谷歌高管、Discord董事会主席Stephen Gillett为新任CEO,预计2027年1月上任,接替已在任近四年、即将离职的Dan Clancy。",
+      "section": 3,
+      "_date_parsed": "2026-12-03"
+    },
+    {
+      "title": "社交博彩游戏公司Playtika年内第二次裁员,拟裁减约15%员工",
+      "url": "https://www.pocketgamer.biz/playtika-to-lay-off-15-of-employees/",
+      "date": "2026-12-03",
+      "summary": "Playtika在监管文件中披露将裁减约15%员工(据报道约375-400人),CEO在内部信中称AI工具普及与成本结构调整是主要原因,此次裁员预计2026年底前基本完成。",
+      "section": 3,
+      "_date_parsed": "2026-12-03"
+    },
+    {
+      "title": "苹果公布2026年App Store Awards获奖名单,《BALL x PIT》获年度iPhone游戏",
+      "url": "https://www.pocketgamer.biz/apple-reveals-winners-of-the-2026-app-store-awards/",
+      "date": "2026-12-03",
+      "summary": "苹果公布2026年App Store Awards获奖名单,《BALL x PIT》获评年度iPhone游戏,《明日方舟:终末地》获年度iPad游戏,《PowerWash Simulator》获年度Apple Arcade游戏,此外还设有多个“文化影响力”游戏奖项。",
+      "section": 3,
+      "_date_parsed": "2026-12-03"
+    },
+    {
+      "title": "《糖果传奇》移动端终身内购收入突破150亿美元",
+      "url": "https://www.pocketgamer.biz/candy-crush-saga-crosses-15bn-in-lifetime-in-app-revenue/",
+      "date": "2026-12-03",
+      "summary": "动视暴雪旗下King工作室的经典消除游戏《糖果传奇》移动端终身内购流水正式突破150亿美元,继续保持史上最成功手游之一的地位。",
+      "section": 3,
+      "_date_parsed": "2026-12-03"
+    },
+    {
+      "title": "HoYoverse治愈系生活模拟新作《Petit Planet》PC、移动端全球上线",
+      "url": "https://www.pocketgamer.biz/hoyoverse-launches-petit-planet-worldwide/",
+      "date": "2026-12-04",
+      "summary": "《原神》开发商HoYoverse旗下生活模拟新作《Petit Planet》正式在PC(Epic商店)、iOS、Android端全球公测上线,此前预注册人数已突破1000万,Nintendo Switch 2版本定于2027年推出。",
+      "section": 3,
+      "_date_parsed": "2026-12-04"
+    },
+    {
+      "title": "据报道GTA6发售后移动策略游戏玩家流失最为严重",
+      "url": "https://www.pocketgamer.biz/mobile-strategy-games-see-biggest-player-declines-following-gta-6-launch/",
+      "date": "2026-12-04",
+      "summary": "据报道,数据机构Freecash统计显示《GTA6》发售一周内美、英两地移动策略类游戏玩家数降幅最大(美国降5.9%、英国降15.3%),而休闲益智类游戏玩家数不降反升,行业分析认为策略游戏依赖每日留存更易受冲击。",
+      "section": 3,
+      "_date_parsed": "2026-12-04"
+    },
+    {
+      "title": "土耳其手游工作室Machina Games完成525万美元种子轮融资",
+      "url": "https://www.pocketgamer.biz/machina-games-raises-525m-seed-round-to-develop-puzzle-games/",
+      "date": "2026-12-04",
+      "summary": "由前Lion Studios团队创立的伊斯坦布尔/伦敦手游解谜工作室Machina Games宣布完成525万美元种子轮融资,投资方包括E2VC、Arcadia和Play Ventures,资金将用于游戏从原型开发推进至上线及live运营阶段。",
+      "section": 3,
+      "_date_parsed": "2026-12-04"
+    },
+    {
+      "title": "行业观察:主权基金主导2026年游戏业并购大单,风投资本态度依旧谨慎",
+      "url": "https://www.pocketgamer.biz/who-is-buying-and-investing-and-who-isnt-in-games-in-2026/",
+      "date": "2026-12-03",
+      "summary": "据Aream & Co分析师在Wiggin Games Summit上披露,2026年第三季度游戏业并购交易总额达640亿美元,主要由沙特公共投资基金主导的550亿美元收购EA、60亿美元收购Moonton两笔大单驱动,同期私募股权活跃但风投机构对游戏赛道仍持谨慎态度。",
+      "section": 3,
+      "_date_parsed": "2026-12-03"
+    },
+    {
+      "title": "Roblox在Chrome浏览器端开启网页版游戏访问公测",
+      "url": "https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/",
+      "date": "2026-12-02",
+      "summary": "Roblox宣布在Chrome浏览器端开启网页版游戏访问公测,用户可免安装客户端直接在浏览器中游玩平台内容。",
+      "section": 3,
+      "_date_parsed": "2026-12-02"
+    },
+    {
+      "title": "《愤怒的小鸟》跨界联动《堡垒之夜》《Roblox》等平台,配合第三部电影宣传造势",
+      "url": "https://www.pocketgamer.biz/angry-birds-expands-to-fortnite-roblox-and-more-ahead-of-third-movie/",
+      "date": "2026-12-03",
+      "summary": "为配合《愤怒的小鸟》系列第三部电影上映,Rovio旗下IP将跨界登陆《堡垒之夜》《Roblox》等多个热门游戏平台进行联合推广。",
+      "section": 3,
+      "_date_parsed": "2026-12-03"
+    },
+    {
+      "title": "中东游戏加速器Exel by Merak开放第四期孵化申请",
+      "url": "https://www.pocketgamer.biz/exel-by-merak-opens-applications-for-fourth-gaming-accelerator-cohort/",
+      "date": "2026-12-03",
+      "summary": "面向中东及北非地区早期游戏创业团队的加速器项目Exel by Merak宣布开放第四期申请,将继续为入选团队提供资金与孵化支持。",
+      "section": 3,
+      "_date_parsed": "2026-12-03"
+    },
+    {
+      "title": "社交博彩公司SciPlay任命Matt Labbat为新任CEO兼执行副总裁",
+      "url": "https://www.pocketgamer.biz/sciplay-names-matt-labbat-ceo-and-executive-vice-president/",
+      "date": "2026-12-02",
+      "summary": "社交博彩游戏公司SciPlay宣布任命Matt Labbat为新任CEO兼执行副总裁,负责公司下一阶段业务发展。",
+      "section": 3,
+      "_date_parsed": "2026-12-02"
+    },
+    {
+      "title": "Crunchyroll Games《街头霸王:对决》将于2027年3月停止运营",
+      "url": "https://www.pocketgamer.biz/street-fighter-duel-to-end-service-in-march-2027/",
+      "date": "2026-12-02",
+      "summary": "Crunchyroll Games旗下手游《街头霸王:对决》(Street Fighter: Duel)宣布将于2027年3月正式终止运营及服务支持。",
+      "section": 3,
+      "_date_parsed": "2026-12-02"
+    },
+    {
+      "title": "Nexon经典IP手游《Elancia Mobile》正式上线,为“Nexon Replay”计划首部作品",
+      "url": "https://www.invenglobal.com/articles/29309/elancia-mobile-officially-launches-on-december-1",
+      "date": "2026-12-01",
+      "summary": "由GameDuo开发的《Elancia Mobile》正式在iOS、Android及PC(GameDuo Launcher)上线,将Nexon 1999年经典PC网游《Elancia》移植至移动端,是Nexon向外部团队开放经典IP授权的“Nexon Replay”计划首部作品。",
+      "section": 3,
+      "_date_parsed": "2026-12-01"
+    },
+    {
+      "title": "据报道手游工作室Fenris Creations裁减雷克雅未克团队并提议裁撤伦敦岗位",
+      "url": "https://www.pocketgamer.biz/fenris-creations-cuts-reykjavik-team-and-proposes-london-layoffs/",
+      "date": "2026-12-01",
+      "summary": "据报道,游戏工作室Fenris Creations裁减了其雷克雅未克团队,并提议在伦敦办公室进一步裁员。",
+      "section": 3,
+      "_date_parsed": "2026-12-01"
+    },
+    {
+      "title": "波兰上市手游公司Huuuge Games广告及内购收入下滑,但D2C渠道收入创纪录",
+      "url": "https://www.pocketgamer.biz/ad-revenue-and-player-spending-decline-at-huuuge-games-but-d2c-reaches-record-high/",
+      "date": "2026-12-01",
+      "summary": "波兰上市手游公司Huuuge Games披露最新经营数据,广告收入及玩家内购消费双双下滑,但其直接面向消费者(D2C)渠道收入创下历史新高。",
+      "section": 3,
+      "_date_parsed": "2026-12-01"
+    },
+    {
+      "title": "电竞组织ENVY获体育投资人注资,组建Houston Empire出战2027年COD联赛",
+      "url": "https://dotesports.com/call-of-duty/news/envy-g2-minnesota-cdl-slot-houston-empire",
+      "date": "2026-12-02",
+      "summary": "电竞组织ENVY宣布收购G2 Minnesota在Call of Duty联赛的席位,组建新战队Houston Empire出战2027赛季,Dundon、Molthan两家体育投资方将为新战队提供资金及商业运营支持。",
+      "section": 3,
+      "_date_parsed": "2026-12-02"
+    },
+    {
+      "title": "德国老牌工作室Yager Development在柏林申请破产保护,腾讯为控股股东",
+      "url": "https://www.invenglobal.com/articles/29283/yager-development-files-for-insolvency-in-berlin",
+      "date": "2026-11-30",
+      "summary": "《特殊行动:一线生机》开发商、腾讯自2021年起控股的德国柏林工作室Yager Development已申请破产保护,约80名员工受到影响,法院已指派临时破产管理人评估重组或清算,此次申请仅涉及母公司,不包括其发行子公司。",
+      "section": 3,
+      "_date_parsed": "2026-11-30"
+    }
+  ],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
