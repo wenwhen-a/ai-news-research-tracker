@@ -1,0 +1,13 @@
+**[新闻 1] Epic Games在《堡垒之夜》UEFN v44.00中上线AI生成工具"Unreal Canvas"，可一键生成可玩角色**
+- **日期：** 2026-12-05
+- **来源链接：** <https://dev.epicgames.com/documentation/en-us/fortnite/44-00-fortnite-ecosystem-updates-and-release-notes>
+- **核心事实：**
+  - UEFN（Unreal Editor for Fortnite）v44.00版本于2026年12月5日全球上线，核心新功能是内嵌编辑器的AI生成工作区"Unreal Canvas"，创作者可用文字提示或参考图直接生成角色、道具与环境素材。
+  - Unreal Canvas默认集成的生成模型为第三方模型：图像生成使用Google的Nano Banana 2，3D网格生成使用Tripo（VAST）的Tripo3D；创作者也可接入自己的API密钥使用其他模型，官方默认额度为"每位创作者每月生成配额"，具体数额未披露。
+  - 同版本推出"自定义可玩角色"（Custom Playable Characters）功能，基于新的Fort Player Template与Cosmetic API，生成或导入的网格体会自动适配并绑定到《堡垒之夜》标准骨骼。
+  - 自定义角色作为玩家主控角色的功能已"生产就绪"（production-ready）；但将自定义装扮应用于NPC守卫模板仍为"实验性"（Experimental）功能，使用该功能的创意岛屿暂无法发布。
+  - 官方说明使用自定义玩家角色的岛屿，其Engagement Payout（参与度分成）资格会发生变化；同版本动画工具同步更新了Rig Mapper与CrossRig面部表情绑定自动映射工具。
+- **背景与起因：**
+  - Epic此前已多次表态要把生成式AI"深度集成"进Unreal Engine 6与UEFN创作流程，Unreal Canvas是这一战略在《堡垒之夜》创作者生态中的首次大规模落地，目的是让没有3D建模/绑骨技能的创作者也能自制可玩角色资产，以扩充UEFN创意岛屿的内容供给。
+- **结果与进展：**
+  - 功能已在UEFN v44.00中全球正式上线（非测试版），自定义玩家角色功能被列为"生产就绪"，但应用于NPC的分支仍处实验阶段且无法发布；市场反馈与具体使用量尚无披露数据。
