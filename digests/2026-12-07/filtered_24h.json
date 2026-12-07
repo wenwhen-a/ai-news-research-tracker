@@ -1,0 +1,272 @@
+{
+  "as_of": "2026-12-07",
+  "cutoff": "2026-12-06",
+  "window_days": 1,
+  "summary": {
+    "input_items": 12,
+    "denied_source": 0,
+    "in_window": 12,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 12,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 12,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 12,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Cognition acquires Talofa Games, expands into games industry",
+        "url": "https://www.pocketgamer.biz/cognition-acquires-talofa-games-with-expansion-into-games-industry/",
+        "date": "2026-12-07",
+        "summary": "AI软件公司Cognition收购了健身游戏开发商Talofa Games(代表作《Monster Walk》《Run Legends》),Talofa创始人Jenny Xu将领导Cognition新设立的游戏部门Devin for Gaming。收购金额未披露,消息紧跟在Cognition披露超30亿美元融资之后。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Cognition acquires Talofa Games, expands into games industry",
+          "url": "https://www.pocketgamer.biz/cognition-acquires-talofa-games-with-expansion-into-games-industry/",
+          "date": "2026-12-07",
+          "summary": "AI软件公司Cognition收购了健身游戏开发商Talofa Games(代表作《Monster Walk》《Run Legends》),Talofa创始人Jenny Xu将领导Cognition新设立的游戏部门Devin for Gaming。收购金额未披露,消息紧跟在Cognition披露超30亿美元融资之后。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "英国政府要求游戏行业加强儿童开箱(loot box)保护措施",
+        "url": "https://www.pocketgamer.biz/uk-government-demands-stronger-loot-box-protections-for-children/",
+        "date": "2026-12-07",
+        "summary": "英国政府在一项由文化媒体体育部(DCMS)委托的独立研究显示现有保护措施不足后,要求游戏行业强化开箱保护机制。各方商定了涵盖年龄核实、风险提示、信息透明和监测的四点计划,由行业组织Ukie牵头落实。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "英国政府要求游戏行业加强儿童开箱(loot box)保护措施",
+          "url": "https://www.pocketgamer.biz/uk-government-demands-stronger-loot-box-protections-for-children/",
+          "date": "2026-12-07",
+          "summary": "英国政府在一项由文化媒体体育部(DCMS)委托的独立研究显示现有保护措施不足后,要求游戏行业强化开箱保护机制。各方商定了涵盖年龄核实、风险提示、信息透明和监测的四点计划,由行业组织Ukie牵头落实。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Fortnite携Drake演唱会刷新平台纪录,吸引超1900万玩家",
+        "url": "https://www.pocketgamer.biz/fortnite-sets-digital-concert-record-as-drake-event-draws-over-19m-players/",
+        "date": "2026-12-07",
+        "summary": "《Fortnite》名为\"Out of Time\"的Drake虚拟演唱会吸引超过1900万玩家参与,成为该游戏史上最大规模的线上活动,超越此前Travis Scott、Ariana Grande等演出纪录。活动同时为当前章节收官,并预告了新模式Fortnite Infinite。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Fortnite携Drake演唱会刷新平台纪录,吸引超1900万玩家",
+          "url": "https://www.pocketgamer.biz/fortnite-sets-digital-concert-record-as-drake-event-draws-over-19m-players/",
+          "date": "2026-12-07",
+          "summary": "《Fortnite》名为\"Out of Time\"的Drake虚拟演唱会吸引超过1900万玩家参与,成为该游戏史上最大规模的线上活动,超越此前Travis Scott、Ariana Grande等演出纪录。活动同时为当前章节收官,并预告了新模式Fortnite Infinite。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "移动游戏奖励应用Almedia旗下Freecash年内营收突破10亿美元",
+        "url": "https://www.pocketgamer.biz/almedia-surpasses-1bn-in-revenue-for-2026/",
+        "date": "2026-12-07",
+        "summary": "总部位于柏林的Almedia(旗下产品为奖励类应用Freecash)宣布2026年营收已突破10亿美元,公司称自2020年成立以来一直盈利且未接受外部投资。Freecash月活用户超900万,已向用户发放超5亿美元奖励。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "移动游戏奖励应用Almedia旗下Freecash年内营收突破10亿美元",
+          "url": "https://www.pocketgamer.biz/almedia-surpasses-1bn-in-revenue-for-2026/",
+          "date": "2026-12-07",
+          "summary": "总部位于柏林的Almedia(旗下产品为奖励类应用Freecash)宣布2026年营收已突破10亿美元,公司称自2020年成立以来一直盈利且未接受外部投资。Freecash月活用户超900万,已向用户发放超5亿美元奖励。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "EA扩大与Coda合作,为EA App新增25种本地支付方式",
+        "url": "https://www.pocketgamer.biz/ea-expands-coda-partnership-to-bring-25-local-payment-methods-to-ea-app/",
+        "date": "2026-12-07",
+        "summary": "Electronic Arts宣布扩大与支付服务商Coda的合作,通过其Codapay平台为亚洲及中东9个市场的EA App新增25种本地支付方式(如UPI、PayNow等)。Coda将承担商户记录(Merchant of Record)角色,处理税务与合规事务。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "EA扩大与Coda合作,为EA App新增25种本地支付方式",
+          "url": "https://www.pocketgamer.biz/ea-expands-coda-partnership-to-bring-25-local-payment-methods-to-ea-app/",
+          "date": "2026-12-07",
+          "summary": "Electronic Arts宣布扩大与支付服务商Coda的合作,通过其Codapay平台为亚洲及中东9个市场的EA App新增25种本地支付方式(如UPI、PayNow等)。Coda将承担商户记录(Merchant of Record)角色,处理税务与合规事务。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《Power Rangers: Battle for the Grid》突然宣布下架,月底关闭在线服务",
+        "url": "https://www.videogameschronicle.com/news/power-rangers-battle-for-the-grid-is-being-delisted-at-short-notice-will-go-offline-later-this-month/",
+        "date": "2026-12-07",
+        "summary": "开发商nWay宣布格斗游戏《Power Rangers: Battle for the Grid》将从PlayStation、Xbox、Switch和Steam商店下架,在线匹配、大厅、跨平台联机及排行榜服务将于2026年12月31日关闭,但玩家仍可离线游玩及重新下载已购内容。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《Power Rangers: Battle for the Grid》突然宣布下架,月底关闭在线服务",
+          "url": "https://www.videogameschronicle.com/news/power-rangers-battle-for-the-grid-is-being-delisted-at-short-notice-will-go-offline-later-this-month/",
+          "date": "2026-12-07",
+          "summary": "开发商nWay宣布格斗游戏《Power Rangers: Battle for the Grid》将从PlayStation、Xbox、Switch和Steam商店下架,在线匹配、大厅、跨平台联机及排行榜服务将于2026年12月31日关闭,但玩家仍可离线游玩及重新下载已购内容。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "任天堂公布Switch 2假日优惠,主机套装降价30美元",
+        "url": "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
+        "date": "2026-12-07",
+        "summary": "任天堂宣布12月13日至19日期间多家零售商将推出假日折扣,Switch 2与《Switch Sports Resort》套装降价30美元至500美元并附赠90天会员,多款Switch/Switch 2游戏降价20美元,纽约与旧金山直营店满100美元赠圣诞挂饰。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "任天堂公布Switch 2假日优惠,主机套装降价30美元",
+          "url": "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
+          "date": "2026-12-07",
+          "summary": "任天堂宣布12月13日至19日期间多家零售商将推出假日折扣,Switch 2与《Switch Sports Resort》套装降价30美元至500美元并附赠90天会员,多款Switch/Switch 2游戏降价20美元,纽约与旧金山直营店满100美元赠圣诞挂饰。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Valve突然关闭《传送门2》双人合作匹配功能",
+        "url": "https://kotaku.com/valve-has-shut-down-portal-2-co-op-matchmaking-2001005522",
+        "date": "2026-12-07",
+        "summary": "Valve在Steam上关闭了《传送门2》双人合作战役的\"寻找搭档\"匹配功能,未给出官方说明,社区猜测可能与一个未经证实的远程代码执行(RCE)漏洞有关。Kotaku称已联系Valve置评但尚未获回应。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Valve突然关闭《传送门2》双人合作匹配功能",
+          "url": "https://kotaku.com/valve-has-shut-down-portal-2-co-op-matchmaking-2001005522",
+          "date": "2026-12-07",
+          "summary": "Valve在Steam上关闭了《传送门2》双人合作战役的\"寻找搭档\"匹配功能,未给出官方说明,社区猜测可能与一个未经证实的远程代码执行(RCE)漏洞有关。Kotaku称已联系Valve置评但尚未获回应。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《GT赛车》制作人山内一典:新作暂无计划,《GT7》玩家数仍在增长",
+        "url": "https://kotaku.com/gran-turismo-series-producer-playstation-ps5-sony-first-party-racing-2001005467",
+        "date": "2026-12-07",
+        "summary": "据日本Famitsu报道,《GT赛车》系列制作人山内一典表示新一代数字编号正统续作尚未提上日程,因为《GT7》玩家基数仍在增长、销量稳定。他称游戏目前完成度约85%,仍需更多内容及改进AI赛车手Sophy的表现。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《GT赛车》制作人山内一典:新作暂无计划,《GT7》玩家数仍在增长",
+          "url": "https://kotaku.com/gran-turismo-series-producer-playstation-ps5-sony-first-party-racing-2001005467",
+          "date": "2026-12-07",
+          "summary": "据日本Famitsu报道,《GT赛车》系列制作人山内一典表示新一代数字编号正统续作尚未提上日程,因为《GT7》玩家基数仍在增长、销量稳定。他称游戏目前完成度约85%,仍需更多内容及改进AI赛车手Sophy的表现。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Fortnite新赛季皮肤遭\"AI生成\"质疑,Epic CEO Tim Sweeney回应强硬",
+        "url": "https://kotaku.com/fortnite-skins-ai-shakira-drake-tim-sweeney-epic-games-thor-event-2001005514",
+        "date": "2026-12-07",
+        "summary": "玩家指《Fortnite》新战斗通行证及地图美术资产看起来由AI生成,Epic Games CEO Tim Sweeney否认内部讨论的说法后明确表态:公司将在任何能提升效率或加快速度的地方使用AI,态度强硬。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Fortnite新赛季皮肤遭\"AI生成\"质疑,Epic CEO Tim Sweeney回应强硬",
+          "url": "https://kotaku.com/fortnite-skins-ai-shakira-drake-tim-sweeney-epic-games-thor-event-2001005514",
+          "date": "2026-12-07",
+          "summary": "玩家指《Fortnite》新战斗通行证及地图美术资产看起来由AI生成,Epic Games CEO Tim Sweeney否认内部讨论的说法后明确表态:公司将在任何能提升效率或加快速度的地方使用AI,态度强硬。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "NHN Techorus数据中心疑遭入侵,《赛马娘》《公主连结Re:Dive》等多款Cygames游戏紧急维护",
+        "url": "https://gamebiz.jp/news/436448",
+        "date": "2026-12-07",
+        "summary": "日本云服务商NHN Techorus发现其数据中心管理服务器存在第三方非法入侵痕迹,入侵发生于12月6日18:05,公司于12月7日13:19起开始应对并封堵入口。因部分托管设备被暂停,包括《赛马娘 Pretty Derby》《公主连结!Re:Dive》《碧蓝幻想》在内的多款Cygames游戏进入紧急维护状态。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "NHN Techorus数据中心疑遭入侵,《赛马娘》《公主连结Re:Dive》等多款Cygames游戏紧急维护",
+          "url": "https://gamebiz.jp/news/436448",
+          "date": "2026-12-07",
+          "summary": "日本云服务商NHN Techorus发现其数据中心管理服务器存在第三方非法入侵痕迹,入侵发生于12月6日18:05,公司于12月7日13:19起开始应对并封堵入口。因部分托管设备被暂停,包括《赛马娘 Pretty Derby》《公主连结!Re:Dive》《碧蓝幻想》在内的多款Cygames游戏进入紧急维护状态。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Steam\"无AI游戏\"活动被曝用AI制作自己的宣传材料",
+        "url": "https://kotaku.com/games-without-ai-co-organizers-steam-event-pirate-pr-canva-2001005493",
+        "date": "2026-12-07",
+        "summary": "据报道,Steam第三方促销活动\"Games Without AI\"(11月25日至12月6日,展示约100款未使用生成式AI制作的游戏)被曝其主办方Dev Land Marketing曾用AI工具制作活动宣传邮件及封面图,主办方承认使用了Canva的AI功能后更换了相关素材;活动的付费推广档位也引发争议。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Steam\"无AI游戏\"活动被曝用AI制作自己的宣传材料",
+          "url": "https://kotaku.com/games-without-ai-co-organizers-steam-event-pirate-pr-canva-2001005493",
+          "date": "2026-12-07",
+          "summary": "据报道,Steam第三方促销活动\"Games Without AI\"(11月25日至12月6日,展示约100款未使用生成式AI制作的游戏)被曝其主办方Dev Land Marketing曾用AI工具制作活动宣传邮件及封面图,主办方承认使用了Canva的AI功能后更换了相关素材;活动的付费推广档位也引发争议。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

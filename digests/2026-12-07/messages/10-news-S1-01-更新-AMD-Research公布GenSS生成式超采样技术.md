@@ -1,0 +1,13 @@
+**[新闻 1] 更新】AMD Research公布GenSS生成式超采样技术，用于实时路径追踪**
+- **日期：** 2026-12-04
+- **来源链接：** <https://gpuopen.com/learn/genss-generative-supersampling-research/>
+- **核心事实：**
+  - AMD Research（Advanced Graphics Program）发布研究成果GenSS（Generative Supersampling），这是一个生成式超采样模型，可将约0.25 samples/pixel的稀疏、带噪路径追踪渲染帧提升为清晰画面。
+  - 与典型从随机噪声生成图像的扩散模型不同，GenSS以场景自身的几何法线数据和渲染器给出的粗略光照估计为条件输入，目标是让生成结果忠实于美术师构建的场景内容，而非凭空"幻想"出细节。
+  - 该研究由AMD Research团队撰写并公开发布在GPUOpen博客，目前属于研究成果阶段，尚未集成到已发布的FSR产品线或游戏驱动中。
+- **背景与起因：**
+  - 这是对此前12月1日报道"AMD确认正开发神经渲染技术以对标NVIDIA DLSS 5"的具体技术细节补充：AMD此前已公开表示在开发神经渲染/生成式超分辨率技术以追赶NVIDIA DLSS 5的3D引导神经渲染能力，GenSS是该方向下的一项具体研究产出。
+  - 路径追踪渐成现代游戏渲染趋势，但在实时帧率下只能以极低采样率（远低于1 spp）渲染，传统降噪算法难以在不产生伪影的情况下恢复细节，这是AMD Research选择攻克生成式超采样这一课题的技术驱动力。
+- **结果与进展：**
+  - 目前GenSS仅以研究论文/技术博客形式公开，AMD未给出具体产品化或集成到FSR SDK的时间表。
+  - 该研究将作为AMD对标NVIDIA DLSS 5神经渲染能力的技术储备之一，后续能否转化为可发布的FSR功能仍需观察。

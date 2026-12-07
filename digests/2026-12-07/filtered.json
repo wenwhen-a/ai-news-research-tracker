@@ -1,0 +1,152 @@
+{
+  "as_of": "2026-12-07",
+  "cutoff": "2026-11-30",
+  "window_days": 7,
+  "summary": {
+    "input_items": 6,
+    "denied_source": 0,
+    "in_window": 6,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 6,
+    "duplicate_clusters": 0,
+    "section1_count": 2,
+    "section2_count": 4,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 5,
+    "previously_covered_count": 1
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "【更新】AMD Research公布GenSS生成式超采样技术，用于实时路径追踪",
+        "url": "https://gpuopen.com/learn/genss-generative-supersampling-research/",
+        "date": "2026-12-04",
+        "summary": "AMD Research（Advanced Graphics Program）发布研究成果GenSS，这是一个生成式模型，可将约0.25 samples/pixel的稀疏、带噪路径追踪帧上采样为清晰画面；与从随机噪声生成不同，GenSS以场景自身的法线数据和渲染器给出的粗略光照估计为起点，目的是让生成结果忠实于美术师构建的场景而非凭空\"幻想\"细节。此为跟进此前12月1日\"AMD确认开发神经渲染技术对标DLSS 5\"报道的具体技术细节，由AMD Research团队撰写，属于研究成果而非已发布产品。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "【更新】AMD Research公布GenSS生成式超采样技术，用于实时路径追踪",
+          "url": "https://gpuopen.com/learn/genss-generative-supersampling-research/",
+          "date": "2026-12-04",
+          "summary": "AMD Research（Advanced Graphics Program）发布研究成果GenSS，这是一个生成式模型，可将约0.25 samples/pixel的稀疏、带噪路径追踪帧上采样为清晰画面；与从随机噪声生成不同，GenSS以场景自身的法线数据和渲染器给出的粗略光照估计为起点，目的是让生成结果忠实于美术师构建的场景而非凭空\"幻想\"细节。此为跟进此前12月1日\"AMD确认开发神经渲染技术对标DLSS 5\"报道的具体技术细节，由AMD Research团队撰写，属于研究成果而非已发布产品。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯天美与混元合作开源游戏AI翻译LQA工具链，本地化成本降低约80%",
+        "url": "https://www.youxituoluo.com/535114.html",
+        "date": "2026-12-04",
+        "summary": "在天美工作室群18周年之际，天美《王者荣耀》团队与腾讯混元翻译团队联合开源了一套游戏自动化翻译及LQA（本地化质量保证）工具链，据称可将单个版本的LQA测试周期压缩至约2天，本地化成本降低约80%。文章同时披露天美游戏全球单日登录峰值已超7.5亿次。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "腾讯天美与混元合作开源游戏AI翻译LQA工具链，本地化成本降低约80%",
+          "url": "https://www.youxituoluo.com/535114.html",
+          "date": "2026-12-04",
+          "summary": "在天美工作室群18周年之际，天美《王者荣耀》团队与腾讯混元翻译团队联合开源了一套游戏自动化翻译及LQA（本地化质量保证）工具链，据称可将单个版本的LQA测试周期压缩至约2天，本地化成本降低约80%。文章同时披露天美游戏全球单日登录峰值已超7.5亿次。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "AMD随DirectX12 Agility SDK 1.621同步支持Shader Model 6.10线性代数扩展，为神经渲染/AI推理铺路",
+        "url": "https://gpuopen.com/learn/amd-directx12-agility-sdk-december-2026/",
+        "date": "2026-12-02",
+        "summary": "微软于12月2日发布Agility SDK 1.621，正式将Shader Model 6.10推向零售游戏；AMD同步跟进驱动支持，使Radeon RX 7000/RX 9000系列及AI PRO GPU可使用新特性，其中线性代数（Linear Algebra）矩阵运算扩展专为着色器内的机器学习/神经渲染推理设计，RX 9000与AI PRO显卡率先获得支持。同一更新还带来DirectStorage 1.4的Zstandard压缩支持，用于加快游戏资源加载。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "AMD随DirectX12 Agility SDK 1.621同步支持Shader Model 6.10线性代数扩展，为神经渲染/AI推理铺路",
+          "url": "https://gpuopen.com/learn/amd-directx12-agility-sdk-december-2026/",
+          "date": "2026-12-02",
+          "summary": "微软于12月2日发布Agility SDK 1.621，正式将Shader Model 6.10推向零售游戏；AMD同步跟进驱动支持，使Radeon RX 7000/RX 9000系列及AI PRO GPU可使用新特性，其中线性代数（Linear Algebra）矩阵运算扩展专为着色器内的机器学习/神经渲染推理设计，RX 9000与AI PRO显卡率先获得支持。同一更新还带来DirectStorage 1.4的Zstandard压缩支持，用于加快游戏资源加载。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Animoca Brands旗下The Sandbox Studio上线，打造AI原生多人游戏创作平台",
+        "url": "https://www.pocketgamer.biz/the-sandbox-studio-launches-as-ai-native-multiplayer-game-creation-platform/",
+        "date": "2026-12-01",
+        "summary": "Animoca Brands正式推出The Sandbox Studio，一个AI原生的多人游戏创作平台，创作者可用自然语言、模板或自选AI编程/美术工具在TypeScript环境中开发游戏，平台负责联机同步、匹配、资产托管与云服务器扩容，游戏可直接通过网页或Telegram小程序运行，无需应用商店审核。该平台背靠Animoca超过400家工作室、1000余款已上线游戏的网络，上线时已有120余款社区游戏。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Animoca Brands旗下The Sandbox Studio上线，打造AI原生多人游戏创作平台",
+          "url": "https://www.pocketgamer.biz/the-sandbox-studio-launches-as-ai-native-multiplayer-game-creation-platform/",
+          "date": "2026-12-01",
+          "summary": "Animoca Brands正式推出The Sandbox Studio，一个AI原生的多人游戏创作平台，创作者可用自然语言、模板或自选AI编程/美术工具在TypeScript环境中开发游戏，平台负责联机同步、匹配、资产托管与云服务器扩容，游戏可直接通过网页或Telegram小程序运行，无需应用商店审核。该平台背靠Animoca超过400家工作室、1000余款已上线游戏的网络，上线时已有120余款社区游戏。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "腾讯游戏创作大赛\"小红花\"公益赛道揭晓，免费AI工具助力48小时内做出游戏原型",
+        "url": "https://www.youxituoluo.com/535110.html",
+        "date": "2026-12-02",
+        "summary": "2026腾讯游戏创作大赛公益赛道（小红花游戏赛道）颁奖，腾讯向参赛团队免费开放涵盖代码生成、内容创作、语音与性能优化的AI工具套件，并提供超百万元Credits补贴；部分团队借助AI在48小时内完成游戏原型，金奖作品《小叽诊所》核心代码即由AI辅助编写，银奖团队也表示AI帮助解决了编程难题。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "腾讯游戏创作大赛\"小红花\"公益赛道揭晓，免费AI工具助力48小时内做出游戏原型",
+          "url": "https://www.youxituoluo.com/535110.html",
+          "date": "2026-12-02",
+          "summary": "2026腾讯游戏创作大赛公益赛道（小红花游戏赛道）颁奖，腾讯向参赛团队免费开放涵盖代码生成、内容创作、语音与性能优化的AI工具套件，并提供超百万元Credits补贴；部分团队借助AI在48小时内完成游戏原型，金奖作品《小叽诊所》核心代码即由AI辅助编写，银奖团队也表示AI帮助解决了编程难题。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "零游戏经验退伍军人靠AI编程独立开发《Slotbound》，一周狂卖20万份",
+        "url": "https://www.youxituoluo.com/535122.html",
+        "date": "2026-12-07",
+        "summary": "28岁、此前毫无游戏开发经验的退伍军人金敏（化名，经营工作室Optima Arc）通过\"vibe coding\"方式，几乎全程用AI编程工具（Codex等，月费约150-251元人民币）、ElevenLabs生成音效、部分美术用生成式AI完成的策略塔防游戏《Slotbound》登陆Steam，Demo首周销量超20万份，48小时流水约235.8万元人民币，首周流水约合888万元人民币，在Steam Demo榜一度升至第二位，中国为最大销售市场；Steam商店页已标注使用生成式AI。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "零游戏经验退伍军人靠AI编程独立开发《Slotbound》，一周狂卖20万份",
+          "url": "https://www.youxituoluo.com/535122.html",
+          "date": "2026-12-07",
+          "summary": "28岁、此前毫无游戏开发经验的退伍军人金敏（化名，经营工作室Optima Arc）通过\"vibe coding\"方式，几乎全程用AI编程工具（Codex等，月费约150-251元人民币）、ElevenLabs生成音效、部分美术用生成式AI完成的策略塔防游戏《Slotbound》登陆Steam，Demo首周销量超20万份，48小时流水约235.8万元人民币，首周流水约合888万元人民币，在Steam Demo榜一度升至第二位，中国为最大销售市场；Steam商店页已标注使用生成式AI。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

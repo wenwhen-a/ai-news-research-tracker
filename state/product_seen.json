@@ -101,7 +101,14 @@
   "tier": "Public beta/preview (public alpha)",
   "first_seen": "2026-09-13",
   "release_date": "2026-07-28",
-  "summary": "Roblox states a mobile-first creation tab inside the Roblox app that uses its AI tools, including Cube, which \"turns a prompt into game-ready objects, from simple props to vehicles that drive and weapons that shoot,\" and already-launched Procedural Models."
+  "summary": "Roblox states a mobile-first creation tab inside the Roblox app that uses its AI tools, including Cube, which \"turns a prompt into game-ready objects, from simple props to vehicles that drive and weapons that shoot,\" and already-launched Procedural Models.",
+  "last_update": "2026-11-13",
+  "updates": [
+   {
+    "date": "2026-11-13",
+    "change": "Expanded from New Zealand-only alpha to eligible users in Canada; U.S. launch stated \"later this year,\" worldwide \"early next year\"; see https://about.roblox.com/newsroom/2026/11/building-the-next-era-of-creation-on-roblox"
+   }
+  ]
  },
  "https://blog.playstation.com/2026/06/24/upgraded-pssr-comes-to-doom-the-dark-ages-on-ps5-pro/": {
   "name": "Upgraded PSSR in Doom: The Dark Ages on PS5 Pro (Free Update 4)",
@@ -298,14 +305,6 @@
     "change": "BytePlus ModelArk API documentation (tutorial + prompt guide) and an active pricing/plan page went live, moving the API from \"coming soon\" to developer-accessible."
    }
   ]
- },
- "https://finance.yahoo.com/technology/ai/articles/alibabas-amap-unveils-abot-world-072100723.html": {
-  "name": "ABot-World (ABot-World-0 / ABot-3DWorld-0)",
-  "company": "Alibaba (AMAP/高德 CV Lab, subsidiary)",
-  "tier": "Public preview",
-  "release_date": "2026-07-16",
-  "summary": "Amap shipped a public test portal for two interactive world-generation models — ABot-World-0 (video-based interactive worlds) and ABot-3DWorld-0 (3D-Gaussian-Splatting-based persistent spaces) — where visitors upload a reference image and generate an explorable world.",
-  "first_seen": "2026-09-21"
  },
  "https://devforum.roblox.com/t/full-release-animation-graphs-create-complex-character-motion-visually/4739840": {
   "name": "Animation Graphs — full release (Roblox Studio)",
@@ -848,7 +847,7 @@
  "https://devforum.roblox.com/t/sharper-web-play-rendering-with-webgpu/4996719": {
   "name": "Roblox Web Play — WebGPU rendering backend (Creator Beta)",
   "company": "Roblox",
-  "tier": "Public beta/preview (player-facing public beta)",
+  "tier": "Public beta/preview",
   "first_seen": "2026-11-20",
   "release_date": "2026-11-19",
   "summary": "Roblox switched the renderer for its browser-based \"Web Play\" Creator Beta from WebGL to WebGPU, fixing missing grass/terrain-decoration rendering, color-pixel artifacts on Intel Macs, blurry UI/emissive surfaces, distorted avatars and lighting quality, while adding texture streaming and faster instancing.",
@@ -857,6 +856,10 @@
    {
     "date": "2026-12-01",
     "change": "Web Play moved from a Creator-only Beta to a Public Beta any player can reach via a \"Play in browser\" button, rolling out gradually worldwide on Chrome (Windows, macOS, Android), per https://devforum.roblox.com/t/web-play-public-beta-now-rolling-out/5011667"
+   },
+   {
+    "date": "2026-12-01",
+    "change": "Public beta rollout to real players (not just opted-in creators) on Chrome desktop/Android, no download required; see https://about.roblox.com/newsroom/2026/12/how-roblox-made-it-possible-to-load-games-in-browser"
    }
   ]
  },
@@ -971,5 +974,20 @@
   "first_seen": "2026-12-05",
   "release_date": "2026-12-04",
   "summary": "Roblox's Rendering Team added three new rendering layers to ParticleEmitter and ParticleEmitter2D: a scrolling secondary Detail texture, a UV-distorting Warp layer, and Alpha Erosion that dissolves a particle's alpha over its lifetime."
+ },
+ "https://abot-world.amap.com": {
+  "name": "ABot-World 0.5 (ABot-World-0 / ABot-3DWorld-0)",
+  "company": "Alibaba (AMAP/高德 CV Lab, subsidiary)",
+  "tier": "Public beta/preview",
+  "release_date": "2026-07-16",
+  "summary": "AMAP shipped ABot-World 0.5, adding new in-world player actions, synchronized scene audio, and natural-language real-time world reshaping to its interactive world-generation portal.",
+  "first_seen": "2026-09-21",
+  "last_update": "2026-11-24",
+  "updates": [
+   {
+    "date": "2026-11-24",
+    "change": "Shipped version 0.5: new in-world actions (crouch/sprint/jump/attack/spell-cast), first version with synchronized scene audio, natural-language real-time world reshaping; primary source corrected from Yahoo reprint to https://abot-world.amap.com"
+   }
+  ]
  }
 }

@@ -1,166 +1,5 @@
 [
  {
-  "title": "G-STAR 2026｜韩国版权保护院（KCOPA）专访：AI检测模型已识别约2500个新增盗版网站，生成式AI\"画风模仿\"成新难题",
-  "url": "https://www.4gamer.net/games/999/G999905/20261122016/",
-  "date": "2026-11-22",
-  "section": 1,
-  "posted": "2026-11-22"
- },
- {
-  "title": "《以撒的结合：忏悔+》GTA6联动模式AI生成音乐遭差评轰炸，开发商连夜下架并致歉",
-  "url": "https://kotaku.com/binding-of-isaac-update-review-bombed-over-ai-generated-music-in-gta-6-mode-woke-up-to-a-sht-show-obviously-i-had-no-idea-2000759213",
-  "date": "2026-11-21",
-  "section": 1,
-  "posted": "2026-11-22"
- },
- {
-  "title": "Neuralink展示脑机接口新进展：瘫痪受试者凭\"意念\"在《GTA 6》中驾驶与射击，告别口咬式操控杆",
-  "url": "https://www.tomshardware.com/peripherals/wearable-tech/neuralink-trial-participant-ditches-mouth-stick-to-play-gta-6-with-his-mind-brain-computer-interface-maps-imagined-ring-finger-taps-and-hand-slides-to-a-playstation-5-controller",
-  "date": "2026-11-22",
-  "section": 1,
-  "posted": "2026-11-22"
- },
- {
-  "title": "快手CEO程一笑：Kling 4.0模型已应用于游戏场景与具身智能领域",
-  "url": "https://www.ithome.com/1/029/686.htm",
-  "date": "2026-11-19",
-  "section": 2,
-  "posted": "2026-11-22"
- },
- {
-  "title": "更新】NVIDIA发布621.35热修复驱动，修复此前被疑与AI写代码有关的SSD异常写入问题",
-  "url": "https://www.ithome.com/1/030/332.htm",
-  "date": "2026-11-21",
-  "section": 2,
-  "posted": "2026-11-22"
- },
- {
-  "title": "《E.T.》设计师在DevGAMM里斯本警告：AI游戏泛滥堪比1983年游戏业大崩盘前兆",
-  "url": "https://www.gamesindustry.biz/the-creator-of-et-on-the-atari-2600-likens-the-deluge-of-ai-made-games-to-the-glut-of-poor-quality-titles-released-ahead-of-the-us-video-game-crash-of-1983",
-  "date": "2026-11-20",
-  "section": 2,
-  "posted": "2026-11-22"
- },
- {
-  "title": "威世智将Anthropic版权和解赔偿金全额转付给《龙与地下城》作者",
-  "url": "https://www.pcgamer.com/games/rpg/wizards-of-the-coast-to-pass-full-ai-copyright-payout-to-d-and-d-writers/",
-  "date": "2026-11-21",
-  "section": 2,
-  "posted": "2026-11-22"
- },
- {
-  "title": "动视为AI NPC\"对骂\"申请专利，拟用玩家语音聊天训练角色更拟真互动",
-  "url": "https://www.thegamer.com/activision-patent-ai-npcs-trained-on-call-of-duty-voice-chat/",
-  "date": "2026-11-22",
-  "section": 2,
-  "posted": "2026-11-22"
- },
- {
-  "title": "更新】虚幻引擎5.9预览版2发布：AI智能体工作流默认开启",
-  "url": "https://wccftech.com/unreal-engine-5-9-preview-2-brings-browser-based-gaming-to-blueprint-only-projects-enables-ai-workflows-by-default-and-improves-rendering/",
-  "date": "2026-11-22",
-  "section": 2,
-  "posted": "2026-11-22"
- },
- {
-  "title": "玩家借助开源工具Veyra为《GTA6》PS5直播画面叠加DLSS 5神经渲染与AI插帧",
-  "url": "https://www.techpowerup.com/355071/gta-6-glitch-enables-first-person-pov-and-open-source-app-adds-120-fps-with-dlss-5",
-  "date": "2026-11-21",
-  "section": 2,
-  "posted": "2026-11-22"
- },
- {
-  "title": "英特尔遭投资者诉讼，被指隐瞒AI驱动芯片涨价对PC库存积压的冲击",
-  "url": "https://www.rockpapershotgun.com/intel-are-being-sued-for-misleading-investors-about-a-massive-glut-of-unwanted-pc-inventory-thanks-to-ai-fuelled-price-hikes",
-  "date": "2026-11-16",
-  "section": 2,
-  "posted": "2026-11-22"
- },
- {
-  "title": "调查：借助Claude Code等AI工具单人开发游戏的开发者大多难以赚钱",
-  "url": "https://www.mobilegamer.biz/are-the-new-wave-of-solo-ai-game-makers-making-any-money-no-not-really/",
-  "date": "2026-11-17",
-  "section": 2,
-  "posted": "2026-11-22"
- },
- {
-  "title": "Xbox高管：神经渲染技术有望帮助\"Helix\"项目控制硬件成本",
-  "url": "https://www.techpowerup.com/354878/neural-rendering-could-keep-xbox-project-helix-affordable",
-  "date": "2026-11-16",
-  "section": 2,
-  "posted": "2026-11-22"
- },
- {
-  "title": "模组社区发布AMDLSS5 2.5，让AMD显卡也能运行DLSS 5风格AI神经渲染",
-  "url": "https://wccftech.com/amdlss5-2-5-boosts-dlss-5-style-neural-rendering-performance-by-60-on-amd-gpus/",
-  "date": "2026-11-21",
-  "section": 2,
-  "posted": "2026-11-22"
- },
- {
-  "title": "独立游戏《Virtue and a Sledgehammer》借反AI叙事获媒体好评",
-  "url": "https://www.siliconera.com/review-virtue-and-a-sledgehammer-supports-humanity-and-rejects-ai/",
-  "date": "2026-11-21",
-  "section": 2,
-  "posted": "2026-11-22"
- },
- {
-  "title": "NVIDIA发布GeForce Hotfix驱动621.35，修复SSD异常写入问题",
-  "url": "https://www.4gamer.net/games/022/G002210/20261121009/",
-  "date": "2026-11-21",
-  "section": 3,
-  "posted": "2026-11-22"
- },
- {
-  "title": "《辐射》官宣猫咪主题衍生新作",
-  "url": "https://www.ithome.com/1/030/607.htm",
-  "date": "2026-11-22",
-  "section": 3,
-  "posted": "2026-11-22"
- },
- {
-  "title": "据报道《黑色洛城2》或为Rockstar下一部作品，取材\"黄道十二宫\"案件",
-  "url": "https://www.ithome.com/1/030/664.htm",
-  "date": "2026-11-22",
-  "section": 3,
-  "posted": "2026-11-22"
- },
- {
-  "title": "《明日方舟：终末地》\"蘑菇世界\"版本更新定档11月25日",
-  "url": "https://www.gematsu.com/2026/11/arknights-endfield-version-update-meeting-you-in-the-world-oshrooms-launches-november-25",
-  "date": "2026-11-21",
-  "section": 3,
-  "posted": "2026-11-22"
- },
- {
-  "title": "G-STAR 2026闭幕，四天吸引约20.1万观众",
-  "url": "https://www.invenglobal.com/articles/28938/g-star-2026-closes-drawing-201000-visitors-over-four-days",
-  "date": "2026-11-22",
-  "section": 3,
-  "posted": "2026-11-22"
- },
- {
-  "title": "史克威尔艾尼克斯北濑佳范在G-STAR畅谈《最终幻想VII重制版》系列重构历程",
-  "url": "https://www.4gamer.net/games/991/G999110/20261122008/",
-  "date": "2026-11-22",
-  "section": 3,
-  "posted": "2026-11-22"
- },
- {
-  "title": "韩国独立团队Jebi Studio公布第一人称Roguelite新作《Human Forge》",
-  "url": "https://www.famitsu.com/article/202611/94763",
-  "date": "2026-11-22",
-  "section": 3,
-  "posted": "2026-11-22"
- },
- {
-  "title": "Capcom《洛克人X》传承合集2实体版开启预购，推出\"猛男猎人版\"豪华礼盒",
-  "url": "https://www.4gamer.net/games/415/G041594/20261121020/",
-  "date": "2026-11-21",
-  "section": 3,
-  "posted": "2026-11-22"
- },
- {
   "title": "Unity在Unite Tokyo 2026公布Unity 7路线图：AI编程代理工具Unity CLI 1.0正式上线，Synty Studios加入公司",
   "url": "https://unity.com/blog/unite-tokyo-2026-keynote-recap",
   "date": "2026-11-17",
@@ -1811,5 +1650,124 @@
   "date": "2026-12-05",
   "section": 3,
   "posted": "2026-12-06"
+ },
+ {
+  "title": "更新】AMD Research公布GenSS生成式超采样技术，用于实时路径追踪",
+  "url": "https://gpuopen.com/learn/genss-generative-supersampling-research/",
+  "date": "2026-12-04",
+  "section": 1,
+  "posted": "2026-12-07"
+ },
+ {
+  "title": "腾讯天美与混元合作开源游戏AI翻译LQA工具链，本地化成本降低约80%",
+  "url": "https://www.youxituoluo.com/535114.html",
+  "date": "2026-12-04",
+  "section": 1,
+  "posted": "2026-12-07"
+ },
+ {
+  "title": "AMD随DirectX12 Agility SDK 1.621同步支持Shader Model 6.10线性代数扩展，为神经渲染/AI推理铺路",
+  "url": "https://gpuopen.com/learn/amd-directx12-agility-sdk-december-2026/",
+  "date": "2026-12-02",
+  "section": 2,
+  "posted": "2026-12-07"
+ },
+ {
+  "title": "腾讯游戏创作大赛\"小红花\"公益赛道揭晓，免费AI工具助力48小时内做出游戏原型",
+  "url": "https://www.youxituoluo.com/535110.html",
+  "date": "2026-12-02",
+  "section": 2,
+  "posted": "2026-12-07"
+ },
+ {
+  "title": "零游戏经验退伍军人靠AI编程独立开发《Slotbound》，一周狂卖20万份",
+  "url": "https://www.youxituoluo.com/535122.html",
+  "date": "2026-12-07",
+  "section": 2,
+  "posted": "2026-12-07"
+ },
+ {
+  "title": "AI软件公司Cognition收购健身游戏开发商Talofa Games，进军游戏行业",
+  "url": "https://www.pocketgamer.biz/cognition-acquires-talofa-games-with-expansion-into-games-industry/",
+  "date": "2026-12-07",
+  "section": 3,
+  "posted": "2026-12-07"
+ },
+ {
+  "title": "英国政府要求游戏行业加强儿童开箱（loot box）保护措施",
+  "url": "https://www.pocketgamer.biz/uk-government-demands-stronger-loot-box-protections-for-children/",
+  "date": "2026-12-07",
+  "section": 3,
+  "posted": "2026-12-07"
+ },
+ {
+  "title": "Fortnite携Drake演唱会刷新平台纪录，吸引超1900万玩家",
+  "url": "https://www.pocketgamer.biz/fortnite-sets-digital-concert-record-as-drake-event-draws-over-19m-players/",
+  "date": "2026-12-07",
+  "section": 3,
+  "posted": "2026-12-07"
+ },
+ {
+  "title": "移动游戏奖励应用Almedia旗下Freecash年内营收突破10亿美元",
+  "url": "https://www.pocketgamer.biz/almedia-surpasses-1bn-in-revenue-for-2026/",
+  "date": "2026-12-07",
+  "section": 3,
+  "posted": "2026-12-07"
+ },
+ {
+  "title": "EA扩大与Coda合作，为EA App新增25种本地支付方式",
+  "url": "https://www.pocketgamer.biz/ea-expands-coda-partnership-to-bring-25-local-payment-methods-to-ea-app/",
+  "date": "2026-12-07",
+  "section": 3,
+  "posted": "2026-12-07"
+ },
+ {
+  "title": "《Power Rangers: Battle for the Grid》突然宣布下架，月底关闭在线服务",
+  "url": "https://www.videogameschronicle.com/news/power-rangers-battle-for-the-grid-is-being-delisted-at-short-notice-will-go-offline-later-this-month/",
+  "date": "2026-12-07",
+  "section": 3,
+  "posted": "2026-12-07"
+ },
+ {
+  "title": "任天堂公布Switch 2假日优惠，主机套装降价30美元",
+  "url": "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
+  "date": "2026-12-07",
+  "section": 3,
+  "posted": "2026-12-07"
+ },
+ {
+  "title": "Valve突然关闭《传送门2》双人合作匹配功能",
+  "url": "https://kotaku.com/valve-has-shut-down-portal-2-co-op-matchmaking-2001005522",
+  "date": "2026-12-07",
+  "section": 3,
+  "posted": "2026-12-07"
+ },
+ {
+  "title": "《GT赛车》制作人山内一典：新作暂无计划，《GT7》玩家数仍在增长",
+  "url": "https://kotaku.com/gran-turismo-series-producer-playstation-ps5-sony-first-party-racing-2001005467",
+  "date": "2026-12-07",
+  "section": 3,
+  "posted": "2026-12-07"
+ },
+ {
+  "title": "Fortnite新赛季皮肤遭\"AI生成\"质疑，Epic CEO Tim Sweeney回应强硬",
+  "url": "https://kotaku.com/fortnite-skins-ai-shakira-drake-tim-sweeney-epic-games-thor-event-2001005514",
+  "date": "2026-12-07",
+  "section": 3,
+  "posted": "2026-12-07"
+ },
+ {
+  "title": "NHN Techorus数据中心疑遭入侵，《赛马娘》《公主连结Re:Dive》等多款Cygames游戏紧急维护",
+  "url": "https://gamebiz.jp/news/436448",
+  "date": "2026-12-07",
+  "section": 3,
+  "posted": "2026-12-07"
+ },
+ {
+  "title": "Steam\"无AI游戏\"活动被曝用AI制作自己的宣传材料",
+  "url": "https://kotaku.com/games-without-ai-co-organizers-steam-event-pirate-pr-canva-2001005493",
+  "date": "2026-12-07",
+  "section": 3,
+  "posted": "2026-12-07"
  }
 ]
