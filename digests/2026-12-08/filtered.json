@@ -1,0 +1,236 @@
+{
+  "as_of": "2026-12-08",
+  "cutoff": "2026-12-01",
+  "window_days": 7,
+  "summary": {
+    "input_items": 10,
+    "denied_source": 0,
+    "in_window": 10,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 9,
+    "duplicate_clusters": 1,
+    "section1_count": 3,
+    "section2_count": 6,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 4,
+    "previously_covered_count": 5
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Path of Exile 2 Launches December 11th With DLSS and Reflex On GeForce RTX, GeForce NOW and RTX Spark (NVIDIA weekly GeForce roundup)",
+        "url": "https://www.nvidia.com/en-us/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/",
+        "date": "2026-12-03",
+        "summary": "NVIDIA's weekly GeForce news roundup confirms Path of Exile 2 leaves Early Access and goes free-to-play on December 11 with day-one DLSS Super Resolution and NVIDIA Reflex (up to 57% latency reduction). The same roundup covers Warhammer 40,000: Dawn of War IV launching with DLSS on GeForce RTX/GeForce NOW/RTX Spark, Rayman Legends Retold's December 3 PC launch with DLSS Super Resolution, Multi Frame Generation, DLAA, Reflex and ray-traced specular reflections, and NBA 2K27 Season 3 adding DLSS 5 with 3D-Guided Neural Rendering on supported RTX systems.",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "Path of Exile 2 Launches December 11th With DLSS and Reflex On GeForce RTX, GeForce NOW and RTX Spark (NVIDIA weekly GeForce roundup)",
+          "url": "https://www.nvidia.com/en-us/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/",
+          "date": "2026-12-03",
+          "summary": "NVIDIA's weekly GeForce news roundup confirms Path of Exile 2 leaves Early Access and goes free-to-play on December 11 with day-one DLSS Super Resolution and NVIDIA Reflex (up to 57% latency reduction). The same roundup covers Warhammer 40,000: Dawn of War IV launching with DLSS on GeForce RTX/GeForce NOW/RTX Spark, Rayman Legends Retold's December 3 PC launch with DLSS Super Resolution, Multi Frame Generation, DLAA, Reflex and ray-traced specular reflections, and NBA 2K27 Season 3 adding DLSS 5 with 3D-Guided Neural Rendering on supported RTX systems.",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Making It Easier to Build and Ship Games on Xbox",
+        "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+        "date": "2026-12-02",
+        "summary": "Xbox CTO Scott Van Vliet announced developer-facing updates including AMD FSR 4.1.2 and FSR 4.1.2 Lite AI upscaling support on Xbox, an experimental shader compiler (xdxc.exe) that compiles 4-5x faster and can improve runtime performance up to 16%, and a new Xbox CLI enabling 'agent-friendly workflows' that script Partner Center tasks, alongside PlayFab Foundation Mode becoming free for all Xbox titles and a faster certification path.",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Making It Easier to Build and Ship Games on Xbox",
+          "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+          "date": "2026-12-02",
+          "summary": "Xbox CTO Scott Van Vliet announced developer-facing updates including AMD FSR 4.1.2 and FSR 4.1.2 Lite AI upscaling support on Xbox, an experimental shader compiler (xdxc.exe) that compiles 4-5x faster and can improve runtime performance up to 16%, and a new Xbox CLI enabling 'agent-friendly workflows' that script Partner Center tasks, alongside PlayFab Foundation Mode becoming free for all Xbox titles and a faster certification path.",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
+        "url": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
+        "date": "2026-12-08",
+        "summary": "Players discovered a hidden cheat code in Ubisoft's Rayman Legends Retold that triggers a developer-recorded audio message criticizing AI use in games and arguing human passion cannot be replicated by AI. It surfaces amid reports (which Ubisoft denies) that the publisher pressures developers to justify not using generative AI.",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
+          "url": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
+          "date": "2026-12-08",
+          "summary": "Players discovered a hidden cheat code in Ubisoft's Rayman Legends Retold that triggers a developer-recorded audio message criticizing AI use in games and arguing human passion cannot be replicated by AI. It surfaces amid reports (which Ubisoft denies) that the publisher pressures developers to justify not using generative AI.",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "EA's Iron Man game AI disclosure returns to Steam after mysterious disappearance, still only says it 'may have' used generative AI",
+        "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
+        "date": "2026-12-07",
+        "summary": "The Steam AI-generated-content disclosure for EA's upcoming Iron Man game reappeared on its store page after briefly disappearing. The disclosure remains vague, stating only that the game 'may have' used generative AI, renewing scrutiny of how publishers word Steam's mandatory AI disclosures.",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "EA's Iron Man game AI disclosure returns to Steam after mysterious disappearance, still only says it 'may have' used generative AI",
+          "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
+          "date": "2026-12-07",
+          "summary": "The Steam AI-generated-content disclosure for EA's upcoming Iron Man game reappeared on its store page after briefly disappearing. The disclosure remains vague, stating only that the game 'may have' used generative AI, renewing scrutiny of how publishers word Steam's mandatory AI disclosures.",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Google unveils new AI game dev tool called Pillowfort",
+        "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
+        "date": "2026-12-03",
+        "summary": "Google Labs launched Pillowfort, an experimental Gemini 4-based web canvas for building, iterating on, and exporting playable 2D and 3D games -- its second generative-game initiative in weeks after Google Playground. Partners Ustwo Studios and plai are building original games on the platform, users can playtest and edit in real time, and Google says uploaded data is never used to train its models.",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Google unveils new AI game dev tool called Pillowfort",
+          "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
+          "date": "2026-12-03",
+          "summary": "Google Labs launched Pillowfort, an experimental Gemini 4-based web canvas for building, iterating on, and exporting playable 2D and 3D games -- its second generative-game initiative in weeks after Google Playground. Partners Ustwo Studios and plai are building original games on the platform, users can playtest and edit in real time, and Google says uploaded data is never used to train its models.",
+          "section": 2
+        },
+        {
+          "title": "Google Labs launches Pillowfort, an AI canvas for building and editing playable 2D/3D games",
+          "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
+          "date": "2026-12-03",
+          "summary": "Google Labs unveiled Pillowfort, an experimental tool built on Gemini 4 that lets users turn a text prompt or sketch into a playable 2D or 3D game, then pause the running game to mark it up with sketches or comments and request changes conversationally. Studios Ustwo Studios and plai are building original games on it, and Google says uploaded data is never used to train its models; games can be shared via browser link or exported as a ZIP.",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 2,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Roblox rolls out AI game-creation tool Build to US players, multiagent system cuts cost per prompt 90%",
+        "url": "https://www.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond",
+        "date": "2026-12-08",
+        "summary": "Roblox announced a US rollout of Build, its AI game-creation tool where a team of specialized AI agents builds a game's world, 3D assets, music, animations, gameplay logic and thumbnails from a text prompt. Since entering public alpha in July, 1.3 million players across five countries have used it to publish over 300,000 games, and Roblox says cost per prompt fell about 90% between July and December; a global rollout is planned for 2027.",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "Roblox rolls out AI game-creation tool Build to US players, multiagent system cuts cost per prompt 90%",
+          "url": "https://www.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond",
+          "date": "2026-12-08",
+          "summary": "Roblox announced a US rollout of Build, its AI game-creation tool where a team of specialized AI agents builds a game's world, 3D assets, music, animations, gameplay logic and thumbnails from a text prompt. Since entering public alpha in July, 1.3 million players across five countries have used it to publish over 300,000 games, and Roblox says cost per prompt fell about 90% between July and December; a global rollout is planned for 2027.",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Valve cancels February 2027 Steam Next Fest after flood of AI-generated submissions",
+        "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
+        "date": "2026-12-01",
+        "summary": "Valve cancelled the February 2027 edition of Steam Next Fest, citing an overwhelming volume of demo submissions, many of which were rapidly produced using generative AI. Valve says it will hire additional review staff, add new approval tools, and rework the submission process before the event returns, with an update promised in early 2027.",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "Valve cancels February 2027 Steam Next Fest after flood of AI-generated submissions",
+          "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
+          "date": "2026-12-01",
+          "summary": "Valve cancelled the February 2027 edition of Steam Next Fest, citing an overwhelming volume of demo submissions, many of which were rapidly produced using generative AI. Valve says it will hire additional review staff, add new approval tools, and rework the submission process before the event returns, with an update promised in early 2027.",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Playtika to lay off 15% of staff, cites AI tools and uneven game performance",
+        "url": "https://www.pocketgamer.biz/playtika-to-lay-off-15-of-employees/",
+        "date": "2026-12-03",
+        "summary": "Mobile games publisher Playtika announced it will cut about 15% of its workforce (roughly 400 employees), its second major layoff round of 2026 after cutting about 500 staff in January. CEO Robert Antokol said AI tools and agents have matured enough that the company is shifting toward smaller, more agile teams, alongside uneven performance across its game portfolio (Disney Solitaire up sharply, Bingo Blitz down).",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Playtika to lay off 15% of staff, cites AI tools and uneven game performance",
+          "url": "https://www.pocketgamer.biz/playtika-to-lay-off-15-of-employees/",
+          "date": "2026-12-03",
+          "summary": "Mobile games publisher Playtika announced it will cut about 15% of its workforce (roughly 400 employees), its second major layoff round of 2026 after cutting about 500 staff in January. CEO Robert Antokol said AI tools and agents have matured enough that the company is shifting toward smaller, more agile teams, alongside uneven performance across its game portfolio (Disney Solitaire up sharply, Bingo Blitz down).",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Animoca Brands launches The Sandbox Studio, an AI-native multiplayer game creation and publishing platform",
+        "url": "https://www.pocketgamer.biz/the-sandbox-studio-launches-as-ai-native-multiplayer-game-creation-platform/",
+        "date": "2026-12-01",
+        "summary": "Animoca Brands launched The Sandbox Studio, a platform that lets creators build multiplayer games with AI coding/asset tools or natural language and handles the infrastructure (matchmaking, server scaling, monetization, distribution) that often blocks AI-built games from shipping. It launched with over 120 community-built games after a four-month alpha/beta, and is running a $20,000 game jam with Xsolla and Meshy.",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Animoca Brands launches The Sandbox Studio, an AI-native multiplayer game creation and publishing platform",
+          "url": "https://www.pocketgamer.biz/the-sandbox-studio-launches-as-ai-native-multiplayer-game-creation-platform/",
+          "date": "2026-12-01",
+          "summary": "Animoca Brands launched The Sandbox Studio, a platform that lets creators build multiplayer games with AI coding/asset tools or natural language and handles the infrastructure (matchmaking, server scaling, monetization, distribution) that often blocks AI-built games from shipping. It launched with over 120 community-built games after a four-month alpha/beta, and is running a $20,000 game jam with Xsolla and Meshy.",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    }
+  ],
+  "duplicate_groups": [
+    [
+      {
+        "title": "Google unveils new AI game dev tool called Pillowfort",
+        "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
+        "date": "2026-12-03",
+        "summary": "Google Labs launched Pillowfort, an experimental Gemini 4-based web canvas for building, iterating on, and exporting playable 2D and 3D games -- its second generative-game initiative in weeks after Google Playground. Partners Ustwo Studios and plai are building original games on the platform, users can playtest and edit in real time, and Google says uploaded data is never used to train its models.",
+        "section": 2
+      },
+      {
+        "title": "Google Labs launches Pillowfort, an AI canvas for building and editing playable 2D/3D games",
+        "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
+        "date": "2026-12-03",
+        "summary": "Google Labs unveiled Pillowfort, an experimental tool built on Gemini 4 that lets users turn a text prompt or sketch into a playable 2D or 3D game, then pause the running game to mark it up with sketches or comments and request changes conversationally. Studios Ustwo Studios and plai are building original games on it, and Google says uploaded data is never used to train its models; games can be shared via browser link or exported as a ZIP.",
+        "section": 1
+      }
+    ]
+  ],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

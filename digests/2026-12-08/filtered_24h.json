@@ -1,0 +1,192 @@
+{
+  "as_of": "2026-12-08",
+  "cutoff": "2026-12-07",
+  "window_days": 1,
+  "summary": {
+    "input_items": 8,
+    "denied_source": 0,
+    "in_window": 8,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 8,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 8,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 7,
+    "previously_covered_count": 1
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Blizzard confirms BlizzCon will return to California in November 2028",
+        "url": "https://www.videogameschronicle.com/news/blizzard-confirms-blizzcon-will-return-to-california-in-2028/",
+        "date": "2026-12-07",
+        "summary": "Blizzard confirmed its fan convention BlizzCon will return in November 2028 after this year's hiatus, with the event once again held in California; the move was independently corroborated by Gematsu and PC Gamer.",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Blizzard confirms BlizzCon will return to California in November 2028",
+          "url": "https://www.videogameschronicle.com/news/blizzard-confirms-blizzcon-will-return-to-california-in-2028/",
+          "date": "2026-12-07",
+          "summary": "Blizzard confirmed its fan convention BlizzCon will return in November 2028 after this year's hiatus, with the event once again held in California; the move was independently corroborated by Gematsu and PC Gamer.",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Rayman Legends Retold developers hid an anti-AI message in the game",
+        "url": "https://www.videogameschronicle.com/news/without-devs-there-are-no-games-rayman-legends-retold-developers-hid-an-anti-ai-message-in-the-game/",
+        "date": "2026-12-08",
+        "summary": "Developers on Ubisoft's Rayman Legends Retold reportedly embedded a hidden message reading \"Without devs, there are no games\" as a statement against generative AI use in game development.",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Rayman Legends Retold developers hid an anti-AI message in the game",
+          "url": "https://www.videogameschronicle.com/news/without-devs-there-are-no-games-rayman-legends-retold-developers-hid-an-anti-ai-message-in-the-game/",
+          "date": "2026-12-08",
+          "summary": "Developers on Ubisoft's Rayman Legends Retold reportedly embedded a hidden message reading \"Without devs, there are no games\" as a statement against generative AI use in game development.",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "UK opens inquiry into funding, child safety and talent in the local games sector",
+        "url": "https://www.pocketgamer.biz/uk-opens-inquiry-into-funding-child-safety-and-talent-in-the-local-games-sector/",
+        "date": "2026-12-07",
+        "summary": "A UK parliamentary inquiry has opened to examine funding access, child-safety protections and talent pipelines across the British video games industry.",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "UK opens inquiry into funding, child safety and talent in the local games sector",
+          "url": "https://www.pocketgamer.biz/uk-opens-inquiry-into-funding-child-safety-and-talent-in-the-local-games-sector/",
+          "date": "2026-12-07",
+          "summary": "A UK parliamentary inquiry has opened to examine funding access, child-safety protections and talent pipelines across the British video games industry.",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Cognition acquires fitness-game studio Talofa Games, launches \"Devin for Gaming\"",
+        "url": "https://www.pocketgamer.biz/cognition-acquires-talofa-games-with-expansion-into-games-industry/",
+        "date": "2026-12-07",
+        "summary": "AI coding-agent maker Cognition (Devin) acquired mobile fitness-game developer Talofa Games for an undisclosed sum; Talofa founder Jenny Xu now leads Cognition's new \"Devin for Gaming\" initiative aimed at building and shipping games in Unity, Unreal and Godot. The deal was announced December 3 and reported by PocketGamer.biz on December 7.",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Cognition acquires fitness-game studio Talofa Games, launches \"Devin for Gaming\"",
+          "url": "https://www.pocketgamer.biz/cognition-acquires-talofa-games-with-expansion-into-games-industry/",
+          "date": "2026-12-07",
+          "summary": "AI coding-agent maker Cognition (Devin) acquired mobile fitness-game developer Talofa Games for an undisclosed sum; Talofa founder Jenny Xu now leads Cognition's new \"Devin for Gaming\" initiative aimed at building and shipping games in Unity, Unreal and Godot. The deal was announced December 3 and reported by PocketGamer.biz on December 7.",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Riot Games brings League of Legends and Teamfight Tactics to Roblox",
+        "url": "https://www.pocketgamer.biz/riot-games-brings-league-of-legends-and-teamfight-tactics-to-roblox/",
+        "date": "2026-12-08",
+        "summary": "Riot Games, working with Roblox studio Twin Atlas, will launch two platform-native Roblox titles on December 9 — \"League of Legends: Wreck the Nexus\" and \"Teamfight Tactics: Spatula Smackdown\" — free-to-play across mobile, PC and consoles.",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Riot Games brings League of Legends and Teamfight Tactics to Roblox",
+          "url": "https://www.pocketgamer.biz/riot-games-brings-league-of-legends-and-teamfight-tactics-to-roblox/",
+          "date": "2026-12-08",
+          "summary": "Riot Games, working with Roblox studio Twin Atlas, will launch two platform-native Roblox titles on December 9 — \"League of Legends: Wreck the Nexus\" and \"Teamfight Tactics: Spatula Smackdown\" — free-to-play across mobile, PC and consoles.",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Roblox brings its AI game-creation tool Build to the US",
+        "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+        "date": "2026-12-08",
+        "summary": "Roblox is rolling out Build, its AI tool that turns written prompts into simple playable games, to US users after testing it in several other countries.",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Roblox brings its AI game-creation tool Build to the US",
+          "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+          "date": "2026-12-08",
+          "summary": "Roblox is rolling out Build, its AI tool that turns written prompts into simple playable games, to US users after testing it in several other countries.",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Onimusha: Way of the Sword sales top two million",
+        "url": "https://www.gematsu.com/2026/12/onimusha-way-of-the-sword-sales-top-two-million",
+        "date": "2026-12-07",
+        "summary": "Capcom announced that action game Onimusha: Way of the Sword has surpassed two million units sold worldwide.",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Onimusha: Way of the Sword sales top two million",
+          "url": "https://www.gematsu.com/2026/12/onimusha-way-of-the-sword-sales-top-two-million",
+          "date": "2026-12-07",
+          "summary": "Capcom announced that action game Onimusha: Way of the Sword has surpassed two million units sold worldwide.",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "PlayStation Portal system update adds cloud streaming for child accounts",
+        "url": "https://www.gematsu.com/2026/12/playstation-portal-system-update-now-available-adds-cloud-streaming-for-child-accounts-redesigned-quick-menu-and-more",
+        "date": "2026-12-07",
+        "summary": "Sony released a PlayStation Portal system update that adds cloud streaming support for child accounts, a redesigned quick menu, and other interface changes.",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "PlayStation Portal system update adds cloud streaming for child accounts",
+          "url": "https://www.gematsu.com/2026/12/playstation-portal-system-update-now-available-adds-cloud-streaming-for-child-accounts-redesigned-quick-menu-and-more",
+          "date": "2026-12-07",
+          "summary": "Sony released a PlayStation Portal system update that adds cloud streaming support for child accounts, a redesigned quick menu, and other interface changes.",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
