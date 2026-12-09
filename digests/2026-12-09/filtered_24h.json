@@ -1,0 +1,232 @@
+{
+  "as_of": "2026-12-09",
+  "cutoff": "2026-12-08",
+  "window_days": 1,
+  "summary": {
+    "input_items": 10,
+    "denied_source": 0,
+    "in_window": 10,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 10,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 10,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 10,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "《南密德》将由奥巴马夫妇制作公司Higher Ground改编为电视剧",
+        "url": "https://www.videogameschronicle.com/news/south-of-midnight-is-being-adapted-into-a-tv-show-by-barack-and-michelle-obamas-production-company/",
+        "date": "2026-12-09",
+        "summary": "独立工作室Compulsion Games确认，2025年动作冒险游戏《南密德》（South of Midnight）将改编为电视剧，由Higher Ground制作、Gina Prince-Bythewood负责改编并任执行制片人；Compulsion于今年7月被微软剥离独立后开始寻求跨媒体合作。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《南密德》将由奥巴马夫妇制作公司Higher Ground改编为电视剧",
+          "url": "https://www.videogameschronicle.com/news/south-of-midnight-is-being-adapted-into-a-tv-show-by-barack-and-michelle-obamas-production-company/",
+          "date": "2026-12-09",
+          "summary": "独立工作室Compulsion Games确认，2025年动作冒险游戏《南密德》（South of Midnight）将改编为电视剧，由Higher Ground制作、Gina Prince-Bythewood负责改编并任执行制片人；Compulsion于今年7月被微软剥离独立后开始寻求跨媒体合作。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《GTA 6》领跑2027年BAFTA游戏大奖入围长名单，共获12项提名",
+        "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/",
+        "date": "2026-12-08",
+        "summary": "BAFTA公布2027年游戏大奖入围长名单，《GTA 6》以12项提名领跑，涵盖最佳游戏、英国游戏、叙事等类别；微软阵营以12项提名并列第一（《极限竞速：地平线6》《使命召唤：现代战争4》领衔），颁奖礼定于2027年4月14日举行。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《GTA 6》领跑2027年BAFTA游戏大奖入围长名单，共获12项提名",
+          "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/",
+          "date": "2026-12-08",
+          "summary": "BAFTA公布2027年游戏大奖入围长名单，《GTA 6》以12项提名领跑，涵盖最佳游戏、英国游戏、叙事等类别；微软阵营以12项提名并列第一（《极限竞速：地平线6》《使命召唤：现代战争4》领衔），颁奖礼定于2027年4月14日举行。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "印度UGC游戏公司MetaMob Studios完成565万美元种子轮融资",
+        "url": "https://www.pocketgamer.biz/metamob-studios-raises-565m-to-build-ugc-gaming-business-in-india/",
+        "date": "2026-12-09",
+        "summary": "总部位于班加罗尔的MetaMob Studios获得约565万美元种子轮融资，由MIXI Global Investments领投，计划打造面向全球的UGC（用户生成内容）游戏业务，既自研UGC游戏也收购既有作品进行长期运营。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "印度UGC游戏公司MetaMob Studios完成565万美元种子轮融资",
+          "url": "https://www.pocketgamer.biz/metamob-studios-raises-565m-to-build-ugc-gaming-business-in-india/",
+          "date": "2026-12-09",
+          "summary": "总部位于班加罗尔的MetaMob Studios获得约565万美元种子轮融资，由MIXI Global Investments领投，计划打造面向全球的UGC（用户生成内容）游戏业务，既自研UGC游戏也收购既有作品进行长期运营。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "英国\"16岁以下社交媒体禁令\"明确将电子游戏排除在适用范围外",
+        "url": "https://www.pocketgamer.biz/uk-exempts-video-games-from-under-16s-social-media-ban/",
+        "date": "2026-12-08",
+        "summary": "英国政府公布将社交媒体账号最低年龄提升至16岁的新规细则，明确将游戏排除在外，UKIE代表称游戏内沟通多为预设短语或信号，\"与社交媒体性质不同\"；该禁令将于2027年5月26日正式生效。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "英国\"16岁以下社交媒体禁令\"明确将电子游戏排除在适用范围外",
+          "url": "https://www.pocketgamer.biz/uk-exempts-video-games-from-under-16s-social-media-ban/",
+          "date": "2026-12-08",
+          "summary": "英国政府公布将社交媒体账号最低年龄提升至16岁的新规细则，明确将游戏排除在外，UKIE代表称游戏内沟通多为预设短语或信号，\"与社交媒体性质不同\"；该禁令将于2027年5月26日正式生效。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "欧盟根据《数字市场法》将亚马逊AWS与微软Azure认定为云服务\"看门人\"",
+        "url": "https://www.pocketgamer.biz/eu-designates-amazon-and-microsoft-as-cloud-gatekeepers-under-dma/",
+        "date": "2026-12-08",
+        "summary": "欧盟委员会正式将亚马逊AWS与微软Azure云计算服务纳入《数字市场法》（DMA）监管范围，两家公司须在六个月内完成合规整改；委员会称二者在欧盟云市场长期占据主导地位，且其庞大的AI投入进一步强化了生态锁定效应。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "欧盟根据《数字市场法》将亚马逊AWS与微软Azure认定为云服务\"看门人\"",
+          "url": "https://www.pocketgamer.biz/eu-designates-amazon-and-microsoft-as-cloud-gatekeepers-under-dma/",
+          "date": "2026-12-08",
+          "summary": "欧盟委员会正式将亚马逊AWS与微软Azure云计算服务纳入《数字市场法》（DMA）监管范围，两家公司须在六个月内完成合规整改；委员会称二者在欧盟云市场长期占据主导地位，且其庞大的AI投入进一步强化了生态锁定效应。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《无限暖暖》上线两年手游端玩家消费逼近6800万美元",
+        "url": "https://www.pocketgamer.biz/infinity-nikki-nears-70m-in-player-spending-in-two-years-on-mobile/",
+        "date": "2026-12-08",
+        "summary": "据数据机构AppMagic估算，叠纸游戏《无限暖暖》自2024年12月5日全球上线至两周年，仅iOS与Google Play端净消费已达约6790万美元，尚未计入网页商店、PC及PS5渠道收入。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《无限暖暖》上线两年手游端玩家消费逼近6800万美元",
+          "url": "https://www.pocketgamer.biz/infinity-nikki-nears-70m-in-player-spending-in-two-years-on-mobile/",
+          "date": "2026-12-08",
+          "summary": "据数据机构AppMagic估算，叠纸游戏《无限暖暖》自2024年12月5日全球上线至两周年，仅iOS与Google Play端净消费已达约6790万美元，尚未计入网页商店、PC及PS5渠道收入。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "调查：仅21%的德国游戏企业预计2027年将扩大团队规模",
+        "url": "https://www.pocketgamer.biz/survey-21-of-german-games-companies-expect-workforce-to-grow-in-2027/",
+        "date": "2026-12-09",
+        "summary": "德国游戏行业协会game对212家会员企业的调查显示，预计扩招的企业比例从去年的32%降至21%，预计全行业向好的比例也由29%降至17%；受访企业将行业整合、硬件涨价及欧盟监管不确定性列为主要压力来源。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "调查：仅21%的德国游戏企业预计2027年将扩大团队规模",
+          "url": "https://www.pocketgamer.biz/survey-21-of-german-games-companies-expect-workforce-to-grow-in-2027/",
+          "date": "2026-12-09",
+          "summary": "德国游戏行业协会game对212家会员企业的调查显示，预计扩招的企业比例从去年的32%降至21%，预计全行业向好的比例也由29%降至17%；受访企业将行业整合、硬件涨价及欧盟监管不确定性列为主要压力来源。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "英国二手连锁CeX在伯明翰开设首家专营复古及进口游戏门店",
+        "url": "https://www.videogameschronicle.com/news/uk-preowned-retailer-cexs-first-retro-and-import-game-store-opens-this-week-as-videos-show-how-it-looks-inside/",
+        "date": "2026-12-08",
+        "summary": "英国二手游戏连锁CeX于12月9日在伯明翰Bull Street开设其20多年来首家专营复古与进口游戏的门店，开业库存从其他门店调配，后续将主要依靠顾客以旧换新补货，并配备专职复古游戏估价员。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "英国二手连锁CeX在伯明翰开设首家专营复古及进口游戏门店",
+          "url": "https://www.videogameschronicle.com/news/uk-preowned-retailer-cexs-first-retro-and-import-game-store-opens-this-week-as-videos-show-how-it-looks-inside/",
+          "date": "2026-12-08",
+          "summary": "英国二手游戏连锁CeX于12月9日在伯明翰Bull Street开设其20多年来首家专营复古与进口游戏的门店，开业库存从其他门店调配，后续将主要依靠顾客以旧换新补货，并配备专职复古游戏估价员。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "IGDA基金会成立20周年启动3万美元筹款活动",
+        "url": "https://www.pocketgamer.biz/igda-foundation-marks-20th-anniversary-with-30000-fundraising-campaign/",
+        "date": "2026-12-09",
+        "summary": "国际游戏开发者协会（IGDA）基金会启动20周年3万美元筹款活动，目前已完成过半目标，所筹资金将用于支持游戏行业弱势与少数群体的奖学金、导师指导及职业发展项目。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "IGDA基金会成立20周年启动3万美元筹款活动",
+          "url": "https://www.pocketgamer.biz/igda-foundation-marks-20th-anniversary-with-30000-fundraising-campaign/",
+          "date": "2026-12-09",
+          "summary": "国际游戏开发者协会（IGDA）基金会启动20周年3万美元筹款活动，目前已完成过半目标，所筹资金将用于支持游戏行业弱势与少数群体的奖学金、导师指导及职业发展项目。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Back 4 Blood 2封闭测试在SteamDB现踪，疑似新作曝光",
+        "url": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
+        "date": "2026-12-08",
+        "summary": "SteamDB页面出现\"Back 4 Blood 2 Closed Beta Test\"条目，疑似表明该系列续作正在开发并即将进入内测阶段，开发商尚未就此置评。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Back 4 Blood 2封闭测试在SteamDB现踪，疑似新作曝光",
+          "url": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
+          "date": "2026-12-08",
+          "summary": "SteamDB页面出现\"Back 4 Blood 2 Closed Beta Test\"条目，疑似表明该系列续作正在开发并即将进入内测阶段，开发商尚未就此置评。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

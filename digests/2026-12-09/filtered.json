@@ -1,0 +1,226 @@
+{
+  "as_of": "2026-12-09",
+  "cutoff": "2026-12-02",
+  "window_days": 7,
+  "summary": {
+    "input_items": 8,
+    "denied_source": 0,
+    "in_window": 8,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 8,
+    "duplicate_clusters": 0,
+    "section1_count": 1,
+    "section2_count": 7,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 8,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "AI 3D生成公司Tripo AI推出H3.5基础模型，面向游戏高精度资产生成",
+        "url": "https://www.pocketgamer.biz/tripo-ai-launches-h35-model-for-high-poly-game-asset-generation/",
+        "date": "2026-12-09",
+        "section": 2,
+        "summary": "AI驱动的3D资产生成公司Tripo AI发布新一代基础模型H3.5，可根据参考图像（如概念图）生成高精度游戏资产和3D打印模型，支持约500万面的高模网格、8K贴图、绑定及Blender/Unreal Engine/Maya插件，并提供\"局部重生成\"功能以便艺术家只修改网格的特定区域。文章援引该公司客户包括腾讯、Riot Games和育碧，网易已将该技术接入《蛋仔派对》和《燕云十六声》，让玩家可将照片转化为游戏内3D物品。该模型于11月25日开始在Tripo Studio中预览，12月8日正式全量上线。"
+      },
+      "members": [
+        {
+          "title": "AI 3D生成公司Tripo AI推出H3.5基础模型，面向游戏高精度资产生成",
+          "url": "https://www.pocketgamer.biz/tripo-ai-launches-h35-model-for-high-poly-game-asset-generation/",
+          "date": "2026-12-09",
+          "section": 2,
+          "summary": "AI驱动的3D资产生成公司Tripo AI发布新一代基础模型H3.5，可根据参考图像（如概念图）生成高精度游戏资产和3D打印模型，支持约500万面的高模网格、8K贴图、绑定及Blender/Unreal Engine/Maya插件，并提供\"局部重生成\"功能以便艺术家只修改网格的特定区域。文章援引该公司客户包括腾讯、Riot Games和育碧，网易已将该技术接入《蛋仔派对》和《燕云十六声》，让玩家可将照片转化为游戏内3D物品。该模型于11月25日开始在Tripo Studio中预览，12月8日正式全量上线。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "手游巨头Playrix员工规模从4500人缩减至不足900人，内部AI工具被指是裁员推手之一",
+        "url": "https://www.pocketgamer.biz/playrix-reportedly-cutting-staff-from-4500-to-under-900/",
+        "date": "2026-12-08",
+        "section": 2,
+        "summary": "据MobileGamer.biz援引消息人士报道，《Gardenscapes》《Township》开发商Playrix员工总数已从峰值4500人降至不足900人，目标区间为700至900人；最新一轮裁员发生在10月，约15名用户获取（UA）团队员工（该团队约40人）被裁，报道称部分原因是其UA合作伙伴AppLovin带来的效率提升。报道同时指出，Playrix自研AI工具正在使更多岗位自动化，且随着相关工具陆续上线，预计还会有进一步裁员。PocketGamer.biz表示已向Playrix请求置评，截至发稿未获回应。"
+      },
+      "members": [
+        {
+          "title": "手游巨头Playrix员工规模从4500人缩减至不足900人，内部AI工具被指是裁员推手之一",
+          "url": "https://www.pocketgamer.biz/playrix-reportedly-cutting-staff-from-4500-to-under-900/",
+          "date": "2026-12-08",
+          "section": 2,
+          "summary": "据MobileGamer.biz援引消息人士报道，《Gardenscapes》《Township》开发商Playrix员工总数已从峰值4500人降至不足900人，目标区间为700至900人；最新一轮裁员发生在10月，约15名用户获取（UA）团队员工（该团队约40人）被裁，报道称部分原因是其UA合作伙伴AppLovin带来的效率提升。报道同时指出，Playrix自研AI工具正在使更多岗位自动化，且随着相关工具陆续上线，预计还会有进一步裁员。PocketGamer.biz表示已向Playrix请求置评，截至发稿未获回应。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "英国电影电视艺术学院（BAFTA）：使用生成式AI的游戏不会被取消参赛资格，评审重点仍是\"人类贡献\"",
+        "url": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/",
+        "date": "2026-12-08",
+        "section": 2,
+        "summary": "BAFTA游戏委员会主席Charu Desodt向VGC表示，即便游戏在开发中披露使用了生成式AI，BAFTA也不会因此将其排除在奖项资格之外，评审标准聚焦\"卓越性\"以及\"人类在构思、塑造与创作作品过程中的贡献\"；被问及是否会对披露使用生成式AI的游戏实施\"一刀切\"禁赛时，Desodt强调\"重点确实在于人类贡献\"，并表示BAFTA是类别资格的最终裁定者，可在需要时要求提交更多信息。这一表态正值独立游戏节（IGF）多名评委联合声明拒绝为使用生成式AI的游戏投票、以及育碧《雷曼传奇：重述》被曝隐藏反AI彩蛋等争议之后。"
+      },
+      "members": [
+        {
+          "title": "英国电影电视艺术学院（BAFTA）：使用生成式AI的游戏不会被取消参赛资格，评审重点仍是\"人类贡献\"",
+          "url": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/",
+          "date": "2026-12-08",
+          "section": 2,
+          "summary": "BAFTA游戏委员会主席Charu Desodt向VGC表示，即便游戏在开发中披露使用了生成式AI，BAFTA也不会因此将其排除在奖项资格之外，评审标准聚焦\"卓越性\"以及\"人类在构思、塑造与创作作品过程中的贡献\"；被问及是否会对披露使用生成式AI的游戏实施\"一刀切\"禁赛时，Desodt强调\"重点确实在于人类贡献\"，并表示BAFTA是类别资格的最终裁定者，可在需要时要求提交更多信息。这一表态正值独立游戏节（IGF）多名评委联合声明拒绝为使用生成式AI的游戏投票、以及育碧《雷曼传奇：重述》被曝隐藏反AI彩蛋等争议之后。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "开源通用游戏智能体Lumine 2单测通关《赛博朋克2077》全程仅用23.7小时",
+        "url": "https://github.com/LumineResearch/Lumine2",
+        "date": "2026-12-07",
+        "section": 1,
+        "summary": "AI团队Lumine Research开源发布基于Qwen3.5-9B构建的通用游戏智能体Lumine 2，官方自测显示其仅凭屏幕截图输入、键鼠操作输出即可在23.7小时内完整通关《赛博朋克2077》主线剧情，快于其援引的玩家平均通关时长，被中国游戏媒体称为已知首个能完整通关单机3A游戏的开源通用智能体。",
+        "facts": [
+          "Lumine Research以Apache 2.0许可开源发布游戏智能体Lumine 2及其模型权重，基座模型为Qwen3.5-9B；配套的Lumine2-data游戏操作数据集以CC BY 4.0许可同步开源",
+          "该智能体仅以5Hz频率输入720p屏幕截图作为观测，输出30Hz频率的真实操作系统级键鼠操作，不读取游戏内存、不调用作弊接口",
+          "官方自测称其在《赛博朋克2077》中完整通关主线剧情耗时23.7小时，项目页面称这快于官方援引的玩家平均通关时长（27.3小时）",
+          "官方披露的其他自测结果包括：《漫威蜘蛛侠2》约23小时完成33个主线任务；《原神》新建角色14.3小时通关蒙德主线；《魔兽世界》新建角色21小时升至31级",
+          "项目同步发布技术报告（arXiv编号2612.02332），并在GitHub（LumineResearch/Lumine2）与Hugging Face同步公开代码、模型与数据集"
+        ],
+        "background": [
+          "此前学界与业界已有多个游戏智能体项目（如用于单一游戏的强化学习代理），但多局限于特定游戏或需要读取游戏内部状态/接口，鲜少有开源模型能在不依赖游戏底层接口的情况下，仅凭视觉输入完整通关主线剧情较长的3A单机游戏",
+          "Lumine 2采用纯视觉输入加系统级键鼠输出的方案，被解读为更接近人类玩游戏的方式，也更难被游戏方以读取内存等传统反作弊手段检测"
+        ],
+        "results": [
+          "该智能体目前无法进行PvP对抗：在RTX 5090上单步推理延迟约300-475毫秒，而竞技类FPS对战通常要求数十毫秒级反应速度",
+          "长程记忆与目标追踪仍是明显短板：在《魔兽世界》中出现反复重读同一道具描述、在《原神》中因未及时补充耐力值而溺水、在《赛博朋克2077》「幽影自由」DLC空闲时段又折返重玩主线结局等问题",
+          "游戏自身的程序漏洞（bug）有时会打断智能体的推进流程",
+          "中国游戏媒体据此讨论其对单机游戏自动化测试（如主线流程、对话触发点测试）和游戏代练/陪玩行业的潜在影响，但游戏厂商是否会将此类智能体视为外挂加以封禁仍是未定问题"
+        ]
+      },
+      "members": [
+        {
+          "title": "开源通用游戏智能体Lumine 2单测通关《赛博朋克2077》全程仅用23.7小时",
+          "url": "https://github.com/LumineResearch/Lumine2",
+          "date": "2026-12-07",
+          "section": 1,
+          "summary": "AI团队Lumine Research开源发布基于Qwen3.5-9B构建的通用游戏智能体Lumine 2，官方自测显示其仅凭屏幕截图输入、键鼠操作输出即可在23.7小时内完整通关《赛博朋克2077》主线剧情，快于其援引的玩家平均通关时长，被中国游戏媒体称为已知首个能完整通关单机3A游戏的开源通用智能体。",
+          "facts": [
+            "Lumine Research以Apache 2.0许可开源发布游戏智能体Lumine 2及其模型权重，基座模型为Qwen3.5-9B；配套的Lumine2-data游戏操作数据集以CC BY 4.0许可同步开源",
+            "该智能体仅以5Hz频率输入720p屏幕截图作为观测，输出30Hz频率的真实操作系统级键鼠操作，不读取游戏内存、不调用作弊接口",
+            "官方自测称其在《赛博朋克2077》中完整通关主线剧情耗时23.7小时，项目页面称这快于官方援引的玩家平均通关时长（27.3小时）",
+            "官方披露的其他自测结果包括：《漫威蜘蛛侠2》约23小时完成33个主线任务；《原神》新建角色14.3小时通关蒙德主线；《魔兽世界》新建角色21小时升至31级",
+            "项目同步发布技术报告（arXiv编号2612.02332），并在GitHub（LumineResearch/Lumine2）与Hugging Face同步公开代码、模型与数据集"
+          ],
+          "background": [
+            "此前学界与业界已有多个游戏智能体项目（如用于单一游戏的强化学习代理），但多局限于特定游戏或需要读取游戏内部状态/接口，鲜少有开源模型能在不依赖游戏底层接口的情况下，仅凭视觉输入完整通关主线剧情较长的3A单机游戏",
+            "Lumine 2采用纯视觉输入加系统级键鼠输出的方案，被解读为更接近人类玩游戏的方式，也更难被游戏方以读取内存等传统反作弊手段检测"
+          ],
+          "results": [
+            "该智能体目前无法进行PvP对抗：在RTX 5090上单步推理延迟约300-475毫秒，而竞技类FPS对战通常要求数十毫秒级反应速度",
+            "长程记忆与目标追踪仍是明显短板：在《魔兽世界》中出现反复重读同一道具描述、在《原神》中因未及时补充耐力值而溺水、在《赛博朋克2077》「幽影自由」DLC空闲时段又折返重玩主线结局等问题",
+            "游戏自身的程序漏洞（bug）有时会打断智能体的推进流程",
+            "中国游戏媒体据此讨论其对单机游戏自动化测试（如主线流程、对话触发点测试）和游戏代练/陪玩行业的潜在影响，但游戏厂商是否会将此类智能体视为外挂加以封禁仍是未定问题"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯、恺英系GCL先后入股苏州古神智能，布局UE5神话题材新作《古神：风里希》",
+        "url": "https://www.youxituoluo.com/535128.html",
+        "date": "2026-12-08",
+        "section": 2,
+        "summary": "据游戏陀螺12月8日报道，腾讯投资平台旗下主体世纪汇祥已于11月2日入股苏州古神智能并持股10%，恺英系GCL子公司神方宇宙则于12月3日入股并持股20%；该团队由前苏州天魂网络创始人刘洋创立，正用Unreal Engine 5开发中国创世神话题材动作RPG《古神：风里希》，由GCL旗下四维游戏负责全球发行，预计2028年登陆PC、PS5及Xbox Series平台。"
+      },
+      "members": [
+        {
+          "title": "腾讯、恺英系GCL先后入股苏州古神智能，布局UE5神话题材新作《古神：风里希》",
+          "url": "https://www.youxituoluo.com/535128.html",
+          "date": "2026-12-08",
+          "section": 2,
+          "summary": "据游戏陀螺12月8日报道，腾讯投资平台旗下主体世纪汇祥已于11月2日入股苏州古神智能并持股10%，恺英系GCL子公司神方宇宙则于12月3日入股并持股20%；该团队由前苏州天魂网络创始人刘洋创立，正用Unreal Engine 5开发中国创世神话题材动作RPG《古神：风里希》，由GCL旗下四维游戏负责全球发行，预计2028年登陆PC、PS5及Xbox Series平台。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "独立游戏《Lost Bitcoin》开发者公开AI全流程研发，上线4天销量估算约7万份",
+        "url": "https://www.youxituoluo.com/535132.html",
+        "date": "2026-12-09",
+        "section": 2,
+        "summary": "据游戏陀螺12月9日报道，单人开发商Velto Games制作的3D买断制独立游戏《Lost Bitcoin》（遗失的比特币）12月4日登陆Steam，并在Steam商店页面公开披露游戏几乎全部内容借助生成式AI完成，AI还被用于解决大量物体物理模拟、联机同步与性能优化等复杂问题；第三方平台VG Insights与Gamalytic估算发售4天内销量分别约6.74万与7.36万份，12月8日SteamDB显示历史峰值同时在线人数16221、好评率约82%。"
+      },
+      "members": [
+        {
+          "title": "独立游戏《Lost Bitcoin》开发者公开AI全流程研发，上线4天销量估算约7万份",
+          "url": "https://www.youxituoluo.com/535132.html",
+          "date": "2026-12-09",
+          "section": 2,
+          "summary": "据游戏陀螺12月9日报道，单人开发商Velto Games制作的3D买断制独立游戏《Lost Bitcoin》（遗失的比特币）12月4日登陆Steam，并在Steam商店页面公开披露游戏几乎全部内容借助生成式AI完成，AI还被用于解决大量物体物理模拟、联机同步与性能优化等复杂问题；第三方平台VG Insights与Gamalytic估算发售4天内销量分别约6.74万与7.36万份，12月8日SteamDB显示历史峰值同时在线人数16221、好评率约82%。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "两人团队AI派对游戏《Scam With Your Friends》靠发售日众筹填补AI调用费现金流缺口",
+        "url": "https://www.youxituoluo.com/535126.html",
+        "date": "2026-12-08",
+        "section": 2,
+        "summary": "据游戏陀螺12月8日报道，仅两人团队Jatater Worldwide开发的AI驱动派对游戏《Scam With Your Friends》（玩家需与大语言模型驱动的虚拟来电者实时语音互动）据第三方平台Gamalytic估算累计销量约80.7万份、预估流水约660万美元（约合人民币4600万元），但由于Steam回款周期约45天，而玩家实时语音交互产生的云端AI调用费需团队自行垫付，开发者在发售当天即发起众筹缓解现金流压力，引发对AI原生游戏长期商业可持续性的讨论。"
+      },
+      "members": [
+        {
+          "title": "两人团队AI派对游戏《Scam With Your Friends》靠发售日众筹填补AI调用费现金流缺口",
+          "url": "https://www.youxituoluo.com/535126.html",
+          "date": "2026-12-08",
+          "section": 2,
+          "summary": "据游戏陀螺12月8日报道，仅两人团队Jatater Worldwide开发的AI驱动派对游戏《Scam With Your Friends》（玩家需与大语言模型驱动的虚拟来电者实时语音互动）据第三方平台Gamalytic估算累计销量约80.7万份、预估流水约660万美元（约合人民币4600万元），但由于Steam回款周期约45天，而玩家实时语音交互产生的云端AI调用费需团队自行垫付，开发者在发售当天即发起众筹缓解现金流压力，引发对AI原生游戏长期商业可持续性的讨论。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《流放之路2》将于12月11日结束抢先体验，上线首日即支持DLSS与Reflex",
+        "url": "https://www.nvidia.com/en-au/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/",
+        "date": "2026-12-03",
+        "section": 2,
+        "summary": "NVIDIA官方公告称，《流放之路2》将于12月11日结束抢先体验并转为免费游玩，同步加入最终两个主线章节、决斗者与暗影两个新职业及\"瑞克拉斯特征服者\"联盟内容；GeForce RTX与RTX Spark用户首日即可使用DLSS超分辨率（可通过NVIDIA App升级至最新DLSS 4.5模型）与NVIDIA Reflex（官方称可将PC端延迟降低最多57%），GeForce NOW平台的Performance与Ultimate会员也可开启DLSS 4.5，Ultimate会员可获得RTX 5080级云端算力及最长8小时单次会话时长。"
+      },
+      "members": [
+        {
+          "title": "《流放之路2》将于12月11日结束抢先体验，上线首日即支持DLSS与Reflex",
+          "url": "https://www.nvidia.com/en-au/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/",
+          "date": "2026-12-03",
+          "section": 2,
+          "summary": "NVIDIA官方公告称，《流放之路2》将于12月11日结束抢先体验并转为免费游玩，同步加入最终两个主线章节、决斗者与暗影两个新职业及\"瑞克拉斯特征服者\"联盟内容；GeForce RTX与RTX Spark用户首日即可使用DLSS超分辨率（可通过NVIDIA App升级至最新DLSS 4.5模型）与NVIDIA Reflex（官方称可将PC端延迟降低最多57%），GeForce NOW平台的Performance与Ultimate会员也可开启DLSS 4.5，Ultimate会员可获得RTX 5080级云端算力及最长8小时单次会话时长。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

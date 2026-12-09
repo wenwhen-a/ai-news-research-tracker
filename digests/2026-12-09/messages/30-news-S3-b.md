@@ -1,0 +1,3 @@
+- **英国二手连锁CeX在伯明翰开设首家专营复古及进口游戏门店**（2026-12-08）— 英国二手游戏连锁CeX于12月9日在伯明翰Bull Street开设其20多年来首家专营复古与进口游戏的门店，开业库存从其他门店调配，后续将主要依靠顾客以旧换新补货。 <https://www.videogameschronicle.com/news/uk-preowned-retailer-cexs-first-retro-and-import-game-store-opens-this-week-as-videos-show-how-it-looks-inside/>
+- **IGDA基金会成立20周年启动3万美元筹款活动**（2026-12-09）— 国际游戏开发者协会基金会启动20周年3万美元筹款活动，目前已完成过半目标，所筹资金将用于支持游戏行业弱势与少数群体的奖学金、导师指导及职业发展项目。 <https://www.pocketgamer.biz/igda-foundation-marks-20th-anniversary-with-30000-fundraising-campaign/>
+- **Back 4 Blood 2封闭测试在SteamDB现踪，疑似新作曝光**（2026-12-08）— SteamDB页面出现"Back 4 Blood 2 Closed Beta Test"条目，疑似表明该系列续作正在开发并即将进入内测阶段，开发商尚未就此置评。 <https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb>

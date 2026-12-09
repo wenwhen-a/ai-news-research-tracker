@@ -989,5 +989,13 @@
     "change": "Shipped version 0.5: new in-world actions (crouch/sprint/jump/attack/spell-cast), first version with synchronized scene audio, natural-language real-time world reshaping; primary source corrected from Yahoo reprint to https://abot-world.amap.com"
    }
   ]
+ },
+ "https://devforum.roblox.com/t/studio-beta-high-fidelity-motion-leveling-up-roblox-character-movement/5023799": {
+  "name": "High-Fidelity Motion (Character Controller Library motion system)",
+  "company": "Roblox",
+  "tier": "Public beta/preview",
+  "first_seen": "2026-12-09",
+  "release_date": "2026-12-08",
+  "summary": "Roblox shipped an opt-in motion system for its Character Controller Library that replaces the legacy Animate script's looping clips with Motion Matching and Root Motion, adding over 150 new animation clips."
  }
 }

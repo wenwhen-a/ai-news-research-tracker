@@ -32429,5 +32429,515 @@
   "first_seen": "2026-12-08",
   "submitted": "2026-11-20",
   "title": "Single-Camera Gait Monitoring After Botulinum Toxin in Hereditary Spastic Paraplegia"
+ },
+ "2612.13637": {
+  "status": "screened-out",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation"
+ },
+ "2612.13200": {
+  "status": "screened-out",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "OASIS: Multi-Modal Oblique-to-Aerial Synthesis via Latent Spatial Priors in VLMs"
+ },
+ "2612.13074": {
+  "status": "screened-out",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "Detection of Moving Objects via an Event-based Camera and a Fast Steering Mirror"
+ },
+ "2612.12850": {
+  "status": "screened-out",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "XR and AI for Sustainable Building Renovation: An Integrated Measure-Model-Make Approach"
+ },
+ "2612.12358": {
+  "status": "screened-out",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "Precision As You Need: A Stochastic-Computing Mixture-of-Precision Neural Network Accelerator"
+ },
+ "2612.12248": {
+  "status": "screened-out",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "Grassmannian Splatting 2: A Needle Tracker Based on $\\Gr(2,4)$ Geometric Rendering"
+ },
+ "2612.11604": {
+  "status": "screened-out",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-07",
+  "title": "AnyContrast: Representing Anything with General-Purpose Contrastive Supervision"
+ },
+ "2612.11873": {
+  "status": "screened-out",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-07",
+  "title": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning"
+ },
+ "2612.09456": {
+  "status": "screened-out",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-06",
+  "title": "HiSAR: Hierarchical Patient State-Action Representations for Efficient EHR World Modeling"
+ },
+ "2612.08419": {
+  "status": "screened-out",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-04",
+  "title": "Autoformalization as Knowledge Engineering: Towards Agents That Formalize Their World Models"
+ },
+ "2612.11826": {
+  "status": "screened-out",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-04",
+  "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails"
+ },
+ "2612.09664": {
+  "status": "screened-out",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-06",
+  "title": "SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control"
+ },
+ "2612.09709": {
+  "status": "screened-out",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-06",
+  "title": "QCG: Calibrated Directed Geometry for Planning with Visual World Models"
+ },
+ "2612.09755": {
+  "status": "screened-out",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-06",
+  "title": "CityLoop: Sandbox for Tool-Grounded Urban Navigation"
+ },
+ "2612.13701": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+  "affiliation": "NVIDIA — Shengze Wang, Alex Trevithick, Shalini De Mello (Hyunsoo Cha also lists NVIDIA alongside Seoul National University)",
+  "url": "https://arxiv.org/abs/2612.13701",
+  "summary": "The paper introduces Twin-in-the-Loop, which couples a video generator with a shared digital twin so that multiple people interacting in a generated virtual world see consistent, persistent object states across views and over time."
+ },
+ "2612.13496": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions",
+  "affiliation": "Amazon — Aaron Olender, Roni Itkin, Ishay Be'ery, Ianir Ideses, Sagie Benaim, Eli Alshan (Olender, Itkin, Benaim also list Hebrew University of Jerusalem)",
+  "url": "https://arxiv.org/abs/2612.13496",
+  "summary": "Sample&Fuse is a single-pass, feed-forward enhancer for feed-forward 3D Gaussian Splatting (3DGS) renders."
+ },
+ "2612.13372": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "MotionMontage: Towards Controllable Cinematic Human-Camera Motion Generation",
+  "affiliation": "Tencent — Di Kang, Linchao Bao",
+  "url": "https://arxiv.org/abs/2612.13372",
+  "summary": "The paper presents MotionMontage, a 269K-sequence (540-hour) dataset pairing human motion with continuous camera movement, part-level close-ups, and multi-shot transitions, and MontageDiT, a flow-matching diffusion transformer that jointly denoises 3D human motion and multi-shot camera trajectories "
+ },
+ "2612.13320": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "TAG-Edit3D: Learning Transferable Edit Directions with Adaptive Geometric Guidance for 3D Scene Editing",
+  "affiliation": "XGRIDS (Shenzhen) — Qingsong Yan, Haofan Ren, Kaiyong Zhao; FLAG: borderline — XGRIDS is a 3D-capture hardware/software company not on the illustrative list, standing relative to the listed companies is unclear",
+  "url": "https://arxiv.org/abs/2612.13320",
+  "summary": "TAG-Edit3D is a decoupled framework for single-reference text-guided 3D scene editing: it applies an edit specified by one reference image across novel views while preserving scene geometry and unrelated content."
+ },
+ "2612.13678": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation"
+ },
+ "2612.13675": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents"
+ },
+ "2612.13611": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models"
+ },
+ "2612.13504": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "What Memory Do World Models Need?"
+ },
+ "2612.13428": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation"
+ },
+ "2612.13376": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "A Non-Visual, Ego-Centric Predictive World Model for RoboCup Soccer Games"
+ },
+ "2612.13358": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3"
+ },
+ "2612.13264": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "Height-Aware World Modeling for Continuous Vision-and-Language Navigation"
+ },
+ "2612.13258": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis"
+ },
+ "2612.13205": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "JanusWorld: Your World Generator is Also a World Memorizer"
+ },
+ "2612.13170": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models",
+  "affiliation": "Physis AI — Juntao Dai, Jiaming Ji, Boyuan Chen; FLAG: borderline (Beijing world-model startup, reported >$100M seed round backed by Ant Group and others; not on the explicit company list but comparable in standing to examples like StepFun/MiniMax)",
+  "url": "https://arxiv.org/abs/2612.13170",
+  "summary": "ActRefiner is a plug-and-play module added to pretrained action-conditioned video world models to make their predicted futures follow the input action more faithfully."
+ },
+ "2612.13168": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models",
+  "affiliation": "Physis AI — Juntao Dai, Jiaming Ji, Boyuan Chen; FLAG: borderline (same startup as above)",
+  "url": "https://arxiv.org/abs/2612.13168",
+  "summary": "WorldRehearsal is a training-free agent system that separates world reasoning and memory from visual generation in video world models."
+ },
+ "2612.13011": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "MoBridge: Learning Transferable Latent Actions for Cross-Embodiment World Modeling",
+  "affiliation": "Kuaishou / KlingAI Research — Pengfei Wan, Xiaoqiang Liu, Yan Zhou (the paper's affiliation block lists \"Cardiff University; KlingAI Research\" for this group without a clean per-author split; Pengfei Wan is publicly reported as heading KLING AI's Visual Generation and Interactivity Center at Kuaishou)",
+  "url": "https://arxiv.org/abs/2612.13011",
+  "summary": "MoBridge is a latent-action world model that transfers manipulation motion between human hands and robot arms."
+ },
+ "2612.13005": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+  "affiliation": "NAVER AI Lab (combined affiliation line lists KAIST AI, NAVER AI Lab, SNU AIIS without a per-author split); FLAG: borderline (NAVER is Korea's largest internet/AI company, not on the explicit list but comparable in standing to listed big-tech firms)",
+  "url": "https://arxiv.org/abs/2612.13005",
+  "summary": "MetroMesh generates complete, metrically-scaled city meshes from sparse aerial images by combining a 3D generative prior with geometry-anchored masked voxel completion."
+ },
+ "2612.12890": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "GG4D: Geometry-Guided Dynamic Novel-View Synthesis",
+  "affiliation": "Samsung Electronics — Jungeon Kim, Kyuwon Kim",
+  "url": "https://arxiv.org/abs/2612.12890",
+  "summary": "GG4D is a feedforward framework for dynamic novel-view synthesis that combines explicit 3D scene geometry with an implicit renderer in a single forward pass, with no per-scene optimization."
+ },
+ "2612.12859": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "Truth from Dreams: Reconciling Generated and Real Views for Monocular Dynamic Gaussian Splatting",
+  "affiliation": "Manifold Tech — Wei Xu, Guotao Meng; FLAG: borderline (a Hong Kong 3D-scanning/robotics company originating from HKU Mechanical Engineering; standing relative to the tracked list is unconfirmed)",
+  "url": "https://arxiv.org/abs/2612.12859",
+  "summary": "Truth from Dreams is a framework for monocular dynamic Gaussian Splatting that uses camera-controlled video generation to synthesize pseudo-observations from virtual viewpoints around the dynamic content."
+ },
+ "2612.13043": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "RayMem: Ray-Indexed Memory for Consistent Video World Models",
+  "affiliation": "Shadoweave — Leyan Chen, Li Ding, Xuanming Shang, Yuhang Han, Zequn Yang; FLAG: borderline (listed as a co-affiliation alongside Shanghai Jiao Tong University and other universities, but no independent corporate record for \"Shadoweave\" could be found in a web search — its status as a qualifying company is unverified)",
+  "url": "https://arxiv.org/abs/2612.13043",
+  "summary": "RayMem is a depth-free addressable memory for video world models that indexes stored content by the camera ray along which it was observed, rather than by an estimated 3D point or a whole-frame camera pose."
+ },
+ "2612.13192": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling"
+ },
+ "2612.13049": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "ExoRoute: Activity-Aware Exocentric Conditioning for Exocentric-to-Egocentric Video Generation"
+ },
+ "2612.13006": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "HS-CVR: Test-Time Scaling with World Models for Spatial Reasoning"
+ },
+ "2612.12968": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search"
+ },
+ "2612.12818": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model"
+ },
+ "2612.12812": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "Integrating Symbolic and World Model Planning via Learned Abstraction and Concretization (SLING)"
+ },
+ "2612.12801": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "IGAS: Imagination-Guided Automated Attack Search for World Models"
+ },
+ "2612.12622": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "MimicPhys: Execution-Aware Video Motion Capture for Humanoids with a Differentiable World Model",
+  "affiliation": "Xmov — Fan Zhou, Jinxiang Chai; Rendora LLC — Jianjie Zhang; FLAG: borderline (neither company is on the explicit qualified list; Xmov is a Chinese digital-human/virtual-avatar company and Rendora LLC appears to be a motion-capture company — comparable standing not independently confirmed beyond the author block)",
+  "url": "https://arxiv.org/abs/2612.12622",
+  "summary": "MimicPhys is a video motion-capture pipeline for humanoid robots that uses a differentiable world model to predict how a fixed low-level controller will execute a reference motion, then backpropagates pose and balance losses through the controller and world model into the motion generator."
+ },
+ "2612.12511": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "AutoLight: Automating Scene Lighting from a Single Target Image",
+  "affiliation": "LIGHTSPEED — Luyan Cao, Kai Yan, Kui Wu; FLAG: borderline (author block lists the affiliation only as \"LIGHTSPEED, China\" / \"LIGHTSPEED, USA\", not \"Tencent\"; treated here as the Tencent-owned Lightspeed game studio by name recognition, not confirmed from the paper's own text)",
+  "url": "https://arxiv.org/abs/2612.12511",
+  "summary": "AutoLight is a differentiable lighting optimizer that recovers a 3D scene's local and global lights, expressed in the renderer's own light types so artists can keep editing them, by fitting them to a single AI-relit image of the unlit scene from the same viewpoint."
+ },
+ "2612.12494": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "Looped Foundation Transformer for Video Geometry",
+  "affiliation": "Horizon Robotics — Zequn Chen, Zhengyu Zou, Xiangyu Sun, Liu Liu, Zhizhong Su; FLAG: borderline (Horizon Robotics is not on the explicit company list; treated as a comparable top-tier industry lab given its scale, confirmed further by the project page being hosted at horizonrobotics.github.io)",
+  "url": "https://arxiv.org/abs/2612.12494",
+  "summary": "LoFT (Looped Foundation Transformer) is a two-loop transformer for video-based 3D reconstruction that jointly predicts per-frame depth, camera pose, and field of view."
+ },
+ "2612.12794": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "Unifying Trajectory and Distribution Supervision for Efficient Two-Step Diffusion Generation (StepBridge)"
+ },
+ "2612.12775": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "SDForcer: Cell-Local Surface-Distance Forcing for O-Voxel Shape Autoencoding"
+ },
+ "2612.12714": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "Journey Dataset: Connecting Scenes and Motion Along a 400km Walk"
+ },
+ "2612.12698": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "OctGrow: Efficient 3D Generation via Sparse Octree Growth"
+ },
+ "2612.12680": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "GS-Filter: Neural Filtering for Anti-Aliased 3D Gaussian Splatting"
+ },
+ "2612.12666": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "Compressing the Compression: Byte-Compressible Feature Grids for Neural Texture Compression"
+ },
+ "2612.12662": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines"
+ },
+ "2612.12609": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning"
+ },
+ "2612.12569": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "Toward Accurate and Generalized Multi-View 3D Object Removal with Diffusion"
+ },
+ "2612.12549": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation"
+ },
+ "2612.12538": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "DCGS: Diffusion-Prior-Guided Controllable Style Transfer for 3D Gaussian Splatting"
+ },
+ "2612.12474": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
+  "affiliation": "World Labs — all listed authors (single company affiliation on the paper); FLAG: borderline — World Labs is not on the explicit company list, but is a prominent, well-funded spatial-intelligence lab (founded by Li Fei-Fei, with former Google/NVIDIA researchers Ben Mildenhall and Justin Johnson as project leads), of comparable standing to the listed companies.",
+  "url": "https://arxiv.org/abs/2612.12474",
+  "summary": "Atlas is an autoregressive diffusion model that unifies 3D reconstruction and generation, treating them as two ends of a single spectrum rather than separate tasks."
+ },
+ "2612.12430": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "Hybrid3D-RL: Hybrid-Space Reinforcement Learning for High-Fidelity 3D Generation",
+  "affiliation": "Envision AI — Jiaye Fu and Jiachen Qian (internship at Envision AI), Feihu Zhang (Envision AI); FLAG: borderline — Envision AI is not on the explicit company list; it is a Shenzhen spatial/physical-AI foundation-model startup founded in 2026 by ex-Apple spatial-AI chief Long Quan and DreamTech co-founder Feihu Zhang, working directly in the tracked 3D-generation domain.",
+  "url": "https://arxiv.org/abs/2612.12430",
+  "summary": "Hybrid3D-RL is a reinforcement-learning post-training framework for improving high-fidelity, single-image-to-3D generation with a VoxSet-based generator."
+ },
+ "2612.12324": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-08",
+  "title": "Seen2Map: Generative 3D Scene Priors for Active Mapping",
+  "affiliation": "Zoox, Inc. — listed as one of three group affiliations (Boise State University, Washington University in St. Louis, Zoox, Inc.) on the paper's flattened author block; the arXiv HTML did not preserve which specific author maps to Zoox. FLAG: borderline — Zoox is an Amazon subsidiary (self-driving vehicles), not itself on the explicit company list.",
+  "url": "https://arxiv.org/abs/2612.12324",
+  "summary": "Seen2Map is a framework for active 3D mapping that uses generative 3D scene priors, instead of deterministic occupancy prediction, to choose camera viewpoints that reveal the most unseen surface within a limited movement budget."
+ },
+ "2612.12429": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction"
+ },
+ "2612.12409": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "MotionID: Motion-Aware Identity Anchoring for Identity-Preserving Video Generation"
+ },
+ "2612.12344": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation"
+ },
+ "2612.12341": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "ARMem: Autoregressive Latent Memory for Streaming Video Generation"
+ },
+ "2612.12298": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation"
+ },
+ "2612.12293": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "RAPID: Route-Conditioned Diffusion for Controllable Motion Generation"
+ },
+ "2612.12185": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "Tokenized Neural Fields: Structured Representations of Continuous Signals"
+ },
+ "2612.12180": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "TAP3R: Temporal Annealing of Pacing for Recurrent 3D Reconstruction"
+ },
+ "2612.12136": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "AGT: Amodal 4D Reconstruction from Obstructed Driving Videos"
+ },
+ "2612.12129": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "SAM 4D: Temporally Coherent Online Object Reconstruction"
+ },
+ "2612.12106": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments"
+ },
+ "2612.12040": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-07",
+  "title": "Kinodynamic Motion Diffusion via Temporal-Difference Learning",
+  "affiliation": "Meta (FAIR) — Matteo Pirotta (\"FAIR at Meta\"), Alessandro Lazaric (\"FAIR at Meta\"); Firas Al-Hafez is listed with both \"FAIR at Meta\" and \"Intelligent Autonomous Systems, TU Darmstadt, Germany\" with a \"work done at Meta\" note (internship); Jan Peters is TU Darmstadt only.",
+  "url": "https://arxiv.org/abs/2612.12040",
+  "summary": "The paper introduces Temporal-Difference Motion Diffusion (TD-MD), which treats an autoregressive kinematic-motion-diffusion world model as the transition function of a goal-conditioned decision problem."
+ },
+ "2612.11880": {
+  "status": "qualified",
+  "first_seen": "2026-12-09",
+  "submitted": "2026-12-07",
+  "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+  "affiliation": "VAST (VAST AI Research / Tripo) — header affiliation for the author block (some marked \"Intern at VAST\", Yan-Pei Cao as corresponding author); **FLAG: borderline** — VAST is a 3D-generation industry lab (maker of Tripo/project page at vast-eden.ai) but is not on the illustrative qualified-company list and its standing relative to tracked labs is unconfirmed, so it is kept per the \"when unsure, keep and flag\" rule.",
+  "url": "https://arxiv.org/abs/2612.11880",
+  "summary": "EdenLive is a real-time generative video renderer built for interactive applications in what the authors call the \"Project Eden\" series."
+ },
+ "2612.11970": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models"
+ },
+ "2612.11927": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments"
+ },
+ "2612.11564": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation"
+ },
+ "2612.11498": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World"
+ },
+ "2612.11864": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots"
+ },
+ "2612.10940": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination"
+ },
+ "2612.11851": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "WorldTruth: Benchmarking Failure Fidelity in Robotic World Models"
+ },
+ "2612.08570": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "Learning to imagine the engagement: a world model for planning asset defense under partial observability"
+ },
+ "2612.08155": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "CS:WM: A Coactive Code World Model for Multi-Agent Environments"
+ },
+ "2612.08153": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "SwiftEvGS: Efficient Event-Based Pose-Free Gaussian Splatting"
+ },
+ "2612.08116": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "SplatSound: Synchronized Audio-Visual Scenes with 3D Gaussian Splatting"
+ },
+ "2612.10725": {
+  "status": "near-miss",
+  "first_seen": "2026-12-09",
+  "title": "InRaST: Accelerating Gaussian-Splatting SLAM with In-Rasteriser Second-Order Tracking"
  }
 }

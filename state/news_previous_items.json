@@ -1,82 +1,5 @@
 [
  {
-  "title": "《GTA6》全球首日零售销售额达37.9亿美元，创史上最大娱乐产品首发纪录",
-  "url": "https://www.pocketgamer.biz/gta-6-generates-379bn-in-day-one-sales-to-become-the-biggest-entertainment-launch-in-history/",
-  "date": "2026-11-23",
-  "section": 3,
-  "posted": "2026-11-24"
- },
- {
-  "title": "《Monopoly Go》玩家终身消费突破80亿美元",
-  "url": "https://www.pocketgamer.biz/monopoly-go-surpasses-8-billion-in-lifetime-player-spending/",
-  "date": "2026-11-23",
-  "section": 3,
-  "posted": "2026-11-24"
- },
- {
-  "title": "《GTA6》上线当日拖累美国手游大盘内购消费降至年内最低",
-  "url": "https://www.pocketgamer.biz/us-mobile-game-spending-plummets-to-lowest-of-the-year-on-gta-6-launch-day/",
-  "date": "2026-11-23",
-  "section": 3,
-  "posted": "2026-11-24"
- },
- {
-  "title": "数据显示英国手游动作、策略品类内购收入因《GTA6》上线暴跌24.5%",
-  "url": "https://www.pocketgamer.biz/uk-mobile-action-and-strategy-game-spending-falls-245-following-gta-6-launch/",
-  "date": "2026-11-24",
-  "section": 3,
-  "posted": "2026-11-24"
- },
- {
-  "title": "发行商Plug In Digital收购独立游戏发行商Twin Sails Interactive",
-  "url": "https://www.pocketgamer.biz/plug-in-digital-acquires-twin-sails-interactive/",
-  "date": "2026-11-24",
-  "section": 3,
-  "posted": "2026-11-24"
- },
- {
-  "title": "Rockstar施压下，非官方《GTA6》PC移植项目\"Leonida\"被关闭",
-  "url": "https://www.videogameschronicle.com/news/unofficial-gta-6-pc-ports-are-already-getting-shut-down/",
-  "date": "2026-11-24",
-  "section": 3,
-  "posted": "2026-11-24"
- },
- {
-  "title": "ITV Studios旗下Metavision与Roblox合作，将经典剧集《雷鸟神机队》改编为Roblox体验",
-  "url": "https://www.pocketgamer.biz/itv-studios-metavision-to-bring-thunderbirds-ip-to-roblox/",
-  "date": "2026-11-24",
-  "section": 3,
-  "posted": "2026-11-24"
- },
- {
-  "title": "Scopely与Marvel合作，为《Monopoly Go》推出\"复仇者联盟：末日崩塌\"联动",
-  "url": "https://www.pocketgamer.biz/scopely-partners-with-marvel-for-monopoly-go-and-avengers-doomsday-crossover/",
-  "date": "2026-11-23",
-  "section": 3,
-  "posted": "2026-11-24"
- },
- {
-  "title": "PUBG Mobile与宾利合作推出限定豪车联动内容",
-  "url": "https://www.pocketgamer.biz/pubg-mobile-partners-with-bentley-to-bring-luxury-vehicles-to-the-game/",
-  "date": "2026-11-23",
-  "section": 3,
-  "posted": "2026-11-24"
- },
- {
-  "title": "韩国发行商NEOWIZ与瑞典studio Winterkeep Interactive签署新IP发行合作",
-  "url": "https://www.gematsu.com/2026/11/neowiz-signs-publishing-partnership-with-winterkeep-interactive-for-fantasy-4x-strategy-game",
-  "date": "2026-11-24",
-  "section": 3,
-  "posted": "2026-11-24"
- },
- {
-  "title": "《昭和美国物语》延期至2027年10月28日发售",
-  "url": "https://www.gematsu.com/2026/11/showa-american-story-delayed-to-october-28-2027",
-  "date": "2026-11-24",
-  "section": 3,
-  "posted": "2026-11-24"
- },
- {
   "title": "谷歌DeepMind正式推出Genie 4世界模型：消费端Project Genie开放AI Ultra订阅用户，开发者可通过Gemini API调用",
   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
   "date": "2026-11-18",
@@ -1615,5 +1538,131 @@
   "date": "2026-12-07",
   "section": 3,
   "posted": "2026-12-08"
+ },
+ {
+  "title": "开源通用游戏智能体Lumine 2单测23.7小时完整通关《赛博朋克2077》",
+  "url": "https://github.com/LumineResearch/Lumine2",
+  "date": "2026-12-07",
+  "section": 1,
+  "posted": "2026-12-09"
+ },
+ {
+  "title": "AI 3D生成公司Tripo AI推出H3.5基础模型，面向游戏高精度资产生成",
+  "url": "https://www.pocketgamer.biz/tripo-ai-launches-h35-model-for-high-poly-game-asset-generation/",
+  "date": "2026-12-09",
+  "section": 2,
+  "posted": "2026-12-09"
+ },
+ {
+  "title": "手游巨头Playrix员工规模从4500人缩减至不足900人，内部AI工具被指是裁员推手之一",
+  "url": "https://www.pocketgamer.biz/playrix-reportedly-cutting-staff-from-4500-to-under-900/",
+  "date": "2026-12-08",
+  "section": 2,
+  "posted": "2026-12-09"
+ },
+ {
+  "title": "英国电影电视艺术学院（BAFTA）：使用生成式AI的游戏不会被取消参赛资格，评审重点仍是\"人类贡献\"",
+  "url": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/",
+  "date": "2026-12-08",
+  "section": 2,
+  "posted": "2026-12-09"
+ },
+ {
+  "title": "腾讯、恺英系GCL先后入股苏州古神智能，布局UE5神话题材新作《古神：风里希》",
+  "url": "https://www.youxituoluo.com/535128.html",
+  "date": "2026-12-08",
+  "section": 2,
+  "posted": "2026-12-09"
+ },
+ {
+  "title": "独立游戏《Lost Bitcoin》开发者公开AI全流程研发，上线4天销量估算约7万份",
+  "url": "https://www.youxituoluo.com/535132.html",
+  "date": "2026-12-09",
+  "section": 2,
+  "posted": "2026-12-09"
+ },
+ {
+  "title": "两人团队AI派对游戏《Scam With Your Friends》靠发售日众筹填补AI调用费现金流缺口",
+  "url": "https://www.youxituoluo.com/535126.html",
+  "date": "2026-12-08",
+  "section": 2,
+  "posted": "2026-12-09"
+ },
+ {
+  "title": "《流放之路2》将于12月11日结束抢先体验，上线首日即支持DLSS与Reflex",
+  "url": "https://www.nvidia.com/en-au/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/",
+  "date": "2026-12-03",
+  "section": 2,
+  "posted": "2026-12-09"
+ },
+ {
+  "title": "《南密德》将由奥巴马夫妇制作公司Higher Ground改编为电视剧",
+  "url": "https://www.videogameschronicle.com/news/south-of-midnight-is-being-adapted-into-a-tv-show-by-barack-and-michelle-obamas-production-company/",
+  "date": "2026-12-09",
+  "section": 3,
+  "posted": "2026-12-09"
+ },
+ {
+  "title": "《GTA 6》领跑2027年BAFTA游戏大奖入围长名单，共获12项提名",
+  "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/",
+  "date": "2026-12-08",
+  "section": 3,
+  "posted": "2026-12-09"
+ },
+ {
+  "title": "印度UGC游戏公司MetaMob Studios完成565万美元种子轮融资",
+  "url": "https://www.pocketgamer.biz/metamob-studios-raises-565m-to-build-ugc-gaming-business-in-india/",
+  "date": "2026-12-09",
+  "section": 3,
+  "posted": "2026-12-09"
+ },
+ {
+  "title": "英国\"16岁以下社交媒体禁令\"明确将电子游戏排除在适用范围外",
+  "url": "https://www.pocketgamer.biz/uk-exempts-video-games-from-under-16s-social-media-ban/",
+  "date": "2026-12-08",
+  "section": 3,
+  "posted": "2026-12-09"
+ },
+ {
+  "title": "欧盟根据《数字市场法》将亚马逊AWS与微软Azure认定为云服务\"看门人\"",
+  "url": "https://www.pocketgamer.biz/eu-designates-amazon-and-microsoft-as-cloud-gatekeepers-under-dma/",
+  "date": "2026-12-08",
+  "section": 3,
+  "posted": "2026-12-09"
+ },
+ {
+  "title": "《无限暖暖》上线两年手游端玩家消费逼近6800万美元",
+  "url": "https://www.pocketgamer.biz/infinity-nikki-nears-70m-in-player-spending-in-two-years-on-mobile/",
+  "date": "2026-12-08",
+  "section": 3,
+  "posted": "2026-12-09"
+ },
+ {
+  "title": "调查：仅21%的德国游戏企业预计2027年将扩大团队规模",
+  "url": "https://www.pocketgamer.biz/survey-21-of-german-games-companies-expect-workforce-to-grow-in-2027/",
+  "date": "2026-12-09",
+  "section": 3,
+  "posted": "2026-12-09"
+ },
+ {
+  "title": "英国二手连锁CeX在伯明翰开设首家专营复古及进口游戏门店",
+  "url": "https://www.videogameschronicle.com/news/uk-preowned-retailer-cexs-first-retro-and-import-game-store-opens-this-week-as-videos-show-how-it-looks-inside/",
+  "date": "2026-12-08",
+  "section": 3,
+  "posted": "2026-12-09"
+ },
+ {
+  "title": "IGDA基金会成立20周年启动3万美元筹款活动",
+  "url": "https://www.pocketgamer.biz/igda-foundation-marks-20th-anniversary-with-30000-fundraising-campaign/",
+  "date": "2026-12-09",
+  "section": 3,
+  "posted": "2026-12-09"
+ },
+ {
+  "title": "Back 4 Blood 2封闭测试在SteamDB现踪，疑似新作曝光",
+  "url": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
+  "date": "2026-12-08",
+  "section": 3,
+  "posted": "2026-12-09"
  }
 ]
