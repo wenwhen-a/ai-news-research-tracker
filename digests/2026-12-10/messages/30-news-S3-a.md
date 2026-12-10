@@ -1,0 +1,9 @@
+**第三部分：24 小时游戏与投资快讯（目标至少 10 条；不限 AI 主题）**
+- **《街头霸王6》全球销量突破800万份，追平前作《街头霸王5》并列系列销量第一**（2026-12-09）— 卡普空12月9日通过官方账号宣布，《街头霸王6》全球累计销量已突破800万份，与前作并列系列历史第一，该作仅用约3年半时间达成这一成绩，远快于前作近七年的耗时。 <https://www.ithome.com/1/039/620.htm>
+- **据报道，《GTA 6》线上模式最早要到2027年夏季才会推出**（2026-12-10）— 据Kotaku援引多个消息源报道，Rockstar原计划在本体发售约半个月后推出的《GTA 6》线上模式仍在积极开发中，最早要到2027年夏季甚至更晚才能上线，部分消息源称相关工作量仍然巨大。 <https://www.ithome.com/1/039/669.htm>
+- **有爆料称《王国之心4》将亮相The Game Awards 2026**（2026-12-10）— 知名爆料者NateTheHate在被问及《王国之心4》是否会登场TGA 2026时回应"听说这款游戏将会登场"，但该消息尚未获得史克威尔艾尼克斯或官方证实。 <https://www.ithome.com/1/039/817.htm>
+- **索尼联合MOZA推出首批PlayStation官方授权赛车模拟器产品**（2026-12-10）— 赛车模拟设备厂商MOZA宣布与索尼合作，推出首批获得PlayStation官方授权的赛车模拟器产品MOZA R5S Pro与MOZA R16S Ultra，兼容PS5/PS4并支持《跑车浪漫旅7》。 <https://www.ithome.com/1/040/174.htm>
+- **网易《逆水寒》官宣2027国风虚拟演唱会，洛天依12月25日加盟献唱**（2026-12-10）— 网易手游《逆水寒》官方宣布将于12月25日举办"最美的相逢·2027"国风虚拟演唱会，首位确认嘉宾为虚拟歌手洛天依，将演唱经典国风曲目《权御天下》。 <https://www.ithome.com/1/040/152.htm>
+- **【更新】Cygames确认NHN Techorus数据中心遭入侵导致数据泄露，五款游戏将迁移至AWS加速恢复**（2026-12-10）— 继12月7日NHN Techorus数据中心疑遭入侵、多款Cygames游戏紧急维护的报道后，Cygames12月10日正式确认部分游戏使用数据遭泄露（不涉及姓名、地址等个人信息），并宣布将《赛马娘》《碧蓝幻想》等五款受影响游戏的运行环境迁移至AWS以加快恢复。 <https://www.ithome.com/1/039/948.htm>
+- **瑞典Stillfront将北美游戏业务以约3000万美元出售给Embracer旗下DECA Games**（2026-12-10）— 游戏集团Stillfront宣布将其北美游戏及相关资产（涵盖Super Free Games、Storm8、Kixeye、Simutronics及《BitLife》开发商Candywriter等工作室）出售给Embracer旗下DECA Games，交易金额约合3000万美元，所得资金用于削减债务。 <https://www.pocketgamer.biz/stillfront-divests-north-american-games-in-30m-sale-to-deca-games/>
+- **据报道，沙特阿拉伯公共投资基金拟于未来数周内宣布将EA与Savvy Games Group合并**（2026-12-09）— 据《金融时报》援引消息人士报道，沙特主权财富基金PIF计划在未来数周内宣布将其收购的EA与旗下Savvy Games Group合并，交易若达成将把EA与手游巨头Scopely整合至同一体系下；消息人士强调目前尚未做出最终决定。 <https://www.pocketgamer.biz/report-saudi-arabias-pif-may-announce-deal-to-merge-ea-and-savvy-games-group-in-coming-weeks/>

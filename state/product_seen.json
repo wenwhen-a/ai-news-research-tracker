@@ -207,10 +207,17 @@
  "https://devforum.roblox.com/t/rdc26-what-we-announced/4865880": {
   "name": "RDC 2026 roadmap items — NPC Dynamic Behavior, New Default Movement, Silhouette-preserving Layered Clothing (character animation)",
   "company": "Roblox",
-  "tier": "Announced only",
+  "tier": "New Default Movement item: Public beta/preview (Studio Beta, as High-Fidelity Motion); NPC Dynamic Behavior and Silhouette-preserving Layered Clothing remain Announced only",
   "first_seen": "2026-09-19",
   "release_date": "2026-09-12",
-  "summary": "At RDC 2026, Roblox previewed NPC Dynamic Behavior (\"populate games with dynamic NPCs through prompts in Studio,\" coming late 2026), New Default Movement (motion matching + root motion for avatars, coming early 2027), and Silhouette-preserving Layered Clothing (coming early 2027), per the official devforum recap."
+  "summary": "At RDC 2026, Roblox previewed NPC Dynamic Behavior (\"populate games with dynamic NPCs through prompts in Studio,\" coming late 2026), New Default Movement (motion matching + root motion for avatars, coming early 2027), and Silhouette-preserving Layered Clothing (coming early 2027), per the official devforum recap.",
+  "last_update": "2026-12-08",
+  "updates": [
+   {
+    "date": "2026-12-08",
+    "change": "The New Default Movement roadmap item shipped early as a Studio Beta called High-Fidelity Motion (motion matching + root motion for avatars), tier change Announced-only -> Public beta/preview for that item. Source: https://devforum.roblox.com/t/studio-beta-high-fidelity-motion-leveling-up-roblox-character-movement/5023799"
+   }
+  ]
  },
  "https://www.nvidia.com/en-us/geforce/news/007-first-light-path-tracing-dlss-4-5-ray-reconstruction-update-out-now/": {
   "name": "007 First Light — Path Tracing & DLSS 4.5 Ray Reconstruction Update",
@@ -997,5 +1004,13 @@
   "first_seen": "2026-12-09",
   "release_date": "2026-12-08",
   "summary": "Roblox shipped an opt-in motion system for its Character Controller Library that replaces the legacy Animate script's looping clips with Motion Matching and Root Motion, adding over 150 new animation clips."
+ },
+ "https://www.alibabacloud.com/help/en/model-studio/happywan": {
+  "name": "HappyWan (video generation model, standard + prime variants)",
+  "company": "Alibaba (ATH Innovation Business Group / Model Studio)",
+  "tier": "GA",
+  "first_seen": "2026-12-10",
+  "release_date": "2026-12-07",
+  "summary": "Alibaba Cloud Model Studio added HappyWan, an all-in-one reference video generation model supporting text-to-video, image-to-video, reference-to-video, and video extension, output up to 1080P and 45 seconds."
  }
 }

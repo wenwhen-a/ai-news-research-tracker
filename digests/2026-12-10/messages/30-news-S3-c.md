@@ -1,0 +1,1 @@
+- **《The Game Awards 2026》前夕"开发者日"（Day of the Devs）公布多款新游戏与更新内容**（2026-12-09）— 作为The Game Awards 2026前哨活动，"开发者日：TGA特别版"直播公布了一批独立与中小型游戏的新公告与更新内容，为12月10日举行的颁奖典礼预热。 <https://www.videogameschronicle.com/news/heres-everything-announced-at-day-of-the-devs-the-game-awards-2026-edition/>

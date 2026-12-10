@@ -1,145 +1,5 @@
 [
  {
-  "title": "谷歌DeepMind正式推出Genie 4世界模型：消费端Project Genie开放AI Ultra订阅用户，开发者可通过Gemini API调用",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
-  "date": "2026-11-18",
-  "section": 1,
-  "posted": "2026-11-25"
- },
- {
-  "title": "更新】NVIDIA DLSS 5 3D引导神经渲染正式登陆《燕云十六声》（Where Winds Meet），此前仅为\"11月23日定档\"的预告",
-  "url": "https://www.nvidia.com/en-us/geforce/news/where-winds-meet-dlss-5-3d-guided-neural-rendering-out-now/",
-  "date": "2026-11-24",
-  "section": 1,
-  "posted": "2026-11-25"
- },
- {
-  "title": "更新】NVIDIA董事会11月23日宣布恢复黄仁勋CEO职务，此前17日曾表态\"不打算让其复职\"",
-  "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
-  "date": "2026-11-23",
-  "section": 1,
-  "posted": "2026-11-25"
- },
- {
-  "title": "独立工作室Seeker Entertainment解散后，开发者用Claude Code在4小时内让游戏KinForge脱离AWS服务器独立运行",
-  "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
-  "date": "2026-11-18",
-  "section": 2,
-  "posted": "2026-11-25"
- },
- {
-  "title": "NC AI在G-STAR 2026期间运营「VARCO」体验咖啡馆，展示3D与音效生成AI技术",
-  "url": "https://www.etnews.com/20261105000225",
-  "date": "2026-11-19",
-  "section": 2,
-  "posted": "2026-11-25"
- },
- {
-  "title": "首届全球AI游戏创作大赛收官报道：21个国家/地区244部作品参赛，\"人人造游\"商业化仍待破局",
-  "url": "https://www.ncsti.gov.cn/kjdt/xwjj/202611/t20261118_264200.html",
-  "date": "2026-11-18",
-  "section": 2,
-  "posted": "2026-11-25"
- },
- {
-  "title": "《EA Sports FC 27》将加入已故解说员约翰·莫特森的AI语音解说",
-  "url": "https://www.videogameschronicle.com/news/ea-sports-fc-27-is-adding-an-ai-generated-john-motson-to-its-commentary-team-three-years-after-his-death/",
-  "date": "2026-11-25",
-  "section": 3,
-  "posted": "2026-11-25"
- },
- {
-  "title": "《使命召唤》21年老将称已无法推荐游戏开发作为职业",
-  "url": "https://www.videogameschronicle.com/news/21-year-call-of-duty-veteran-says-he-can-no-longer-recommend-a-career-in-game-development/",
-  "date": "2026-11-25",
-  "section": 3,
-  "posted": "2026-11-25"
- },
- {
-  "title": "卡普空宣布《Exoprimal》将于2027年9月29日终止服务",
-  "url": "https://www.gematsu.com/2026/11/exoprimal-to-end-service-on-september-29-2027",
-  "date": "2026-11-24",
-  "section": 3,
-  "posted": "2026-11-25"
- },
- {
-  "title": "《马里奥赛车 世界》v1.9.0更新上线，新增多条赛道与竞速模式",
-  "url": "https://www.gematsu.com/2026/11/mario-kart-world-version-1-9-0-update-now-available-adds-new-rallies-and-courses",
-  "date": "2026-11-24",
-  "section": 3,
-  "posted": "2026-11-25"
- },
- {
-  "title": "《堕落之主2》公布，2027年4月发售",
-  "url": "https://www.gematsu.com/2026/11/lords-of-the-fallen-ii-launches-in-april-2027",
-  "date": "2026-11-24",
-  "section": 3,
-  "posted": "2026-11-25"
- },
- {
-  "title": "《我们身边的狼人》Remastered版将于11月29日登陆Switch",
-  "url": "https://www.gematsu.com/2026/11/the-wolf-among-us-remastered-for-switch-launches-november-29",
-  "date": "2026-11-24",
-  "section": 3,
-  "posted": "2026-11-25"
- },
- {
-  "title": "《空洞骑士：丝之歌》将于11月27日直播公布免费DLC「Sea of Sorrow」等内容",
-  "url": "https://www.gematsu.com/2026/11/cherry-time-broadcast-set-for-november-27-featuring-exciting-announcements-and-hollow-knight-silksong-free-expansion-sea-of-sorrow",
-  "date": "2026-11-25",
-  "section": 3,
-  "posted": "2026-11-25"
- },
- {
-  "title": "《数码宝贝 Alysion》正式上线",
-  "url": "https://www.gematsu.com/2026/11/digimon-alysion-now-available",
-  "date": "2026-11-25",
-  "section": 3,
-  "posted": "2026-11-25"
- },
- {
-  "title": "《大战略SSB2》西方版正式上线",
-  "url": "https://www.gematsu.com/2026/11/daisenryaku-ssb2-now-available-in-the-west",
-  "date": "2026-11-25",
-  "section": 3,
-  "posted": "2026-11-25"
- },
- {
-  "title": "《信长之野望：飞翔》确认2027年3月12日在日本、亚洲地区发售",
-  "url": "https://www.gematsu.com/2026/11/nobunagas-ambition-hishou-launches-march-12-2027-in-japan-asia",
-  "date": "2026-11-25",
-  "section": 3,
-  "posted": "2026-11-25"
- },
- {
-  "title": "《恶魔浪潮》公布登陆PS5、Switch 2及Switch，2027年1月21日发售",
-  "url": "https://www.gematsu.com/2026/11/demon-tides-coming-to-ps5-switch-2-and-switch-on-january-21-2027",
-  "date": "2026-11-24",
-  "section": 3,
-  "posted": "2026-11-25"
- },
- {
-  "title": "蛮啾《蓝色星原：旅谣》今日开启公测，覆盖PC、iOS、安卓、鸿蒙及PS5",
-  "url": "https://www.ithome.com/1/032/534.htm",
-  "date": "2026-11-25",
-  "section": 3,
-  "posted": "2026-11-25"
- },
- {
-  "title": "《GTA 6》发售日YouTube相关视频播放量突破35亿，创非音乐类视频纪录",
-  "url": "https://www.ithome.com/1/032/474.htm",
-  "date": "2026-11-25",
-  "section": 3,
-  "posted": "2026-11-25"
- },
- {
-  "title": "《萨迦3：命运联结》公布更多旅伴、经营小游戏及对决、战斗要素细节",
-  "url": "https://www.gematsu.com/2026/11/romancing-saga-3-destinies-united-details-more-traveling-companions-business-minigames-zwei-tournament-and-battle-elements",
-  "date": "2026-11-25",
-  "section": 3,
-  "posted": "2026-11-25"
- },
- {
   "title": "NVIDIA游戏AI推理SDK升级至1.8版，新增语音识别能力并全面扩展对RTX Spark平台的支持",
   "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools/",
   "date": "2026-11-24",
@@ -1664,5 +1524,138 @@
   "date": "2026-12-08",
   "section": 3,
   "posted": "2026-12-09"
+ },
+ {
+  "title": "Cygames旗下《Shadowverse: Worlds Beyond》爆发AI刷榜丑闻，官方封禁玩家并收紧世界赛线上资格",
+  "url": "https://kotaku.com/shadowverse-worlds-beyond-ai-cheating-cygames-tcg-championship-2001006810",
+  "date": "2026-12-10",
+  "section": 1,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "《Drunken Goddess Reflux》取消试玩Demo以防AI抄袭，发售首日销量突破100万",
+  "url": "https://kotaku.com/drunken-goddess-reflux-sells-million-copies-cancel-free-demo-ai-concerns-2001006806",
+  "date": "2026-12-10",
+  "section": 2,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "更新】《堡垒之夜》AI皮肤争议持续升温：Epic多名高管公开与网友论战",
+  "url": "https://kotaku.com/epic-games-senior-staff-damage-control-fortnite-ai-vogel-sweeney-rein-2001006621",
+  "date": "2026-12-09",
+  "section": 2,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "腾讯\"先锋云\"团队低调上线AI游戏创作平台\"爱造\"，已收录604款玩家作品",
+  "url": "https://aimaker.gamer.qq.com",
+  "date": "2026-12-03",
+  "section": 2,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "《街头霸王6》全球销量突破800万份，追平前作《街头霸王5》并列系列销量第一",
+  "url": "https://www.ithome.com/1/039/620.htm",
+  "date": "2026-12-09",
+  "section": 3,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "据报道，《GTA 6》线上模式最早要到2027年夏季才会推出",
+  "url": "https://www.ithome.com/1/039/669.htm",
+  "date": "2026-12-10",
+  "section": 3,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "有爆料称《王国之心4》将亮相The Game Awards 2026",
+  "url": "https://www.ithome.com/1/039/817.htm",
+  "date": "2026-12-10",
+  "section": 3,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "索尼联合MOZA推出首批PlayStation官方授权赛车模拟器产品",
+  "url": "https://www.ithome.com/1/040/174.htm",
+  "date": "2026-12-10",
+  "section": 3,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "网易《逆水寒》官宣2027国风虚拟演唱会，洛天依12月25日加盟献唱",
+  "url": "https://www.ithome.com/1/040/152.htm",
+  "date": "2026-12-10",
+  "section": 3,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "更新】Cygames确认NHN Techorus数据中心遭入侵导致数据泄露，五款游戏将迁移至AWS加速恢复",
+  "url": "https://www.ithome.com/1/039/948.htm",
+  "date": "2026-12-10",
+  "section": 3,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "瑞典Stillfront将北美游戏业务以约3000万美元出售给Embracer旗下DECA Games",
+  "url": "https://www.pocketgamer.biz/stillfront-divests-north-american-games-in-30m-sale-to-deca-games/",
+  "date": "2026-12-10",
+  "section": 3,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "据报道，沙特阿拉伯公共投资基金拟于未来数周内宣布将EA与Savvy Games Group合并",
+  "url": "https://www.pocketgamer.biz/report-saudi-arabias-pif-may-announce-deal-to-merge-ea-and-savvy-games-group-in-coming-weeks/",
+  "date": "2026-12-09",
+  "section": 3,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "Meta大规模裁员后，《蝙蝠侠：阿卡姆暗影》开发商Camouflaj重新成为独立工作室，新作《Lumines Arise》VR版定档12月14日",
+  "url": "https://www.videogameschronicle.com/news/after-meta-laid-off-most-of-its-staff-batman-arkham-shadow-studio-camouflaj-is-now-indie-and-releasing-lumines-arise-vr/",
+  "date": "2026-12-09",
+  "section": 3,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "索尼公布PlayStation游戏光盘下单最终截止日期，提醒发行商提前规划",
+  "url": "https://www.videogameschronicle.com/news/sony-gives-game-publishers-their-final-deadline-date-for-ordering-new-playstation-game-discs/",
+  "date": "2026-12-09",
+  "section": 3,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "《星球大战：旧共和国武士》重制版预告片疑似提前泄露，或登陆Xbox Game Pass",
+  "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-trailer-leaks-ahead-of-the-game-awards-appears-to-be-coming-to-xbox-game-pass/",
+  "date": "2026-12-10",
+  "section": 3,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "Rare联合创始人Tim Stamper公开已取消项目《Twelve Tales: Conker 64》约一小时实机画面",
+  "url": "https://www.videogameschronicle.com/news/rare-co-founder-tim-stamper-has-shared-an-hour-of-gameplay-from-the-cancelled-twelve-tales-conker-64/",
+  "date": "2026-12-10",
+  "section": 3,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "Epic游戏商城2026圣诞15连送开启，首日赠送育碧《碧海黑帆》豪华版（不含中国大陆）",
+  "url": "https://www.ithome.com/1/040/191.htm",
+  "date": "2026-12-10",
+  "section": 3,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "Playstudios旗下Studio:P与ARB Interactive签署分发协议，逾50款游戏将登陆社交博彩平台Modo",
+  "url": "https://www.pocketgamer.biz/playstudios-signs-distribution-deal-with-arb-interactive-to-bring-over-50-games-to-modo/",
+  "date": "2026-12-10",
+  "section": 3,
+  "posted": "2026-12-10"
+ },
+ {
+  "title": "《The Game Awards 2026》前夕\"开发者日\"（Day of the Devs）公布多款新游戏与更新内容",
+  "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-day-of-the-devs-the-game-awards-2026-edition/",
+  "date": "2026-12-09",
+  "section": 3,
+  "posted": "2026-12-10"
  }
 ]

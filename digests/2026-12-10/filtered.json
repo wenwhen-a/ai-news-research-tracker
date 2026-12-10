@@ -1,0 +1,144 @@
+{
+  "as_of": "2026-12-10",
+  "cutoff": "2026-12-03",
+  "window_days": 7,
+  "summary": {
+    "input_items": 4,
+    "denied_source": 0,
+    "in_window": 4,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 4,
+    "duplicate_clusters": 0,
+    "section1_count": 1,
+    "section2_count": 3,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 4,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Cygames旗下《Shadowverse: Worlds Beyond》爆发AI刷榜丑闻，官方封禁玩家并收紧世界赛线上资格",
+        "url": "https://kotaku.com/shadowverse-worlds-beyond-ai-cheating-cygames-tcg-championship-2001006810",
+        "date": "2026-12-10",
+        "summary": "Cygames旗下集换式卡牌游戏《Shadowverse: Worlds Beyond》一名自称机器学习研究生的玩家\"Eggplant\"自12月4日起用AI程序迅速登顶四项排名榜，引发社区强烈反弹；Cygames已将其封禁，并计划收紧海外玩家通过线上赛事晋级世界锦标赛的资格、改进自动化行为检测并考虑调整赛制与奖金以遏制作弊。",
+        "section": 1,
+        "detail": {
+          "facts": [
+            "自2026年12月4日起，一名使用网名\"Eggplant\"的玩家借助自制AI程序在Cygames卡牌游戏《Shadowverse: Worlds Beyond》的排位天梯中迅速登顶，短时间内在该游戏七个主要排名类别中拿下四项第一，被文章称为\"此前从未有过的成就\"",
+            "数日后，Eggplant在X平台公开身份，称自己是台湾一名机器学习方向的研究生，并以国际象棋AI已能击败特级大师为类比，认为同样可以构建系统击败《Shadowverse》的顶尖玩家",
+            "Cygames于12月7日宣布将对此展开调查，随后已将该玩家账号封禁"
+          ],
+          "background": [
+            "《Shadowverse》是Cygames同名桌游的免费数字化版本，设有电竞赛事体系，顶尖玩家可参加年度世界锦标赛（World Championship）",
+            "报道将此事置于更广泛的游戏业AI争议背景下讨论，包括vibe-coding、AI资产生成及Epic Games近期的AI风波"
+          ],
+          "results": [
+            "Cygames计划明年改进对自动化与可疑行为的检测能力，并考虑调整赛制、参赛人数限制，以及降低奖金以遏制作弊动机",
+            "Cygames将缩减海外玩家通过线上赛事晋级世界锦标赛的资格渠道，部分海外玩家担心此举将削弱他们的晋级机会，而日本玩家普遍认为这一调整\"令人遗憾但难以避免\"",
+            "报道提出，反作弊措施本身在多大程度上会损害在线竞技生态的参与价值，这一问题仍待观察"
+          ]
+        }
+      },
+      "members": [
+        {
+          "title": "Cygames旗下《Shadowverse: Worlds Beyond》爆发AI刷榜丑闻，官方封禁玩家并收紧世界赛线上资格",
+          "url": "https://kotaku.com/shadowverse-worlds-beyond-ai-cheating-cygames-tcg-championship-2001006810",
+          "date": "2026-12-10",
+          "summary": "Cygames旗下集换式卡牌游戏《Shadowverse: Worlds Beyond》一名自称机器学习研究生的玩家\"Eggplant\"自12月4日起用AI程序迅速登顶四项排名榜，引发社区强烈反弹；Cygames已将其封禁，并计划收紧海外玩家通过线上赛事晋级世界锦标赛的资格、改进自动化行为检测并考虑调整赛制与奖金以遏制作弊。",
+          "section": 1,
+          "detail": {
+            "facts": [
+              "自2026年12月4日起，一名使用网名\"Eggplant\"的玩家借助自制AI程序在Cygames卡牌游戏《Shadowverse: Worlds Beyond》的排位天梯中迅速登顶，短时间内在该游戏七个主要排名类别中拿下四项第一，被文章称为\"此前从未有过的成就\"",
+              "数日后，Eggplant在X平台公开身份，称自己是台湾一名机器学习方向的研究生，并以国际象棋AI已能击败特级大师为类比，认为同样可以构建系统击败《Shadowverse》的顶尖玩家",
+              "Cygames于12月7日宣布将对此展开调查，随后已将该玩家账号封禁"
+            ],
+            "background": [
+              "《Shadowverse》是Cygames同名桌游的免费数字化版本，设有电竞赛事体系，顶尖玩家可参加年度世界锦标赛（World Championship）",
+              "报道将此事置于更广泛的游戏业AI争议背景下讨论，包括vibe-coding、AI资产生成及Epic Games近期的AI风波"
+            ],
+            "results": [
+              "Cygames计划明年改进对自动化与可疑行为的检测能力，并考虑调整赛制、参赛人数限制，以及降低奖金以遏制作弊动机",
+              "Cygames将缩减海外玩家通过线上赛事晋级世界锦标赛的资格渠道，部分海外玩家担心此举将削弱他们的晋级机会，而日本玩家普遍认为这一调整\"令人遗憾但难以避免\"",
+              "报道提出，反作弊措施本身在多大程度上会损害在线竞技生态的参与价值，这一问题仍待观察"
+            ]
+          }
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《Drunken Goddess Reflux》取消试玩Demo以防AI抄袭，发售首日销量突破100万",
+        "url": "https://kotaku.com/drunken-goddess-reflux-sells-million-copies-cancel-free-demo-ai-concerns-2001006806",
+        "date": "2026-12-10",
+        "summary": "俄罗斯轮盘式饮酒对战游戏《Drunken Goddess Reflux》发售首日登顶Steam畅销榜并突破100万份销量、同时在线人数超10万；开发者此前在发售前约两个月出于担忧AI克隆抄袭而取消了免费试玩Demo，报道指出此类AI复制威胁正让Steam上的独立游戏愈发难以获得关注。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "《Drunken Goddess Reflux》取消试玩Demo以防AI抄袭，发售首日销量突破100万",
+          "url": "https://kotaku.com/drunken-goddess-reflux-sells-million-copies-cancel-free-demo-ai-concerns-2001006806",
+          "date": "2026-12-10",
+          "summary": "俄罗斯轮盘式饮酒对战游戏《Drunken Goddess Reflux》发售首日登顶Steam畅销榜并突破100万份销量、同时在线人数超10万；开发者此前在发售前约两个月出于担忧AI克隆抄袭而取消了免费试玩Demo，报道指出此类AI复制威胁正让Steam上的独立游戏愈发难以获得关注。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "【更新】《堡垒之夜》AI皮肤争议持续升温：Epic多名高管公开与网友论战",
+        "url": "https://kotaku.com/epic-games-senior-staff-damage-control-fortnite-ai-vogel-sweeney-rein-2001006621",
+        "date": "2026-12-09",
+        "summary": "继12月7日CEO Tim Sweeney回应《堡垒之夜》新赛季Drake、雷神、Shakira皮肤遭AI生成质疑的争议后，Epic副总裁Mark Rein与首席运营官Daniel Vogel于12月9日相继在X平台亲自与批评者论战：Rein反驳\"slop\"（AI垃圾）说法并为公司逾4000名员工辩护；Vogel则称AI正帮助公司重写Epic Games Launcher、加快玩家反馈响应，并表示\"创作并未消失，而是被释放\"，但其\"美术总监应为结果负责\"的说法被Kotaku批评为将责任转嫁给一线美术人员。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "【更新】《堡垒之夜》AI皮肤争议持续升温：Epic多名高管公开与网友论战",
+          "url": "https://kotaku.com/epic-games-senior-staff-damage-control-fortnite-ai-vogel-sweeney-rein-2001006621",
+          "date": "2026-12-09",
+          "summary": "继12月7日CEO Tim Sweeney回应《堡垒之夜》新赛季Drake、雷神、Shakira皮肤遭AI生成质疑的争议后，Epic副总裁Mark Rein与首席运营官Daniel Vogel于12月9日相继在X平台亲自与批评者论战：Rein反驳\"slop\"（AI垃圾）说法并为公司逾4000名员工辩护；Vogel则称AI正帮助公司重写Epic Games Launcher、加快玩家反馈响应，并表示\"创作并未消失，而是被释放\"，但其\"美术总监应为结果负责\"的说法被Kotaku批评为将责任转嫁给一线美术人员。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯\"先锋云\"团队低调上线AI游戏创作平台\"爱造\"，已收录604款玩家作品",
+        "url": "https://aimaker.gamer.qq.com",
+        "date": "2026-12-03",
+        "summary": "腾讯云游戏业务团队\"先锋云\"于12月2日低调上线新一代AI游戏创作平台\"爱造\"（aimaker.gamer.qq.com），用户可用文字描述自动生成可运行、可试玩、可分享的完整小游戏，并支持对话式修改与编辑器精确调整。据科技媒体\"人人都是产品经理\"12月3日报道，截至发稿该平台已收录604款玩家作品，涵盖休闲、模拟经营、塔防、竞速等类型，新用户登录即送1万创作积分、此后每日再送400。这是腾讯今年内第二款定位相近的\"一句话做游戏\"AI创作平台，此前已有腾讯游戏生态发展部推出的\"游点灵\"（CraftBuddy）。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "腾讯\"先锋云\"团队低调上线AI游戏创作平台\"爱造\"，已收录604款玩家作品",
+          "url": "https://aimaker.gamer.qq.com",
+          "date": "2026-12-03",
+          "summary": "腾讯云游戏业务团队\"先锋云\"于12月2日低调上线新一代AI游戏创作平台\"爱造\"（aimaker.gamer.qq.com），用户可用文字描述自动生成可运行、可试玩、可分享的完整小游戏，并支持对话式修改与编辑器精确调整。据科技媒体\"人人都是产品经理\"12月3日报道，截至发稿该平台已收录604款玩家作品，涵盖休闲、模拟经营、塔防、竞速等类型，新用户登录即送1万创作积分、此后每日再送400。这是腾讯今年内第二款定位相近的\"一句话做游戏\"AI创作平台，此前已有腾讯游戏生态发展部推出的\"游点灵\"（CraftBuddy）。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
