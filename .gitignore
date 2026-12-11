@@ -2,6 +2,10 @@
 *.pyc
 *_candidates.json
 candidates_*.json
+news_candidates_*.json
+partB_findings.json
+site_shaped_candidates.json
+github_release_candidates.json
 .discord_webhook
 __pycache__/
 batch*_hits.json
