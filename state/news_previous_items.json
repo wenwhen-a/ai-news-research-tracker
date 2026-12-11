@@ -1,110 +1,5 @@
 [
  {
-  "title": "NVIDIA游戏AI推理SDK升级至1.8版，新增语音识别能力并全面扩展对RTX Spark平台的支持",
-  "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools/",
-  "date": "2026-11-24",
-  "section": 1,
-  "posted": "2026-11-26"
- },
- {
-  "title": "据称育碧要求提案中的开发者为「不使用生成式AI」给出理由",
-  "url": "https://www.videogameschronicle.com/news/ubisoft-is-reportedly-requiring-developers-to-justify-not-using-generative-ai/",
-  "date": "2026-11-25",
-  "section": 2,
-  "posted": "2026-11-26"
- },
- {
-  "title": "AI游戏创作平台Ludo.ai推出2D游戏专用AI地砖生成器",
-  "url": "https://www.pocketgamer.biz/ludoai-launches-ai-powered-tileset-generator-for-2d-game-development/",
-  "date": "2026-11-26",
-  "section": 2,
-  "posted": "2026-11-26"
- },
- {
-  "title": "主打AI语音互动的派对游戏《MemeMix Challenge》10月下载量暴增至780万",
-  "url": "https://www.pocketgamer.biz/october-2026-mobile-game-charts-top-lords-takes-off-tencent-falls-11-and-ai-listens-in/",
-  "date": "2026-11-24",
-  "section": 2,
-  "posted": "2026-11-26"
- },
- {
-  "title": "Rockstar员工投票反对加入工会，75%反对票否决成立诉求",
-  "url": "https://www.videogameschronicle.com/news/75-of-rockstars-workers-have-voted-against-unionizing/",
-  "date": "2026-11-26",
-  "section": 3,
-  "posted": "2026-11-26"
- },
- {
-  "title": "CDPR称索尼营销协议不涉及独占，《巫师4》仍将首发同步登陆Xbox",
-  "url": "https://www.videogameschronicle.com/news/no-one-gets-left-behind-cdpr-says-the-witcher-4-will-launch-on-xbox-day-one-despite-sony-agreement/",
-  "date": "2026-11-25",
-  "section": 3,
-  "posted": "2026-11-26"
- },
- {
-  "title": "《鳄鱼小顽皮丹迪闯天关》确认推出Switch 2版本",
-  "url": "https://www.videogameschronicle.com/news/yooka-laylee-and-the-impossible-lair-is-getting-a-switch-2-definitive-edition/",
-  "date": "2026-11-25",
-  "section": 3,
-  "posted": "2026-11-26"
- },
- {
-  "title": "索尼公布2026年12月PS Plus会免游戏阵容",
-  "url": "https://www.gematsu.com/2026/11/playstation-plus-monthly-games-lineup-for-december-2026-announced",
-  "date": "2026-11-25",
-  "section": 3,
-  "posted": "2026-11-26"
- },
- {
-  "title": "腾讯《英雄联盟电竞经理》宣布2027年1月26日停运",
-  "url": "https://www.ithome.com/1/032/718.htm",
-  "date": "2026-11-26",
-  "section": 3,
-  "posted": "2026-11-26"
- },
- {
-  "title": "PS5游戏《毁灭全明星》正式关服，运营近五年半落幕",
-  "url": "https://www.ithome.com/1/032/980.htm",
-  "date": "2026-11-26",
-  "section": 3,
-  "posted": "2026-11-26"
- },
- {
-  "title": "B站Q3财报：总营收83.2亿元增8%，手游收入同比下滑7%至14.1亿元",
-  "url": "https://www.youxituoluo.com/535092.html",
-  "date": "2026-11-25",
-  "section": 3,
-  "posted": "2026-11-26"
- },
- {
-  "title": "据报道分析师估计《使命召唤》因《GTA6》上线流失约44%玩家，回流缓慢",
-  "url": "https://www.pcgamer.com/gaming-industry/analyst-says-call-of-duty-lost-an-estimated-44-percent-of-its-players-when-gta-6-came-out-and-unlike-fans-of-its-live-service-competitors-theyve-been-slow-to-come-back/",
-  "date": "2026-11-25",
-  "section": 3,
-  "posted": "2026-11-26"
- },
- {
-  "title": "格莱美获奖乐队因任天堂版权交涉下架数十首曲目",
-  "url": "https://www.videogameschronicle.com/news/grammy-award-winning-band-removes-dozens-of-tracks-following-nintendo-copyright-issues/",
-  "date": "2026-11-25",
-  "section": 3,
-  "posted": "2026-11-26"
- },
- {
-  "title": "小游戏平台Playgama：2026年前九个月开发者分成收入突破100万美元",
-  "url": "https://www.pocketgamer.biz/playgama-developers-earn-over-1m-in-first-nine-months-of-2026/",
-  "date": "2026-11-25",
-  "section": 3,
-  "posted": "2026-11-26"
- },
- {
-  "title": "《GTA6》带动系列手游下载量暴涨4倍",
-  "url": "https://www.pocketgamer.biz/gta-6-launch-results-in-4x-downloads-boost-for-series-mobile-games/",
-  "date": "2026-11-25",
-  "section": 3,
-  "posted": "2026-11-26"
- },
- {
   "title": "育碧否认强制员工使用生成式AI，此前报道称开发者须为不用AI作出说明",
   "url": "https://www.videogameschronicle.com/news/ubisoft-denies-requiring-developers-to-use-generative-ai/",
   "date": "2026-11-26",
@@ -1657,5 +1552,187 @@
   "date": "2026-12-09",
   "section": 3,
   "posted": "2026-12-10"
+ },
+ {
+  "title": "Unity 6.7 LTS 正式发布，引入神经纹理压缩并铺垫 Unity 7",
+  "url": "https://unity.com/blog/unity-6.7-lts-is-now-available",
+  "date": "2026-12-09",
+  "section": 1,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "NVIDIA 在 TGA 上公布《原子之心：魔方》将支持 DLSS 5 神经渲染",
+  "url": "https://www.nvidia.com/en-us/geforce/news/atomic-heart-the-cube-exodus-demo-geforce-rtx-geforce-now-rtx-spark-dlss/",
+  "date": "2026-12-10",
+  "section": 1,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "腾讯 LightSpeed Studios 推出 AI 游戏创作与社交发布平台 Kubee",
+  "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+  "date": "2026-12-10",
+  "section": 1,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "腾讯混元 3D 发布智能拓扑模型 Hy3D PolyGen 3.0，15 秒生成美术级低模",
+  "url": "https://www.ithome.com/1/039/165.htm",
+  "date": "2026-12-09",
+  "section": 1,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "Epic 发布 Unreal Engine 5.9，原生整合 Claude Code、Codex 等 AI 编程代理",
+  "url": "https://www.gamebusiness.jp/article/2026/12/11/29104.html",
+  "date": "2026-12-11",
+  "section": 1,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "Nexon 旗下《冒险岛：世界》开启 AI 创作功能“휙”国内试运营",
+  "url": "https://www.inven.co.kr/webzine/news/?news=324511",
+  "date": "2026-12-11",
+  "section": 1,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "斯坦福与 Roblox 研究者公布 AI 测试工具，1.4 万倍速自动搜寻关卡漏洞",
+  "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
+  "date": "2026-12-09",
+  "section": 1,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "更新】AMD 下一代 FSR Diamond 技术曝光，或对标 NVIDIA DLSS 5 神经渲染",
+  "url": "https://www.tomshardware.com/pc-components/gpus/amds-upcoming-fsr-diamond-might-compete-with-dlss-5-amd-wants-to-give-gamers-affordable-photorealism-potentially-offering-neural-rendering-to-older-gpus",
+  "date": "2026-12-07",
+  "section": 1,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "NVIDIA Reflex 2 Frame Warp 技术正式登陆《THE FINALS》，延迟最高降低 74%",
+  "url": "https://www.nvidia.com/en-us/geforce/news/reflex-2-frame-warp-available-now-in-the-finals/",
+  "date": "2026-12-09",
+  "section": 2,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "字节跳动宣布组织架构调整，CEO 梁汝波兼任大模型部门负责人",
+  "url": "https://www.ithome.com/1/038/841.htm",
+  "date": "2026-12-08",
+  "section": 2,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "更新】HoYoverse《小小星球》AI 聊天 NPC 引发玩家争议",
+  "url": "https://massivelyop.com/2026/12/07/petit-planets-use-of-an-ai-chatbot-for-its-npc-conversations-gets-tested-by-players/",
+  "date": "2026-12-07",
+  "section": 2,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "PlayStation Studios 技术高管警告游戏预算“膨胀”已变得危险，称 AI 是解决方案",
+  "url": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
+  "date": "2026-12-10",
+  "section": 2,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "Com2uS Platform 旗下 AI 游戏后端 Hive Axyl 新增 HTML5 网页游戏支持",
+  "url": "https://biz.heraldcorp.com/article/10964295",
+  "date": "2026-12-09",
+  "section": 2,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "Krafton 论文入选 NeurIPS 2026 主赛道 9 篇，技术支撑小语言模型 Raon-1 nano",
+  "url": "https://biz.heraldcorp.com/article/10960944",
+  "date": "2026-12-07",
+  "section": 2,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "MaliyoCon 2 在拉各斯开幕，聚焦 AI 与非洲游戏产业发展",
+  "url": "https://www.pocketgamer.biz/maliyocon-2-kicks-off-in-lagos-with-ai-and-gaming-focus/",
+  "date": "2026-12-10",
+  "section": 2,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "风投人士 Mike Fischer：资本匮乏地区的小型工作室将借 AI 胜出",
+  "url": "https://www.pocketgamer.biz/small-studios-in-undercapitalised-regions-will-win-with-ai-says-firstpoint-vcs-mike-fischer/",
+  "date": "2026-12-11",
+  "section": 2,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "约旦两家工作室分享游戏开发中使用 AI 的经验与教训",
+  "url": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/",
+  "date": "2026-12-11",
+  "section": 2,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "《雨中世界》开发者谴责针对周边画师的 AI“猎巫”式网络骚扰",
+  "url": "https://kotaku.com/rain-world-dev-fans-falsely-accused-merch-artist-ai-out-2001007055",
+  "date": "2026-12-10",
+  "section": 2,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "《世嘉嘎嘎》制作人冈野哲全面使用生成式 AI 制作新作《緋修羅》",
+  "url": "https://www.gamebusiness.jp/article/2026/12/08/29052.html",
+  "date": "2026-12-08",
+  "section": 2,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "中国游戏孵化器涌入 AI 创业者，Token 成本成最大门槛",
+  "url": "http://www.chuapp.com/article/291822.html",
+  "date": "2026-12-09",
+  "section": 2,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "红杉投资的 Astrocade 完成 6000 万美元 B-1 轮融资，押注 AI 生成游戏",
+  "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+  "date": "2026-12-09",
+  "section": 2,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "Unity 分享案例：员工用 AI 工具 Spark 为妻子做维京主题游戏表达思念",
+  "url": "https://unity.com/blog/egor-viking-game-unity-spark",
+  "date": "2026-12-08",
+  "section": 2,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "开发者用 Claude AI 将 1998 年老游戏机器码翻译为 C 语言，完成开源移植",
+  "url": "https://www.ithome.com/1/039/749.htm",
+  "date": "2026-12-10",
+  "section": 2,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "《勇者斗恶龙》之父堀井雄二谈 AI 时代创作：灵感仍需由人提出",
+  "url": "https://game.watch.impress.co.jp/docs/kikaku/2161852.html",
+  "date": "2026-12-04",
+  "section": 2,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "AI 在《杀戮尖塔 2》苦修 10 难度斩获 99.8% 胜率，主打“强化防御”打法",
+  "url": "https://automaton-media.com/articles/newsjp/20261209-483584/",
+  "date": "2026-12-09",
+  "section": 2,
+  "posted": "2026-12-11"
+ },
+ {
+  "title": "GTA VI 荣获 The Game Awards 2026\"年度游戏\"大奖",
+  "url": "https://www.gematsu.com/2026/12/the-game-awards-2026-winners",
+  "date": "2026-12-10",
+  "section": 3,
+  "posted": "2026-12-11"
  }
 ]

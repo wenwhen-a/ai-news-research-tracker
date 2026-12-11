@@ -1,0 +1,11 @@
+**第三部分：24 小时游戏与投资快讯（目标至少 10 条；不限 AI 主题）**
+- **GTA VI 荣获 The Game Awards 2026"年度游戏"大奖**（2026-12-10）— Rockstar Games 的《GTA VI》在 The Game Awards 2026 颁奖典礼上荣获"年度游戏"（Game of the Year）大奖。 <https://www.gematsu.com/2026/12/the-game-awards-2026-winners>
+- **That's No Moon 与 Smilegate 公布新作《CROSSFIRE》**（2026-12-10）— 由《内战》系列创作者组建的工作室 That's No Moon 与 Smilegate 合作，在 The Game Awards 2026 上公布基于《穿越火线》IP 打造的新作《CROSSFIRE》。 <https://www.gematsu.com/2026/12/the-game-awards-2026-winners>
+- **《生化危机：维罗妮卡》重制版公布**（2026-12-10）— Capcom 在 The Game Awards 2026 上公布《生化危机：维罗妮卡》（Resident Evil: Code Veronica）重制版。 <https://www.gematsu.com/2026/12/the-game-awards-2026-winners>
+- **Ghost Story Games 公布新作《Judas》最新预告**（2026-12-10）— Ken Levine 的 Ghost Story Games 在 The Game Awards 2026 上展示新作《Judas》的最新预告片。 <https://www.gematsu.com/2026/12/the-game-awards-2026-winners>
+- **FromSoftware 公布《装甲核心：囚徒的守夜》**（2026-12-10）— FromSoftware 在 The Game Awards 2026 上公布新作《Armored Core: Prisoner's Vigil》。 <https://www.gematsu.com/2026/12/the-game-awards-2026-winners>
+- **《古惑狼》新作《Spyro: A Realm Beyond》公布**（2026-12-10）— Toys for Bob 在 The Game Awards 2026 上公布《古惑狼》（Spyro）系列新作《Spyro: A Realm Beyond》。 <https://www.gematsu.com/2026/12/the-game-awards-2026-winners>
+- **Hazelight 公布《双人成行》续作《It Takes Another Two》**（2026-12-10）— Hazelight Studios 在 The Game Awards 2026 上公布《双人成行》（It Takes Two）续作《It Takes Another Two》。 <https://www.gematsu.com/2026/12/the-game-awards-2026-winners>
+- **《逆转裁判：下一章》公布**（2026-12-10）— Capcom 在 The Game Awards 2026 上公布《逆转裁判》系列新作《Ace Attorney: Next Chapter》。 <https://www.gematsu.com/2026/12/the-game-awards-2026-winners>
+- **《Back 4 Blood 2》公布**（2026-12-10）— Turtle Rock Studios 在 The Game Awards 2026 上正式公布《Back 4 Blood 2》，此前该作封闭测试已在 SteamDB 现踪。 <https://www.gematsu.com/2026/12/the-game-awards-2026-winners>
+- **《仙剑奇侠传 4》重制版公布**（2026-12-10）— 大宇旗下《仙剑奇侠传 4》重制版在 The Game Awards 2026 上公布。 <https://www.gematsu.com/2026/12/the-game-awards-2026-winners>

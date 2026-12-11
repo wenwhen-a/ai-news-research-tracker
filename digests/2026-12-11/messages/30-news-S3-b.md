@@ -1,0 +1,2 @@
+- **Cygames 公布新作《Lost Order》**（2026-12-10）— Cygames 在 The Game Awards 2026 上公布新作《Lost Order》。 <https://www.gematsu.com/2026/12/the-game-awards-2026-winners>
+- **《女神异闻录 6》主角预告在 TGA 上曝光**（2026-12-10）— The Game Awards 2026 展示了《女神异闻录 6》（Persona 6）主角的预告片段。 <https://www.gematsu.com/2026/12/the-game-awards-2026-winners>

@@ -33332,5 +33332,371 @@
   "first_seen": "2026-12-10",
   "submitted": "2026-11-27",
   "title": "Can AI Agents Repair Patient World Models?"
+ },
+ "2612.17344": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation"
+ },
+ "2612.17336": {
+  "status": "qualified",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Agentic Video Motion Editing with Point Tracks",
+  "affiliation": "Adobe (Adobe Research) — Jia-Bin Huang (also lists University of Waterloo and University of Maryland, College Park)",
+  "url": "https://arxiv.org/abs/2612.17336",
+  "summary": "The paper tackles text-driven \"motion editing\" of existing videos — changing what happens (actions, interactions, physical events) rather than just appearance — by representing motion as point tracks."
+ },
+ "2612.17335": {
+  "status": "qualified",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+  "affiliation": "Sony (Sony Group Corporation) — Takuya Narihira, Kazumi Fukuda, Yuki Mitsufuji",
+  "url": "https://arxiv.org/abs/2612.17335",
+  "summary": "The paper presents ReMemSplat, a feed-forward streaming 3D Gaussian Splatting method that avoids the redundant Gaussians and error accumulation that prior streaming methods produce in overlapping regions across long video sequences."
+ },
+ "2612.17334": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations"
+ },
+ "2612.17317": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids"
+ },
+ "2612.17285": {
+  "status": "near-miss",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators"
+ },
+ "2612.17284": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead"
+ },
+ "2612.17246": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models"
+ },
+ "2612.17240": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents"
+ },
+ "2612.17162": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "DONK: Multiplayer World Models with Generative World State"
+ },
+ "2612.17132": {
+  "status": "near-miss",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Real-Time VLAs with World Model Foresight"
+ },
+ "2612.17126": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Boosting Driving World Models with LiDAR Supervision"
+ },
+ "2612.17071": {
+  "status": "qualified",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+  "affiliation": "NVIDIA — Jun Gao (also lists Sichuan University and University of Michigan). FLAG: borderline — this is an autonomous-driving world model, adjacent to but not a game/general-purpose world model; included on judgment per tracker scope.",
+  "url": "https://arxiv.org/abs/2612.17071",
+  "summary": "DriveVerse is an agentic driving world model that autonomously constructs high-risk driving scenarios and lets driving policies interact with them in closed loop, combining LLM-based subagents, a traffic execution layer, and a controllable multi-view video generator."
+ },
+ "2612.17010": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "CoAct: Contact-Grounded Human-Scene Interaction Synthesis with Agent Guidance"
+ },
+ "2612.16999": {
+  "status": "qualified",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision",
+  "affiliation": "Samsung (Samsung Research, UK) — Ahmed Bourouis, Savas Ozkan, Andrea Maracani, Mete Ozay. FLAG: borderline",
+  "url": "https://arxiv.org/abs/2612.16999",
+  "summary": "The authors argue that video diffusion transformers trained on large-scale video already encode usable 3D spatial knowledge, and expose it for novel view synthesis with two lightweight additions: camera attention adapters (camera-aware positional encoding for relative geometry) and a sparse correspo"
+ },
+ "2612.16990": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models"
+ },
+ "2612.16972": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models"
+ },
+ "2612.16958": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "PhysDuo: Learning Self and Pairwise Contact Dynamics for Compositional Multi-Object Simulation"
+ },
+ "2612.16948": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing"
+ },
+ "2612.16913": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes"
+ },
+ "2612.16863": {
+  "status": "qualified",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Self-Rendered Conditioning: Video Diffusion Models Predict the Depth to Control Their Own Camera",
+  "affiliation": "Samsung (Samsung R&D Institute UK) — Ahmed Bourouis, Savas Ozkan, Sinan Mutlu, Mete Ozay. FLAG: borderline",
+  "url": "https://arxiv.org/abs/2612.16863",
+  "summary": "The paper addresses camera-controlled image-to-video generation, where prior top methods render the first frame using an external depth estimator with unknown scale that treats moving objects as static."
+ },
+ "2612.16851": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World"
+ },
+ "2612.16838": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video"
+ },
+ "2612.16782": {
+  "status": "qualified",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+  "affiliation": "Meta (Reality Labs, Meta) — Roman Shapovalov, Andrea Vedaldi, Tom Monnier",
+  "url": "https://arxiv.org/abs/2612.16782",
+  "summary": "Grog3D reconstructs complete 3D scenes — both visible geometry and inferred hidden geometry — from one or more unposed sparse-view images, by grounding a voxel-based 3D generator in points from a feed-forward reconstructor."
+ },
+ "2612.16738": {
+  "status": "near-miss",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models"
+ },
+ "2612.16687": {
+  "status": "near-miss",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Lifting 2D Stylizers to 3D: Plug-and-Play Style Transfer for Gaussian Splatting"
+ },
+ "2612.16660": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance"
+ },
+ "2612.16466": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "OmniSG: Omni-modal Scene Graph Parser"
+ },
+ "2612.16464": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning"
+ },
+ "2612.16424": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos"
+ },
+ "2612.16406": {
+  "status": "qualified",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors",
+  "affiliation": "VAST — Yan-Pei Cao (also lists Shanghai Jiao Tong University and Xiamen University for other authors). FLAG: borderline — VAST is a 3D/world-generation startup not on the core qualifying list but comparable in tier to listed borderline labs (e.g., World Labs, Decart).",
+  "url": "https://arxiv.org/abs/2612.16406",
+  "summary": "WorldWithin generates 3D scenes natively in world space rather than view space, using learnable \"scene registers\" alongside video tokens that are decoded into a unified 3D Gaussian scene."
+ },
+ "2612.16392": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback"
+ },
+ "2612.16380": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Volume Pose Transformer: Ambiguity-Aware Volumetric Correspondence for 6D Pose Estimation"
+ },
+ "2612.16375": {
+  "status": "near-miss",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?"
+ },
+ "2612.16259": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences"
+ },
+ "2612.16244": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Learning Latent Skills for Hierarchical World Models"
+ },
+ "2612.16209": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Splat2View: Learning Viewpoint Utility Fields for 3D Gaussian Splatting"
+ },
+ "2612.16199": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Do Motion Representations Actually Capture Motion?"
+ },
+ "2612.16189": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "EPIC: Robust Self-Intersection Handling via Early Prevention in Neural Cloth Simulation"
+ },
+ "2612.16161": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "SCALE3D: An Indoor Real-world Scene Dataset and Benchmark Beyond Room-scale"
+ },
+ "2612.16144": {
+  "status": "near-miss",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning"
+ },
+ "2612.16135": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model"
+ },
+ "2612.16083": {
+  "status": "qualified",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "ShotFix: Agentic Tree Search for Multi-Shot Video Generation",
+  "affiliation": "Runway — Sungwoong Kim (listed affiliation \"Runway\"; Doyup Lee's affiliation is ambiguous in the extracted text but is positioned with the same group). FLAG: borderline",
+  "url": "https://arxiv.org/abs/2612.16083",
+  "summary": "ShotFix is a training-free, multi-agent tree-search framework that fixes multi-shot video generation outputs after a script is split into shots, addressing cases where single-pass generation omits objects, leaves actions incomplete, or lets characters drift from reference images."
+ },
+ "2612.16079": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models"
+ },
+ "2612.16077": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Soft impedance learning in musculoskeletal simulation enables versatile knee exoskeleton control"
+ },
+ "2612.16041": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy"
+ },
+ "2612.16033": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian"
+ },
+ "2612.16032": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "CultureSim: Diverse Cultural Visual Generation via Perspective Simulation"
+ },
+ "2612.15943": {
+  "status": "near-miss",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles"
+ },
+ "2612.15938": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-10",
+  "title": "Recurrent Vision in Parallel: Spectral Convolutional State Space Models"
+ },
+ "2612.15909": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-09",
+  "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention"
+ },
+ "2612.15898": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-09",
+  "title": "Agentic Skill Attribution via Causal Graph Discovery"
+ },
+ "2612.15805": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-09",
+  "title": "UDH: Uncertainty-driven Depth Hypotheses for Sparse-View Gaussian Splatting"
+ },
+ "2612.15791": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-09",
+  "title": "EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation"
+ },
+ "2612.15740": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-09",
+  "title": "SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation"
+ },
+ "2612.15683": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-09",
+  "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions"
+ },
+ "2612.05650": {
+  "status": "screened-out",
+  "first_seen": "2026-12-11",
+  "submitted": "2026-12-03",
+  "title": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA, Diffusion Policy and ACT on PushT and ALOHA"
  }
 }

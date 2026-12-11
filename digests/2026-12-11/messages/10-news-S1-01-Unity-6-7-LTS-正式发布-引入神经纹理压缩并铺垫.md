@@ -1,0 +1,15 @@
+**[新闻 1] Unity 6.7 LTS 正式发布，引入神经纹理压缩并铺垫 Unity 7**
+- **日期：** 2026-12-09
+- **来源链接：** <https://unity.com/blog/unity-6.7-lts-is-now-available>
+- **核心事实：**
+  - Unity 6.7 LTS 于 2026 年 12 月 9 日发布，提供两年技术支持，是 Unity 6 系列的最后一个长期支持版本
+  - 新增 Neural Texture Compression（神经纹理压缩），使用训练模型以接近无损质量压缩纹理，降低运行时内存占用和下载体积
+  - 新增 Unity CLI，可自动化构建流程，并让 AI 编码代理直接在 Unity 项目中工作
+  - 新增 Project Auditor 视图，用于标记项目中依赖 Mono 特有行为的部分，便于迁移到 Unity 7 前排查问题
+  - 新增 Surface Cache 全局光照技术，支持从高端主机到移动设备的实时间接光照，无需预烘焙
+- **背景与起因：**
+  - Unity 7 计划采用基于 CoreCLR 的引擎核心，预计 2027 年初发布
+  - Unity 6.7 LTS 被官方定位为通往 Unity 7 最平稳的过渡版本
+- **结果与进展：**
+  - 新项目默认启用 Fast Enter Play Mode 以加快迭代
+  - 新增 Steam 构建配置文件，并支持 XREAL AURA 和 Meta VR Glasses 等平台

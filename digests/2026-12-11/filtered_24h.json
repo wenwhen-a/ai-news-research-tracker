@@ -1,0 +1,266 @@
+{
+  "as_of": "2026-12-11",
+  "cutoff": "2026-12-10",
+  "window_days": 1,
+  "summary": {
+    "input_items": 13,
+    "denied_source": 0,
+    "in_window": 13,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 13,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 0,
+    "unclassified_count": 13,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 12,
+    "previously_covered_count": 1
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "《GTA VI》在2026年TGA颁奖礼上斩获年度游戏大奖",
+        "url": "https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced",
+        "date": "2026-12-10",
+        "summary": "12月10日举行的The Game Awards 2026颁奖礼上，Rockstar Games的《侠盗猎车手VI》包揽年度游戏、最佳叙事、最佳配乐音效等多项大奖，并同时赢得玩家投票选出的Player's Voice奖；内容创作者年度奖由iShowSpeed获得。"
+      },
+      "members": [
+        {
+          "title": "《GTA VI》在2026年TGA颁奖礼上斩获年度游戏大奖",
+          "url": "https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced",
+          "date": "2026-12-10",
+          "summary": "12月10日举行的The Game Awards 2026颁奖礼上，Rockstar Games的《侠盗猎车手VI》包揽年度游戏、最佳叙事、最佳配乐音效等多项大奖，并同时赢得玩家投票选出的Player's Voice奖；内容创作者年度奖由iShowSpeed获得。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《星球大战：旧共和国武士》重制版在TGA上再次公开",
+        "url": "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-re-revealed-for-ps5-xbox-series-switch-2-and-pc",
+        "date": "2026-12-10",
+        "summary": "在此前微软商店页面意外泄露后，Saber Interactive与Lucasfilm Games在The Game Awards 2026上正式再次公开了《星球大战：旧共和国武士》重制版，确认将登陆PS5、Xbox Series、Switch 2及PC，但尚未公布具体发售日期。"
+      },
+      "members": [
+        {
+          "title": "《星球大战：旧共和国武士》重制版在TGA上再次公开",
+          "url": "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-re-revealed-for-ps5-xbox-series-switch-2-and-pc",
+          "date": "2026-12-10",
+          "summary": "在此前微软商店页面意外泄露后，Saber Interactive与Lucasfilm Games在The Game Awards 2026上正式再次公开了《星球大战：旧共和国武士》重制版，确认将登陆PS5、Xbox Series、Switch 2及PC，但尚未公布具体发售日期。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Smilegate关联新作《CROSSFIRE》单机动作游戏公布",
+        "url": "https://www.gematsu.com/2026/12/crossfire-launches-in-2027",
+        "date": "2026-12-10",
+        "summary": "That's No Moon与《穿越火线》系列厂商Smilegate合作开发的第三人称战术动作新作《CROSSFIRE》在TGA 2026上公布，由Team K1发行，将于2027年登陆PS5、Xbox Series及PC（Steam/Epic平台）。"
+      },
+      "members": [
+        {
+          "title": "Smilegate关联新作《CROSSFIRE》单机动作游戏公布",
+          "url": "https://www.gematsu.com/2026/12/crossfire-launches-in-2027",
+          "date": "2026-12-10",
+          "summary": "That's No Moon与《穿越火线》系列厂商Smilegate合作开发的第三人称战术动作新作《CROSSFIRE》在TGA 2026上公布，由Team K1发行，将于2027年登陆PS5、Xbox Series及PC（Steam/Epic平台）。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "卡普空公布《生化危机：维罗妮卡》重制版",
+        "url": "https://www.gematsu.com/2026/12/resident-evil-veronica-launches-in-fall-2027",
+        "date": "2026-12-10",
+        "summary": "卡普空在The Game Awards 2026上正式公布经典作品《生化危机：维罗妮卡》的重制版，将于2027年秋季登陆PS5、Xbox Series X|S、Switch 2及PC（Steam）。"
+      },
+      "members": [
+        {
+          "title": "卡普空公布《生化危机：维罗妮卡》重制版",
+          "url": "https://www.gematsu.com/2026/12/resident-evil-veronica-launches-in-fall-2027",
+          "date": "2026-12-10",
+          "summary": "卡普空在The Game Awards 2026上正式公布经典作品《生化危机：维罗妮卡》的重制版，将于2027年秋季登陆PS5、Xbox Series X|S、Switch 2及PC（Steam）。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Ken Levine新作《Judas》确认2027年发售",
+        "url": "https://www.gematsu.com/2026/12/judas-launches-in-2027",
+        "date": "2026-12-10",
+        "summary": "由《生化奇兵》系列创作者Ken Levine领衔的Ghost Story Games在TGA 2026上公布，其新作《Judas》将于2027年登陆PS5、Xbox Series及PC（Steam/Epic）。"
+      },
+      "members": [
+        {
+          "title": "Ken Levine新作《Judas》确认2027年发售",
+          "url": "https://www.gematsu.com/2026/12/judas-launches-in-2027",
+          "date": "2026-12-10",
+          "summary": "由《生化奇兵》系列创作者Ken Levine领衔的Ghost Story Games在TGA 2026上公布，其新作《Judas》将于2027年登陆PS5、Xbox Series及PC（Steam/Epic）。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "FromSoftware公布新作《装甲核心：囚徒的守夜》",
+        "url": "https://www.gematsu.com/2026/12/armored-core-prisoners-vigil-announced-for-ps5-xbox-series-and-pc",
+        "date": "2026-12-10",
+        "summary": "万代南梦宫在The Game Awards 2026上公布由FromSoftware开发的《装甲核心：囚徒的守夜》（Armored Core: Prisoner's Vigil），预计2027年登陆PS5、Xbox Series及PC（Steam）。"
+      },
+      "members": [
+        {
+          "title": "FromSoftware公布新作《装甲核心：囚徒的守夜》",
+          "url": "https://www.gematsu.com/2026/12/armored-core-prisoners-vigil-announced-for-ps5-xbox-series-and-pc",
+          "date": "2026-12-10",
+          "summary": "万代南梦宫在The Game Awards 2026上公布由FromSoftware开发的《装甲核心：囚徒的守夜》（Armored Core: Prisoner's Vigil），预计2027年登陆PS5、Xbox Series及PC（Steam）。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《小龙斯派罗：超越之境》定档2027年4月2日",
+        "url": "https://www.gematsu.com/2026/12/spyro-a-realm-beyond-launches-april-2-2027",
+        "date": "2026-12-10",
+        "summary": "动视在TGA 2026上宣布由Toys for Bob开发的全新《小龙斯派罗》系列作品《A Realm Beyond》将于2027年4月2日登陆PS5、Xbox Series、Switch 2及PC。"
+      },
+      "members": [
+        {
+          "title": "《小龙斯派罗：超越之境》定档2027年4月2日",
+          "url": "https://www.gematsu.com/2026/12/spyro-a-realm-beyond-launches-april-2-2027",
+          "date": "2026-12-10",
+          "summary": "动视在TGA 2026上宣布由Toys for Bob开发的全新《小龙斯派罗》系列作品《A Realm Beyond》将于2027年4月2日登陆PS5、Xbox Series、Switch 2及PC。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Hazelight公布《双人成行2》，EA发行",
+        "url": "https://www.gematsu.com/2026/12/it-takes-another-two-announced-for-ps5-xbox-series-switch-2-and-pc",
+        "date": "2026-12-10",
+        "summary": "Josef Fares带领的Hazelight Studios在The Game Awards 2026上公布《双人成行2》（It Takes Another Two），由EA发行，预计2028年登陆PS5、Xbox Series、Switch 2及PC，暂无具体日期。"
+      },
+      "members": [
+        {
+          "title": "Hazelight公布《双人成行2》，EA发行",
+          "url": "https://www.gematsu.com/2026/12/it-takes-another-two-announced-for-ps5-xbox-series-switch-2-and-pc",
+          "date": "2026-12-10",
+          "summary": "Josef Fares带领的Hazelight Studios在The Game Awards 2026上公布《双人成行2》（It Takes Another Two），由EA发行，预计2028年登陆PS5、Xbox Series、Switch 2及PC，暂无具体日期。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "卡普空公布新作《逆转裁判：新篇章》",
+        "url": "https://www.gematsu.com/2026/12/ace-attorney-next-chapter-announced-for-ps5-xbox-series-switch-2-and-pc",
+        "date": "2026-12-10",
+        "summary": "卡普空在TGA 2026上公布《逆转裁判》系列全新作品《逆转裁判：新篇章》，由系列创作者巧舟担任导演与剧本，计划登陆PS5、Xbox Series X|S、Switch 2及PC，目前尚未公布发售日期。"
+      },
+      "members": [
+        {
+          "title": "卡普空公布新作《逆转裁判：新篇章》",
+          "url": "https://www.gematsu.com/2026/12/ace-attorney-next-chapter-announced-for-ps5-xbox-series-switch-2-and-pc",
+          "date": "2026-12-10",
+          "summary": "卡普空在TGA 2026上公布《逆转裁判》系列全新作品《逆转裁判：新篇章》，由系列创作者巧舟担任导演与剧本，计划登陆PS5、Xbox Series X|S、Switch 2及PC，目前尚未公布发售日期。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Turtle Rock Studios公布自主发行新作《Back 4 Blood 2》",
+        "url": "https://www.gematsu.com/2026/12/back-4-blood-2-announced-for-ps5-xbox-series-and-pc",
+        "date": "2026-12-10",
+        "summary": "《消逝的光芒：生存》开发商Turtle Rock Studios在The Game Awards 2026上公布续作《Back 4 Blood 2》，并表示这是其近20年历史上首次自主发行作品，预定2027年5月27日登陆PS5、Xbox Series及PC。"
+      },
+      "members": [
+        {
+          "title": "Turtle Rock Studios公布自主发行新作《Back 4 Blood 2》",
+          "url": "https://www.gematsu.com/2026/12/back-4-blood-2-announced-for-ps5-xbox-series-and-pc",
+          "date": "2026-12-10",
+          "summary": "《消逝的光芒：生存》开发商Turtle Rock Studios在The Game Awards 2026上公布续作《Back 4 Blood 2》，并表示这是其近20年历史上首次自主发行作品，预定2027年5月27日登陆PS5、Xbox Series及PC。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《仙剑奇侠传4》重制版《仙剑：双刃》公布发售日",
+        "url": "https://www.gematsu.com/2026/12/sword-fairy-4-remake-sword-fairy-the-twin-blades-launches-may-28-2027-for-ps5-pc",
+        "date": "2026-12-10",
+        "summary": "由UP软件开发、DENMU EDITIONS与柚子木（CubeGames）发行的《仙剑奇侠传4》重制版《仙剑：双刃》在TGA 2026上公布，将于2027年5月28日在全球登陆PS5与PC（Steam）。"
+      },
+      "members": [
+        {
+          "title": "《仙剑奇侠传4》重制版《仙剑：双刃》公布发售日",
+          "url": "https://www.gematsu.com/2026/12/sword-fairy-4-remake-sword-fairy-the-twin-blades-launches-may-28-2027-for-ps5-pc",
+          "date": "2026-12-10",
+          "summary": "由UP软件开发、DENMU EDITIONS与柚子木（CubeGames）发行的《仙剑奇侠传4》重制版《仙剑：双刃》在TGA 2026上公布，将于2027年5月28日在全球登陆PS5与PC（Steam）。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Cygames尘封企划《Lost Order》确认2027年推出",
+        "url": "https://www.gematsu.com/2026/12/lost-order-launches-in-2027-for-pc-ios-and-android",
+        "date": "2026-12-10",
+        "summary": "Cygames在The Game Awards 2026上公布回合制RPG《Lost Order》将于2027年登陆PC（Steam）、iOS及Android；该项目最早于2016年以PlatinumGames参与开发的即时战术手游形式公布，历经多年沉寂后重新曝光。"
+      },
+      "members": [
+        {
+          "title": "Cygames尘封企划《Lost Order》确认2027年推出",
+          "url": "https://www.gematsu.com/2026/12/lost-order-launches-in-2027-for-pc-ios-and-android",
+          "date": "2026-12-10",
+          "summary": "Cygames在The Game Awards 2026上公布回合制RPG《Lost Order》将于2027年登陆PC（Steam）、iOS及Android；该项目最早于2016年以PlatinumGames参与开发的即时战术手游形式公布，历经多年沉寂后重新曝光。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《女神异闻录6》主角形象首次亮相",
+        "url": "https://www.gematsu.com/2026/12/persona-6-protagonist-appearance-teased",
+        "date": "2026-12-10",
+        "summary": "ATLUS在The Game Awards 2026上通过庆祝《女神异闻录》系列30周年的表演环节，首次公开了《女神异闻录6》主角的外观片段，但仍未公布具体发售日期，该作计划登陆PS5、Xbox Series、Switch 2及PC。"
+      },
+      "members": [
+        {
+          "title": "《女神异闻录6》主角形象首次亮相",
+          "url": "https://www.gematsu.com/2026/12/persona-6-protagonist-appearance-teased",
+          "date": "2026-12-10",
+          "summary": "ATLUS在The Game Awards 2026上通过庆祝《女神异闻录》系列30周年的表演环节，首次公开了《女神异闻录6》主角的外观片段，但仍未公布具体发售日期，该作计划登陆PS5、Xbox Series、Switch 2及PC。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

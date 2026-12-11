@@ -1,0 +1,13 @@
+**[新闻 2] NVIDIA 在 TGA 上公布《原子之心：魔方》将支持 DLSS 5 神经渲染**
+- **日期：** 2026-12-10
+- **来源链接：** <https://www.nvidia.com/en-us/geforce/news/atomic-heart-the-cube-exodus-demo-geforce-rtx-geforce-now-rtx-spark-dlss/>
+- **核心事实：**
+  - NVIDIA 于 2026 年 12 月 10 日宣布，DLSS 5（含 3D 引导神经渲染）将用于提升 Mundfish 新作《原子之心：魔方》（The CUBE）的最终画面表现，支持 GeForce RTX 50 系列、GeForce NOW 和 RTX Spark
+  - 该游戏实机预告在 The Game Awards 2026 上公布，目前尚未公布具体发售日期
+  - 开发商 Mundfish 还计划为该作使用 DLSS 超分辨率、动态多帧生成、光线重建以及 Reflex 降低延迟等全套 DLSS 技术
+  - 免费试玩版 EXODUS Demo 已在 GeForce RTX、GeForce NOW 和 RTX Spark 上线，可通过 Steam 和 Epic Games Store 下载，仅提供 DLSS 超分辨率支持，未提及 DLSS 5 或 3D 引导神经渲染
+  - 《原子之心》前传新作 EXODUS 预计 2027 年 4 月 7 日正式发售
+- **背景与起因：**
+  - 此前有报道称 Mundfish 对是否全面采用 DLSS 5 持观望态度，称其“非常新、非常有前景”但尚未正式承诺用于日常生产
+- **结果与进展：**
+  - 暂无额外已验证的后续进展，具体发售日期待官方公布

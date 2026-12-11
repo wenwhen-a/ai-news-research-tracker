@@ -1,0 +1,1380 @@
+{
+  "as_of": "2026-12-11",
+  "cutoff": "2026-12-04",
+  "window_days": 7,
+  "summary": {
+    "input_items": 46,
+    "denied_source": 0,
+    "in_window": 46,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 38,
+    "duplicate_clusters": 7,
+    "section1_count": 15,
+    "section2_count": 23,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": true,
+    "section2_floor_met": true,
+    "section3_target_met": false,
+    "new_vs_previous": 28,
+    "previously_covered_count": 10
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Roblox人工智能创作工具Build正式登陆美国",
+        "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+        "date": "2026-12-08",
+        "summary": "Roblox于12月8日宣布,其移动端AI游戏创作工具Build开始向美国用户分批开放,用户只需输入文字描述即可生成可发布的基础游戏。该工具此前已在加拿大、新西兰、新加坡、塞尔维亚和泰国测试,超过130万玩家已用其创作超30万款游戏。",
+        "section": 1,
+        "facts": [
+          "Roblox于2026年12月8日宣布Build工具向美国符合条件用户分批开放",
+          "用户用自然语言描述游戏创意(如“一个温馨的森林冒险”),Build即可自动生成基础游戏",
+          "创作者可对生成结果进行调整和分享,目前主要支持2D和2.5D玩法(如点击类、街机、收集类、横版过关和解谜游戏),3D支持计划后续推出",
+          "Build此前已在加拿大、新西兰、新加坡、塞尔维亚和泰国进行公开测试"
+        ],
+        "background": [
+          "截至美国上线前,上述五国已有超过130万玩家使用Build,累计发布超过30万款游戏",
+          "Roblox计划在2027年完成Build的全球推广"
+        ],
+        "results": [
+          "Roblox表示将推动创作者在3D世界内与Build直接交互,例如指向物体说“把它变大”、手绘布局或添加参考图片",
+          "公司希望AI助手理解创作者所见所想,记住其目标,并在创作者遇到困难时提供建议"
+        ]
+      },
+      "members": [
+        {
+          "title": "Roblox人工智能创作工具Build正式登陆美国",
+          "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+          "date": "2026-12-08",
+          "summary": "Roblox于12月8日宣布,其移动端AI游戏创作工具Build开始向美国用户分批开放,用户只需输入文字描述即可生成可发布的基础游戏。该工具此前已在加拿大、新西兰、新加坡、塞尔维亚和泰国测试,超过130万玩家已用其创作超30万款游戏。",
+          "section": 1,
+          "facts": [
+            "Roblox于2026年12月8日宣布Build工具向美国符合条件用户分批开放",
+            "用户用自然语言描述游戏创意(如“一个温馨的森林冒险”),Build即可自动生成基础游戏",
+            "创作者可对生成结果进行调整和分享,目前主要支持2D和2.5D玩法(如点击类、街机、收集类、横版过关和解谜游戏),3D支持计划后续推出",
+            "Build此前已在加拿大、新西兰、新加坡、塞尔维亚和泰国进行公开测试"
+          ],
+          "background": [
+            "截至美国上线前,上述五国已有超过130万玩家使用Build,累计发布超过30万款游戏",
+            "Roblox计划在2027年完成Build的全球推广"
+          ],
+          "results": [
+            "Roblox表示将推动创作者在3D世界内与Build直接交互,例如指向物体说“把它变大”、手绘布局或添加参考图片",
+            "公司希望AI助手理解创作者所见所想,记住其目标,并在创作者遇到困难时提供建议"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Unity 6.7 LTS正式发布,引入神经纹理压缩并铺垫Unity 7",
+        "url": "https://unity.com/blog/unity-6.7-lts-is-now-available",
+        "date": "2026-12-09",
+        "summary": "Unity于12月9日发布6.7 LTS版本,这是Unity 6系列的最后一个长期支持版本,新增Project Auditor迁移检查工具、Surface Cache全局光照、基于AI训练模型的神经纹理压缩技术,以及面向AI编码代理的Unity CLI命令行工具,作为迈向基于CoreCLR的Unity 7的桥梁。",
+        "section": 1,
+        "facts": [
+          "Unity 6.7 LTS于2026年12月9日发布,提供两年技术支持",
+          "新增Neural Texture Compression(神经纹理压缩),使用训练模型以接近无损质量压缩纹理,降低运行时内存占用和下载体积",
+          "新增Unity CLI,可自动化构建流程,并让AI编码代理直接在Unity项目中工作",
+          "新增Project Auditor视图,用于标记项目中依赖Mono特有行为的部分,便于迁移到Unity 7前排查问题",
+          "新增Surface Cache全局光照技术,支持从高端主机到移动设备的实时间接光照,无需预烘焙"
+        ],
+        "background": [
+          "Unity 7计划采用基于CoreCLR的引擎核心,预计2027年初发布",
+          "Unity 6.7 LTS被官方定位为通往Unity 7最平稳的过渡版本"
+        ],
+        "results": [
+          "新项目默认启用Fast Enter Play Mode以加快迭代",
+          "新增Steam构建配置文件,并支持XREAL AURA和Meta VR Glasses等平台"
+        ]
+      },
+      "members": [
+        {
+          "title": "Unity 6.7 LTS正式发布,引入神经纹理压缩并铺垫Unity 7",
+          "url": "https://unity.com/blog/unity-6.7-lts-is-now-available",
+          "date": "2026-12-09",
+          "summary": "Unity于12月9日发布6.7 LTS版本,这是Unity 6系列的最后一个长期支持版本,新增Project Auditor迁移检查工具、Surface Cache全局光照、基于AI训练模型的神经纹理压缩技术,以及面向AI编码代理的Unity CLI命令行工具,作为迈向基于CoreCLR的Unity 7的桥梁。",
+          "section": 1,
+          "facts": [
+            "Unity 6.7 LTS于2026年12月9日发布,提供两年技术支持",
+            "新增Neural Texture Compression(神经纹理压缩),使用训练模型以接近无损质量压缩纹理,降低运行时内存占用和下载体积",
+            "新增Unity CLI,可自动化构建流程,并让AI编码代理直接在Unity项目中工作",
+            "新增Project Auditor视图,用于标记项目中依赖Mono特有行为的部分,便于迁移到Unity 7前排查问题",
+            "新增Surface Cache全局光照技术,支持从高端主机到移动设备的实时间接光照,无需预烘焙"
+          ],
+          "background": [
+            "Unity 7计划采用基于CoreCLR的引擎核心,预计2027年初发布",
+            "Unity 6.7 LTS被官方定位为通往Unity 7最平稳的过渡版本"
+          ],
+          "results": [
+            "新项目默认启用Fast Enter Play Mode以加快迭代",
+            "新增Steam构建配置文件,并支持XREAL AURA和Meta VR Glasses等平台"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "NVIDIA在TGA上公布《原子之心:魔方》将支持DLSS 5神经渲染",
+        "url": "https://www.nvidia.com/en-us/geforce/news/atomic-heart-the-cube-exodus-demo-geforce-rtx-geforce-now-rtx-spark-dlss/",
+        "date": "2026-12-10",
+        "summary": "NVIDIA于12月10日宣布,Mundfish新作《原子之心:魔方》(The CUBE)将支持搭载“3D引导神经渲染”技术的DLSS 5,登陆GeForce RTX 50系列、GeForce NOW和RTX Spark平台;该作在The Game Awards 2026上公布了实机预告。开发商同时为该作免费试玩版EXODUS Demo提供DLSS超分辨率支持。",
+        "section": 1,
+        "facts": [
+          "NVIDIA于2026年12月10日宣布DLSS 5(含3D引导神经渲染)将用于提升《原子之心:魔方》最终画面表现,支持GeForce RTX 50系列、GeForce NOW和RTX Spark",
+          "该游戏实机预告在The Game Awards 2026上公布,目前尚未公布具体发售日期",
+          "开发商Mundfish还计划为该作使用DLSS超分辨率、动态多帧生成、光线重建以及Reflex降低延迟等全套DLSS技术",
+          "免费试玩版EXODUS Demo已在GeForce RTX、GeForce NOW和RTX Spark上线,可通过Steam和Epic Games Store下载,仅提供DLSS超分辨率支持,未提及DLSS5或3D引导神经渲染",
+          "《原子之心》前传新作EXODUS预计2027年4月7日正式发售"
+        ],
+        "background": [
+          "此前有报道称Mundfish对是否全面采用DLSS5持观望态度,称其“非常新、非常有前景”但尚未正式承诺用于日常生产"
+        ],
+        "results": []
+      },
+      "members": [
+        {
+          "title": "NVIDIA在TGA上公布《原子之心:魔方》将支持DLSS 5神经渲染",
+          "url": "https://www.nvidia.com/en-us/geforce/news/atomic-heart-the-cube-exodus-demo-geforce-rtx-geforce-now-rtx-spark-dlss/",
+          "date": "2026-12-10",
+          "summary": "NVIDIA于12月10日宣布,Mundfish新作《原子之心:魔方》(The CUBE)将支持搭载“3D引导神经渲染”技术的DLSS 5,登陆GeForce RTX 50系列、GeForce NOW和RTX Spark平台;该作在The Game Awards 2026上公布了实机预告。开发商同时为该作免费试玩版EXODUS Demo提供DLSS超分辨率支持。",
+          "section": 1,
+          "facts": [
+            "NVIDIA于2026年12月10日宣布DLSS 5(含3D引导神经渲染)将用于提升《原子之心:魔方》最终画面表现,支持GeForce RTX 50系列、GeForce NOW和RTX Spark",
+            "该游戏实机预告在The Game Awards 2026上公布,目前尚未公布具体发售日期",
+            "开发商Mundfish还计划为该作使用DLSS超分辨率、动态多帧生成、光线重建以及Reflex降低延迟等全套DLSS技术",
+            "免费试玩版EXODUS Demo已在GeForce RTX、GeForce NOW和RTX Spark上线,可通过Steam和Epic Games Store下载,仅提供DLSS超分辨率支持,未提及DLSS5或3D引导神经渲染",
+            "《原子之心》前传新作EXODUS预计2027年4月7日正式发售"
+          ],
+          "background": [
+            "此前有报道称Mundfish对是否全面采用DLSS5持观望态度,称其“非常新、非常有前景”但尚未正式承诺用于日常生产"
+          ],
+          "results": []
+        },
+        {
+          "title": "《原子之心：立方体》官宣支持DLSS 5神经渲染技术",
+          "url": "https://www.nvidia.com/en-us/geforce/news/atomic-heart-the-cube-exodus-demo-geforce-rtx-geforce-now-rtx-spark-dlss/",
+          "date": "2026-12-10",
+          "summary": "NVIDIA宣布Mundfish新作《原子之心：立方体》将支持DLSS 5神经渲染技术，适配GeForce RTX 50系列、GeForce NOW云游戏及RTX Spark设备，同时加入超分辨率、多帧生成、光线重建等功能，该作在TGA2026首曝实机预告。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 2,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "AI编程公司Cognition收购游戏工作室Talofa,推出“Devin for Gaming”",
+        "url": "https://www.pocketgamer.biz/cognition-acquires-talofa-games-with-expansion-into-games-industry/",
+        "date": "2026-12-07",
+        "summary": "AI编程智能体公司Cognition(估值780亿美元,产品为Devin)于12月3日收购健身手游开发商Talofa Games,并由其创始人Jenny Xu领导新设立的“Devin for Gaming”计划,宣布Devin现已可在Unity、Unreal Engine和Godot中构建、测试并修复游戏问题。",
+        "section": 1,
+        "facts": [
+          "AI软件开发公司Cognition近期完成超30亿美元融资,估值达780亿美元,主力产品为AI编程智能体Devin",
+          "Cognition于2026年12月3日收购成立于2019年的健身手游开发商Talofa Games,收购金额未披露",
+          "Talofa创始人Jenny Xu此前用Devin开发手游《Monster Walk》(2025年美国上线),促成双方合作",
+          "收购后Xu将领导Cognition新设立的“Devin for Gaming”计划,专注于帮助游戏开发者使用AI构建游戏",
+          "Cognition宣布Devin现在可以在Unity、Unreal Engine和Godot中构建、运行、测试游戏并自动修复发现的问题"
+        ],
+        "background": [
+          "Talofa此前代表作包括2023年发布的《Run Legends》"
+        ],
+        "results": []
+      },
+      "members": [
+        {
+          "title": "AI编程公司Cognition收购游戏工作室Talofa,推出“Devin for Gaming”",
+          "url": "https://www.pocketgamer.biz/cognition-acquires-talofa-games-with-expansion-into-games-industry/",
+          "date": "2026-12-07",
+          "summary": "AI编程智能体公司Cognition(估值780亿美元,产品为Devin)于12月3日收购健身手游开发商Talofa Games,并由其创始人Jenny Xu领导新设立的“Devin for Gaming”计划,宣布Devin现已可在Unity、Unreal Engine和Godot中构建、测试并修复游戏问题。",
+          "section": 1,
+          "facts": [
+            "AI软件开发公司Cognition近期完成超30亿美元融资,估值达780亿美元,主力产品为AI编程智能体Devin",
+            "Cognition于2026年12月3日收购成立于2019年的健身手游开发商Talofa Games,收购金额未披露",
+            "Talofa创始人Jenny Xu此前用Devin开发手游《Monster Walk》(2025年美国上线),促成双方合作",
+            "收购后Xu将领导Cognition新设立的“Devin for Gaming”计划,专注于帮助游戏开发者使用AI构建游戏",
+            "Cognition宣布Devin现在可以在Unity、Unreal Engine和Godot中构建、运行、测试游戏并自动修复发现的问题"
+          ],
+          "background": [
+            "Talofa此前代表作包括2023年发布的《Run Legends》"
+          ],
+          "results": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Tripo AI推出H3.5基础模型,面向高精度游戏资产生成",
+        "url": "https://www.pocketgamer.biz/tripo-ai-launches-h35-model-for-high-poly-game-asset-generation/",
+        "date": "2026-12-09",
+        "summary": "3D资产生成公司Tripo AI于12月8日全量发布H3.5基础模型,可根据参考图像生成最高约500万面、支持8K贴图与绑定的高精度游戏模型,并提供Blender、Unreal Engine和Maya插件。腾讯、Riot Games、育碧和网易等公司已采用其技术,网易旗下《蛋仔派对》和《燕云十六声》已接入该技术,玩家可将照片转化为游戏内3D物体。",
+        "section": 1,
+        "facts": [
+          "Tripo AI的H3.5模型于2026年12月8日全量上线,此前已于11月25日发布Tripo Studio预览版",
+          "H3.5面向高精度游戏资产制作及3D打印,可根据概念图等参考图像生成3D资产,尽量保持比例、结构与细节,并对图像未展示区域进行合理补全",
+          "支持针对高精度模型局部区域的重新生成,无需重建整个模型;最高支持约500万面模型、8K贴图,并带有绑定功能",
+          "提供Blender、Unreal Engine和Maya插件",
+          "据报道腾讯、Riot Games、育碧为其客户;网易已将该技术整合进《蛋仔派对》和《燕云十六声》,玩家可把照片转化为游戏内3D物体"
+        ],
+        "background": [
+          "该模型相较此前版本改进了贴图生成与重新拓扑(retopology)能力"
+        ],
+        "results": []
+      },
+      "members": [
+        {
+          "title": "Tripo AI推出H3.5基础模型,面向高精度游戏资产生成",
+          "url": "https://www.pocketgamer.biz/tripo-ai-launches-h35-model-for-high-poly-game-asset-generation/",
+          "date": "2026-12-09",
+          "summary": "3D资产生成公司Tripo AI于12月8日全量发布H3.5基础模型,可根据参考图像生成最高约500万面、支持8K贴图与绑定的高精度游戏模型,并提供Blender、Unreal Engine和Maya插件。腾讯、Riot Games、育碧和网易等公司已采用其技术,网易旗下《蛋仔派对》和《燕云十六声》已接入该技术,玩家可将照片转化为游戏内3D物体。",
+          "section": 1,
+          "facts": [
+            "Tripo AI的H3.5模型于2026年12月8日全量上线,此前已于11月25日发布Tripo Studio预览版",
+            "H3.5面向高精度游戏资产制作及3D打印,可根据概念图等参考图像生成3D资产,尽量保持比例、结构与细节,并对图像未展示区域进行合理补全",
+            "支持针对高精度模型局部区域的重新生成,无需重建整个模型;最高支持约500万面模型、8K贴图,并带有绑定功能",
+            "提供Blender、Unreal Engine和Maya插件",
+            "据报道腾讯、Riot Games、育碧为其客户;网易已将该技术整合进《蛋仔派对》和《燕云十六声》,玩家可把照片转化为游戏内3D物体"
+          ],
+          "background": [
+            "该模型相较此前版本改进了贴图生成与重新拓扑(retopology)能力"
+          ],
+          "results": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "LightSpeed Studios推出AI游戏创作与社交发布平台Kubee",
+        "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+        "date": "2026-12-10",
+        "summary": "游戏工作室LightSpeed Studios于12月10日推出AI驱动的游戏创作平台Kubee,结合网页/移动应用、ForgeaX引擎与Kubee插件,让创作者通过自然语言将创意转化为可发布、可被其他玩家二次创作(remix)的游戏,目前已在桌面网页端全球上线。",
+        "section": 1,
+        "facts": [
+          "Kubee由LightSpeed Studios于2026年12月10日发布,是集创作、发布、社交玩法于一体的AI游戏平台",
+          "核心引擎ForgeaX使用AI辅助构建超过100种玩法类型的游戏,包括动作RPG、竞速、多人竞技场和互动故事等",
+          "采用基于TypeScript的架构,代码、场景和视觉资产均可编辑;内置自动化playtest与诊断功能,可在发布前检测问题",
+          "游戏无需单独下载即可直接启动;若创作者开放权限,其他玩家可对已发布游戏进行二次创作(remix),修改规则或剧情分支",
+          "Kubee插件可连接现有AI工具,辅助测试、生成标题与封面图、添加云存档与排行榜,并一键发布到Kubee平台",
+          "目前已在桌面网页端全球上线,iOS与Android客户端将在后续推出,暂未公布具体时间"
+        ],
+        "background": [],
+        "results": []
+      },
+      "members": [
+        {
+          "title": "LightSpeed Studios推出AI游戏创作与社交发布平台Kubee",
+          "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+          "date": "2026-12-10",
+          "summary": "游戏工作室LightSpeed Studios于12月10日推出AI驱动的游戏创作平台Kubee,结合网页/移动应用、ForgeaX引擎与Kubee插件,让创作者通过自然语言将创意转化为可发布、可被其他玩家二次创作(remix)的游戏,目前已在桌面网页端全球上线。",
+          "section": 1,
+          "facts": [
+            "Kubee由LightSpeed Studios于2026年12月10日发布,是集创作、发布、社交玩法于一体的AI游戏平台",
+            "核心引擎ForgeaX使用AI辅助构建超过100种玩法类型的游戏,包括动作RPG、竞速、多人竞技场和互动故事等",
+            "采用基于TypeScript的架构,代码、场景和视觉资产均可编辑;内置自动化playtest与诊断功能,可在发布前检测问题",
+            "游戏无需单独下载即可直接启动;若创作者开放权限,其他玩家可对已发布游戏进行二次创作(remix),修改规则或剧情分支",
+            "Kubee插件可连接现有AI工具,辅助测试、生成标题与封面图、添加云存档与排行榜,并一键发布到Kubee平台",
+            "目前已在桌面网页端全球上线,iOS与Android客户端将在后续推出,暂未公布具体时间"
+          ],
+          "background": [],
+          "results": []
+        },
+        {
+          "title": "腾讯LightSpeed Studios推出AI游戏创作与社交平台Kubee",
+          "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+          "date": "2026-12-10",
+          "summary": "腾讯旗下LightSpeed Studios发布全球平台Kubee，结合AI辅助游戏创作、发布与社交玩法，桌面网页版已上线，iOS与Android版本后续跟进。其核心引擎ForgeaX可借助AI帮助创作者在超过100种题材中构建游戏，玩家还能在创作者授权下对已发布游戏进行规则与剧情改编并分享。",
+          "section": 1
+        },
+        {
+          "title": "腾讯光速工作室群推出AI游戏创作平台Kubee",
+          "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+          "date": "2026-12-10",
+          "summary": "腾讯旗下光速工作室群（LightSpeed Studios）推出AI游戏创作与发布平台Kubee，玩家可通过自研引擎ForgeaX借助AI生成超百种类型的游戏并一键发布、支持对已发布作品进行“二创”remix，目前已在桌面网页端全球上线，移动端应用将陆续跟进。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 3,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "NVIDIA Reflex 2 Frame Warp技术正式登陆《THE FINALS》,延迟最高降低74%",
+        "url": "https://www.nvidia.com/en-us/geforce/news/reflex-2-frame-warp-available-now-in-the-finals/",
+        "date": "2026-12-09",
+        "summary": "NVIDIA于12月9日宣布,其基于AI预测补帆算法的Reflex 2 Frame Warp延迟优化技术已正式在竞技射击游戏《THE FINALS》中上线,在RTX 5070、4K画质测试下可将PC延迟从50毫秒降至13毫秒,降幅最高达74%,支持全系列GeForce RTX显卡及RTX Spark平台。",
+        "section": 2,
+        "facts": [
+          "该技术已于2026年12月9日在《THE FINALS》中正式上线,玩家需安装最新GeForce Game Ready驱动及游戏更新,并在设置中开启“NVIDIA Reflex Frame Warp”",
+          "Frame Warp在Reflex低延迟模式基础上工作,在渲染帧发送到显示器前,依据最新鼠标或操作输入将画面“扭正”至对应视角,并用预测性补帆算法填补因此产生的空白区域",
+          "NVIDIA测得《THE FINALS》在RTX 5070、4K最高画质下延迟为50毫秒,开启Reflex低延迟模式降至26毫秒,再开启Frame Warp后降至13毫秒,总体降低74%",
+          "支持全系列GeForce RTX显卡及RTX Spark系统(含笔记本和台式机),建议在帧率70FPS以上、不限帧情况下使用;该功能不兼容DLSS帧生成,但支持最新DLSS超分辨率模型",
+          "该技术主要降低视角转动延迟,不涉及鼠标点击延迟"
+        ],
+        "background": [],
+        "results": []
+      },
+      "members": [
+        {
+          "title": "NVIDIA Reflex 2 Frame Warp技术正式登陆《THE FINALS》,延迟最高降低74%",
+          "url": "https://www.nvidia.com/en-us/geforce/news/reflex-2-frame-warp-available-now-in-the-finals/",
+          "date": "2026-12-09",
+          "summary": "NVIDIA于12月9日宣布,其基于AI预测补帆算法的Reflex 2 Frame Warp延迟优化技术已正式在竞技射击游戏《THE FINALS》中上线,在RTX 5070、4K画质测试下可将PC延迟从50毫秒降至13毫秒,降幅最高达74%,支持全系列GeForce RTX显卡及RTX Spark平台。",
+          "section": 2,
+          "facts": [
+            "该技术已于2026年12月9日在《THE FINALS》中正式上线,玩家需安装最新GeForce Game Ready驱动及游戏更新,并在设置中开启“NVIDIA Reflex Frame Warp”",
+            "Frame Warp在Reflex低延迟模式基础上工作,在渲染帧发送到显示器前,依据最新鼠标或操作输入将画面“扭正”至对应视角,并用预测性补帆算法填补因此产生的空白区域",
+            "NVIDIA测得《THE FINALS》在RTX 5070、4K最高画质下延迟为50毫秒,开启Reflex低延迟模式降至26毫秒,再开启Frame Warp后降至13毫秒,总体降低74%",
+            "支持全系列GeForce RTX显卡及RTX Spark系统(含笔记本和台式机),建议在帧率70FPS以上、不限帧情况下使用;该功能不兼容DLSS帧生成,但支持最新DLSS超分辨率模型",
+            "该技术主要降低视角转动延迟,不涉及鼠标点击延迟"
+          ],
+          "background": [],
+          "results": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "AMD高管重申神经渲染研发计划,承诺FSR持续向老款显卡扩展",
+        "url": "https://wccftech.com/amd-reaffirms-its-neural-rendering-ambitions-promises-to-bring-fsr-to-more-older-next-gen-gpus-we-did-it-for-love/",
+        "date": "2026-12-04",
+        "summary": "AMD游戏业务负责人Jack Huynh在12月4日接受采访时表示,公司正积极研发神经渲染技术,目标是在保持帧率的同时实现电影级画质;他同时将经机器学习升级的FSR升频技术回植到RDNA2/RDNA3老款显卡一事,形容为“因为玩家已经买了这些硬件,我们是出于爱才这么做的”的免费升级。",
+        "section": 2,
+        "facts": [
+          "该采访于2026年12月4日发布,AMD游戏业务负责人Jack Huynh表示公司正在积极研发神经渲染技术,目标是兼顾沉浸式照片级画质与玩家期待的帧率",
+          "Huynh承诺将把FSR推广到更多新老世代产品上,并提到此前已将基于机器学习的FSR升频技术回植至RDNA2和RDNA3架构显卡",
+          "报道指出AMD的FSR SDK 2.4已为Radeon RX 6000系列显卡及部分Ryzen APU带来FSR Upscaling 4.1.2",
+          "报道同时指出,AMD更先进的机器学习特性目前仍只限于RDNA4及更新架构,是否会扩展到老架构尚不明确"
+        ],
+        "background": [],
+        "results": []
+      },
+      "members": [
+        {
+          "title": "AMD高管重申神经渲染研发计划,承诺FSR持续向老款显卡扩展",
+          "url": "https://wccftech.com/amd-reaffirms-its-neural-rendering-ambitions-promises-to-bring-fsr-to-more-older-next-gen-gpus-we-did-it-for-love/",
+          "date": "2026-12-04",
+          "summary": "AMD游戏业务负责人Jack Huynh在12月4日接受采访时表示,公司正积极研发神经渲染技术,目标是在保持帧率的同时实现电影级画质;他同时将经机器学习升级的FSR升频技术回植到RDNA2/RDNA3老款显卡一事,形容为“因为玩家已经买了这些硬件,我们是出于爱才这么做的”的免费升级。",
+          "section": 2,
+          "facts": [
+            "该采访于2026年12月4日发布,AMD游戏业务负责人Jack Huynh表示公司正在积极研发神经渲染技术,目标是兼顾沉浸式照片级画质与玩家期待的帧率",
+            "Huynh承诺将把FSR推广到更多新老世代产品上,并提到此前已将基于机器学习的FSR升频技术回植至RDNA2和RDNA3架构显卡",
+            "报道指出AMD的FSR SDK 2.4已为Radeon RX 6000系列显卡及部分Ryzen APU带来FSR Upscaling 4.1.2",
+            "报道同时指出,AMD更先进的机器学习特性目前仍只限于RDNA4及更新架构,是否会扩展到老架构尚不明确"
+          ],
+          "background": [],
+          "results": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "育碧《雷曼传奇:复刻版》开发者在游戏中藏入反AI留言",
+        "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+        "date": "2026-12-08",
+        "summary": "玩家发现,育碧新作《雷曼传奇:复刻版》(Rayman Legends Retold)中存在一段通过特定按键代码触发、经由游戏内屏幕朗读无障碍功能播放的隐藏留言,内容强调开发者是真实的人、游戏离不开开发者,AI无法复刻人类开发者的“爱、灵魂与热情”。该彩蛋曝光之际,育碧正积极推动生成式AI在游戏开发中的应用。",
+        "section": 2,
+        "facts": [
+          "该消息于2026年12月8日由GameDeveloper.com报道,隐藏留言经由游戏内屏幕朗读无障碍设置以语音形式播放",
+          "留言需通过特定按键代码触发,目前确认可在PS5和PC版本生效;报道称Xbox和Switch 2版本可能也存在该彩蛋,但所用按键代码在这两个平台上无效",
+          "该彩蛋由玩家Got4n在X平台发布视频后被发现并传播",
+          "留言核心内容是开发者是人,游戏需要开发者,AI无法匹敌人类开发者的“爱、灵魂与热情”"
+        ],
+        "background": [
+          "报道指出育碧近期是生成式AI游戏开发的积极推动者之一,并已成立专注于AI游戏开发、支持其他工作室的部门Motherbrain",
+          "截至报道时,育碧尚未对此事发表官方回应"
+        ],
+        "results": []
+      },
+      "members": [
+        {
+          "title": "育碧《雷曼传奇:复刻版》开发者在游戏中藏入反AI留言",
+          "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+          "date": "2026-12-08",
+          "summary": "玩家发现,育碧新作《雷曼传奇:复刻版》(Rayman Legends Retold)中存在一段通过特定按键代码触发、经由游戏内屏幕朗读无障碍功能播放的隐藏留言,内容强调开发者是真实的人、游戏离不开开发者,AI无法复刻人类开发者的“爱、灵魂与热情”。该彩蛋曝光之际,育碧正积极推动生成式AI在游戏开发中的应用。",
+          "section": 2,
+          "facts": [
+            "该消息于2026年12月8日由GameDeveloper.com报道,隐藏留言经由游戏内屏幕朗读无障碍设置以语音形式播放",
+            "留言需通过特定按键代码触发,目前确认可在PS5和PC版本生效;报道称Xbox和Switch 2版本可能也存在该彩蛋,但所用按键代码在这两个平台上无效",
+            "该彩蛋由玩家Got4n在X平台发布视频后被发现并传播",
+            "留言核心内容是开发者是人,游戏需要开发者,AI无法匹敌人类开发者的“爱、灵魂与热情”"
+          ],
+          "background": [
+            "报道指出育碧近期是生成式AI游戏开发的积极推动者之一,并已成立专注于AI游戏开发、支持其他工作室的部门Motherbrain",
+            "截至报道时,育碧尚未对此事发表官方回应"
+          ],
+          "results": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "手游大厂Playrix被曝持续裁员至900人以下,内部AI工具承担更多岗位",
+        "url": "https://www.pocketgamer.biz/playrix-reportedly-cutting-staff-from-4500-to-under-900/",
+        "date": "2026-12-08",
+        "summary": "据Mobilegamer.biz援引知情人士消息,《花园之谜》《小镇物语》开发商Playrix正将员工规模从巅峰时期的4500人压缩至700至900人左右,最新一轮裁员发生在10月;报道称其内部自研AI工具正在承担越来越多岗位职能,预计随着工具进一步成熟还将有更多裁员。",
+        "section": 2,
+        "facts": [
+          "该报道于2026年12月8日由PocketGamer.biz转引Mobilegamer.biz消息发布",
+          "Playrix管理层据称早在2022年1月便认定公司“过于庞大且效率低下”,巅峰时期员工数达4500人,分布于俄罗斯、乌克兰、塞尔维亚、克罗地亚和亚美尼亚的多个工作室",
+          "公司迁移期间已有约1000名员工(超20%)离职,其中约一半为裁员;此外约40名用户增长(UA)岗位员工中有约15人被裁",
+          "报道称公司内部自研的AI工具正在自动化承担更多岗位职能,预计随着这些工具进一步上线还会有更多裁员",
+          "UA部门裁员另被归因于通过UA合作伙伴AppLovin提升了效率",
+          "PocketGamer.biz表示已就此联系Playrix但尚未获得官方回应"
+        ],
+        "background": [],
+        "results": []
+      },
+      "members": [
+        {
+          "title": "手游大厂Playrix被曝持续裁员至900人以下,内部AI工具承担更多岗位",
+          "url": "https://www.pocketgamer.biz/playrix-reportedly-cutting-staff-from-4500-to-under-900/",
+          "date": "2026-12-08",
+          "summary": "据Mobilegamer.biz援引知情人士消息,《花园之谜》《小镇物语》开发商Playrix正将员工规模从巅峰时期的4500人压缩至700至900人左右,最新一轮裁员发生在10月;报道称其内部自研AI工具正在承担越来越多岗位职能,预计随着工具进一步成熟还将有更多裁员。",
+          "section": 2,
+          "facts": [
+            "该报道于2026年12月8日由PocketGamer.biz转引Mobilegamer.biz消息发布",
+            "Playrix管理层据称早在2022年1月便认定公司“过于庞大且效率低下”,巅峰时期员工数达4500人,分布于俄罗斯、乌克兰、塞尔维亚、克罗地亚和亚美尼亚的多个工作室",
+            "公司迁移期间已有约1000名员工(超20%)离职,其中约一半为裁员;此外约40名用户增长(UA)岗位员工中有约15人被裁",
+            "报道称公司内部自研的AI工具正在自动化承担更多岗位职能,预计随着这些工具进一步上线还会有更多裁员",
+            "UA部门裁员另被归因于通过UA合作伙伴AppLovin提升了效率",
+            "PocketGamer.biz表示已就此联系Playrix但尚未获得官方回应"
+          ],
+          "background": [],
+          "results": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "腾讯游戏公共技术线亮相SIGGRAPH Asia 2026,展示Motus、MagicLomix等AI游戏开发工具",
+        "url": "https://news.bjd.com.cn/2026/12/04/12054761.shtml",
+        "date": "2026-12-04",
+        "summary": "腾讯游戏公共技术线在马来西亚吉隆坡举行的SIGGRAPH Asia 2026大会上展示了多项AI游戏开发技术,包括角色动画系统Motus、AI原生3D高斯溅射游戏引擎MagicLomix,以及云端光照工具MagicDawn。腾讯研究人员称生成式AI正与传统游戏制作“双向奔赴”,相关技术已接入超过90个内外部项目。",
+        "section": 1,
+        "facts": [
+          "SIGGRAPH Asia 2026于2026年12月2日至4日在吉隆坡会展中心举行,这是该会议首次在马来西亚举办",
+          "腾讯游戏公共技术线负责人陈冬在大会的AI Film Frontiers工作坊开场演讲,腾讯杰出科学家单颖才(ARC Lab)出席并发言",
+          "Motus是一套AI角色动画系统,将绑定蒙皮工作从数天缩短到数小时,支持文本、视频、音频与关键帧等多模态动作生成输入,并支持视频动捕与实时交互式动作生成,已接入超过90个内部与外部项目",
+          "MagicLomix是面向3D高斯溅射(3DGS)场景的AI原生游戏引擎,支持硬件光栅化与计算着色器渲染及HDR、与三角网格混合渲染,据称可在消费级GPU上以千万级高斯点实现约100fps的渲染表现,并配有可由AI智能体用自然语言指令控制的3DGS工具链",
+          "MagicDawn提供云端光照计算、昼夜与天气实时切换及空间音频;其与Arm合作优化的NDGI神经全局光照技术,在Arm Mali移动GPU上据称最高可实现9.5倍性能提升"
+        ],
+        "background": [
+          "腾讯杰出科学家单颖才表示,生成式AI与传统游戏制作正在进行一场“双向奔赴”,并强调世界模型在游戏智能体决策中的作用",
+          "此次展示延续了腾讯此前在2026年GDC、Gamescom等会议上展示AI游戏开发工具(如角色动画、渲染、测试相关技术)的思路,是其系列AI游戏技术公开展示的最新一环"
+        ],
+        "results": [
+          "现场一位欧洲游戏开发者表示,相关演示显示腾讯的技术已切实融入真实游戏生产流程,从角色动画到画面质量均有体现"
+        ]
+      },
+      "members": [
+        {
+          "title": "腾讯游戏公共技术线亮相SIGGRAPH Asia 2026,展示Motus、MagicLomix等AI游戏开发工具",
+          "url": "https://news.bjd.com.cn/2026/12/04/12054761.shtml",
+          "date": "2026-12-04",
+          "summary": "腾讯游戏公共技术线在马来西亚吉隆坡举行的SIGGRAPH Asia 2026大会上展示了多项AI游戏开发技术,包括角色动画系统Motus、AI原生3D高斯溅射游戏引擎MagicLomix,以及云端光照工具MagicDawn。腾讯研究人员称生成式AI正与传统游戏制作“双向奔赴”,相关技术已接入超过90个内外部项目。",
+          "section": 1,
+          "facts": [
+            "SIGGRAPH Asia 2026于2026年12月2日至4日在吉隆坡会展中心举行,这是该会议首次在马来西亚举办",
+            "腾讯游戏公共技术线负责人陈冬在大会的AI Film Frontiers工作坊开场演讲,腾讯杰出科学家单颖才(ARC Lab)出席并发言",
+            "Motus是一套AI角色动画系统,将绑定蒙皮工作从数天缩短到数小时,支持文本、视频、音频与关键帧等多模态动作生成输入,并支持视频动捕与实时交互式动作生成,已接入超过90个内部与外部项目",
+            "MagicLomix是面向3D高斯溅射(3DGS)场景的AI原生游戏引擎,支持硬件光栅化与计算着色器渲染及HDR、与三角网格混合渲染,据称可在消费级GPU上以千万级高斯点实现约100fps的渲染表现,并配有可由AI智能体用自然语言指令控制的3DGS工具链",
+            "MagicDawn提供云端光照计算、昼夜与天气实时切换及空间音频;其与Arm合作优化的NDGI神经全局光照技术,在Arm Mali移动GPU上据称最高可实现9.5倍性能提升"
+          ],
+          "background": [
+            "腾讯杰出科学家单颖才表示,生成式AI与传统游戏制作正在进行一场“双向奔赴”,并强调世界模型在游戏智能体决策中的作用",
+            "此次展示延续了腾讯此前在2026年GDC、Gamescom等会议上展示AI游戏开发工具(如角色动画、渲染、测试相关技术)的思路,是其系列AI游戏技术公开展示的最新一环"
+          ],
+          "results": [
+            "现场一位欧洲游戏开发者表示,相关演示显示腾讯的技术已切实融入真实游戏生产流程,从角色动画到画面质量均有体现"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "腾讯混元3D发布智能拓扑模型Hy3D PolyGen 3.0,15秒生成美术级低模",
+        "url": "https://www.ithome.com/1/039/165.htm",
+        "date": "2026-12-09",
+        "summary": "腾讯混元3D于12月9日发布智能拓扑模型Hy3D PolyGen 3.0及其轻量版flash,可在15至30秒内由单张图片或高模生成原生四边面的美术级低模,几何精度与面数上限较上一代大幅提升,并已接入腾讯游戏LAP等多个平台。",
+        "section": 1,
+        "facts": [
+          "Hy3D PolyGen 3.0旗舰版与快速版(flash)于2026年12月9日同步上线;flash版最快15秒生成低模,旗舰版约30秒交付终版资产",
+          "支持两种工作流:从单张图片生成可旋转查看的低模,或对已有高模/扫描模型进行重拓扑,可预先设定目标面数(如3000/6000/12000/20000等档位)",
+          "几何空间精度由每轴1024级提升至4096级(4K),可用顶点位置增至64倍;单模型面数上限由2万面提升至6万面",
+          "官方测试显示,五组案例的四边面占比平均达88.6%,此前版本平均仅58.7%(在有机模型上甚至低至19.8%)",
+          "生成的低模会自动拆分为可编辑部件(如将坦克拆分为车身、炮塔、履带等),已上线腾讯游戏专业资产生成平台LAP、AI创意智能体Miora、影视创作平台WorkRally、腾讯云TokenHub及ADP平台"
+        ],
+        "background": [
+          "该模型是腾讯混元3D系列的最新迭代,此前该系列已发布Hy3D 3.6(专业3D创作,2026年11月)等版本,PolyGen本身也在持续迭代"
+        ],
+        "results": [
+          "官方建议先用flash版快速生成多套方案确定方向,再用旗舰版生成可直接用于游戏引擎的终版低模资产,以提升游戏美术资产生产效率"
+        ]
+      },
+      "members": [
+        {
+          "title": "腾讯混元3D发布智能拓扑模型Hy3D PolyGen 3.0,15秒生成美术级低模",
+          "url": "https://www.ithome.com/1/039/165.htm",
+          "date": "2026-12-09",
+          "summary": "腾讯混元3D于12月9日发布智能拓扑模型Hy3D PolyGen 3.0及其轻量版flash,可在15至30秒内由单张图片或高模生成原生四边面的美术级低模,几何精度与面数上限较上一代大幅提升,并已接入腾讯游戏LAP等多个平台。",
+          "section": 1,
+          "facts": [
+            "Hy3D PolyGen 3.0旗舰版与快速版(flash)于2026年12月9日同步上线;flash版最快15秒生成低模,旗舰版约30秒交付终版资产",
+            "支持两种工作流:从单张图片生成可旋转查看的低模,或对已有高模/扫描模型进行重拓扑,可预先设定目标面数(如3000/6000/12000/20000等档位)",
+            "几何空间精度由每轴1024级提升至4096级(4K),可用顶点位置增至64倍;单模型面数上限由2万面提升至6万面",
+            "官方测试显示,五组案例的四边面占比平均达88.6%,此前版本平均仅58.7%(在有机模型上甚至低至19.8%)",
+            "生成的低模会自动拆分为可编辑部件(如将坦克拆分为车身、炮塔、履带等),已上线腾讯游戏专业资产生成平台LAP、AI创意智能体Miora、影视创作平台WorkRally、腾讯云TokenHub及ADP平台"
+          ],
+          "background": [
+            "该模型是腾讯混元3D系列的最新迭代,此前该系列已发布Hy3D 3.6(专业3D创作,2026年11月)等版本,PolyGen本身也在持续迭代"
+          ],
+          "results": [
+            "官方建议先用flash版快速生成多套方案确定方向,再用旗舰版生成可直接用于游戏引擎的终版低模资产,以提升游戏美术资产生产效率"
+          ]
+        },
+        {
+          "title": "腾讯混元3D发布智能拓扑模型Hy3D PolyGen 3.0，助力游戏资产制作",
+          "url": "https://www.ithome.com/1/039/165.htm",
+          "date": "2026-12-09",
+          "summary": "腾讯混元3D推出智能拓扑模型Hy3D PolyGen 3.0，可在约15秒内将图片或高模转换为干净的四边形为主的低模网格，并支持按部件拆分与多级LOD输出。该工具已接入腾讯游戏LAP资产平台、腾讯云TokenHub等多个渠道，面向游戏美术资产生产流程，财经科技媒体TechNode亦对此进行了报道。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 2,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Roblox将AI游戏生成工具Build正式扩展至美国,已有130万玩家用其制作30万款游戏",
+        "url": "https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond",
+        "date": "2026-12-08",
+        "summary": "Roblox于12月8日宣布将移动端AI游戏创作工具Build扩展至美国市场,用户无需编程经验即可通过文字提示生成、调整并发布可玩游戏。此前该工具已在加拿大、新西兰、新加坡等地测试,官方称已有超130万玩家借助Build制作出逾30万款游戏,并计划2027年全球上线。",
+        "section": 1,
+        "facts": [
+          "Roblox于美国时间2026年12月8日宣布,将其移动端AI游戏创作工具Build正式扩展至美国用户",
+          "用户可通过文字提示(如“做一个设定在茂密森林中的温馨冒险游戏”)生成基础游戏,无需编程经验,生成后可继续调整并分享给他人",
+          "Build此前已在加拿大、新西兰、新加坡、塞尔维亚和泰国上线测试;官方数据显示已有超过130万玩家使用Build制作出超过30万款游戏",
+          "Roblox计划2027年将Build推向全球;官方表示未来将让创作者能直接在3D世界中与AI智能体互动(如指向物体说“把它变大”、手绘草图或上传参考图)",
+          "通过Build制作的游戏将接入与平台其他内容相同的、基于留存率的推荐发现系统"
+        ],
+        "background": [
+          "Roblox在官方博客中表示:“我们认为创作应该发生在三维世界中,而不是文字提示框里”",
+          "该扩展紧随谷歌于12月初发布的网页端AI游戏创作工具Pillowfort(基于Gemini 4模型),凸显AI游戏创作工具领域的竞争正在加剧"
+        ],
+        "results": [
+          "报道指出,Build降低游戏制作门槛的同时也引发担忧:一方面可能加剧对现有开发者的竞争压力,另一方面可能导致平台上出现更多低质量游戏;公告发布后,部分玩家在社交媒体上对该工具表达了不满"
+        ]
+      },
+      "members": [
+        {
+          "title": "Roblox将AI游戏生成工具Build正式扩展至美国,已有130万玩家用其制作30万款游戏",
+          "url": "https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond",
+          "date": "2026-12-08",
+          "summary": "Roblox于12月8日宣布将移动端AI游戏创作工具Build扩展至美国市场,用户无需编程经验即可通过文字提示生成、调整并发布可玩游戏。此前该工具已在加拿大、新西兰、新加坡等地测试,官方称已有超130万玩家借助Build制作出逾30万款游戏,并计划2027年全球上线。",
+          "section": 1,
+          "facts": [
+            "Roblox于美国时间2026年12月8日宣布,将其移动端AI游戏创作工具Build正式扩展至美国用户",
+            "用户可通过文字提示(如“做一个设定在茂密森林中的温馨冒险游戏”)生成基础游戏,无需编程经验,生成后可继续调整并分享给他人",
+            "Build此前已在加拿大、新西兰、新加坡、塞尔维亚和泰国上线测试;官方数据显示已有超过130万玩家使用Build制作出超过30万款游戏",
+            "Roblox计划2027年将Build推向全球;官方表示未来将让创作者能直接在3D世界中与AI智能体互动(如指向物体说“把它变大”、手绘草图或上传参考图)",
+            "通过Build制作的游戏将接入与平台其他内容相同的、基于留存率的推荐发现系统"
+          ],
+          "background": [
+            "Roblox在官方博客中表示:“我们认为创作应该发生在三维世界中,而不是文字提示框里”",
+            "该扩展紧随谷歌于12月初发布的网页端AI游戏创作工具Pillowfort(基于Gemini 4模型),凸显AI游戏创作工具领域的竞争正在加剧"
+          ],
+          "results": [
+            "报道指出,Build降低游戏制作门槛的同时也引发担忧:一方面可能加剧对现有开发者的竞争压力,另一方面可能导致平台上出现更多低质量游戏;公告发布后,部分玩家在社交媒体上对该工具表达了不满"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "字节跳动宣布组织架构调整,CEO梁汝波兼任大模型部门负责人",
+        "url": "https://www.ithome.com/1/038/841.htm",
+        "date": "2026-12-08",
+        "summary": "字节跳动于12月8日宣布新一轮组织架构调整,CEO梁汝波将直接兼任大模型(Seed Model)部门负责人,同时推动抖音、今日头条等信息平台业务的产品与技术职能整合,以提升“计算换智能”的效率。",
+        "section": 2,
+        "facts": [
+          "字节跳动于2026年12月8日通过全员信宣布组织架构调整,CEO梁汝波兼任大模型部门(Seed Model部门)负责人,原向其他高管汇报的大模型相关负责人改为向梁汝波汇报",
+          "To B平台负责人谭待向梁汝波实线汇报,向另两位高管虚线汇报,目的是打通国内外业务资源与客户渠道",
+          "抖音、TikTok、今日头条、番茄小说、红果短剧等信息平台业务的产品战略、研发与算法团队被整合,分别由不同高管统筹",
+          "梁汝波在内部信中表示,职能化是字节一贯的组织模式,此轮调整旨在提升“计算换智能”的效率,同时保持各业务线相对独立"
+        ],
+        "background": [
+          "有媒体分析认为,此次调整的直接诱因包括外界对字节跳动大语言模型落后于竞争对手的观察,以及公司内部对加快AI产品商业化的迫切需求(该分析为媒体观点,非字节跳动官方表述)"
+        ],
+        "results": []
+      },
+      "members": [
+        {
+          "title": "字节跳动宣布组织架构调整,CEO梁汝波兼任大模型部门负责人",
+          "url": "https://www.ithome.com/1/038/841.htm",
+          "date": "2026-12-08",
+          "summary": "字节跳动于12月8日宣布新一轮组织架构调整,CEO梁汝波将直接兼任大模型(Seed Model)部门负责人,同时推动抖音、今日头条等信息平台业务的产品与技术职能整合,以提升“计算换智能”的效率。",
+          "section": 2,
+          "facts": [
+            "字节跳动于2026年12月8日通过全员信宣布组织架构调整,CEO梁汝波兼任大模型部门(Seed Model部门)负责人,原向其他高管汇报的大模型相关负责人改为向梁汝波汇报",
+            "To B平台负责人谭待向梁汝波实线汇报,向另两位高管虚线汇报,目的是打通国内外业务资源与客户渠道",
+            "抖音、TikTok、今日头条、番茄小说、红果短剧等信息平台业务的产品战略、研发与算法团队被整合,分别由不同高管统筹",
+            "梁汝波在内部信中表示,职能化是字节一贯的组织模式,此轮调整旨在提升“计算换智能”的效率,同时保持各业务线相对独立"
+          ],
+          "background": [
+            "有媒体分析认为,此次调整的直接诱因包括外界对字节跳动大语言模型落后于竞争对手的观察,以及公司内部对加快AI产品商业化的迫切需求(该分析为媒体观点,非字节跳动官方表述)"
+          ],
+          "results": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "HoYoverse新作《小小星球》全球上线,AI驱动NPC引发玩家争议",
+        "url": "https://massivelyop.com/2026/12/07/petit-planets-use-of-an-ai-chatbot-for-its-npc-conversations-gets-tested-by-players/",
+        "date": "2026-12-07",
+        "summary": "HoYoverse旗下治愈系星球生活模拟游戏《小小星球》(Petit Planet)于12月4日全球上线,游戏中接入了由大语言模型驱动的AI聊天NPC“商人Nalo”,玩家可自由关闭该功能,但该设计默认开启并引发了关于AI使用的玩家争议。",
+        "section": 2,
+        "facts": [
+          "《小小星球》由HoYoverse开发,于2026年12月4日在PC、iOS、Android平台全球同步上线,Nintendo Switch 2版本计划2027年推出",
+          "游戏中的“商人Nalo”等NPC由大语言模型驱动的聊天机器人技术支持,可与玩家进行开放式对话",
+          "报道称该AI对话功能默认开启,游戏内设有开关选项供玩家选择关闭,关闭后不影响进度与成就获取",
+          "据报道,开发者确认游戏开发过程中使用了大语言模型,但未透露具体使用范围和细节"
+        ],
+        "background": [
+          "HoYoverse此前曾披露计划在未来三年投入最高约146亿美元用于自研AI(具体数字在不同报道中略有差异),并计划将AI NPC应用于包括《小小星球》等新作中"
+        ],
+        "results": [
+          "玩家对该AI聊天NPC反应不一,AI的使用成为该游戏发布后玩家讨论的主要争议点之一,部分玩家还提出了关于内容原创性等方面的质疑"
+        ]
+      },
+      "members": [
+        {
+          "title": "HoYoverse新作《小小星球》全球上线,AI驱动NPC引发玩家争议",
+          "url": "https://massivelyop.com/2026/12/07/petit-planets-use-of-an-ai-chatbot-for-its-npc-conversations-gets-tested-by-players/",
+          "date": "2026-12-07",
+          "summary": "HoYoverse旗下治愈系星球生活模拟游戏《小小星球》(Petit Planet)于12月4日全球上线,游戏中接入了由大语言模型驱动的AI聊天NPC“商人Nalo”,玩家可自由关闭该功能,但该设计默认开启并引发了关于AI使用的玩家争议。",
+          "section": 2,
+          "facts": [
+            "《小小星球》由HoYoverse开发,于2026年12月4日在PC、iOS、Android平台全球同步上线,Nintendo Switch 2版本计划2027年推出",
+            "游戏中的“商人Nalo”等NPC由大语言模型驱动的聊天机器人技术支持,可与玩家进行开放式对话",
+            "报道称该AI对话功能默认开启,游戏内设有开关选项供玩家选择关闭,关闭后不影响进度与成就获取",
+            "据报道,开发者确认游戏开发过程中使用了大语言模型,但未透露具体使用范围和细节"
+          ],
+          "background": [
+            "HoYoverse此前曾披露计划在未来三年投入最高约146亿美元用于自研AI(具体数字在不同报道中略有差异),并计划将AI NPC应用于包括《小小星球》等新作中"
+          ],
+          "results": [
+            "玩家对该AI聊天NPC反应不一,AI的使用成为该游戏发布后玩家讨论的主要争议点之一,部分玩家还提出了关于内容原创性等方面的质疑"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "PlayStation Studios技术高管警告游戏预算“膨胀”已变得危险,称AI是解决方案",
+        "url": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
+        "date": "2026-12-10",
+        "summary": "PlayStation Studios技术高管Luis Villegas公开表示,3A游戏预算持续膨胀已经对行业构成“危险”,部分工作室因此重新评估项目规模,他认为AI是应对这一问题的真正解决方案。",
+        "section": 2,
+        "facts": [
+          "PlayStation Studios首席技术官(CTO)Luis Villegas公开警告,持续攀升的游戏开发预算正变得对行业“危险”",
+          "报道称部分工作室正因此重新评估和收缩项目规模",
+          "Villegas认为AI是解决预算膨胀问题的真正方案"
+        ],
+        "background": [],
+        "results": []
+      },
+      "members": [
+        {
+          "title": "PlayStation Studios技术高管警告游戏预算“膨胀”已变得危险,称AI是解决方案",
+          "url": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
+          "date": "2026-12-10",
+          "summary": "PlayStation Studios技术高管Luis Villegas公开表示,3A游戏预算持续膨胀已经对行业构成“危险”,部分工作室因此重新评估项目规模,他认为AI是应对这一问题的真正解决方案。",
+          "section": 2,
+          "facts": [
+            "PlayStation Studios首席技术官(CTO)Luis Villegas公开警告,持续攀升的游戏开发预算正变得对行业“危险”",
+            "报道称部分工作室正因此重新评估和收缩项目规模",
+            "Villegas认为AI是解决预算膨胀问题的真正方案"
+          ],
+          "background": [],
+          "results": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《雷曼传奇:重铸版》被发现藏有反AI隐藏信息,育碧游戏引发玩家关注",
+        "url": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
+        "date": "2026-12-08",
+        "summary": "育碧发布的重制版游戏《雷曼传奇:重铸版》(Rayman Legends Retold)被玩家发现内藏一条反对AI的隐藏信息,内容称“你永远无法在游戏中达到同样程度的爱、灵魂与热情”,该信息需通过复杂的作弊码解锁,并通过游戏内文字转语音无障碍功能播出。",
+        "section": 2,
+        "facts": [
+          "《雷曼传奇:重铸版》由育碧于2026年12月3日正式发售",
+          "玩家发现游戏中隐藏了一条反对生成式AI的信息,内容为“你永远无法在游戏中达到同样程度的爱、灵魂与热情”",
+          "该隐藏信息需要输入复杂的作弊码才能解锁,并通过游戏内的文字转语音无障碍功能播放出来"
+        ],
+        "background": [
+          "此事发生在育碧近期因大举投入生成式AI游戏开发(包括成立专门的生成式AI studio Motherbrain)而受到开发者和玩家持续关注与争议的背景之下"
+        ],
+        "results": []
+      },
+      "members": [
+        {
+          "title": "《雷曼传奇:重铸版》被发现藏有反AI隐藏信息,育碧游戏引发玩家关注",
+          "url": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
+          "date": "2026-12-08",
+          "summary": "育碧发布的重制版游戏《雷曼传奇:重铸版》(Rayman Legends Retold)被玩家发现内藏一条反对AI的隐藏信息,内容称“你永远无法在游戏中达到同样程度的爱、灵魂与热情”,该信息需通过复杂的作弊码解锁,并通过游戏内文字转语音无障碍功能播出。",
+          "section": 2,
+          "facts": [
+            "《雷曼传奇:重铸版》由育碧于2026年12月3日正式发售",
+            "玩家发现游戏中隐藏了一条反对生成式AI的信息,内容为“你永远无法在游戏中达到同样程度的爱、灵魂与热情”",
+            "该隐藏信息需要输入复杂的作弊码才能解锁,并通过游戏内的文字转语音无障碍功能播放出来"
+          ],
+          "background": [
+            "此事发生在育碧近期因大举投入生成式AI游戏开发(包括成立专门的生成式AI studio Motherbrain)而受到开发者和玩家持续关注与争议的背景之下"
+          ],
+          "results": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Com2uS Platform旗下AI游戏后端Hive Axyl新增HTML5网页游戏支持",
+        "url": "https://biz.heraldcorp.com/article/10964295",
+        "date": "2026-12-09",
+        "summary": "Com2uS Platform宣布将其AI游戏后端服务Hive Axyl的支持范围扩展至HTML5网页游戏，开发者可通过ChatGPT插件以自然语言添加登录、支付、礼券与数据分析等功能。该公司计划将服务对象从移动端与PC开发者拓展至借助AI开发游戏的个人开发者与独立团队。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Com2uS Platform旗下AI游戏后端Hive Axyl新增HTML5网页游戏支持",
+          "url": "https://biz.heraldcorp.com/article/10964295",
+          "date": "2026-12-09",
+          "summary": "Com2uS Platform宣布将其AI游戏后端服务Hive Axyl的支持范围扩展至HTML5网页游戏，开发者可通过ChatGPT插件以自然语言添加登录、支付、礼券与数据分析等功能。该公司计划将服务对象从移动端与PC开发者拓展至借助AI开发游戏的个人开发者与独立团队。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Krafton论文入选NeurIPS 2026主赛道9篇，技术支撑小语言模型Raon-1 nano",
+        "url": "https://biz.heraldcorp.com/article/10960944",
+        "date": "2026-12-07",
+        "summary": "Krafton宣布9篇论文入选NeurIPS 2026主赛道，为该公司历史最高纪录，其中1篇获口头报告资格。该口头报告论文提出的专家混合模型剪枝蒸馏技术，已被用于今年11月发布的31亿参数小语言模型Raon-1 nano，使其初始训练所需算力较从零训练降低约40%。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Krafton论文入选NeurIPS 2026主赛道9篇，技术支撑小语言模型Raon-1 nano",
+          "url": "https://biz.heraldcorp.com/article/10960944",
+          "date": "2026-12-07",
+          "summary": "Krafton宣布9篇论文入选NeurIPS 2026主赛道，为该公司历史最高纪录，其中1篇获口头报告资格。该口头报告论文提出的专家混合模型剪枝蒸馏技术，已被用于今年11月发布的31亿参数小语言模型Raon-1 nano，使其初始训练所需算力较从零训练降低约40%。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "MaliyoCon 2在拉各斯开幕，聚焦AI与非洲游戏产业发展",
+        "url": "https://www.pocketgamer.biz/maliyocon-2-kicks-off-in-lagos-with-ai-and-gaming-focus/",
+        "date": "2026-12-10",
+        "summary": "尼日利亚Maliyo Games主办的第二届MaliyoCon在拉各斯开幕，为期三天，主题为“AI与非洲游戏产业”，旨在帮助非洲工作室借助AI打造具全球竞争力的IP并争取国际发行与授权合作。活动包含投资人对接环节MaliyoVest与公众游戏文化节MaliyoFest，Google、Supercell等为赞助方。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "MaliyoCon 2在拉各斯开幕，聚焦AI与非洲游戏产业发展",
+          "url": "https://www.pocketgamer.biz/maliyocon-2-kicks-off-in-lagos-with-ai-and-gaming-focus/",
+          "date": "2026-12-10",
+          "summary": "尼日利亚Maliyo Games主办的第二届MaliyoCon在拉各斯开幕，为期三天，主题为“AI与非洲游戏产业”，旨在帮助非洲工作室借助AI打造具全球竞争力的IP并争取国际发行与授权合作。活动包含投资人对接环节MaliyoVest与公众游戏文化节MaliyoFest，Google、Supercell等为赞助方。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "风投人士Mike Fischer：资本匮乏地区的小型工作室将借AI胜出",
+        "url": "https://www.pocketgamer.biz/small-studios-in-undercapitalised-regions-will-win-with-ai-says-firstpoint-vcs-mike-fischer/",
+        "date": "2026-12-11",
+        "summary": "Firstpoint VC普通合伙人、前Square Enix美国CEO Mike Fischer在采访中表示，AI让资本不足但人才充足地区（如尼日利亚）的小团队能以五人规模完成过去近百人的工作量，但他强调AI能提速却不保证品质，呼吁开发者避免一味扎堆做容易实现的聊天机器人类角色。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "风投人士Mike Fischer：资本匮乏地区的小型工作室将借AI胜出",
+          "url": "https://www.pocketgamer.biz/small-studios-in-undercapitalised-regions-will-win-with-ai-says-firstpoint-vcs-mike-fischer/",
+          "date": "2026-12-11",
+          "summary": "Firstpoint VC普通合伙人、前Square Enix美国CEO Mike Fischer在采访中表示，AI让资本不足但人才充足地区（如尼日利亚）的小团队能以五人规模完成过去近百人的工作量，但他强调AI能提速却不保证品质，呼吁开发者避免一味扎堆做容易实现的聊天机器人类角色。",
+          "section": 2
+        },
+        {
+          "title": "风投人士：AI将让资金匮乏地区的小型游戏工作室迎来机遇",
+          "url": "https://www.pocketgamer.biz/small-studios-in-undercapitalised-regions-will-win-with-ai-says-firstpoint-vcs-mike-fischer/",
+          "date": "2026-12-11",
+          "summary": "在拉各斯举行的MaliyoCon 2大会上，Firstpoint VC合伙人Mike Fischer表示，AI工具让五人团队就能完成过去需上百人才能完成的工作，资金匮乏但人才与技术兼备的地区（如尼日利亚）将从中获益最大；他以AI制作的尼日利亚网页游戏《Lagos Life》为例，同时提醒开发者应以全球市场为目标，而非止步本地。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 2,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "约旦两家工作室分享游戏开发中使用AI的经验与教训",
+        "url": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/",
+        "date": "2026-12-11",
+        "summary": "在约旦Pocket Gamer Connects活动上，Golden Lynx与Maysalward两家工作室分享AI应用经验：Maysalward将约25%的工作交给AI处理测试、修复Bug等重复性任务，但坚持由人主导游戏设计；两家工作室均强调从业经验须先于提示词技巧，AI无法独立完成一款完整游戏。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "约旦两家工作室分享游戏开发中使用AI的经验与教训",
+          "url": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/",
+          "date": "2026-12-11",
+          "summary": "在约旦Pocket Gamer Connects活动上，Golden Lynx与Maysalward两家工作室分享AI应用经验：Maysalward将约25%的工作交给AI处理测试、修复Bug等重复性任务，但坚持由人主导游戏设计；两家工作室均强调从业经验须先于提示词技巧，AI无法独立完成一款完整游戏。",
+          "section": 2
+        },
+        {
+          "title": "约旦两家工作室分享AI工作流经验：设计文档速成但返工费时",
+          "url": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/",
+          "date": "2026-12-11",
+          "summary": "在PGC Jordan活动上，约旦工作室Golden Lynx和Maysalward分享了各自的AI应用经验：前者发现AI智能体虽能在几分钟内写出游戏设计文档，但后续修正却要花费数小时；后者已将约25%的开发工作交由AI代理处理QA、修复漏洞与日常编码，但两家均强调游戏设计与保证游玩乐趣仍须由人来完成。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 2,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《雨中世界》开发者谴责针对周边画师的AI猎巫式网络骚扰",
+        "url": "https://kotaku.com/rain-world-dev-fans-falsely-accused-merch-artist-ai-out-2001007055",
+        "date": "2026-12-10",
+        "summary": "《雨中世界》官方桌垫周边因社媒指控疑似使用生成式AI而引发粉丝“猎巫”，发行商Akupara Games与周边厂商The Yetee核实画作为手绘后仍遭质疑，部分玩家骚扰画师并刷低分差评。开发者Buddy Solá与James Therrien公开谴责骚扰行为，呼吁将参与者清出粉丝社区。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "《雨中世界》开发者谴责针对周边画师的AI猎巫式网络骚扰",
+          "url": "https://kotaku.com/rain-world-dev-fans-falsely-accused-merch-artist-ai-out-2001007055",
+          "date": "2026-12-10",
+          "summary": "《雨中世界》官方桌垫周边因社媒指控疑似使用生成式AI而引发粉丝“猎巫”，发行商Akupara Games与周边厂商The Yetee核实画作为手绘后仍遭质疑，部分玩家骚扰画师并刷低分差评。开发者Buddy Solá与James Therrien公开谴责骚扰行为，呼吁将参与者清出粉丝社区。",
+          "section": 2
+        },
+        {
+          "title": "《雨世界》官方周边疑似AI生成引发“猎巫”，发行商与画师出面澄清",
+          "url": "https://kotaku.com/rain-world-dev-fans-falsely-accused-merch-artist-ai-out-2001007055",
+          "date": "2026-12-10",
+          "summary": "《雨世界》（Rain World）官方桌垫周边因画风引发部分玩家质疑系AI生成，发行商Akupara Games与销售方The Yetee晒出手绘草图证明系人工绘制，但画师仍遭网络骚扰，部分玩家甚至在Steam上刷差评抗议，开发者公开谴责骚扰行为并呼吁将其清出社区。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 2,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Epic发布Unreal Engine 5.9，原生整合Claude Code、Codex等AI编程代理",
+        "url": "https://www.gamebusiness.jp/article/2026/12/11/29104.html",
+        "date": "2026-12-11",
+        "summary": "Epic Games正式发布Unreal Engine 5.9，新增实验性的Unreal MCP服务器与Unreal Assistant功能，可令Claude Code、Codex、Cursor、OpenCode等外部AI代理直接接入编辑器以自动执行开发任务，并提供可生成图像与3D素材的Unreal Canvas，以及支持AI代理自动化的MetaHuman Animator工作流。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "Epic发布Unreal Engine 5.9，原生整合Claude Code、Codex等AI编程代理",
+          "url": "https://www.gamebusiness.jp/article/2026/12/11/29104.html",
+          "date": "2026-12-11",
+          "summary": "Epic Games正式发布Unreal Engine 5.9，新增实验性的Unreal MCP服务器与Unreal Assistant功能，可令Claude Code、Codex、Cursor、OpenCode等外部AI代理直接接入编辑器以自动执行开发任务，并提供可生成图像与3D素材的Unreal Canvas，以及支持AI代理自动化的MetaHuman Animator工作流。",
+          "section": 1
+        },
+        {
+          "title": "Epic发布Unreal Engine 5.9，深度集成Claude Code等AI智能体",
+          "url": "https://www.gamebusiness.jp/article/2026/12/11/29104.html",
+          "date": "2026-12-11",
+          "summary": "Epic Games发布Unreal Engine 5.9，新增实验性的内置Unreal MCP服务器及Unreal Assistant功能，可将Claude Code、Codex、Cursor等外部AI编程智能体接入编辑器以自动化开发任务，并加入可用AI生成图像与3D网格的实验性工具Unreal Canvas，进一步推动AI智能体深度参与游戏引擎开发流程。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 2,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《世嘉嘎嘎》制作人冈野哲全面使用生成式AI制作新作《緋修羅》",
+        "url": "https://www.gamebusiness.jp/article/2026/12/08/29052.html",
+        "date": "2026-12-08",
+        "summary": "前世嘉创作者冈野哲（笔名ゾルゲ市蔵）在采访中介绍，其新作2D清版射击游戏《緋修羅 HIJURA SCARLET GEAR》大量运用生成式AI、历时约半年完成，并选择公开使用AI而非隐瞒。他认为AI产出止步于“及格线”，创作者须自行把关创意方向与独特性，方能避免作品同质化。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "《世嘉嘎嘎》制作人冈野哲全面使用生成式AI制作新作《緋修羅》",
+          "url": "https://www.gamebusiness.jp/article/2026/12/08/29052.html",
+          "date": "2026-12-08",
+          "summary": "前世嘉创作者冈野哲（笔名ゾルゲ市蔵）在采访中介绍，其新作2D清版射击游戏《緋修羅 HIJURA SCARLET GEAR》大量运用生成式AI、历时约半年完成，并选择公开使用AI而非隐瞒。他认为AI产出止步于“及格线”，创作者须自行把关创意方向与独特性，方能避免作品同质化。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "中国游戏孵化器涌入AI创业者，Token成本成最大门槛",
+        "url": "http://www.chuapp.com/article/291822.html",
+        "date": "2026-12-09",
+        "summary": "触乐报道称，受AI浪潮推动，北京、上海等地游戏孵化器吸引更多学生与独立开发者入驻，例如曜盟公会游戏电竞孵化器空间、光之希望游戏聚集基地等机构，部分孵化器已与腾讯NExT Studios衍生团队合作举办创作赛事。文章指出AI生产力带来机会的同时，token调用成本、团队组建与原型同质化仍是初创团队面临的主要挑战。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "中国游戏孵化器涌入AI创业者，Token成本成最大门槛",
+          "url": "http://www.chuapp.com/article/291822.html",
+          "date": "2026-12-09",
+          "summary": "触乐报道称，受AI浪潮推动，北京、上海等地游戏孵化器吸引更多学生与独立开发者入驻，例如曜盟公会游戏电竞孵化器空间、光之希望游戏聚集基地等机构，部分孵化器已与腾讯NExT Studios衍生团队合作举办创作赛事。文章指出AI生产力带来机会的同时，token调用成本、团队组建与原型同质化仍是初创团队面临的主要挑战。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "红杉投资的Astrocade押注AI生成游戏，正面迎战Roblox与Google",
+        "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+        "date": "2026-12-09",
+        "summary": "AI游戏创作平台Astrocade月活用户已增至超1500万（5月时约500万），公司迄今共融资1.28亿美元，由红杉资本与Sea集团等领投。报道指出其正面对抗更具资源与分发优势的Roblox Build及Google新推出的协作式AI游戏工具Pillowfort，前者月活超1.38亿。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "红杉投资的Astrocade押注AI生成游戏，正面迎战Roblox与Google",
+          "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+          "date": "2026-12-09",
+          "summary": "AI游戏创作平台Astrocade月活用户已增至超1500万（5月时约500万），公司迄今共融资1.28亿美元，由红杉资本与Sea集团等领投。报道指出其正面对抗更具资源与分发优势的Roblox Build及Google新推出的协作式AI游戏工具Pillowfort，前者月活超1.38亿。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Nexon旗下《冒险岛：世界》开启AI创作功能“휙”国内试运营",
+        "url": "https://www.inven.co.kr/webzine/news/?news=324511",
+        "date": "2026-12-11",
+        "summary": "Nexon在首尔举办的创作者交流日上公布沙盒创作平台《冒险岛：世界》全新AI创作功能“휙”（Hwick），并于12月11日起在韩国进行约四个月的试运营。无编程基础的用户可通过向AI团队下达指令制作游戏作品“휙플”与网络漫画“휙툰”，官方计划2027年4月全球正式上线并加入3D内容创作能力。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "Nexon旗下《冒险岛：世界》开启AI创作功能“휙”国内试运营",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324511",
+          "date": "2026-12-11",
+          "summary": "Nexon在首尔举办的创作者交流日上公布沙盒创作平台《冒险岛：世界》全新AI创作功能“휙”（Hwick），并于12月11日起在韩国进行约四个月的试运营。无编程基础的用户可通过向AI团队下达指令制作游戏作品“휙플”与网络漫画“휙툰”，官方计划2027年4月全球正式上线并加入3D内容创作能力。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Unity分享案例：员工用AI工具Spark为妻子做维京主题游戏表达思念",
+        "url": "https://unity.com/blog/egor-viking-game-unity-spark",
+        "date": "2026-12-08",
+        "summary": "Unity在官方博客分享员工Egor的故事：他在出差期间使用AI游戏创作工具Unity Spark，制作了以妻子为原型的维京主题游戏《Nordkvinden》并在完成后立即发送给妻子，以表达思念。该案例被Unity用以展示Spark快速产出个性化小型游戏的应用场景。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Unity分享案例：员工用AI工具Spark为妻子做维京主题游戏表达思念",
+          "url": "https://unity.com/blog/egor-viking-game-unity-spark",
+          "date": "2026-12-08",
+          "summary": "Unity在官方博客分享员工Egor的故事：他在出差期间使用AI游戏创作工具Unity Spark，制作了以妻子为原型的维京主题游戏《Nordkvinden》并在完成后立即发送给妻子，以表达思念。该案例被Unity用以展示Spark快速产出个性化小型游戏的应用场景。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Astrocade完成6000万美元B-1轮融资，AI游戏创作平台月活达1500万",
+        "url": "https://dealroom.co/news/180454-astrocade-raises-60m-series-b-as-roblox-google-enter-its-turf/",
+        "date": "2026-12-09",
+        "summary": "AI游戏创作平台Astrocade由Sequoia和Peak XV联合领投完成6000万美元B-1轮融资，累计融资达1.28亿美元。该平台月活用户已从5月的约500万增长至超1500万，平台游戏月启动次数超3.5亿次，Roblox与谷歌等巨头也在加入这一赛道。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Astrocade完成6000万美元B-1轮融资，AI游戏创作平台月活达1500万",
+          "url": "https://dealroom.co/news/180454-astrocade-raises-60m-series-b-as-roblox-google-enter-its-turf/",
+          "date": "2026-12-09",
+          "summary": "AI游戏创作平台Astrocade由Sequoia和Peak XV联合领投完成6000万美元B-1轮融资，累计融资达1.28亿美元。该平台月活用户已从5月的约500万增长至超1500万，平台游戏月启动次数超3.5亿次，Roblox与谷歌等巨头也在加入这一赛道。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《王国风云3》游戏总监承认用AI撰写DLC文本，质量不达标引争议",
+        "url": "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250",
+        "date": "2026-12-04",
+        "summary": "Paradox旗下《王国风云3》（Crusader Kings 3）游戏总监Alexander Oltner承认，近期发布的“丝绸与白银”DLC中部分事件文本由他本人借助AI构思撰写，且未经团队常规审核流程，导致文本质量显著低于标准；Paradox已承诺在圣诞节前更新重写相关内容。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "《王国风云3》游戏总监承认用AI撰写DLC文本，质量不达标引争议",
+          "url": "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250",
+          "date": "2026-12-04",
+          "summary": "Paradox旗下《王国风云3》（Crusader Kings 3）游戏总监Alexander Oltner承认，近期发布的“丝绸与白银”DLC中部分事件文本由他本人借助AI构思撰写，且未经团队常规审核流程，导致文本质量显著低于标准；Paradox已承诺在圣诞节前更新重写相关内容。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "AMD下一代FSR Diamond技术曝光，或对标NVIDIA DLSS 5神经渲染",
+        "url": "https://www.tomshardware.com/pc-components/gpus/amds-upcoming-fsr-diamond-might-compete-with-dlss-5-amd-wants-to-give-gamers-affordable-photorealism-potentially-offering-neural-rendering-to-older-gpus",
+        "date": "2026-12-07",
+        "summary": "据Tom's Hardware报道，AMD正在研发代号“FSR Diamond”的下一代神经渲染技术，旨在为包括较旧GPU带来更具性价比的照片级真实感画面，被视为对标NVIDIA DLSS 5的新一代AI渲染方案。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "AMD下一代FSR Diamond技术曝光，或对标NVIDIA DLSS 5神经渲染",
+          "url": "https://www.tomshardware.com/pc-components/gpus/amds-upcoming-fsr-diamond-might-compete-with-dlss-5-amd-wants-to-give-gamers-affordable-photorealism-potentially-offering-neural-rendering-to-older-gpus",
+          "date": "2026-12-07",
+          "summary": "据Tom's Hardware报道，AMD正在研发代号“FSR Diamond”的下一代神经渲染技术，旨在为包括较旧GPU带来更具性价比的照片级真实感画面，被视为对标NVIDIA DLSS 5的新一代AI渲染方案。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "开发者用Claude AI将1998年老游戏机器码翻译为C语言，完成开源移植",
+        "url": "https://www.ithome.com/1/039/749.htm",
+        "date": "2026-12-10",
+        "summary": "开发者Onur Büyükçağlar借助Claude AI模型，将EA于1998年发布的《极品飞车3：激情追逐》原始x86机器码翻译为C语言，并重写207个Windows系统函数调用以摆脱对Windows API的依赖，实现跨平台开源移植，目前已支持4K分辨率PC版及PS3、PS Vita版本。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "开发者用Claude AI将1998年老游戏机器码翻译为C语言，完成开源移植",
+          "url": "https://www.ithome.com/1/039/749.htm",
+          "date": "2026-12-10",
+          "summary": "开发者Onur Büyükçağlar借助Claude AI模型，将EA于1998年发布的《极品飞车3：激情追逐》原始x86机器码翻译为C语言，并重写207个Windows系统函数调用以摆脱对Windows API的依赖，实现跨平台开源移植，目前已支持4K分辨率PC版及PS3、PS Vita版本。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯推出Hy3D PolyGen 3.0，AI一键生成低面数游戏3D资产",
+        "url": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/",
+        "date": "2026-12-10",
+        "summary": "腾讯发布3D生成模型Hy3D PolyGen 3.0，分为旗舰版与约15秒即可出结果的Flash版，可将2D图像或高精度3D模型转换为可编辑、可动画、渲染效率更高的低面数游戏资产，支持的最大面数由2万提升至6万，并已接入腾讯3D创作云服务供游戏生产管线使用。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "腾讯推出Hy3D PolyGen 3.0，AI一键生成低面数游戏3D资产",
+          "url": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/",
+          "date": "2026-12-10",
+          "summary": "腾讯发布3D生成模型Hy3D PolyGen 3.0，分为旗舰版与约15秒即可出结果的Flash版，可将2D图像或高精度3D模型转换为可编辑、可动画、渲染效率更高的低面数游戏资产，支持的最大面数由2万提升至6万，并已接入腾讯3D创作云服务供游戏生产管线使用。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《勇者斗恶龙》之父堀井雄二谈AI时代创作：灵感仍需由人提出",
+        "url": "https://game.watch.impress.co.jp/docs/kikaku/2161852.html",
+        "date": "2026-12-04",
+        "summary": "《勇者斗恶龙》系列之父堀井雄二在12月3日的活动上谈及AI，透露他参与的《勇者斗恶龙X Online》AI伙伴“闲聊史莱姆”基于谷歌Gemini打造；他认为AI最适合担任陪伴型角色，并相信AI能让小团队甚至一人重新具备开发游戏的能力，但强调最初的创意构想仍只能由人类提出。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "《勇者斗恶龙》之父堀井雄二谈AI时代创作：灵感仍需由人提出",
+          "url": "https://game.watch.impress.co.jp/docs/kikaku/2161852.html",
+          "date": "2026-12-04",
+          "summary": "《勇者斗恶龙》系列之父堀井雄二在12月3日的活动上谈及AI，透露他参与的《勇者斗恶龙X Online》AI伙伴“闲聊史莱姆”基于谷歌Gemini打造；他认为AI最适合担任陪伴型角色，并相信AI能让小团队甚至一人重新具备开发游戏的能力，但强调最初的创意构想仍只能由人类提出。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "斯坦福与Roblox研究者公布AI测试工具，1.4万倍速自动搜寻关卡漏洞",
+        "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
+        "date": "2026-12-09",
+        "summary": "斯坦福大学与Roblox研究者在SIGGRAPH Asia发表论文，提出名为“Go-Explore Policy-Selection”的AI测试方法，可在限定检查点、禁区、跳跃与时间等规则下，以约1.4万倍于真人游玩的速度大规模并行搜索3D障碍关卡中的意外穿关路径与设计漏洞，10秒内即可完成相当于约39小时的游玩量，已帮助设计者发现并修复多处关卡漏洞。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "斯坦福与Roblox研究者公布AI测试工具，1.4万倍速自动搜寻关卡漏洞",
+          "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
+          "date": "2026-12-09",
+          "summary": "斯坦福大学与Roblox研究者在SIGGRAPH Asia发表论文，提出名为“Go-Explore Policy-Selection”的AI测试方法，可在限定检查点、禁区、跳跃与时间等规则下，以约1.4万倍于真人游玩的速度大规模并行搜索3D障碍关卡中的意外穿关路径与设计漏洞，10秒内即可完成相当于约39小时的游玩量，已帮助设计者发现并修复多处关卡漏洞。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "AI在《杀戮尖塔2》苦修10难度斩获99.8%胜率，主打“强化防御”打法",
+        "url": "https://automaton-media.com/articles/newsjp/20261209-483584/",
+        "date": "2026-12-09",
+        "summary": "B站用户fosk5公布的一款AI操作《杀戮尖塔2》“卫道士”角色，在苦修10难度下1000局中取得998胜（胜率99.8%），曾连胜923局；该AI出人意料地优先强化初始“防御”卡牌而非进攻卡，被认为是契合版本强度的高效打法，作者计划完全开源其代码。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "AI在《杀戮尖塔2》苦修10难度斩获99.8%胜率，主打“强化防御”打法",
+          "url": "https://automaton-media.com/articles/newsjp/20261209-483584/",
+          "date": "2026-12-09",
+          "summary": "B站用户fosk5公布的一款AI操作《杀戮尖塔2》“卫道士”角色，在苦修10难度下1000局中取得998胜（胜率99.8%），曾连胜923局；该AI出人意料地优先强化初始“防御”卡牌而非进攻卡，被认为是契合版本强度的高效打法，作者计划完全开源其代码。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "开源神经渲染技术Apex Neural Rendering曝光，跨平台对标NVIDIA DLSS",
+        "url": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+        "date": "2026-12-06",
+        "summary": "小众公司Apex Compute推出开源神经渲染技术Apex Neural Rendering（ANR）测试版，通过OptiScaler插件让支持DLSS的游戏启用该帧生成功能，宣称画质与性能可媲美甚至超越NVIDIA DLSS；该技术支持范围更广，涵盖较旧的NVIDIA GTX/RTX、AMD RX 5000以上、Intel Arc乃至Apple M1芯片，但第三方测试显示其画质表现不稳定，部分场景伪影较多。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "开源神经渲染技术Apex Neural Rendering曝光，跨平台对标NVIDIA DLSS",
+          "url": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+          "date": "2026-12-06",
+          "summary": "小众公司Apex Compute推出开源神经渲染技术Apex Neural Rendering（ANR）测试版，通过OptiScaler插件让支持DLSS的游戏启用该帧生成功能，宣称画质与性能可媲美甚至超越NVIDIA DLSS；该技术支持范围更广，涵盖较旧的NVIDIA GTX/RTX、AMD RX 5000以上、Intel Arc乃至Apple M1芯片，但第三方测试显示其画质表现不稳定，部分场景伪影较多。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    }
+  ],
+  "duplicate_groups": [
+    [
+      {
+        "title": "NVIDIA在TGA上公布《原子之心:魔方》将支持DLSS 5神经渲染",
+        "url": "https://www.nvidia.com/en-us/geforce/news/atomic-heart-the-cube-exodus-demo-geforce-rtx-geforce-now-rtx-spark-dlss/",
+        "date": "2026-12-10",
+        "summary": "NVIDIA于12月10日宣布,Mundfish新作《原子之心:魔方》(The CUBE)将支持搭载“3D引导神经渲染”技术的DLSS 5,登陆GeForce RTX 50系列、GeForce NOW和RTX Spark平台;该作在The Game Awards 2026上公布了实机预告。开发商同时为该作免费试玩版EXODUS Demo提供DLSS超分辨率支持。",
+        "section": 1,
+        "facts": [
+          "NVIDIA于2026年12月10日宣布DLSS 5(含3D引导神经渲染)将用于提升《原子之心:魔方》最终画面表现,支持GeForce RTX 50系列、GeForce NOW和RTX Spark",
+          "该游戏实机预告在The Game Awards 2026上公布,目前尚未公布具体发售日期",
+          "开发商Mundfish还计划为该作使用DLSS超分辨率、动态多帧生成、光线重建以及Reflex降低延迟等全套DLSS技术",
+          "免费试玩版EXODUS Demo已在GeForce RTX、GeForce NOW和RTX Spark上线,可通过Steam和Epic Games Store下载,仅提供DLSS超分辨率支持,未提及DLSS5或3D引导神经渲染",
+          "《原子之心》前传新作EXODUS预计2027年4月7日正式发售"
+        ],
+        "background": [
+          "此前有报道称Mundfish对是否全面采用DLSS5持观望态度,称其“非常新、非常有前景”但尚未正式承诺用于日常生产"
+        ],
+        "results": []
+      },
+      {
+        "title": "《原子之心：立方体》官宣支持DLSS 5神经渲染技术",
+        "url": "https://www.nvidia.com/en-us/geforce/news/atomic-heart-the-cube-exodus-demo-geforce-rtx-geforce-now-rtx-spark-dlss/",
+        "date": "2026-12-10",
+        "summary": "NVIDIA宣布Mundfish新作《原子之心：立方体》将支持DLSS 5神经渲染技术，适配GeForce RTX 50系列、GeForce NOW云游戏及RTX Spark设备，同时加入超分辨率、多帧生成、光线重建等功能，该作在TGA2026首曝实机预告。",
+        "section": 2
+      }
+    ],
+    [
+      {
+        "title": "LightSpeed Studios推出AI游戏创作与社交发布平台Kubee",
+        "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+        "date": "2026-12-10",
+        "summary": "游戏工作室LightSpeed Studios于12月10日推出AI驱动的游戏创作平台Kubee,结合网页/移动应用、ForgeaX引擎与Kubee插件,让创作者通过自然语言将创意转化为可发布、可被其他玩家二次创作(remix)的游戏,目前已在桌面网页端全球上线。",
+        "section": 1,
+        "facts": [
+          "Kubee由LightSpeed Studios于2026年12月10日发布,是集创作、发布、社交玩法于一体的AI游戏平台",
+          "核心引擎ForgeaX使用AI辅助构建超过100种玩法类型的游戏,包括动作RPG、竞速、多人竞技场和互动故事等",
+          "采用基于TypeScript的架构,代码、场景和视觉资产均可编辑;内置自动化playtest与诊断功能,可在发布前检测问题",
+          "游戏无需单独下载即可直接启动;若创作者开放权限,其他玩家可对已发布游戏进行二次创作(remix),修改规则或剧情分支",
+          "Kubee插件可连接现有AI工具,辅助测试、生成标题与封面图、添加云存档与排行榜,并一键发布到Kubee平台",
+          "目前已在桌面网页端全球上线,iOS与Android客户端将在后续推出,暂未公布具体时间"
+        ],
+        "background": [],
+        "results": []
+      },
+      {
+        "title": "腾讯LightSpeed Studios推出AI游戏创作与社交平台Kubee",
+        "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+        "date": "2026-12-10",
+        "summary": "腾讯旗下LightSpeed Studios发布全球平台Kubee，结合AI辅助游戏创作、发布与社交玩法，桌面网页版已上线，iOS与Android版本后续跟进。其核心引擎ForgeaX可借助AI帮助创作者在超过100种题材中构建游戏，玩家还能在创作者授权下对已发布游戏进行规则与剧情改编并分享。",
+        "section": 1
+      },
+      {
+        "title": "腾讯光速工作室群推出AI游戏创作平台Kubee",
+        "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+        "date": "2026-12-10",
+        "summary": "腾讯旗下光速工作室群（LightSpeed Studios）推出AI游戏创作与发布平台Kubee，玩家可通过自研引擎ForgeaX借助AI生成超百种类型的游戏并一键发布、支持对已发布作品进行“二创”remix，目前已在桌面网页端全球上线，移动端应用将陆续跟进。",
+        "section": 1
+      }
+    ],
+    [
+      {
+        "title": "腾讯混元3D发布智能拓扑模型Hy3D PolyGen 3.0,15秒生成美术级低模",
+        "url": "https://www.ithome.com/1/039/165.htm",
+        "date": "2026-12-09",
+        "summary": "腾讯混元3D于12月9日发布智能拓扑模型Hy3D PolyGen 3.0及其轻量版flash,可在15至30秒内由单张图片或高模生成原生四边面的美术级低模,几何精度与面数上限较上一代大幅提升,并已接入腾讯游戏LAP等多个平台。",
+        "section": 1,
+        "facts": [
+          "Hy3D PolyGen 3.0旗舰版与快速版(flash)于2026年12月9日同步上线;flash版最快15秒生成低模,旗舰版约30秒交付终版资产",
+          "支持两种工作流:从单张图片生成可旋转查看的低模,或对已有高模/扫描模型进行重拓扑,可预先设定目标面数(如3000/6000/12000/20000等档位)",
+          "几何空间精度由每轴1024级提升至4096级(4K),可用顶点位置增至64倍;单模型面数上限由2万面提升至6万面",
+          "官方测试显示,五组案例的四边面占比平均达88.6%,此前版本平均仅58.7%(在有机模型上甚至低至19.8%)",
+          "生成的低模会自动拆分为可编辑部件(如将坦克拆分为车身、炮塔、履带等),已上线腾讯游戏专业资产生成平台LAP、AI创意智能体Miora、影视创作平台WorkRally、腾讯云TokenHub及ADP平台"
+        ],
+        "background": [
+          "该模型是腾讯混元3D系列的最新迭代,此前该系列已发布Hy3D 3.6(专业3D创作,2026年11月)等版本,PolyGen本身也在持续迭代"
+        ],
+        "results": [
+          "官方建议先用flash版快速生成多套方案确定方向,再用旗舰版生成可直接用于游戏引擎的终版低模资产,以提升游戏美术资产生产效率"
+        ]
+      },
+      {
+        "title": "腾讯混元3D发布智能拓扑模型Hy3D PolyGen 3.0，助力游戏资产制作",
+        "url": "https://www.ithome.com/1/039/165.htm",
+        "date": "2026-12-09",
+        "summary": "腾讯混元3D推出智能拓扑模型Hy3D PolyGen 3.0，可在约15秒内将图片或高模转换为干净的四边形为主的低模网格，并支持按部件拆分与多级LOD输出。该工具已接入腾讯游戏LAP资产平台、腾讯云TokenHub等多个渠道，面向游戏美术资产生产流程，财经科技媒体TechNode亦对此进行了报道。",
+        "section": 2
+      }
+    ],
+    [
+      {
+        "title": "风投人士Mike Fischer：资本匮乏地区的小型工作室将借AI胜出",
+        "url": "https://www.pocketgamer.biz/small-studios-in-undercapitalised-regions-will-win-with-ai-says-firstpoint-vcs-mike-fischer/",
+        "date": "2026-12-11",
+        "summary": "Firstpoint VC普通合伙人、前Square Enix美国CEO Mike Fischer在采访中表示，AI让资本不足但人才充足地区（如尼日利亚）的小团队能以五人规模完成过去近百人的工作量，但他强调AI能提速却不保证品质，呼吁开发者避免一味扎堆做容易实现的聊天机器人类角色。",
+        "section": 2
+      },
+      {
+        "title": "风投人士：AI将让资金匮乏地区的小型游戏工作室迎来机遇",
+        "url": "https://www.pocketgamer.biz/small-studios-in-undercapitalised-regions-will-win-with-ai-says-firstpoint-vcs-mike-fischer/",
+        "date": "2026-12-11",
+        "summary": "在拉各斯举行的MaliyoCon 2大会上，Firstpoint VC合伙人Mike Fischer表示，AI工具让五人团队就能完成过去需上百人才能完成的工作，资金匮乏但人才与技术兼备的地区（如尼日利亚）将从中获益最大；他以AI制作的尼日利亚网页游戏《Lagos Life》为例，同时提醒开发者应以全球市场为目标，而非止步本地。",
+        "section": 2
+      }
+    ],
+    [
+      {
+        "title": "约旦两家工作室分享游戏开发中使用AI的经验与教训",
+        "url": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/",
+        "date": "2026-12-11",
+        "summary": "在约旦Pocket Gamer Connects活动上，Golden Lynx与Maysalward两家工作室分享AI应用经验：Maysalward将约25%的工作交给AI处理测试、修复Bug等重复性任务，但坚持由人主导游戏设计；两家工作室均强调从业经验须先于提示词技巧，AI无法独立完成一款完整游戏。",
+        "section": 2
+      },
+      {
+        "title": "约旦两家工作室分享AI工作流经验：设计文档速成但返工费时",
+        "url": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/",
+        "date": "2026-12-11",
+        "summary": "在PGC Jordan活动上，约旦工作室Golden Lynx和Maysalward分享了各自的AI应用经验：前者发现AI智能体虽能在几分钟内写出游戏设计文档，但后续修正却要花费数小时；后者已将约25%的开发工作交由AI代理处理QA、修复漏洞与日常编码，但两家均强调游戏设计与保证游玩乐趣仍须由人来完成。",
+        "section": 2
+      }
+    ],
+    [
+      {
+        "title": "《雨中世界》开发者谴责针对周边画师的AI猎巫式网络骚扰",
+        "url": "https://kotaku.com/rain-world-dev-fans-falsely-accused-merch-artist-ai-out-2001007055",
+        "date": "2026-12-10",
+        "summary": "《雨中世界》官方桌垫周边因社媒指控疑似使用生成式AI而引发粉丝“猎巫”，发行商Akupara Games与周边厂商The Yetee核实画作为手绘后仍遭质疑，部分玩家骚扰画师并刷低分差评。开发者Buddy Solá与James Therrien公开谴责骚扰行为，呼吁将参与者清出粉丝社区。",
+        "section": 2
+      },
+      {
+        "title": "《雨世界》官方周边疑似AI生成引发“猎巫”，发行商与画师出面澄清",
+        "url": "https://kotaku.com/rain-world-dev-fans-falsely-accused-merch-artist-ai-out-2001007055",
+        "date": "2026-12-10",
+        "summary": "《雨世界》（Rain World）官方桌垫周边因画风引发部分玩家质疑系AI生成，发行商Akupara Games与销售方The Yetee晒出手绘草图证明系人工绘制，但画师仍遭网络骚扰，部分玩家甚至在Steam上刷差评抗议，开发者公开谴责骚扰行为并呼吁将其清出社区。",
+        "section": 2
+      }
+    ],
+    [
+      {
+        "title": "Epic发布Unreal Engine 5.9，原生整合Claude Code、Codex等AI编程代理",
+        "url": "https://www.gamebusiness.jp/article/2026/12/11/29104.html",
+        "date": "2026-12-11",
+        "summary": "Epic Games正式发布Unreal Engine 5.9，新增实验性的Unreal MCP服务器与Unreal Assistant功能，可令Claude Code、Codex、Cursor、OpenCode等外部AI代理直接接入编辑器以自动执行开发任务，并提供可生成图像与3D素材的Unreal Canvas，以及支持AI代理自动化的MetaHuman Animator工作流。",
+        "section": 1
+      },
+      {
+        "title": "Epic发布Unreal Engine 5.9，深度集成Claude Code等AI智能体",
+        "url": "https://www.gamebusiness.jp/article/2026/12/11/29104.html",
+        "date": "2026-12-11",
+        "summary": "Epic Games发布Unreal Engine 5.9，新增实验性的内置Unreal MCP服务器及Unreal Assistant功能，可将Claude Code、Codex、Cursor等外部AI编程智能体接入编辑器以自动化开发任务，并加入可用AI生成图像与3D网格的实验性工具Unreal Canvas，进一步推动AI智能体深度参与游戏引擎开发流程。",
+        "section": 1
+      }
+    ]
+  ],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

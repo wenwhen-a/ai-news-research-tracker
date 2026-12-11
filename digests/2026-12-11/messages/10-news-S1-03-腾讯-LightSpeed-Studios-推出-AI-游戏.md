@@ -1,0 +1,13 @@
+**[新闻 3] 腾讯 LightSpeed Studios 推出 AI 游戏创作与社交发布平台 Kubee**
+- **日期：** 2026-12-10
+- **来源链接：** <https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/>
+- **核心事实：**
+  - Kubee 由腾讯 LightSpeed Studios（光速工作室群）于 2026 年 12 月 10 日发布，是集创作、发布、社交玩法于一体的 AI 游戏平台
+  - 核心引擎 ForgeaX 使用 AI 辅助构建超过 100 种玩法类型的游戏，包括动作 RPG、竞速、多人竞技场和互动故事等
+  - 采用基于 TypeScript 的架构，代码、场景和视觉资产均可编辑；内置自动化 playtest 与诊断功能，可在发布前检测问题
+  - 游戏无需单独下载即可直接启动；若创作者开放权限，其他玩家可对已发布游戏进行二次创作（remix），修改规则或剧情分支
+  - Kubee 插件可连接现有 AI 工具，辅助测试、生成标题与封面图、添加云存档与排行榜，并一键发布到 Kubee 平台
+- **背景与起因：**
+  - 暂无已验证的官方背景说明
+- **结果与进展：**
+  - 目前已在桌面网页端全球上线，iOS 与 Android 客户端将在后续推出，暂未公布具体时间

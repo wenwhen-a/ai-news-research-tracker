@@ -1,0 +1,12 @@
+**[新闻 5] Epic 发布 Unreal Engine 5.9，原生整合 Claude Code、Codex 等 AI 编程代理**
+- **日期：** 2026-12-11
+- **来源链接：** <https://www.gamebusiness.jp/article/2026/12/11/29104.html>
+- **核心事实：**
+  - Epic Games 于 2026 年 12 月 11 日正式发布 Unreal Engine 5.9
+  - 新增实验性的内置 Unreal MCP 服务器及 Unreal Assistant 功能，可将 Claude Code、Codex、Cursor、OpenCode 等外部 AI 编程代理直接接入编辑器，以自动执行开发任务
+  - 新增实验性工具 Unreal Canvas，可用 AI 生成图像与 3D 素材
+  - 提供支持 AI 代理自动化的 MetaHuman Animator 工作流
+- **背景与起因：**
+  - 暂无已验证的官方背景说明
+- **结果与进展：**
+  - 以上功能均处于实验性阶段，Epic 暂未公布进一步的正式上线或推广计划
