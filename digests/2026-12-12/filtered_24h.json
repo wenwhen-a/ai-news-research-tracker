@@ -1,0 +1,352 @@
+{
+  "as_of": "2026-12-12",
+  "cutoff": "2026-12-11",
+  "window_days": 1,
+  "summary": {
+    "input_items": 16,
+    "denied_source": 0,
+    "in_window": 16,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 16,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 16,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 12,
+    "previously_covered_count": 4
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "腾讯再向育碧注资4.48亿欧元，Vantage Studios持股比例升至29.56%",
+        "url": "https://www.pocketgamer.biz/tencent-invests-another-448-million-into-assassins-creed-maker-ubisoft/",
+        "date": "2026-12-11",
+        "summary": "腾讯追加投资约4.48亿欧元（约4.83亿美元），其中3.5亿欧元注入育碧旗下《刺客信条》《孤岛惊魂》等IP所在的Vantage Studios，另9800万欧元投入育碧主体业务，旨在增强育碧流动性并支持其偿债与内容管线。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "腾讯再向育碧注资4.48亿欧元，Vantage Studios持股比例升至29.56%",
+          "url": "https://www.pocketgamer.biz/tencent-invests-another-448-million-into-assassins-creed-maker-ubisoft/",
+          "date": "2026-12-11",
+          "summary": "腾讯追加投资约4.48亿欧元（约4.83亿美元），其中3.5亿欧元注入育碧旗下《刺客信条》《孤岛惊魂》等IP所在的Vantage Studios，另9800万欧元投入育碧主体业务，旨在增强育碧流动性并支持其偿债与内容管线。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《糖果粉碎传奇》开发商Moon Active今年第三次裁员，约200人受影响",
+        "url": "https://www.pocketgamer.biz/coin-master-developer-moon-active-to-lay-off-200-staff/",
+        "date": "2026-12-11",
+        "summary": "据报道，Coin Master开发商Moon Active计划裁减约200名员工（约占员工总数10%），为其年内第三轮裁员，累计裁员人数已达约365人；公司称此举意在应对技术行业快速变化与市场竞争，尽管预计2026年将创营收新高。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《糖果粉碎传奇》开发商Moon Active今年第三次裁员，约200人受影响",
+          "url": "https://www.pocketgamer.biz/coin-master-developer-moon-active-to-lay-off-200-staff/",
+          "date": "2026-12-11",
+          "summary": "据报道，Coin Master开发商Moon Active计划裁减约200名员工（约占员工总数10%），为其年内第三轮裁员，累计裁员人数已达约365人；公司称此举意在应对技术行业快速变化与市场竞争，尽管预计2026年将创营收新高。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "FromSoftware公布新作《装甲核心：囚徒的守夜》",
+        "url": "https://www.videogameschronicle.com/news/fromsoftware-reveals-its-next-game-armored-core-prisoners-vigil/",
+        "date": "2026-12-11",
+        "summary": "FromSoftware在The Game Awards 2026上公布新作《Armored Core: Prisoner's Vigil》，定档2027年发售并首次为系列引入联机合作模式。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "FromSoftware公布新作《装甲核心：囚徒的守夜》",
+          "url": "https://www.videogameschronicle.com/news/fromsoftware-reveals-its-next-game-armored-core-prisoners-vigil/",
+          "date": "2026-12-11",
+          "summary": "FromSoftware在The Game Awards 2026上公布新作《Armored Core: Prisoner's Vigil》，定档2027年发售并首次为系列引入联机合作模式。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《生化奇兵》制作人Ken Levine新作《Judas》预告片回归",
+        "url": "https://www.videogameschronicle.com/news/judas-the-next-game-from-bioshock-creator-ken-levine-has-returned-with-a-trailer/",
+        "date": "2026-12-11",
+        "summary": "Ghost Story Games工作室、由Ken Levine领导开发的《Judas》在The Game Awards 2026上发布新预告片，这款长期沉寂的项目重新进入公众视野。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《生化奇兵》制作人Ken Levine新作《Judas》预告片回归",
+          "url": "https://www.videogameschronicle.com/news/judas-the-next-game-from-bioshock-creator-ken-levine-has-returned-with-a-trailer/",
+          "date": "2026-12-11",
+          "summary": "Ghost Story Games工作室、由Ken Levine领导开发的《Judas》在The Game Awards 2026上发布新预告片，这款长期沉寂的项目重新进入公众视野。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Hazelight新作《双人成行2》在The Game Awards公布",
+        "url": "https://www.videogameschronicle.com/news/it-takes-another-two-announced-at-the-game-awards/",
+        "date": "2026-12-11",
+        "summary": "《双人成行》开发商Hazelight Studios在The Game Awards 2026上公布续作《It Takes Another Two》。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Hazelight新作《双人成行2》在The Game Awards公布",
+          "url": "https://www.videogameschronicle.com/news/it-takes-another-two-announced-at-the-game-awards/",
+          "date": "2026-12-11",
+          "summary": "《双人成行》开发商Hazelight Studios在The Game Awards 2026上公布续作《It Takes Another Two》。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "NetherRealm公布《不义联盟3》，定档2027年4月发售",
+        "url": "https://www.videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date/",
+        "date": "2026-12-11",
+        "summary": "NetherRealm Studios在The Game Awards 2026上正式公布格斗游戏《不义联盟3》，并确认将于2027年4月发售。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "NetherRealm公布《不义联盟3》，定档2027年4月发售",
+          "url": "https://www.videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date/",
+          "date": "2026-12-11",
+          "summary": "NetherRealm Studios在The Game Awards 2026上正式公布格斗游戏《不义联盟3》，并确认将于2027年4月发售。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "卡普空确认新《逆转裁判》游戏正在开发",
+        "url": "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
+        "date": "2026-12-11",
+        "summary": "卡普空在The Game Awards 2026上确认新一部《逆转裁判》（Phoenix Wright）系列作品正在开发中，暂未公布具体发售时间。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "卡普空确认新《逆转裁判》游戏正在开发",
+          "url": "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
+          "date": "2026-12-11",
+          "summary": "卡普空在The Game Awards 2026上确认新一部《逆转裁判》（Phoenix Wright）系列作品正在开发中，暂未公布具体发售时间。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "动视确认《辛普森一家：开车撞人》重制版开发商，此前\"已取消\"传闻被否",
+        "url": "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/",
+        "date": "2026-12-11",
+        "summary": "动视正式确认《辛普森一家：开车撞人》重制版的开发商并公布对比截图，推翻此前\"该项目疑似已被取消\"的报道。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "动视确认《辛普森一家：开车撞人》重制版开发商，此前\"已取消\"传闻被否",
+          "url": "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/",
+          "date": "2026-12-11",
+          "summary": "动视正式确认《辛普森一家：开车撞人》重制版的开发商并公布对比截图，推翻此前\"该项目疑似已被取消\"的报道。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "《星球大战：旧共和国武士》重制版预告确认将登陆Xbox与Switch 2",
+        "url": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/",
+        "date": "2026-12-11",
+        "summary": "官方预告片确认《星球大战：旧共和国武士》重制版除PS5外还将登陆Xbox Series与Switch 2，并在Xbox Game Pass首日上线，定档2027年发售。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《星球大战：旧共和国武士》重制版预告确认将登陆Xbox与Switch 2",
+          "url": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/",
+          "date": "2026-12-11",
+          "summary": "官方预告片确认《星球大战：旧共和国武士》重制版除PS5外还将登陆Xbox Series与Switch 2，并在Xbox Game Pass首日上线，定档2027年发售。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "《斯派罗：超越之境》首曝实机演示并公布发售日期",
+        "url": "https://www.videogameschronicle.com/news/spyro-a-realm-beyond-gameplay-shown-for-the-first-time-as-release-date-also-confirmed/",
+        "date": "2026-12-11",
+        "summary": "《斯派罗：超越之境》在The Game Awards 2026上首次展示实机演示画面，并同步公布了具体发售日期。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《斯派罗：超越之境》首曝实机演示并公布发售日期",
+          "url": "https://www.videogameschronicle.com/news/spyro-a-realm-beyond-gameplay-shown-for-the-first-time-as-release-date-also-confirmed/",
+          "date": "2026-12-11",
+          "summary": "《斯派罗：超越之境》在The Game Awards 2026上首次展示实机演示画面，并同步公布了具体发售日期。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《王国之心4》新预告公布万圣节庄园世界与文森特·瓦伦丁",
+        "url": "https://gamesbeat.com/kingdom-hearts-iv-trailer-reveals-haunted-mansion-world-and-vincent-valentine/",
+        "date": "2026-12-11",
+        "summary": "《王国之心4》在The Game Awards 2026发布新预告片，公布以迪士尼\"幽灵庄园\"为原型的新世界，并确认《最终幻想7》角色文森特·瓦伦丁将登场。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《王国之心4》新预告公布万圣节庄园世界与文森特·瓦伦丁",
+          "url": "https://gamesbeat.com/kingdom-hearts-iv-trailer-reveals-haunted-mansion-world-and-vincent-valentine/",
+          "date": "2026-12-11",
+          "summary": "《王国之心4》在The Game Awards 2026发布新预告片，公布以迪士尼\"幽灵庄园\"为原型的新世界，并确认《最终幻想7》角色文森特·瓦伦丁将登场。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《007：第一道光》销量突破500万份",
+        "url": "https://gamesbeat.com/007-first-light-crosses-5m-copies-sold/",
+        "date": "2026-12-11",
+        "summary": "IO Interactive公布旗下间谍动作游戏《007: First Light》全球销量已突破500万份。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《007：第一道光》销量突破500万份",
+          "url": "https://gamesbeat.com/007-first-light-crosses-5m-copies-sold/",
+          "date": "2026-12-11",
+          "summary": "IO Interactive公布旗下间谍动作游戏《007: First Light》全球销量已突破500万份。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "ProbablyMonsters公布新作《Dawnfire》，并在TGA宣传《Nekome: Nazi Hunter》",
+        "url": "https://gamesbeat.com/probablymonsters-unveils-dawnfire-and-promos-nekome-nazi-hunter-at-the-game-awards/",
+        "date": "2026-12-11",
+        "summary": "游戏工作室ProbablyMonsters在The Game Awards 2026上公布奇幻动作RPG新作《Dawnfire》，并同时宣传旗下另一款新作《Nekome: Nazi Hunter》，二者均计划2027年发售。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "ProbablyMonsters公布新作《Dawnfire》，并在TGA宣传《Nekome: Nazi Hunter》",
+          "url": "https://gamesbeat.com/probablymonsters-unveils-dawnfire-and-promos-nekome-nazi-hunter-at-the-game-awards/",
+          "date": "2026-12-11",
+          "summary": "游戏工作室ProbablyMonsters在The Game Awards 2026上公布奇幻动作RPG新作《Dawnfire》，并同时宣传旗下另一款新作《Nekome: Nazi Hunter》，二者均计划2027年发售。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "任天堂《The Duskbloods》推出限定版Switch 2主机、收藏版与amiibo",
+        "url": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/",
+        "date": "2026-12-11",
+        "summary": "任天堂公布《The Duskbloods》限定版Switch 2主机套装、游戏收藏版及配套amiibo周边。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "任天堂《The Duskbloods》推出限定版Switch 2主机、收藏版与amiibo",
+          "url": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/",
+          "date": "2026-12-11",
+          "summary": "任天堂公布《The Duskbloods》限定版Switch 2主机套装、游戏收藏版及配套amiibo周边。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "联合电子游戏从业者工会在The Game Awards现场展示\"游戏从业者权利法案\"",
+        "url": "https://gamesbeat.com/united-videogame-workers-union-members-display-game-workers-bill-of-rights-at-the-game-awards/",
+        "date": "2026-12-11",
+        "summary": "据报道，United Videogame Workers工会成员在The Game Awards 2026现场展示\"游戏从业者权利法案\"，呼吁行业关注裁员与劳工权益议题。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "联合电子游戏从业者工会在The Game Awards现场展示\"游戏从业者权利法案\"",
+          "url": "https://gamesbeat.com/united-videogame-workers-union-members-display-game-workers-bill-of-rights-at-the-game-awards/",
+          "date": "2026-12-11",
+          "summary": "据报道，United Videogame Workers工会成员在The Game Awards 2026现场展示\"游戏从业者权利法案\"，呼吁行业关注裁员与劳工权益议题。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "前《质量效应》制作人Casey Hudson在TGA舞台回应\"拯救质量效应\"请愿活动",
+        "url": "https://www.videogameschronicle.com/news/casey-hudson-calls-out-the-save-mass-effect-campaign-on-the-game-awards-stage/",
+        "date": "2026-12-11",
+        "summary": "前BioWare制作人Casey Hudson在The Game Awards 2026颁奖舞台上公开谈及粉丝发起的\"拯救质量效应\"系列请愿活动。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "前《质量效应》制作人Casey Hudson在TGA舞台回应\"拯救质量效应\"请愿活动",
+          "url": "https://www.videogameschronicle.com/news/casey-hudson-calls-out-the-save-mass-effect-campaign-on-the-game-awards-stage/",
+          "date": "2026-12-11",
+          "summary": "前BioWare制作人Casey Hudson在The Game Awards 2026颁奖舞台上公开谈及粉丝发起的\"拯救质量效应\"系列请愿活动。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

@@ -1,0 +1,210 @@
+{
+  "as_of": "2026-12-12",
+  "cutoff": "2026-12-05",
+  "window_days": 7,
+  "summary": {
+    "input_items": 7,
+    "denied_source": 0,
+    "in_window": 7,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 7,
+    "duplicate_clusters": 0,
+    "section1_count": 2,
+    "section2_count": 5,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 6,
+    "previously_covered_count": 1
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "AMD研究院公布DAGS技术：用冻结扩散变换器改造为可控实时渲染器",
+        "url": "https://gpuopen.com/learn/dags-generative-rendering-research/",
+        "date": "2026-12-07",
+        "summary": "AMD Research在SIGGRAPH Asia 2026技术通讯环节公布DAGS（Disentangled Appearance-and-Geometry Steering）研究成果，以冻结的FLUX.2[klein]扩散变换器为骨干，结合噪声路径追踪帧与G-buffer信息独立控制几何与外观，生成最终画面。官方同时声明该技术仅为研究结果，不代表AMD产品或路线图预告。",
+        "section": 1,
+        "core_facts": [
+          "DAGS由AMD Research提出，在SIGGRAPH Asia 2026技术通讯环节公开，作者将其定义为Disentangled Appearance-and-Geometry Steering",
+          "技术以冻结的FLUX.2[klein]（40亿参数）图像扩散变换器及其文本编码器、VAE为骨干，输入为单采样噪声路径追踪帧及反射率、深度、法线、运动向量等G-buffer",
+          "采用双流设计：几何编码器处理深度/法线，外观编码器处理反射率、噪声帧及由小型循环U-Net估算的粗略光照先验；可训练参数低于1000万且全部位于骨干网络之外",
+          "在9个未见室内测试场景上，相较OIDN去噪器PSNR提升8.6dB、相较RGB↔X扩散渲染器提升10.1dB，画面闪烁分别降低约5倍与8倍",
+          "官方说明该方法尚非实时方案，训练数据限于合成室内场景，未来方向包括扩展到室内以外场景及加强时间稳定性"
+        ],
+        "background": "扩散模型生成的图像虽然逼真，但缺乏渲染器所需的精确可控性与一致性，AMD研究院希望探索以预训练图像扩散模型为基础、在几何与外观两个维度上独立可控的新型生成式渲染路径，作为传统降噪与渲染流程的补充研究方向。",
+        "results": "相关论文与技术细节已在AMD GPUOpen官网公开发布，并在SIGGRAPH Asia 2026技术通讯环节完成学术展示；AMD明确该成果目前仅停留在研究阶段，未进入任何已上市产品或官方路线图。"
+      },
+      "members": [
+        {
+          "title": "AMD研究院公布DAGS技术：用冻结扩散变换器改造为可控实时渲染器",
+          "url": "https://gpuopen.com/learn/dags-generative-rendering-research/",
+          "date": "2026-12-07",
+          "summary": "AMD Research在SIGGRAPH Asia 2026技术通讯环节公布DAGS（Disentangled Appearance-and-Geometry Steering）研究成果，以冻结的FLUX.2[klein]扩散变换器为骨干，结合噪声路径追踪帧与G-buffer信息独立控制几何与外观，生成最终画面。官方同时声明该技术仅为研究结果，不代表AMD产品或路线图预告。",
+          "section": 1,
+          "core_facts": [
+            "DAGS由AMD Research提出，在SIGGRAPH Asia 2026技术通讯环节公开，作者将其定义为Disentangled Appearance-and-Geometry Steering",
+            "技术以冻结的FLUX.2[klein]（40亿参数）图像扩散变换器及其文本编码器、VAE为骨干，输入为单采样噪声路径追踪帧及反射率、深度、法线、运动向量等G-buffer",
+            "采用双流设计：几何编码器处理深度/法线，外观编码器处理反射率、噪声帧及由小型循环U-Net估算的粗略光照先验；可训练参数低于1000万且全部位于骨干网络之外",
+            "在9个未见室内测试场景上，相较OIDN去噪器PSNR提升8.6dB、相较RGB↔X扩散渲染器提升10.1dB，画面闪烁分别降低约5倍与8倍",
+            "官方说明该方法尚非实时方案，训练数据限于合成室内场景，未来方向包括扩展到室内以外场景及加强时间稳定性"
+          ],
+          "background": "扩散模型生成的图像虽然逼真，但缺乏渲染器所需的精确可控性与一致性，AMD研究院希望探索以预训练图像扩散模型为基础、在几何与外观两个维度上独立可控的新型生成式渲染路径，作为传统降噪与渲染流程的补充研究方向。",
+          "results": "相关论文与技术细节已在AMD GPUOpen官网公开发布，并在SIGGRAPH Asia 2026技术通讯环节完成学术展示；AMD明确该成果目前仅停留在研究阶段，未进入任何已上市产品或官方路线图。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "CD Projekt Red证实在开发AI工具提升效率，强调玩家所见内容仍\"由人打造\"",
+        "url": "https://wccftech.com/cd-projekt-red-ai-tools-development-created-by-people-for-people/",
+        "date": "2026-12-09",
+        "summary": "据路透社对CD Projekt Red首席财务官Piotr Nielubowicz的采访（约12月7日见报），该工作室正开发内部AI工具以提升开发效率，但相关工具不会直接面向玩家；他强调剧情、画面、动画与音乐\"由人创作、为人而作\"。报道同时提到公司计划到2027年底将开发团队由约1050人扩充至1300人以上。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "CD Projekt Red证实在开发AI工具提升效率，强调玩家所见内容仍\"由人打造\"",
+          "url": "https://wccftech.com/cd-projekt-red-ai-tools-development-created-by-people-for-people/",
+          "date": "2026-12-09",
+          "summary": "据路透社对CD Projekt Red首席财务官Piotr Nielubowicz的采访（约12月7日见报），该工作室正开发内部AI工具以提升开发效率，但相关工具不会直接面向玩家；他强调剧情、画面、动画与音乐\"由人创作、为人而作\"。报道同时提到公司计划到2027年底将开发团队由约1050人扩充至1300人以上。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "AMD研究院发布AF-NTC技术：为神经纹理压缩补上各向异性过滤",
+        "url": "https://gpuopen.com/learn/af-ntc-anisotropic-filtering-research/",
+        "date": "2026-12-10",
+        "summary": "AMD Research（作者Shin Fujieda、Takahiro Harada）在SIGGRAPH Asia 2026技术通讯环节公布AF-NTC研究，为业界常用的\"特征金字塔\"神经纹理压缩（NTC）方案补上此前缺失的各向异性过滤，以缓解斜视角表面的锯齿问题。该模型仅16.75MB，约为同等三张4K BC7纹理（67MB）大小的25%，在10个测试案例中相较同等大小的各向同性BC7纹理，PSNR提升1.31至7.63dB；官方同样强调这仅为研究成果，非AMD产品组成部分。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "AMD研究院发布AF-NTC技术：为神经纹理压缩补上各向异性过滤",
+          "url": "https://gpuopen.com/learn/af-ntc-anisotropic-filtering-research/",
+          "date": "2026-12-10",
+          "summary": "AMD Research（作者Shin Fujieda、Takahiro Harada）在SIGGRAPH Asia 2026技术通讯环节公布AF-NTC研究，为业界常用的\"特征金字塔\"神经纹理压缩（NTC）方案补上此前缺失的各向异性过滤，以缓解斜视角表面的锯齿问题。该模型仅16.75MB，约为同等三张4K BC7纹理（67MB）大小的25%，在10个测试案例中相较同等大小的各向同性BC7纹理，PSNR提升1.31至7.63dB；官方同样强调这仅为研究成果，非AMD产品组成部分。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Unity展示AI智能体自动化3D资产处理流程，支持Claude Code等工具接入CLI管线",
+        "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
+        "date": "2026-12-11",
+        "summary": "Unity官方博客发文介绍实验性开源项目Unity Industry AI Workflows，内含三个MCP插件（资产管理uam-mcp、资产转换uat-mcp、管线自动化upa-mcp），可与Claude Code、GitHub Copilot等支持MCP/技能协议的智能体协作完成3D资产处理。文章展示了产品配置器、CAD转多级LOD、旧版OpenFlight格式转换（智能体承担约90%工作量，耗时不到12个开发小时）等四个实际案例，并强调应保持人工审核与接管节点、以流水线而非单纯提示词保证结果可预测。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Unity展示AI智能体自动化3D资产处理流程，支持Claude Code等工具接入CLI管线",
+          "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
+          "date": "2026-12-11",
+          "summary": "Unity官方博客发文介绍实验性开源项目Unity Industry AI Workflows，内含三个MCP插件（资产管理uam-mcp、资产转换uat-mcp、管线自动化upa-mcp），可与Claude Code、GitHub Copilot等支持MCP/技能协议的智能体协作完成3D资产处理。文章展示了产品配置器、CAD转多级LOD、旧版OpenFlight格式转换（智能体承担约90%工作量，耗时不到12个开发小时）等四个实际案例，并强调应保持人工审核与接管节点、以流水线而非单纯提示词保证结果可预测。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "《GTA6》配音演员Manni Perez在TGA 2026即兴发言反对游戏业用AI，获现场起立致意",
+        "url": "https://kotaku.com/the-internet-reacts-to-the-game-awards-2026-2001007921",
+        "date": "2026-12-11",
+        "summary": "据体育/电竞记者Rod Breslau在社交媒体发布的内容（被Kotaku收录于The Game Awards 2026当晚报道中），《GTA6》角色Lucia配音演员Manni L. Perez在颁奖典礼上临场脱稿发言，表态反对游戏行业使用AI、支持\"真正的艺术家\"，现场观众随即起立致意。报道将这一反应解读为反映了部分观众对游戏业使用AI的抵触情绪，此事未见官方声明进一步证实细节。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "《GTA6》配音演员Manni Perez在TGA 2026即兴发言反对游戏业用AI，获现场起立致意",
+          "url": "https://kotaku.com/the-internet-reacts-to-the-game-awards-2026-2001007921",
+          "date": "2026-12-11",
+          "summary": "据体育/电竞记者Rod Breslau在社交媒体发布的内容（被Kotaku收录于The Game Awards 2026当晚报道中），《GTA6》角色Lucia配音演员Manni L. Perez在颁奖典礼上临场脱稿发言，表态反对游戏行业使用AI、支持\"真正的艺术家\"，现场观众随即起立致意。报道将这一反应解读为反映了部分观众对游戏业使用AI的抵触情绪，此事未见官方声明进一步证实细节。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯游戏Motus AI亮相SIGGRAPH Asia：角色绑定蒙皮动画全面AI化，绑定耗时降70%",
+        "url": "https://tech.ifeng.com/c/8ygwPr2sLv2",
+        "date": "2026-12-08",
+        "summary": "腾讯游戏Motus AI团队负责人曾子骄在SIGGRAPH Asia 2026（吉隆坡）发表题为《让几何“活”起来》的分享，公布Skeleton Gen AI、General Skinning AI、多模态动作生成、Text-to-Motion及Video-to-Motion V2.0等端到端角色动画AI管线进展。官方数据显示，骨骼绑定耗时降低70%，复杂服装蒙皮由3-5人日缩短至1-4人时，一键蒙皮自动化覆盖超80%工作量，相关技术已在腾讯内外90余款项目落地，团队研究成果MOBIUS、Deep Motion Warping分别被SIGGRAPH 2026、NeurIPS 2026收录。",
+        "section": 1,
+        "core_facts": [
+          "腾讯游戏Motus AI团队负责人曾子骄在2026年12月2日至4日举行的SIGGRAPH Asia 2026上做技术分享，主题为《让几何'活'起来》",
+          "Skeleton Gen AI可为人形/四足角色及头发裙装物理辅助骨骼自动生成骨架，绑定耗时降低70%",
+          "General Skinning AI处理复杂服装、生物与道具蒙皮，耗时由3-5人日缩短至1-4人时，一键蒙皮自动化覆盖超80%工作量",
+          "多模态动作生成支持文本、视频、音频、关键帧输入，输出肢体动作、手势、口型与表情；Video-to-Motion V2.0近期上线，姿态精度与遮挡处理均有提升",
+          "研究成果MOBIUS（统一动作-语言模型，在HumanML3D基准上据称达到SOTA）与Deep Motion Warping（零样本风格迁移）分别被SIGGRAPH 2026、NeurIPS 2026收录",
+          "相关技术已部署于腾讯内外90余个项目及多款头部游戏，团队获腾讯技术突破金奖"
+        ],
+        "background": "传统游戏角色动画制作中，骨骼绑定与蒙皮长期依赖高技能美术人员手工处理，复杂服装与异形生物耗时尤其高昂，是制约内容产能的关键瓶颈。腾讯游戏此前已在渲染（MagicLomix/NDGI）等方向推进AI原生工具链，Motus AI是其在角色动画环节的对应布局，目标是构建从数据、动画管线到实时交互角色的全链路AI能力。",
+        "results": "Motus AI相关工具已在腾讯内部及合作方90余个项目中落地使用，官方公布的绑定与蒙皮效率提升数据（70%、80%以上自动化）已对外公开；团队两项研究成果分别被SIGGRAPH 2026与NeurIPS 2026正式收录，团队本身获得腾讯内部技术突破金奖。下一步方向为低延迟实时动作生成及与Agent状态机集成，指向'实时智能角色'。"
+      },
+      "members": [
+        {
+          "title": "腾讯游戏Motus AI亮相SIGGRAPH Asia：角色绑定蒙皮动画全面AI化，绑定耗时降70%",
+          "url": "https://tech.ifeng.com/c/8ygwPr2sLv2",
+          "date": "2026-12-08",
+          "summary": "腾讯游戏Motus AI团队负责人曾子骄在SIGGRAPH Asia 2026（吉隆坡）发表题为《让几何“活”起来》的分享，公布Skeleton Gen AI、General Skinning AI、多模态动作生成、Text-to-Motion及Video-to-Motion V2.0等端到端角色动画AI管线进展。官方数据显示，骨骼绑定耗时降低70%，复杂服装蒙皮由3-5人日缩短至1-4人时，一键蒙皮自动化覆盖超80%工作量，相关技术已在腾讯内外90余款项目落地，团队研究成果MOBIUS、Deep Motion Warping分别被SIGGRAPH 2026、NeurIPS 2026收录。",
+          "section": 1,
+          "core_facts": [
+            "腾讯游戏Motus AI团队负责人曾子骄在2026年12月2日至4日举行的SIGGRAPH Asia 2026上做技术分享，主题为《让几何'活'起来》",
+            "Skeleton Gen AI可为人形/四足角色及头发裙装物理辅助骨骼自动生成骨架，绑定耗时降低70%",
+            "General Skinning AI处理复杂服装、生物与道具蒙皮，耗时由3-5人日缩短至1-4人时，一键蒙皮自动化覆盖超80%工作量",
+            "多模态动作生成支持文本、视频、音频、关键帧输入，输出肢体动作、手势、口型与表情；Video-to-Motion V2.0近期上线，姿态精度与遮挡处理均有提升",
+            "研究成果MOBIUS（统一动作-语言模型，在HumanML3D基准上据称达到SOTA）与Deep Motion Warping（零样本风格迁移）分别被SIGGRAPH 2026、NeurIPS 2026收录",
+            "相关技术已部署于腾讯内外90余个项目及多款头部游戏，团队获腾讯技术突破金奖"
+          ],
+          "background": "传统游戏角色动画制作中，骨骼绑定与蒙皮长期依赖高技能美术人员手工处理，复杂服装与异形生物耗时尤其高昂，是制约内容产能的关键瓶颈。腾讯游戏此前已在渲染（MagicLomix/NDGI）等方向推进AI原生工具链，Motus AI是其在角色动画环节的对应布局，目标是构建从数据、动画管线到实时交互角色的全链路AI能力。",
+          "results": "Motus AI相关工具已在腾讯内部及合作方90余个项目中落地使用，官方公布的绑定与蒙皮效率提升数据（70%、80%以上自动化）已对外公开；团队两项研究成果分别被SIGGRAPH 2026与NeurIPS 2026正式收录，团队本身获得腾讯内部技术突破金奖。下一步方向为低延迟实时动作生成及与Agent状态机集成，指向'实时智能角色'。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "中国大厂AI游戏创作平台混战：TapTap半年新增AI游戏超4000款，Vibe Coding变现难题待解",
+        "url": "https://m.huxiu.com/article/4912266.html",
+        "date": "2026-12-09",
+        "summary": "虎嗅文章梳理中国大厂AI游戏创作工具布局现状：腾讯已推出爱造、游点灵、造化工坊等多款产品，字节跳动有ICG Studio，网易有「有星匣」，TapTap则有TapTap制造。文章援引数据称，TapTap平台新上架可玩游戏数量从2025年上半年的530款增至2026年上半年的5002款，其中超4000款由AI生成，TapTap制造上线半年玩家数突破1100万；2026年上半年中国小程序游戏收入达316.57亿元，同比增长36.01%，远高于游戏行业整体12.17%的增速。文章同时指出，多数AI生成的轻量应用和工具并未实现商业变现，TapTap已将部分Token成本转由开发者承担。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "中国大厂AI游戏创作平台混战：TapTap半年新增AI游戏超4000款，Vibe Coding变现难题待解",
+          "url": "https://m.huxiu.com/article/4912266.html",
+          "date": "2026-12-09",
+          "summary": "虎嗅文章梳理中国大厂AI游戏创作工具布局现状：腾讯已推出爱造、游点灵、造化工坊等多款产品，字节跳动有ICG Studio，网易有「有星匣」，TapTap则有TapTap制造。文章援引数据称，TapTap平台新上架可玩游戏数量从2025年上半年的530款增至2026年上半年的5002款，其中超4000款由AI生成，TapTap制造上线半年玩家数突破1100万；2026年上半年中国小程序游戏收入达316.57亿元，同比增长36.01%，远高于游戏行业整体12.17%的增速。文章同时指出，多数AI生成的轻量应用和工具并未实现商业变现，TapTap已将部分Token成本转由开发者承担。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

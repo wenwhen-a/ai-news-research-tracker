@@ -1,201 +1,5 @@
 [
  {
-  "title": "育碧否认强制员工使用生成式AI，此前报道称开发者须为不用AI作出说明",
-  "url": "https://www.videogameschronicle.com/news/ubisoft-denies-requiring-developers-to-use-generative-ai/",
-  "date": "2026-11-26",
-  "section": 1,
-  "posted": "2026-11-27"
- },
- {
-  "title": "Epic Games 确认 Unreal Engine 6 将不包含 Blueprints 与 Actor 框架，并用AI将《堡垒之夜》迁移到 Verse",
-  "url": "https://www.gamedeveloper.com/production/epic-games-no-longer-plans-to-include-blueprints-or-actor-gameplay-framework-in-unreal-engine-6",
-  "date": "2026-11-23",
-  "section": 1,
-  "posted": "2026-11-27"
- },
- {
-  "title": "Take-Two 与 Rockstar 出手打击AI\"vibe-coded\"GTA 6 PC移植项目",
-  "url": "https://kotaku.com/attempts-to-vibe-code-pc-ports-of-gta-6-are-being-shut-down-but-it-might-be-too-late-to-put-the-genie-back-in-the-bottle-2001000396",
-  "date": "2026-11-25",
-  "section": 1,
-  "posted": "2026-11-27"
- },
- {
-  "title": "中国大型游戏发行商加码投入AI\"漫剧\"，中小团队被挤出市场",
-  "url": "http://www.chuapp.com/article/291797.html",
-  "date": "2026-11-27",
-  "section": 1,
-  "posted": "2026-11-27"
- },
- {
-  "title": "Krafton 正式发布自研大语言模型「Raon-1 mini」完整版，性能较预览版显著提升",
-  "url": "https://www.invenglobal.com/articles/29095/krafton-officially-launches-in-house-llm-raon-1-mini",
-  "date": "2026-11-24",
-  "section": 1,
-  "posted": "2026-11-27"
- },
- {
-  "title": "Team Ninja（光荣特库摩）称已用AI辅助QA测试，但创意决策\"必须由人来做\"",
-  "url": "https://kotaku.com/team-ninja-ai-qa-difficulty-nioh-wo-long-koei-temco-capcom-2001000539",
-  "date": "2026-11-26",
-  "section": 2,
-  "posted": "2026-11-27"
- },
- {
-  "title": "Atari Homebrew Awards 因AI游戏泛滥宣布停办",
-  "url": "https://kotaku.com/atari-homebrew-awards-canceled-over-torrent-of-ai-games-i-saw-no-path-forward-2001000096",
-  "date": "2026-11-24",
-  "section": 2,
-  "posted": "2026-11-27"
- },
- {
-  "title": "Atari《E.T.》制作人警告AI可能引发\"1983年式\"游戏行业崩溃",
-  "url": "https://kotaku.com/creator-of-infamous-e-t-atari-game-warns-that-ai-could-trigger-another-83-style-crash-2000759257",
-  "date": "2026-11-22",
-  "section": 2,
-  "posted": "2026-11-27"
- },
- {
-  "title": "EA 在《EA Sports FC 27》中加入已故解说员 John Motson 的AI复原解说",
-  "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-john-motson-tribute",
-  "date": "2026-11-25",
-  "section": 2,
-  "posted": "2026-11-27"
- },
- {
-  "title": "Activision 为\"通过玩家语音聊天训练NPC音频反应\"的机器学习系统申请专利",
-  "url": "https://www.gamesindustry.biz/activision-files-patent-for-neural-network-to-train-npcs-from-in-game-voice-chat",
-  "date": "2026-11-23",
-  "section": 2,
-  "posted": "2026-11-27"
- },
- {
-  "title": "赛博朋克模拟游戏《Probably Stolen》销量突破100万，发行商称快速上线帮助甩开AI盗版克隆",
-  "url": "https://www.youxituoluo.com/535090.html",
-  "date": "2026-11-25",
-  "section": 2,
-  "posted": "2026-11-27"
- },
- {
-  "title": "日本成人视觉小说《Muv-Luv Girls Gaiden》因AI翻译拒绝色情内容引发差评",
-  "url": "https://kotaku.com/the-japanese-erotic-visual-novel-thats-filled-with-ais-prudish-refusals-to-translate-explicit-sexual-content-2001000228",
-  "date": "2026-11-25",
-  "section": 2,
-  "posted": "2026-11-27"
- },
- {
-  "title": "GamesBeat对谈投资人Alex Xu：中国文字AI游戏与英国AI角色创作工作室成行业新案例",
-  "url": "https://gamesbeat.com/from-chicken-farms-to-ai-games-alex-xu-and-dean-takahashi-on-the-future-of-gaming/",
-  "date": "2026-11-25",
-  "section": 2,
-  "posted": "2026-11-27"
- },
- {
-  "title": "劳资】Rockstar 英国员工投票大比例反对工会认证",
-  "url": "https://www.pcgamer.com/gaming-industry/rockstar-workers-vote-overwhelmingly-against-union-recognition/",
-  "date": "2026-11-26",
-  "section": 3,
-  "posted": "2026-11-27"
- },
- {
-  "title": "裁员】Marvelous 推出\"提前退休\"计划，拟削减消费者业务部65个职位",
-  "url": "https://www.videogameschronicle.com/news/story-of-seasons-and-rune-factory-developer-marvelous-is-offering-early-retirement-as-it-tries-to-cut-65-jobs/",
-  "date": "2026-11-27",
-  "section": 3,
-  "posted": "2026-11-27"
- },
- {
-  "title": "据报道】《辛普森一家：开车撞人》重制版疑似已被取消",
-  "url": "https://www.videogameschronicle.com/news/the-simpsons-hit-run-remake-may-have-been-cancelled-as-developer-drops-hints-they-were-working-on-it/",
-  "date": "2026-11-27",
-  "section": 3,
-  "posted": "2026-11-27"
- },
- {
-  "title": "GTA6】Lucia配音演员Manni L. Perez感谢玩家，称自己为该作工作了\"近十年\"",
-  "url": "https://www.videogameschronicle.com/news/lucia-actress-manni-l-perez-claims-she-worked-on-gta-6-for-almost-a-decade/",
-  "date": "2026-11-26",
-  "section": 3,
-  "posted": "2026-11-27"
- },
- {
-  "title": "GTA6】Rockstar邀请GT系列老将参与调校《GTA 6》车辆物理",
-  "url": "https://www.pushsquare.com/news/2026/11/gta-6s-car-physics-were-tuned-by-a-gran-turismo-pro",
-  "date": "2026-11-27",
-  "section": 3,
-  "posted": "2026-11-27"
- },
- {
-  "title": "创作者经济】UGC平台Melon的Sandbox创作者分成2026年同比增长102%，达137万美元",
-  "url": "https://www.pocketgamer.biz/melon-sandbox-creator-payouts-rise-102-to-137m-in-2026/",
-  "date": "2026-11-27",
-  "section": 3,
-  "posted": "2026-11-27"
- },
- {
-  "title": "版权】Roblox与英国词曲版权组织PRS for Music签署音乐授权协议",
-  "url": "https://www.pocketgamer.biz/roblox-signs-music-licensing-agreement-with-prs-for-music/",
-  "date": "2026-11-26",
-  "section": 3,
-  "posted": "2026-11-27"
- },
- {
-  "title": "财务】PocketGamer.biz解析游戏发行商2026年第三季度直接面向消费者（D2C）收入情况",
-  "url": "https://www.pocketgamer.biz/revealed-how-much-direct-to-consumer-revenue-games-publishers-really-made-in-q3-2026/",
-  "date": "2026-11-27",
-  "section": 3,
-  "posted": "2026-11-27"
- },
- {
-  "title": "技术】《War World Heroes》完成逾1亿玩家账号合并并重构匹配系统",
-  "url": "https://www.pocketgamer.biz/how-world-war-heroes-merged-100m-player-accounts-and-reshaped-matchmaking/",
-  "date": "2026-11-26",
-  "section": 3,
-  "posted": "2026-11-27"
- },
- {
-  "title": "《空洞骑士：丝之歌》免费扩展内容\"Sea of Sorrow\"定档12月11日上线",
-  "url": "https://www.gematsu.com/2026/11/hollow-knight-silksong-free-expansion-sea-of-sorrow-launches-december-11",
-  "date": "2026-11-27",
-  "section": 3,
-  "posted": "2026-11-27"
- },
- {
-  "title": "电竞】中国队伍LVG以3-2战胜对手，晋级CS2 PGL Major新加坡站第二阶段",
-  "url": "https://www.ithome.com/1/033/535.htm",
-  "date": "2026-11-27",
-  "section": 3,
-  "posted": "2026-11-27"
- },
- {
-  "title": "据报道】索尼申请新专利，设想在手柄上加入可切换画质/帧率模式的按键",
-  "url": "https://www.ithome.com/1/033/351.htm",
-  "date": "2026-11-27",
-  "section": 3,
-  "posted": "2026-11-27"
- },
- {
-  "title": "据报道】AMD推出新Vulkan扩展技术，宣称可将光线追踪游戏显存占用降低最多约92%",
-  "url": "https://www.ithome.com/1/033/178.htm",
-  "date": "2026-11-27",
-  "section": 3,
-  "posted": "2026-11-27"
- },
- {
-  "title": "据报道】209GB《GTA 6》泄露PC版文件外流后，玩家社区竞相推进非官方移植，部分场景解锁60帧",
-  "url": "https://www.ithome.com/1/033/173.htm",
-  "date": "2026-11-27",
-  "section": 3,
-  "posted": "2026-11-27"
- },
- {
-  "title": "Unity CEO 与分析师 Eric Seufert 将于PGC London大会同台探讨移动游戏AI增长机遇",
-  "url": "https://www.pocketgamer.biz/unity-ceo-matt-bromberg-and-eric-seufert-to-talk-ai-discovery-and-growth-at-pgc-london/",
-  "date": "2026-11-24",
-  "section": 2,
-  "posted": "2026-11-27"
- },
- {
   "title": "据分析机构估算，《GTA6》累计销量已超4490万份",
   "url": "https://www.chuapp.com/article/291796.html",
   "date": "2026-11-28",
@@ -1734,5 +1538,166 @@
   "date": "2026-12-10",
   "section": 3,
   "posted": "2026-12-11"
+ },
+ {
+  "title": "腾讯游戏Motus AI亮相SIGGRAPH Asia：角色绑定蒙皮动画全面AI化，绑定耗时降70%",
+  "url": "https://tech.ifeng.com/c/8ygwPr2sLv2",
+  "date": "2026-12-08",
+  "section": 1,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "AMD研究院公布DAGS技术：用冻结扩散变换器改造为可控实时渲染器",
+  "url": "https://gpuopen.com/learn/dags-generative-rendering-research/",
+  "date": "2026-12-07",
+  "section": 1,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "CD Projekt Red证实在开发AI工具提升效率，强调玩家所见内容仍\"由人打造\"",
+  "url": "https://wccftech.com/cd-projekt-red-ai-tools-development-created-by-people-for-people/",
+  "date": "2026-12-09",
+  "section": 2,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "AMD研究院发布AF-NTC技术：为神经纹理压缩补上各向异性过滤",
+  "url": "https://gpuopen.com/learn/af-ntc-anisotropic-filtering-research/",
+  "date": "2026-12-10",
+  "section": 2,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "Unity展示AI智能体自动化3D资产处理流程，支持Claude Code等工具接入CLI管线",
+  "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
+  "date": "2026-12-11",
+  "section": 2,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "中国大厂AI游戏创作平台混战：TapTap半年新增AI游戏超4000款，Vibe Coding变现难题待解",
+  "url": "https://m.huxiu.com/article/4912266.html",
+  "date": "2026-12-09",
+  "section": 2,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "《GTA6》配音演员Manni Perez在TGA 2026即兴发言反对游戏业用AI，获现场起立致意",
+  "url": "https://kotaku.com/the-internet-reacts-to-the-game-awards-2026-2001007921",
+  "date": "2026-12-11",
+  "section": 2,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "腾讯再向育碧注资4.48亿欧元，Vantage Studios持股比例升至29.56%",
+  "url": "https://www.pocketgamer.biz/tencent-invests-another-448-million-into-assassins-creed-maker-ubisoft/",
+  "date": "2026-12-11",
+  "section": 3,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "《糖果粉碎传奇》开发商Moon Active今年第三次裁员，约200人受影响",
+  "url": "https://www.pocketgamer.biz/coin-master-developer-moon-active-to-lay-off-200-staff/",
+  "date": "2026-12-11",
+  "section": 3,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "FromSoftware公布新作《装甲核心：囚徒的守夜》",
+  "url": "https://www.videogameschronicle.com/news/fromsoftware-reveals-its-next-game-armored-core-prisoners-vigil/",
+  "date": "2026-12-11",
+  "section": 3,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "《生化奇兵》制作人Ken Levine新作《Judas》预告片回归",
+  "url": "https://www.videogameschronicle.com/news/judas-the-next-game-from-bioshock-creator-ken-levine-has-returned-with-a-trailer/",
+  "date": "2026-12-11",
+  "section": 3,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "Hazelight新作《双人成行2》在The Game Awards公布",
+  "url": "https://www.videogameschronicle.com/news/it-takes-another-two-announced-at-the-game-awards/",
+  "date": "2026-12-11",
+  "section": 3,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "NetherRealm公布《不义联盟3》，定档2027年4月发售",
+  "url": "https://www.videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date/",
+  "date": "2026-12-11",
+  "section": 3,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "卡普空确认新《逆转裁判》游戏正在开发",
+  "url": "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
+  "date": "2026-12-11",
+  "section": 3,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "动视确认《辛普森一家：开车撞人》重制版开发商，此前\"已取消\"传闻被否",
+  "url": "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/",
+  "date": "2026-12-11",
+  "section": 3,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "《星球大战：旧共和国武士》重制版预告确认将登陆Xbox与Switch 2",
+  "url": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/",
+  "date": "2026-12-11",
+  "section": 3,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "《斯派罗：超越之境》首曝实机演示并公布发售日期",
+  "url": "https://www.videogameschronicle.com/news/spyro-a-realm-beyond-gameplay-shown-for-the-first-time-as-release-date-also-confirmed/",
+  "date": "2026-12-11",
+  "section": 3,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "《王国之心4》新预告公布万圣节庄园世界与文森特·瓦伦丁",
+  "url": "https://gamesbeat.com/kingdom-hearts-iv-trailer-reveals-haunted-mansion-world-and-vincent-valentine/",
+  "date": "2026-12-11",
+  "section": 3,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "《007：第一道光》销量突破500万份",
+  "url": "https://gamesbeat.com/007-first-light-crosses-5m-copies-sold/",
+  "date": "2026-12-11",
+  "section": 3,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "ProbablyMonsters公布新作《Dawnfire》，并在TGA宣传《Nekome: Nazi Hunter》",
+  "url": "https://gamesbeat.com/probablymonsters-unveils-dawnfire-and-promos-nekome-nazi-hunter-at-the-game-awards/",
+  "date": "2026-12-11",
+  "section": 3,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "任天堂《The Duskbloods》推出限定版Switch 2主机、收藏版与amiibo",
+  "url": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/",
+  "date": "2026-12-11",
+  "section": 3,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "联合电子游戏从业者工会在The Game Awards现场展示\"游戏从业者权利法案\"",
+  "url": "https://gamesbeat.com/united-videogame-workers-union-members-display-game-workers-bill-of-rights-at-the-game-awards/",
+  "date": "2026-12-11",
+  "section": 3,
+  "posted": "2026-12-12"
+ },
+ {
+  "title": "前《质量效应》制作人Casey Hudson在TGA舞台回应\"拯救质量效应\"请愿活动",
+  "url": "https://www.videogameschronicle.com/news/casey-hudson-calls-out-the-save-mass-effect-campaign-on-the-game-awards-stage/",
+  "date": "2026-12-11",
+  "section": 3,
+  "posted": "2026-12-12"
  }
 ]
