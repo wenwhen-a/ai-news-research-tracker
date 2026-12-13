@@ -1,0 +1,526 @@
+{
+  "as_of": "2026-12-13",
+  "cutoff": "2026-12-06",
+  "window_days": 7,
+  "summary": {
+    "input_items": 13,
+    "denied_source": 0,
+    "in_window": 13,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 13,
+    "duplicate_clusters": 0,
+    "section1_count": 3,
+    "section2_count": 10,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 5,
+    "previously_covered_count": 8
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Epic Games ships Unreal Engine 5.9 with built-in AI agent tools (Unreal Assistant, Unreal Canvas, Unreal MCP)",
+        "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-release-notes",
+        "date": "2026-12-10",
+        "summary": "Epic Games officially released Unreal Engine 5.9 on December 10, 2026, adding a suite of experimental AI-agent features: Unreal Assistant connects external coding agents (Claude Code, Codex, Cursor, OpenCode) to the editor via the Agent Client Protocol, Unreal Canvas is a generative workspace for AI-made images/3D meshes/video, and Unreal MCP (Model Context Protocol server) lets agents directly read and change project data (source control, World Partition, profiling, MetaSounds). The release also expands Python scripting coverage and adds experimental browser (WebAssembly/WebGPU) builds.",
+        "section": 1,
+        "facts": [
+          "Unreal Engine 5.9 became officially available on December 10, 2026, downloadable via Epic Games Launcher, GitHub, and the Linux distribution page.",
+          "Unreal Assistant (Experimental) connects external agents - Claude Code, Codex, Cursor, OpenCode - to the editor over the Agent Client Protocol; the mode is off by default and enabled in Editor Preferences.",
+          "Unreal Canvas (Experimental) is a card-based generative workspace, usable inside the editor or as a standalone web app, that creates images, video, and 3D meshes with AI using the developer's own model-provider API keys; Epic explicitly does not supply or subsidize the models or agents.",
+          "Unreal MCP ships with the editor and gained new production toolsets that let agents read and change project data (source control, World Partition, input, navigation, MetaSounds) instead of only describing it; a related Unreal Insights MCP server lets AI clients start/stop performance traces.",
+          "Fab Agent API and MCP let an agent search Epic's Fab asset marketplace and pull assets directly into a project.",
+          "Python scripting now covers far more editor-UI tasks across engine domains, and the same functions are callable by AI agents through Unreal MCP; Epic also said every stage of MetaHuman Animator can now be run by an AI agent or a Python script.",
+          "The release adds experimental support for building and running Unreal projects in a web browser via WebAssembly and WebGPU (code-based projects only for now).",
+          "An earlier Unreal Engine 5.9 MegaJam preview build (reported Nov. 9, 2026) was described by Epic as its first release built primarily through agentic workflows, with a small team directing AI agents that wrote the code for the new web platform in about a week."
+        ],
+        "why": [
+          "Epic has been steadily pushing generative-AI and agentic-coding integration into Unreal Engine since mid-2026 (the UE6 roadmap unveiled in June 2026 promised built-in Claude/Gemini model integration), and 5.9 is the first shipping release that puts agent-connectivity (MCP, Unreal Assistant) directly into developers' hands rather than as a future promise.",
+          "The move reflects a broader industry trend of engine makers treating AI coding/content agents as first-class editor citizens rather than external plugins, competing with similar moves at Unity and NVIDIA's ACE/Omniverse tooling."
+        ],
+        "results": [
+          "Developers can now use mainstream coding agents (Claude Code, Codex, Cursor, OpenCode) natively inside the Unreal Editor to automate rendering, debugging, profiling, level creation, and asset sourcing from Fab.",
+          "Unreal Canvas gives artists an in-editor/standalone generative-AI content tool gated behind developers bringing their own model API keys, avoiding Epic directly supplying generative models.",
+          "The release is widely seen (per trade press) as a transitional step toward Unreal Engine 6, expected to enter early access around 2027 with deeper native AI-model integration."
+        ]
+      },
+      "members": [
+        {
+          "title": "Epic Games ships Unreal Engine 5.9 with built-in AI agent tools (Unreal Assistant, Unreal Canvas, Unreal MCP)",
+          "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-release-notes",
+          "date": "2026-12-10",
+          "summary": "Epic Games officially released Unreal Engine 5.9 on December 10, 2026, adding a suite of experimental AI-agent features: Unreal Assistant connects external coding agents (Claude Code, Codex, Cursor, OpenCode) to the editor via the Agent Client Protocol, Unreal Canvas is a generative workspace for AI-made images/3D meshes/video, and Unreal MCP (Model Context Protocol server) lets agents directly read and change project data (source control, World Partition, profiling, MetaSounds). The release also expands Python scripting coverage and adds experimental browser (WebAssembly/WebGPU) builds.",
+          "section": 1,
+          "facts": [
+            "Unreal Engine 5.9 became officially available on December 10, 2026, downloadable via Epic Games Launcher, GitHub, and the Linux distribution page.",
+            "Unreal Assistant (Experimental) connects external agents - Claude Code, Codex, Cursor, OpenCode - to the editor over the Agent Client Protocol; the mode is off by default and enabled in Editor Preferences.",
+            "Unreal Canvas (Experimental) is a card-based generative workspace, usable inside the editor or as a standalone web app, that creates images, video, and 3D meshes with AI using the developer's own model-provider API keys; Epic explicitly does not supply or subsidize the models or agents.",
+            "Unreal MCP ships with the editor and gained new production toolsets that let agents read and change project data (source control, World Partition, input, navigation, MetaSounds) instead of only describing it; a related Unreal Insights MCP server lets AI clients start/stop performance traces.",
+            "Fab Agent API and MCP let an agent search Epic's Fab asset marketplace and pull assets directly into a project.",
+            "Python scripting now covers far more editor-UI tasks across engine domains, and the same functions are callable by AI agents through Unreal MCP; Epic also said every stage of MetaHuman Animator can now be run by an AI agent or a Python script.",
+            "The release adds experimental support for building and running Unreal projects in a web browser via WebAssembly and WebGPU (code-based projects only for now).",
+            "An earlier Unreal Engine 5.9 MegaJam preview build (reported Nov. 9, 2026) was described by Epic as its first release built primarily through agentic workflows, with a small team directing AI agents that wrote the code for the new web platform in about a week."
+          ],
+          "why": [
+            "Epic has been steadily pushing generative-AI and agentic-coding integration into Unreal Engine since mid-2026 (the UE6 roadmap unveiled in June 2026 promised built-in Claude/Gemini model integration), and 5.9 is the first shipping release that puts agent-connectivity (MCP, Unreal Assistant) directly into developers' hands rather than as a future promise.",
+            "The move reflects a broader industry trend of engine makers treating AI coding/content agents as first-class editor citizens rather than external plugins, competing with similar moves at Unity and NVIDIA's ACE/Omniverse tooling."
+          ],
+          "results": [
+            "Developers can now use mainstream coding agents (Claude Code, Codex, Cursor, OpenCode) natively inside the Unreal Editor to automate rendering, debugging, profiling, level creation, and asset sourcing from Fab.",
+            "Unreal Canvas gives artists an in-editor/standalone generative-AI content tool gated behind developers bringing their own model API keys, avoiding Epic directly supplying generative models.",
+            "The release is widely seen (per trade press) as a transitional step toward Unreal Engine 6, expected to enter early access around 2027 with deeper native AI-model integration."
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "NVIDIA ties DLSS 5 neural rendering and RTX tech to The Game Awards 2026 winners and new PC releases",
+        "url": "https://www.nvidia.com/en-au/geforce/news/atomic-heart-the-cube-exodus-demo-geforce-rtx-geforce-now-rtx-spark-dlss/",
+        "date": "2026-12-10",
+        "summary": "NVIDIA announced that 28 of The Game Awards 2026's nominated titles (including all four PC-available Game of the Year nominees) were enhanced by GeForce RTX technologies, with six RTX-enhanced winners named; Atomic Heart: The CUBE will ship with full DLSS 5 3D-Guided Neural Rendering, a free EXODUS demo with DLSS Super Resolution went live, and Path of Exile 2's December 11 full release adds day-one DLSS Super Resolution and NVIDIA Reflex.",
+        "section": 2,
+        "facts": [
+          "NVIDIA says 28 nominated titles at The Game Awards 2026 (Dec. 10) were enhanced/accelerated by GeForce RTX technologies, including all four PC-available Game of the Year nominees.",
+          "Six RTX-enhanced games won awards: Phantom Blade Zero (Best Action Game), STAR WARS: Galactic Racer (Best Sports/Racing Game), The Witcher 3: Wild Hunt Remastered (Best Ongoing Game), The Blood of Dawnwalker (Best RPG), Crimson Desert Enhanced (Best Community Support), and The Witcher 4 (Most Anticipated Game).",
+          "Mundfish's Atomic Heart: The CUBE will add the full DLSS suite plus DLSS 5 with 3D-Guided Neural Rendering on RTX 50 Series, GeForce NOW, and RTX Spark.",
+          "A free public EXODUS demo (Archetype Entertainment/Wizards of the Coast) launched on Steam and Epic Games Store with DLSS Super Resolution support; the full game releases April 7, 2027.",
+          "Path of Exile 2's full 1.0 release on December 11, 2026 ships with day-one DLSS Super Resolution, DLAA, and NVIDIA Reflex (claimed up to 57% latency reduction), with GeForce NOW Ultimate members able to stream it at RTX 5080-class power."
+        ],
+        "why": [],
+        "results": []
+      },
+      "members": [
+        {
+          "title": "NVIDIA ties DLSS 5 neural rendering and RTX tech to The Game Awards 2026 winners and new PC releases",
+          "url": "https://www.nvidia.com/en-au/geforce/news/atomic-heart-the-cube-exodus-demo-geforce-rtx-geforce-now-rtx-spark-dlss/",
+          "date": "2026-12-10",
+          "summary": "NVIDIA announced that 28 of The Game Awards 2026's nominated titles (including all four PC-available Game of the Year nominees) were enhanced by GeForce RTX technologies, with six RTX-enhanced winners named; Atomic Heart: The CUBE will ship with full DLSS 5 3D-Guided Neural Rendering, a free EXODUS demo with DLSS Super Resolution went live, and Path of Exile 2's December 11 full release adds day-one DLSS Super Resolution and NVIDIA Reflex.",
+          "section": 2,
+          "facts": [
+            "NVIDIA says 28 nominated titles at The Game Awards 2026 (Dec. 10) were enhanced/accelerated by GeForce RTX technologies, including all four PC-available Game of the Year nominees.",
+            "Six RTX-enhanced games won awards: Phantom Blade Zero (Best Action Game), STAR WARS: Galactic Racer (Best Sports/Racing Game), The Witcher 3: Wild Hunt Remastered (Best Ongoing Game), The Blood of Dawnwalker (Best RPG), Crimson Desert Enhanced (Best Community Support), and The Witcher 4 (Most Anticipated Game).",
+            "Mundfish's Atomic Heart: The CUBE will add the full DLSS suite plus DLSS 5 with 3D-Guided Neural Rendering on RTX 50 Series, GeForce NOW, and RTX Spark.",
+            "A free public EXODUS demo (Archetype Entertainment/Wizards of the Coast) launched on Steam and Epic Games Store with DLSS Super Resolution support; the full game releases April 7, 2027.",
+            "Path of Exile 2's full 1.0 release on December 11, 2026 ships with day-one DLSS Super Resolution, DLAA, and NVIDIA Reflex (claimed up to 57% latency reduction), with GeForce NOW Ultimate members able to stream it at RTX 5080-class power."
+          ],
+          "why": [],
+          "results": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "CD Projekt RED confirms it is building internal AI efficiency tools, says player-facing content stays human-made",
+        "url": "https://techpowerup.com/355656/cd-projekt-red-confirms-ai-adoption-to-cut-development-timelines-and-has-no-more-cyberpunk-2077-expansions-planned",
+        "date": "2026-12-09",
+        "summary": "In a Reuters interview published around December 9-10, 2026, CD Projekt CFO Piotr Nielubowicz said the studio is developing its own AI-based tools to speed up development efficiency, but that none of them will be player-facing: storyline, graphics, animation and music will continue to be made by people. The studio also confirmed plans to grow its development headcount from 1,050 to 1,300 by the end of 2027 and no further Cyberpunk 2077 expansions are planned.",
+        "section": 2,
+        "facts": [
+          "CD Projekt CFO Piotr Nielubowicz told Reuters the studio is building internal AI tools aimed purely at development efficiency, not generating player-facing content.",
+          "Nielubowicz: 'Essentially everything the player sees and experiences, that is, the storyline, graphics, animations and music, is created by people for people.'",
+          "The studio did not specify whether the tools use generative AI or name specific tasks they will handle.",
+          "CD Projekt plans to grow its development headcount from roughly 1,050 to 1,300 by the end of 2027, about a 20% increase.",
+          "No further Cyberpunk 2077 expansions are currently planned, and the company reiterated it has no interest in being acquired."
+        ],
+        "why": [],
+        "results": []
+      },
+      "members": [
+        {
+          "title": "CD Projekt RED confirms it is building internal AI efficiency tools, says player-facing content stays human-made",
+          "url": "https://techpowerup.com/355656/cd-projekt-red-confirms-ai-adoption-to-cut-development-timelines-and-has-no-more-cyberpunk-2077-expansions-planned",
+          "date": "2026-12-09",
+          "summary": "In a Reuters interview published around December 9-10, 2026, CD Projekt CFO Piotr Nielubowicz said the studio is developing its own AI-based tools to speed up development efficiency, but that none of them will be player-facing: storyline, graphics, animation and music will continue to be made by people. The studio also confirmed plans to grow its development headcount from 1,050 to 1,300 by the end of 2027 and no further Cyberpunk 2077 expansions are planned.",
+          "section": 2,
+          "facts": [
+            "CD Projekt CFO Piotr Nielubowicz told Reuters the studio is building internal AI tools aimed purely at development efficiency, not generating player-facing content.",
+            "Nielubowicz: 'Essentially everything the player sees and experiences, that is, the storyline, graphics, animations and music, is created by people for people.'",
+            "The studio did not specify whether the tools use generative AI or name specific tasks they will handle.",
+            "CD Projekt plans to grow its development headcount from roughly 1,050 to 1,300 by the end of 2027, about a 20% increase.",
+            "No further Cyberpunk 2077 expansions are currently planned, and the company reiterated it has no interest in being acquired."
+          ],
+          "why": [],
+          "results": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "EA's AI-generated-content disclosure for Marvel's Iron Man disappears from Steam, then reappears unexplained",
+        "url": "https://techpowerup.com/355565/marvels-iron-man-steam-page-says-generative-ai-may-have-been-used",
+        "date": "2026-12-07",
+        "summary": "A Steam AI-disclosure notice on EA's upcoming Marvel's Iron Man stating generative AI 'may have been used' in development appeared around December 7, 2026, was removed roughly an hour later, and then returned unchanged about a day later with no explanation from EA. The wording mirrors EA's standard boilerplate AI disclosure used on other EA titles like EA Sports FC 27 and Madden NFL 27, and neither EA nor Steam has clarified what, if anything, in the game actually used generative AI.",
+        "section": 2,
+        "facts": [
+          "The Steam store listing for Marvel's Iron Man carried an AI disclosure saying generative AI 'may have been used' in the game's development.",
+          "The disclosure was removed from the Steam page about an hour after being reported on December 7, 2026, then reappeared roughly a day later, worded identically.",
+          "The disclosure language matches EA's standard template used across other EA Steam listings, including EA Sports FC 27 and Madden NFL 27.",
+          "Neither EA nor Valve has explained which parts of the game (if any) used generative AI, or why the disclosure was briefly pulled.",
+          "Marvel's Iron Man is expected in 2027; EA has scheduled a dedicated 'Iron Man Direct' showcase for January 20, 2027."
+        ],
+        "why": [],
+        "results": []
+      },
+      "members": [
+        {
+          "title": "EA's AI-generated-content disclosure for Marvel's Iron Man disappears from Steam, then reappears unexplained",
+          "url": "https://techpowerup.com/355565/marvels-iron-man-steam-page-says-generative-ai-may-have-been-used",
+          "date": "2026-12-07",
+          "summary": "A Steam AI-disclosure notice on EA's upcoming Marvel's Iron Man stating generative AI 'may have been used' in development appeared around December 7, 2026, was removed roughly an hour later, and then returned unchanged about a day later with no explanation from EA. The wording mirrors EA's standard boilerplate AI disclosure used on other EA titles like EA Sports FC 27 and Madden NFL 27, and neither EA nor Steam has clarified what, if anything, in the game actually used generative AI.",
+          "section": 2,
+          "facts": [
+            "The Steam store listing for Marvel's Iron Man carried an AI disclosure saying generative AI 'may have been used' in the game's development.",
+            "The disclosure was removed from the Steam page about an hour after being reported on December 7, 2026, then reappeared roughly a day later, worded identically.",
+            "The disclosure language matches EA's standard template used across other EA Steam listings, including EA Sports FC 27 and Madden NFL 27.",
+            "Neither EA nor Valve has explained which parts of the game (if any) used generative AI, or why the disclosure was briefly pulled.",
+            "Marvel's Iron Man is expected in 2027; EA has scheduled a dedicated 'Iron Man Direct' showcase for January 20, 2027."
+          ],
+          "why": [],
+          "results": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Players discover a hidden anti-AI message in Ubisoft's Rayman Legends: Retold",
+        "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+        "date": "2026-12-08",
+        "summary": "Players found that a secret developer-recorded speech can be unlocked in Ubisoft's Rayman Legends: Retold via an 18-input cheat code that triggers the game's accessibility narrator, reading a message that argues AI 'cannot match the love, soul and passion' developers put into games and criticizes the end of remote work. The message is read as a jab at Ubisoft's increasing embrace of generative AI, including its new Motherbrain studio dedicated to AI-for-gameplay R&D.",
+        "section": 2,
+        "facts": [
+          "The hidden audio message was first publicized around December 7-8, 2026, after Twitter user Got4n posted a video of an 18-input cheat code unlocking it via the game's on-screen-text narration/accessibility setting.",
+          "It works on PlayStation 5 and PC versions; whether it works on Xbox or Switch 2 versions is unconfirmed.",
+          "The message states: 'Devs are people and, without devs, there are no games,' arguing AI cannot match the 'love, soul, and passion' people put into games, and also criticizes decisions ending remote work.",
+          "Ubisoft has not publicly commented on the message or confirmed who recorded it or whether it will be removed.",
+          "The message is widely read as a critique of Ubisoft's AI strategy, including its recently formed Motherbrain studio, which is focused on 'AI for gameplay' and supporting Ubisoft's other studios."
+        ],
+        "why": [],
+        "results": []
+      },
+      "members": [
+        {
+          "title": "Players discover a hidden anti-AI message in Ubisoft's Rayman Legends: Retold",
+          "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+          "date": "2026-12-08",
+          "summary": "Players found that a secret developer-recorded speech can be unlocked in Ubisoft's Rayman Legends: Retold via an 18-input cheat code that triggers the game's accessibility narrator, reading a message that argues AI 'cannot match the love, soul and passion' developers put into games and criticizes the end of remote work. The message is read as a jab at Ubisoft's increasing embrace of generative AI, including its new Motherbrain studio dedicated to AI-for-gameplay R&D.",
+          "section": 2,
+          "facts": [
+            "The hidden audio message was first publicized around December 7-8, 2026, after Twitter user Got4n posted a video of an 18-input cheat code unlocking it via the game's on-screen-text narration/accessibility setting.",
+            "It works on PlayStation 5 and PC versions; whether it works on Xbox or Switch 2 versions is unconfirmed.",
+            "The message states: 'Devs are people and, without devs, there are no games,' arguing AI cannot match the 'love, soul, and passion' people put into games, and also criticizes decisions ending remote work.",
+            "Ubisoft has not publicly commented on the message or confirmed who recorded it or whether it will be removed.",
+            "The message is widely read as a critique of Ubisoft's AI strategy, including its recently formed Motherbrain studio, which is focused on 'AI for gameplay' and supporting Ubisoft's other studios."
+          ],
+          "why": [],
+          "results": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "PlayStation Studios CTO warns ballooning AAA budgets are 'dangerous', points to AI as an efficiency lever",
+        "url": "https://pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry",
+        "date": "2026-12-10",
+        "summary": "PlayStation Studios CTO Luis Villegas said in a Globant Converge interview published December 10, 2026 that some first-party projects now cost around $200 million or more, calling the trend 'dangerous' for the industry if too many such bets fail, while framing AI tools (e.g., for summarizing project changes and automating repetitive tasks) as a way to boost output rather than cut headcount, echoing PlayStation CEO Hideaki Nishino's earlier stance that AI should 'augment' rather than replace developers.",
+        "section": 2,
+        "facts": [
+          "PlayStation Studios CTO Luis Villegas said some PlayStation first-party projects now run roughly $200 million or more in budget.",
+          "Villegas called the scale of such budgets 'dangerous' for the industry, warning that if enough big-budget bets fail, studios become 'too big to fail.'",
+          "He said Sony is trying to keep project budgets smaller going forward, without giving a specific numeric target.",
+          "He framed AI as a tool to remove repetitive tasks and speed iteration (e.g., AI that summarizes what has changed in a project since a reviewer last checked it), not as a cost-cutting replacement for staff.",
+          "His comments echo PlayStation CEO Hideaki Nishino's prior statements that PlayStation Studios already uses AI for QA, 3D modeling/animation, and software-engineering productivity, while insisting AI should augment rather than replace developers."
+        ],
+        "why": [],
+        "results": []
+      },
+      "members": [
+        {
+          "title": "PlayStation Studios CTO warns ballooning AAA budgets are 'dangerous', points to AI as an efficiency lever",
+          "url": "https://pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry",
+          "date": "2026-12-10",
+          "summary": "PlayStation Studios CTO Luis Villegas said in a Globant Converge interview published December 10, 2026 that some first-party projects now cost around $200 million or more, calling the trend 'dangerous' for the industry if too many such bets fail, while framing AI tools (e.g., for summarizing project changes and automating repetitive tasks) as a way to boost output rather than cut headcount, echoing PlayStation CEO Hideaki Nishino's earlier stance that AI should 'augment' rather than replace developers.",
+          "section": 2,
+          "facts": [
+            "PlayStation Studios CTO Luis Villegas said some PlayStation first-party projects now run roughly $200 million or more in budget.",
+            "Villegas called the scale of such budgets 'dangerous' for the industry, warning that if enough big-budget bets fail, studios become 'too big to fail.'",
+            "He said Sony is trying to keep project budgets smaller going forward, without giving a specific numeric target.",
+            "He framed AI as a tool to remove repetitive tasks and speed iteration (e.g., AI that summarizes what has changed in a project since a reviewer last checked it), not as a cost-cutting replacement for staff.",
+            "His comments echo PlayStation CEO Hideaki Nishino's prior statements that PlayStation Studios already uses AI for QA, 3D modeling/animation, and software-engineering productivity, while insisting AI should augment rather than replace developers."
+          ],
+          "why": [],
+          "results": []
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Tencent's LightSpeed Studios launches Kubee, an AI-native game creation and social-play platform",
+        "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+        "date": "2026-12-10",
+        "summary": "LightSpeed Studios, a Tencent Games subsidiary, launched Kubee, a platform for creating, publishing and socially playing AI-generated games, built around its proprietary ForgeaX AI engine that supports more than 100 genres. The platform launched globally on desktop web (mobile apps to follow) and lets players remix published games when the original creator enables remix permissions.",
+        "section": 1,
+        "facts": [
+          "LightSpeed Studios (a subsidiary of Tencent Games) launched Kubee on December 10, 2026, globally on desktop web, with iOS/Android apps to follow later.",
+          "Kubee combines a web/mobile app, the proprietary ForgeaX AI game engine, and a 'Kubee Plugin' that connects external AI tools to the platform.",
+          "ForgeaX uses AI to interpret game-design intent and supports more than 100 genres (action RPGs, racing, multiplayer arenas, interactive stories), using a TypeScript-based architecture with automated playtesting and diagnostics before games go live.",
+          "The Kubee Plugin lets creators generate titles and cover art, add cloud saves and leaderboards, and publish directly to the platform; published games run without a separate download.",
+          "Players can remix published titles (altering rules or story branches) when the original creator enables remix permissions, and share their own versions."
+        ],
+        "why": [
+          "Shows a major Chinese publisher (Tencent, via LightSpeed Studios) moving from AI research demos (e.g. Tencent's MagicLomix/Motus engine work shown at industry conferences) into a shipped, public, AI-native UGC game-creation and social-play product.",
+          "Directly positions Tencent in the fast-growing AI-native game creation category alongside Roblox, Astrocade and Meta's Horizon Create/Studio, with its own full-stack engine (ForgeaX) rather than a third-party model wrapper."
+        ],
+        "results": [
+          "Global desktop-web launch achieved with remix-enabled social publishing across 100+ supported genres; mobile apps planned for a later date.",
+          "Establishes Tencent/LightSpeed as a direct competitor in the AI-native UGC game-creation market now being contested by Roblox, Astrocade and The Sandbox Studio."
+        ]
+      },
+      "members": [
+        {
+          "title": "Tencent's LightSpeed Studios launches Kubee, an AI-native game creation and social-play platform",
+          "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+          "date": "2026-12-10",
+          "summary": "LightSpeed Studios, a Tencent Games subsidiary, launched Kubee, a platform for creating, publishing and socially playing AI-generated games, built around its proprietary ForgeaX AI engine that supports more than 100 genres. The platform launched globally on desktop web (mobile apps to follow) and lets players remix published games when the original creator enables remix permissions.",
+          "section": 1,
+          "facts": [
+            "LightSpeed Studios (a subsidiary of Tencent Games) launched Kubee on December 10, 2026, globally on desktop web, with iOS/Android apps to follow later.",
+            "Kubee combines a web/mobile app, the proprietary ForgeaX AI game engine, and a 'Kubee Plugin' that connects external AI tools to the platform.",
+            "ForgeaX uses AI to interpret game-design intent and supports more than 100 genres (action RPGs, racing, multiplayer arenas, interactive stories), using a TypeScript-based architecture with automated playtesting and diagnostics before games go live.",
+            "The Kubee Plugin lets creators generate titles and cover art, add cloud saves and leaderboards, and publish directly to the platform; published games run without a separate download.",
+            "Players can remix published titles (altering rules or story branches) when the original creator enables remix permissions, and share their own versions."
+          ],
+          "why": [
+            "Shows a major Chinese publisher (Tencent, via LightSpeed Studios) moving from AI research demos (e.g. Tencent's MagicLomix/Motus engine work shown at industry conferences) into a shipped, public, AI-native UGC game-creation and social-play product.",
+            "Directly positions Tencent in the fast-growing AI-native game creation category alongside Roblox, Astrocade and Meta's Horizon Create/Studio, with its own full-stack engine (ForgeaX) rather than a third-party model wrapper."
+          ],
+          "results": [
+            "Global desktop-web launch achieved with remix-enabled social publishing across 100+ supported genres; mobile apps planned for a later date.",
+            "Establishes Tencent/LightSpeed as a direct competitor in the AI-native UGC game-creation market now being contested by Roblox, Astrocade and The Sandbox Studio."
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Playrix reportedly cutting staff from 4,500 to under 900 as in-house AI tools automate more roles",
+        "url": "https://www.pocketgamer.biz/playrix-reportedly-cutting-staff-from-4500-to-under-900/",
+        "date": "2026-12-08",
+        "summary": "Mobile game giant Playrix (Homescapes, Gardenscapes) is reportedly cutting its headcount from a peak of about 4,500 to roughly 700-900 staff, with internally developed AI tools described as 'automating more roles' and driving further reductions, including roughly 15 of 40 user-acquisition staff let go due to AI-assisted UA efficiencies.",
+        "section": 1,
+        "facts": [
+          "Playrix peaked at about 4,500 staff across studios in Russia, Ukraine, Serbia, Croatia and Armenia; the company is reportedly targeting around 700-900 remaining staff.",
+          "About 15 of roughly 40 user-acquisition staff were reportedly laid off, which Playrix attributed to efficiencies gained through UA partner AppLovin.",
+          "The report, relayed via Mobilegamer.biz from a source close to the company, says internally developed AI tools are 'automating more roles' and further cuts are expected as those tools come online.",
+          "The most recent round of cuts reportedly took place in October 2026; the report was published December 8, 2026, and Playrix had not commented by publication time."
+        ],
+        "why": [
+          "One of the world's largest mobile game publishers is explicitly tying a structural workforce reduction (a reported ~80% cut from peak headcount) to in-house generative AI tooling — a concrete, large-scale real-world labor impact case rather than speculative industry commentary.",
+          "Feeds directly into the industry-wide debate (echoed by game-worker unions, e.g. UVW-CWA's AI demands at The Game Awards the same week) over AI-driven job displacement in game development."
+        ],
+        "results": [
+          "Reported target of roughly 700-900 remaining staff, down from a 4,500 peak.",
+          "AI-assisted UA efficiencies already cited in roughly 15 job cuts, with the company signaling further AI-driven reductions as internal tools mature; Playrix has not officially confirmed the figures."
+        ]
+      },
+      "members": [
+        {
+          "title": "Playrix reportedly cutting staff from 4,500 to under 900 as in-house AI tools automate more roles",
+          "url": "https://www.pocketgamer.biz/playrix-reportedly-cutting-staff-from-4500-to-under-900/",
+          "date": "2026-12-08",
+          "summary": "Mobile game giant Playrix (Homescapes, Gardenscapes) is reportedly cutting its headcount from a peak of about 4,500 to roughly 700-900 staff, with internally developed AI tools described as 'automating more roles' and driving further reductions, including roughly 15 of 40 user-acquisition staff let go due to AI-assisted UA efficiencies.",
+          "section": 1,
+          "facts": [
+            "Playrix peaked at about 4,500 staff across studios in Russia, Ukraine, Serbia, Croatia and Armenia; the company is reportedly targeting around 700-900 remaining staff.",
+            "About 15 of roughly 40 user-acquisition staff were reportedly laid off, which Playrix attributed to efficiencies gained through UA partner AppLovin.",
+            "The report, relayed via Mobilegamer.biz from a source close to the company, says internally developed AI tools are 'automating more roles' and further cuts are expected as those tools come online.",
+            "The most recent round of cuts reportedly took place in October 2026; the report was published December 8, 2026, and Playrix had not commented by publication time."
+          ],
+          "why": [
+            "One of the world's largest mobile game publishers is explicitly tying a structural workforce reduction (a reported ~80% cut from peak headcount) to in-house generative AI tooling — a concrete, large-scale real-world labor impact case rather than speculative industry commentary.",
+            "Feeds directly into the industry-wide debate (echoed by game-worker unions, e.g. UVW-CWA's AI demands at The Game Awards the same week) over AI-driven job displacement in game development."
+          ],
+          "results": [
+            "Reported target of roughly 700-900 remaining staff, down from a 4,500 peak.",
+            "AI-assisted UA efficiencies already cited in roughly 15 job cuts, with the company signaling further AI-driven reductions as internal tools mature; Playrix has not officially confirmed the figures."
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Tripo AI launches H3.5 model for high-poly game asset generation, already used by NetEase and Tencent",
+        "url": "https://www.pocketgamer.biz/tripo-ai-launches-h35-model-for-high-poly-game-asset-generation/",
+        "date": "2026-12-09",
+        "summary": "3D-asset generation company Tripo AI released its H3.5 foundation model, aimed at high-poly game asset production and 3D printing, which builds detailed 3D models from reference images while preserving proportions and filling in unseen detail. NetEase has already integrated Tripo's technology into Eggy Party and Where Winds Meet, letting players turn photos into in-game 3D objects, and Tripo says Tencent, Riot Games and Ubisoft also use its tools.",
+        "section": 2,
+        "facts": [
+          "Tripo AI released its H3.5 foundation model on December 8-9, 2026, for high-poly game asset production and 3D printing, following a preview in Tripo Studio on November 25.",
+          "H3.5 generates 3D models from reference images (e.g. concept art), keeping proportions and structure while filling in detail the image doesn't show, and supports local regeneration of specific mesh areas without rebuilding the whole model.",
+          "Capabilities include models of up to roughly 5 million faces, 8K textures, rigging, and plugins for Blender, Unreal Engine and Maya.",
+          "NetEase has integrated Tripo's technology into Eggy Party and Where Winds Meet so players can turn a photo into an in-game 3D object; Tripo says its tools are also used by Tencent, Riot Games and Ubisoft."
+        ]
+      },
+      "members": [
+        {
+          "title": "Tripo AI launches H3.5 model for high-poly game asset generation, already used by NetEase and Tencent",
+          "url": "https://www.pocketgamer.biz/tripo-ai-launches-h35-model-for-high-poly-game-asset-generation/",
+          "date": "2026-12-09",
+          "summary": "3D-asset generation company Tripo AI released its H3.5 foundation model, aimed at high-poly game asset production and 3D printing, which builds detailed 3D models from reference images while preserving proportions and filling in unseen detail. NetEase has already integrated Tripo's technology into Eggy Party and Where Winds Meet, letting players turn photos into in-game 3D objects, and Tripo says Tencent, Riot Games and Ubisoft also use its tools.",
+          "section": 2,
+          "facts": [
+            "Tripo AI released its H3.5 foundation model on December 8-9, 2026, for high-poly game asset production and 3D printing, following a preview in Tripo Studio on November 25.",
+            "H3.5 generates 3D models from reference images (e.g. concept art), keeping proportions and structure while filling in detail the image doesn't show, and supports local regeneration of specific mesh areas without rebuilding the whole model.",
+            "Capabilities include models of up to roughly 5 million faces, 8K textures, rigging, and plugins for Blender, Unreal Engine and Maya.",
+            "NetEase has integrated Tripo's technology into Eggy Party and Where Winds Meet so players can turn a photo into an in-game 3D object; Tripo says its tools are also used by Tencent, Riot Games and Ubisoft."
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "AI game-creation platform Astrocade raises $60M Series B-1 as monthly users triple to 15 million",
+        "url": "https://www.pocketgamer.biz/ai-powered-games-platform-astrocade-raises-60m",
+        "date": "2026-12-09",
+        "summary": "Astrocade, which lets users create and publish playable games from AI prompts, disclosed a previously-undisclosed $60 million Series B-1 round co-led by Sequoia and Peak XV, with Google Ventures participating, bringing total funding to $125-128 million. The company says monthly active users roughly tripled from 5 million in May to 15 million in October 2026, with monthly game plays rising from about 140 million to 350 million.",
+        "section": 2,
+        "facts": [
+          "Astrocade (Palo Alto) disclosed a $60 million Series B-1 round on December 9, 2026, co-led by Sequoia and Peak XV, with Google Ventures also participating, bringing total funding to $125-128 million (sources vary slightly on the exact total).",
+          "The round follows a $56 million Series A/B announced in May 2026 and a $12 million seed round in 2024; the company said it quietly closed the round before disclosing it.",
+          "Astrocade reports monthly active users rose from about 5 million in May 2026 to more than 15 million by October 2026, and monthly plays rose from roughly 140 million to 350 million over the same period.",
+          "Funds are earmarked for its game-generation models, creator community and compute infrastructure; AppMagic data cited in coverage shows about 5.5 million Google Play downloads since April 2026, over half from India."
+        ]
+      },
+      "members": [
+        {
+          "title": "AI game-creation platform Astrocade raises $60M Series B-1 as monthly users triple to 15 million",
+          "url": "https://www.pocketgamer.biz/ai-powered-games-platform-astrocade-raises-60m",
+          "date": "2026-12-09",
+          "summary": "Astrocade, which lets users create and publish playable games from AI prompts, disclosed a previously-undisclosed $60 million Series B-1 round co-led by Sequoia and Peak XV, with Google Ventures participating, bringing total funding to $125-128 million. The company says monthly active users roughly tripled from 5 million in May to 15 million in October 2026, with monthly game plays rising from about 140 million to 350 million.",
+          "section": 2,
+          "facts": [
+            "Astrocade (Palo Alto) disclosed a $60 million Series B-1 round on December 9, 2026, co-led by Sequoia and Peak XV, with Google Ventures also participating, bringing total funding to $125-128 million (sources vary slightly on the exact total).",
+            "The round follows a $56 million Series A/B announced in May 2026 and a $12 million seed round in 2024; the company said it quietly closed the round before disclosing it.",
+            "Astrocade reports monthly active users rose from about 5 million in May 2026 to more than 15 million by October 2026, and monthly plays rose from roughly 140 million to 350 million over the same period.",
+            "Funds are earmarked for its game-generation models, creator community and compute infrastructure; AppMagic data cited in coverage shows about 5.5 million Google Play downloads since April 2026, over half from India."
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Game workers union displays 'Game Workers' Bill of Rights' at The Game Awards, demanding limits on required AI use",
+        "url": "https://gamesbeat.com/united-videogame-workers-union-members-display-game-workers-bill-of-rights-at-the-game-awards/",
+        "date": "2026-12-11",
+        "summary": "About 50 members of the United Videogame Workers union (UVW-CWA, affiliated with the Communications Workers of America) demonstrated at The Game Awards in Los Angeles on December 10, 2026, promoting a 'Game Workers' Bill of Rights' that includes 'policies against required AI use' alongside anti-crunch and layoff protections. The union, which says it grew to about 120 members in 2026 amid industry layoffs, plans to ask studios to formally sign on to the guarantees.",
+        "section": 2,
+        "facts": [
+          "United Videogame Workers (UVW), affiliated with the Communications Workers of America (CWA), staged a roughly 50-member demonstration at The Game Awards in Los Angeles on December 10, 2026.",
+          "The union's 'Game Workers' Bill of Rights', first proposed at GDC Festival of Gaming 2026 after town halls with members, includes 'policies against required AI use' alongside anti-crunch policies and layoff protections.",
+          "UVW-CWA president Aurelia Augusta said the union grew to about 120 members in 2026 amid widespread industry layoffs.",
+          "The union plans panels at GDC 2027 and MAGFest 2027 and intends to ask studios to formally sign the Bill of Rights, publishing a list of studios that agree."
+        ]
+      },
+      "members": [
+        {
+          "title": "Game workers union displays 'Game Workers' Bill of Rights' at The Game Awards, demanding limits on required AI use",
+          "url": "https://gamesbeat.com/united-videogame-workers-union-members-display-game-workers-bill-of-rights-at-the-game-awards/",
+          "date": "2026-12-11",
+          "summary": "About 50 members of the United Videogame Workers union (UVW-CWA, affiliated with the Communications Workers of America) demonstrated at The Game Awards in Los Angeles on December 10, 2026, promoting a 'Game Workers' Bill of Rights' that includes 'policies against required AI use' alongside anti-crunch and layoff protections. The union, which says it grew to about 120 members in 2026 amid industry layoffs, plans to ask studios to formally sign on to the guarantees.",
+          "section": 2,
+          "facts": [
+            "United Videogame Workers (UVW), affiliated with the Communications Workers of America (CWA), staged a roughly 50-member demonstration at The Game Awards in Los Angeles on December 10, 2026.",
+            "The union's 'Game Workers' Bill of Rights', first proposed at GDC Festival of Gaming 2026 after town halls with members, includes 'policies against required AI use' alongside anti-crunch policies and layoff protections.",
+            "UVW-CWA president Aurelia Augusta said the union grew to about 120 members in 2026 amid widespread industry layoffs.",
+            "The union plans panels at GDC 2027 and MAGFest 2027 and intends to ask studios to formally sign the Bill of Rights, publishing a list of studios that agree."
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Firstpoint VC: AI-driven game studios in undercapitalised regions could leapfrog traditional funding gaps",
+        "url": "https://www.pocketgamer.biz/small-studios-in-undercapitalised-regions-will-win-with-ai-says-firstpoint-vcs-mike-fischer/",
+        "date": "2026-12-11",
+        "summary": "At MaliyoCon 2 in Lagos, Firstpoint VC general partner Mike Fischer (former Square Enix America CEO) argued that AI tools now let five-person teams do what once took a hundred, making small studios in talent-rich but capital-poor regions like Nigeria newly competitive; coverage ties this to a reported $58 million Firstpoint VC fund targeting AI-driven gaming startups in emerging markets.",
+        "section": 2,
+        "facts": [
+          "Comments made December 11, 2026 at MaliyoCon 2 (themed 'AI and Gaming in Africa') in Lagos, Nigeria, by Firstpoint VC general partner and former Square Enix America CEO Mike Fischer.",
+          "Fischer said AI tools could let a team of five do what once required a hundred people, and that Firstpoint VC specifically targets 'undercapitalised regions' with talent but limited funding access.",
+          "He said investors rarely back a game on concept alone and require a working prototype with organic App Store/Steam traction before funding; publishers typically take at least 50% of a game's revenue.",
+          "Coverage references a $58 million Firstpoint VC fund aimed at AI-driven gaming startups in emerging markets."
+        ]
+      },
+      "members": [
+        {
+          "title": "Firstpoint VC: AI-driven game studios in undercapitalised regions could leapfrog traditional funding gaps",
+          "url": "https://www.pocketgamer.biz/small-studios-in-undercapitalised-regions-will-win-with-ai-says-firstpoint-vcs-mike-fischer/",
+          "date": "2026-12-11",
+          "summary": "At MaliyoCon 2 in Lagos, Firstpoint VC general partner Mike Fischer (former Square Enix America CEO) argued that AI tools now let five-person teams do what once took a hundred, making small studios in talent-rich but capital-poor regions like Nigeria newly competitive; coverage ties this to a reported $58 million Firstpoint VC fund targeting AI-driven gaming startups in emerging markets.",
+          "section": 2,
+          "facts": [
+            "Comments made December 11, 2026 at MaliyoCon 2 (themed 'AI and Gaming in Africa') in Lagos, Nigeria, by Firstpoint VC general partner and former Square Enix America CEO Mike Fischer.",
+            "Fischer said AI tools could let a team of five do what once required a hundred people, and that Firstpoint VC specifically targets 'undercapitalised regions' with talent but limited funding access.",
+            "He said investors rarely back a game on concept alone and require a working prototype with organic App Store/Steam traction before funding; publishers typically take at least 50% of a game's revenue.",
+            "Coverage references a $58 million Firstpoint VC fund aimed at AI-driven gaming startups in emerging markets."
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Com2uS adds an AI-game category to its 3rd 'Com:On' global game development contest",
+        "url": "https://viva100.com/article/20261211500270",
+        "date": "2026-12-11",
+        "summary": "Com2uS, with Com2uS Holdings and the Game Culture Foundation, opened its 3rd 'Com:On' global game development contest with a new AI-game category (works where AI interaction is a core mechanic) alongside the general category; submissions run through Feb 25, 2027; prize pool 40M KRW.",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Com2uS adds an AI-game category to its 3rd 'Com:On' global game development contest",
+          "url": "https://viva100.com/article/20261211500270",
+          "date": "2026-12-11",
+          "summary": "Com2uS, with Com2uS Holdings and the Game Culture Foundation, opened its 3rd 'Com:On' global game development contest with a new AI-game category (works where AI interaction is a core mechanic) alongside the general category; submissions run through Feb 25, 2027; prize pool 40M KRW.",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

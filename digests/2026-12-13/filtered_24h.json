@@ -1,0 +1,136 @@
+{
+  "as_of": "2026-12-13",
+  "cutoff": "2026-12-12",
+  "window_days": 1,
+  "summary": {
+    "input_items": 13,
+    "denied_source": 0,
+    "in_window": 0,
+    "out_of_window": 13,
+    "invalid_date": 0,
+    "unique_after_dedup": 0,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 0,
+    "previously_covered_count": 0
+  },
+  "unique_items": [],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [
+    {
+      "title": "007: First Light crosses 5 million copies sold",
+      "url": "https://gamesbeat.com/007-first-light-crosses-5m-copies-sold/",
+      "date": "2026-12-11",
+      "summary": "IO Interactive announced via Bluesky that its James Bond origin story 007: First Light has surpassed 5 million copies sold across PS5, Xbox Series and PC, up from 4 million in August 2026.",
+      "section": 3,
+      "_date_parsed": "2026-12-11"
+    },
+    {
+      "title": "GTA 6 sweeps The Game Awards 2026, wins Game of the Year",
+      "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners/",
+      "date": "2026-12-10",
+      "summary": "Grand Theft Auto VI won Game of the Year and multiple other categories at The Game Awards 2026 in Los Angeles; the win coincided with a notable ~6% drop in Take-Two's stock the same day.",
+      "section": 3,
+      "_date_parsed": "2026-12-10"
+    },
+    {
+      "title": "Forza Horizon 6: Racers Paradise expansion revealed, launches January 21",
+      "url": "https://www.gematsu.com/2026/12/forza-horizon-6-expansion-racers-paradise-announced",
+      "date": "2026-12-11",
+      "summary": "Xbox Game Studios and Playground Games revealed the Racers Paradise expansion for Forza Horizon 6 at The Game Awards, set in Okinawa and launching January 21, 2027 on Xbox, PC and PS5, alongside a free update for all players.",
+      "section": 3,
+      "_date_parsed": "2026-12-11"
+    },
+    {
+      "title": "BioShock: The Collection gets free Legacy Collection update",
+      "url": "https://gematsu.com/2026/12/bioshock-the-collection-legacy-edition-updates-now-available",
+      "date": "2026-12-10",
+      "summary": "2K shadow-dropped a free update renaming BioShock: The Collection to BioShock: Legacy Collection across PlayStation, Xbox, Switch and Steam, adding new collectibles, achievements and performance improvements including 60fps support.",
+      "section": 3,
+      "_date_parsed": "2026-12-10"
+    },
+    {
+      "title": "Bonfire Studios shuts down 11 days after Arkheron early access launch",
+      "url": "https://gamesbeat.com/arkheron-dev-bonfire-studios-is-shutting-down/",
+      "date": "2026-12-08",
+      "summary": "Bonfire Studios, founded by former Blizzard CCO Rob Pardo, announced it is closing just 11 days after its debut game Arkheron entered early access, saying the launch fell well short of the player population and revenue needed; servers go offline Dec 31 with full refunds planned.",
+      "section": 3,
+      "_date_parsed": "2026-12-08"
+    },
+    {
+      "title": "UK industry body pushed to strengthen loot box age-assurance protections",
+      "url": "https://sbcnews.co.uk/social-responsibility/2026/12/07/uk-loot-boxes-dcms-scrutiny/",
+      "date": "2026-12-07",
+      "summary": "UK trade body UKIE is being pressed by the government (DCMS) to back parental controls with 'Highly Effective Age Assurance' tied to updated PEGI ratings and to curb under-18s' ability to buy paid loot boxes without parental consent.",
+      "section": 3,
+      "_date_parsed": "2026-12-07"
+    },
+    {
+      "title": "NetEase's Where Winds Meet wins Best Mobile Game at The Game Awards 2026",
+      "url": "https://technode.com/2026/12/11/neteases-where-winds-meet-wins-best-mobile-game-at-the-game-awards-2026/",
+      "date": "2026-12-11",
+      "summary": "NetEase's self-developed open-world wuxia title Where Winds Meet won Best Mobile Game at The Game Awards 2026, reportedly the first time an in-house NetEase title has won at the ceremony.",
+      "section": 3,
+      "_date_parsed": "2026-12-11"
+    },
+    {
+      "title": "Ubisoft shares jump ~17% after Tencent agrees €448M debt refinancing deal",
+      "url": "https://technode.com/2026/12/10/tencent-signs-e448-million-ubisoft-investment-deal-increasing-vantage-studios-stake/",
+      "date": "2026-12-10",
+      "summary": "Ubisoft's board approved a binding €448 million investment from Tencent, split across new Vantage Studios shares, Vantage convertible bonds and Ubisoft OCEANE bonds, aimed at refinancing debt; shares jumped roughly 17-18% and full conversion would raise Tencent's Vantage stake to over 29%.",
+      "section": 3,
+      "_date_parsed": "2026-12-10"
+    },
+    {
+      "title": "Astrocade raises $60M Series B-1 for AI game-creation platform",
+      "url": "https://www.pocketgamer.biz/ai-powered-games-platform-astrocade-raises-60m",
+      "date": "2026-12-09",
+      "summary": "AI-powered games platform Astrocade raised a $60 million Series B-1 co-led by Sequoia and Peak XV with Google Ventures participating, reportedly bringing total funding to roughly $125-128 million as the company reports over 15 million monthly users.",
+      "section": 3,
+      "_date_parsed": "2026-12-09"
+    },
+    {
+      "title": "Stillfront sells BitLife-led North American games portfolio to Embracer's DECA for $30M",
+      "url": "https://www.pocketgamer.biz/stillfront-divests-north-american-games-in-30m-sale-to-deca-games/",
+      "date": "2026-12-09",
+      "summary": "Stillfront Group agreed to sell its North American games portfolio -- including BitLife, Home Design Makeover, Battle Pirates, War Commander and Gemstone IV -- to Embracer-owned DECA Games for about $30M ($25.5M at closing, $4.5M after a transition period), expected to close by December 31, 2026.",
+      "section": 3,
+      "_date_parsed": "2026-12-09"
+    },
+    {
+      "title": "GameStop exits entire Bitcoin treasury, sells $328.7M in BTC",
+      "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+      "date": "2026-12-08",
+      "summary": "GameStop's Q3 FY2026 filing disclosed it sold its entire 3,858 BTC holding for about $328.7 million (roughly 20% below its 2025 purchase price), fully unwinding the bitcoin treasury strategy it began in May 2025; shares fell following the earnings/disclosure.",
+      "section": 3,
+      "_date_parsed": "2026-12-08"
+    },
+    {
+      "title": "Insider Gaming takes minority stake in games outlet DayOne",
+      "url": "https://playday.one/2026/12/08/headlines-insider-gaming-invests-in-dayone/",
+      "date": "2026-12-08",
+      "summary": "Insider Gaming took an undisclosed minority stake in DayOne (the outlet formerly known as XboxEra), its first such investment; both sides say editorial independence is preserved while the deal lets them collaborate on growth, showcases and events.",
+      "section": 3,
+      "_date_parsed": "2026-12-08"
+    },
+    {
+      "title": "Krafton to invest roughly $400M in AI infrastructure via new Krafton Grid subsidiary",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261201/pubg-developer-krafton-bets-3976-mil-to-build-own-ai-data-center",
+      "date": "2026-12-01",
+      "summary": "PUBG maker Krafton's board approved roughly 527 billion won (~$400M) in AI infrastructure spending, including 250 billion won into a new wholly owned subsidiary, Krafton Grid, to build and run AI data centers, plus 277 billion won to secure GPUs; reported more widely around Dec 8.",
+      "section": 3,
+      "_date_parsed": "2026-12-01"
+    }
+  ],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
