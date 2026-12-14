@@ -1,0 +1,14 @@
+**[新闻 1] OpenAI发布旗舰模型GPT-6.3 Astra，游戏开发者借其快速搭建可玩3D游戏演示**
+- **日期：** 2026-12-11
+- **来源链接：** <https://openai.com/index/introducing-gpt-6-3-astra/> （另见 wccftech 报道：<https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/>）
+- **核心事实：**
+  - OpenAI于2026年12月11日发布新旗舰模型GPT-6.3 Astra，面向ChatGPT（Plus/Pro/Business/Edu/Enterprise）、Codex及API（模型名gpt-6.3-astra）用户开放；API定价维持GPT-6.2 Astra水平（每百万输入token 8美元、缓存输入0.4美元、输出40美元），官方称服务速度提升25%。
+  - 新增"持久模式"（Persistent mode），可让模型连续处理单一任务数小时甚至超过一天；同时支持直接处理音频与视频输入，可识别语气、背景声音及细微动作。
+  - OpenAI官方发布页明确引用了游戏行业评价：Epic Games首席运营官Daniel Vogel称该模型是"内容生成方面的怪兽"、"我们目前见过的最大质量飞跃"；官方案例还展示了用持久模式模拟大量试玩以定位难度曲线问题，以及一个名为"Pocket Arcade"的演示。
+  - 开发者Shikhar（@xikhar）在发布次日（12月12日）称，自己结合GPT-6.3 Astra、Unreal Engine 5、Blender及AI 3D资产生成工具Tripo，约12小时内搭建出一个类似《赛博朋克2077》风格的可玩未来都市演示（角色由Tripo生成，其余场景资产在Blender中制作），此说法未经独立核实，但被wccftech等多家媒体转载报道。
+- **背景与起因：**
+  - 这是OpenAI继GPT-6.2 Astra之后发布的新一代旗舰模型，主打编程、视觉设计等高强度专业工作场景；OpenAI公布的基准显示其在Terminal-Bench 4.1（智能体编程）得分67.3%、Vals Code Migration v1.1得分89.6%，均高于官方列出的对比模型，但在AA Intelligence Index（64.0）上略低于Claude Fable 5.2（64.8）。
+  - 游戏开发长期是生成式AI的重点应用场景之一；OpenAI此次将游戏列为持久模式与多模态能力的代表性用途，并主动引述Epic Games高管评价，意在强化该模型在游戏开发工具链中的定位。
+- **结果与进展：**
+  - 发布次日即有开发者公开展示基于该模型搭建的可玩3D游戏演示，相关内容在社交平台引发讨论。
+  - 据Vice等媒体报道，也有评论指出GPT-6.3 Astra虽能快速搭建游戏场景，但生成结果的美术与设计显得高度同质化、"似曾相识"，其实际原创性与产业影响仍存在争议。

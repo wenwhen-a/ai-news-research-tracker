@@ -1,0 +1,5 @@
+- **《原神》7.3版本将把iOS最低系统要求从iOS 14提升至iOS 15**（2026-12-14）— 米哈游宣布《原神》即将上线的7.3版本将把iOS设备最低系统版本要求由iOS 14提升至iOS 15，意味着部分旧系统版本的苹果设备玩家更新后将无法继续运行游戏。 <https://www.ithome.com/1/041/537.htm>
+- **《GTA6》发售后，《荒野大镖客2》《GTA4》等老游戏在线玩家数创新高**（2026-12-14）— 《GTA6》正式发售带动系列旧作关注度回升，《荒野大镖客2》《GTA4》等Rockstar旧作的Steam同时在线玩家数据近期再创历史新高。 <https://www.ithome.com/1/041/265.htm>
+- **世嘉发起投票，征集哪些经典系列应在2027年"重回聚光灯"**（2026-12-13）— 世嘉发起粉丝投票活动，邀请玩家从旗下经典IP中票选出10个"入选作品"，被选中的系列将在2027年获得新周边与相关活动支持，作为公司"Sega Universe"企划的一部分。 <https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/>
+- **PGL CS2新加坡Major总决赛：FURIA 3:1逆转NAVI夺队史首个Major冠军**（2026-12-13）— FURIA以3:1击败NAVI夺得队史首个Major冠军，全程赛事战绩6胜0负，选手molodoy获评MVP；赛事总奖金池125万美元，冠军获50万美元，亚军获17万美元。 <https://www.ithome.com/1/041/256.htm>
+- **据报道，米哈游广州新项目启动UE5招聘**（2026-12-14）— 据报道，米哈游广州团队近期为一个新项目开放了战斗设计师、UE5客户端开发、角色原画等13个岗位招聘，职位描述暗示该项目为奇幻或虚构世界题材，具体内容尚未公开。 <https://www.youxituoluo.com/535146.html>

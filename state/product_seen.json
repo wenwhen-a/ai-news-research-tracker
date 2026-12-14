@@ -1075,5 +1075,53 @@
   "first_seen": "2026-12-12",
   "release_date": "2026-12-08",
   "summary": "Roblox launched Spawn Effects, short character animations that play when a player's avatar enters or respawns in a game, equippable via the Marketplace for Plus subscribers."
+ },
+ "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278": {
+  "name": "MetaHuman 5.9 (AI-agent/Python control, SMPL-FN performer skeleton, live multi-user editing)",
+  "company": "Epic Games",
+  "tier": "GA",
+  "first_seen": "2026-12-14",
+  "release_date": "2026-12-10",
+  "summary": "Epic released MetaHuman 5.9 alongside Unreal Engine 5.9, letting every stage of MetaHuman Animator be run by an AI agent or Python script."
+ },
+ "https://unity.com/blog/unity-6.7-lts-is-now-available": {
+  "name": "Unity 6.7 LTS (Surface Cache Global Illumination, Native Neural Texture Compression, CoreCLR migration tooling)",
+  "company": "Unity",
+  "tier": "GA (LTS)",
+  "first_seen": "2026-12-14",
+  "release_date": "2026-12-09",
+  "summary": "Unity shipped 6.7 LTS, the last release of the Unity 6 family, adding Surface Cache Global Illumination and Native Neural Texture Compression."
+ },
+ "https://cloud.tencent.com/act/pro/hy3d": {
+  "name": "Hy3D PolyGen 3.0 (intelligent-topology / retopology model)",
+  "company": "Tencent",
+  "tier": "GA",
+  "first_seen": "2026-12-14",
+  "release_date": "2026-12-09",
+  "summary": "Tencent's Hunyuan 3D team released Hy3D PolyGen 3.0, an automated retopology model turning a 2D image or high-poly mesh into a clean, game-ready low-to-mid-poly mesh."
+ },
+ "https://cloud.baidu.com/doc/qianfan-api/s/zmxea96va": {
+  "name": "ERNIE-Wizshot-ME-2.0 (文心一镜微表情大模型 2.0)",
+  "company": "Baidu",
+  "tier": "GA (self-serve API)",
+  "first_seen": "2026-12-14",
+  "release_date": "2026-12-11",
+  "summary": "Baidu added ERNIE-Wizshot-ME-2.0 to its Qianfan cloud catalog, taking multiple storyboard images and reference audio clips to produce a multi-shot video clip."
+ },
+ "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access": {
+  "name": "Kling 4.5 Preview",
+  "company": "Kuaishou (Kling)",
+  "tier": "Public beta/preview",
+  "first_seen": "2026-12-14",
+  "release_date": "2026-12-14",
+  "summary": "Kuaishou shipped Kling 4.5 Preview, an early-access look at its next video-generation model, raising max video length to 45s and prompt length to 16,000 tokens."
+ },
+ "https://devforum.roblox.com/t/create-expansive-immersive-worlds-signed-distance-fields-virtual-texturing-and-projected-decals/5012799": {
+  "name": "Roblox Terrain — Signed Distance Fields, Virtual Texturing & Projected Decals",
+  "company": "Roblox",
+  "tier": "Announced only",
+  "first_seen": "2026-12-14",
+  "release_date": "2026-12-02",
+  "summary": "Roblox previewed new terrain tech (SDFs, virtual texturing, projected decals) via an invite-gated Early Access Program; not usable without joining the program."
  }
 }
