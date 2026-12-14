@@ -33716,5 +33716,227 @@
   "first_seen": "2026-12-13",
   "submitted": "2026-12-10",
   "title": "HandsInMotion: Anatomy-Guided Diffusion for Text- and Body-Conditioned 3D Hand Motion Synthesis"
+ },
+ "2612.18985": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform"
+ },
+ "2612.18975": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2"
+ },
+ "2612.18862": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models"
+ },
+ "2612.18840": {
+  "status": "qualified",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry",
+  "affiliation": "Wayve — the paper's affiliation block lists \"Wayve; Simon Fraser University\" for the whole author group without a per-author mapping. FLAG: borderline — Wayve is not on the explicit tracked list but is a comparable-standing autonomous-driving/world-model industry lab, kept per the \"unsure, comparable-standing\" rule.",
+  "url": "https://arxiv.org/abs/2612.18840",
+  "summary": "Dash3R is a feed-forward metric visual odometry model paired with Dash3R-Bench, a benchmark for pose estimation on dashcam video."
+ },
+ "2612.18731": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing"
+ },
+ "2612.18683": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "Photometric Stereo Prior Boosted Sparse Multi-View Stereo"
+ },
+ "2612.18668": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot"
+ },
+ "2612.18615": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation"
+ },
+ "2612.18550": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI"
+ },
+ "2612.18506": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations"
+ },
+ "2612.18505": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients"
+ },
+ "2612.18421": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation"
+ },
+ "2612.18396": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "$Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration"
+ },
+ "2612.18343": {
+  "status": "qualified",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures",
+  "affiliation": "Xiaomi Robotics — listed as affiliation 2 of 3 in the paper's shared affiliation block (alongside Shanghai Jiao Tong University and Beijing Key Laboratory of Intelligent Driving Foundation Models and Simulation); the HTML does not map individual authors to institutions, and corresponding author Tong Qin's contact email is at sjtu.edu.cn. FLAG: borderline — Xiaomi is not on the explicit tracked list, kept per the \"unsure, comparable-standing\" rule.",
+  "url": "https://arxiv.org/abs/2612.18343",
+  "summary": "RISC-3D converts a static 3D Gaussian Splatting capture of real rooms into an interactive, physically simulatable scene, adding separable objects, collision geometry and joints that a plain 3DGS reconstruction lacks."
+ },
+ "2612.18338": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "WorldTriage: Typed Evidence Repair for Multimodal World Models"
+ },
+ "2612.18273": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "Prior Learning for Variational Human Pose Generation"
+ },
+ "2612.18259": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics"
+ },
+ "2612.18243": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models"
+ },
+ "2612.18211": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "ObsOcc: Observation-Structured Gaussian Occupancy for Embodied Scenes"
+ },
+ "2612.18148": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "PolySplat: Workload-Regime-Aware Rasterization for 3D Gaussian Splatting"
+ },
+ "2612.18142": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "GenByCode: Can Coding Agents Do the Job of Image Generation Models?"
+ },
+ "2612.18122": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting"
+ },
+ "2612.18033": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction"
+ },
+ "2612.17894": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation"
+ },
+ "2612.17889": {
+  "status": "qualified",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "EdiTok: Learning to Edit 3D Scenes in Token Space",
+  "affiliation": "Google — the shared affiliation block for Maria Parelli, Mohammad Asim and Jan Eric Lenssen lists \"University of Tübingen, Tübingen AI Center, Google Zurich, Max Planck Institute for Informatics, Saarland Informatics Campus\"; the HTML does not isolate which specific name maps to Google Zurich (Federico Tombari and Michael Niemeyer appear with no separate affiliation text). Kept as a Google-affiliated paper per the shared block; the exact per-author mapping is unresolved.",
+  "url": "https://arxiv.org/abs/2612.17889",
+  "summary": "EdiTok edits 3D scenes by learning to transform a compact, token-based scene representation from a single edited reference view, instead of relying on per-scene optimization or 2D frame-level edit propagation."
+ },
+ "2612.17885": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards"
+ },
+ "2612.17828": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting"
+ },
+ "2612.17804": {
+  "status": "near-miss",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-11",
+  "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems"
+ },
+ "2612.17775": {
+  "status": "near-miss",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-10",
+  "title": "Locate, Then Orient: Factorized Supervision for Situated Pose Retrieval in 3D Scenes"
+ },
+ "2612.17748": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-10",
+  "title": "NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation"
+ },
+ "2612.17737": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-10",
+  "title": "Alpaca: An Interactive Platform for Social Robot Navigation"
+ },
+ "2612.17733": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-10",
+  "title": "BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation"
+ },
+ "2612.17692": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-10",
+  "title": "Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search"
+ },
+ "2612.17667": {
+  "status": "qualified",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-10",
+  "title": "EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work",
+  "affiliation": "NVIDIA — Bowen Wen, per the paper's per-author affiliation list.",
+  "url": "https://arxiv.org/abs/2612.17667",
+  "summary": "EgoREACH is a large egocentric dataset of real-world workers performing manipulation tasks, pairing camera trajectories, 3D hand poses and time-aligned action descriptions."
+ },
+ "2612.17656": {
+  "status": "screened-out",
+  "first_seen": "2026-12-14",
+  "submitted": "2026-12-10",
+  "title": "ObjBridge: Bridging Object-Level Language-3D Models to Text-to-Scene Retrieval"
  }
 }
