@@ -1,0 +1,332 @@
+{
+  "as_of": "2026-12-14",
+  "cutoff": "2026-12-13",
+  "window_days": 1,
+  "summary": {
+    "input_items": 15,
+    "denied_source": 0,
+    "in_window": 15,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 15,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 15,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 15,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "韩国Kakao Games完成收购Me2on 39.56%股权，交易约7400万美元",
+        "url": "https://www.pocketgamer.biz/kakao-games-acquires-3956-stake-in-me2on-for-68m/",
+        "date": "2026-12-14",
+        "summary": "Kakao Games通过收购老股与定向增发新股，完成对休闲游戏开发商Me2on 39.56%股权的收购（该交易于9月已预告，12月14日确认完成），成为其最大股东。公司称此举旨在摆脱对MMORPG大作的依赖、拓展海外与中国合作，预计将减少约300亿韩元的合并净负债。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "韩国Kakao Games完成收购Me2on 39.56%股权，交易约7400万美元",
+          "url": "https://www.pocketgamer.biz/kakao-games-acquires-3956-stake-in-me2on-for-68m/",
+          "date": "2026-12-14",
+          "summary": "Kakao Games通过收购老股与定向增发新股，完成对休闲游戏开发商Me2on 39.56%股权的收购（该交易于9月已预告，12月14日确认完成），成为其最大股东。公司称此举旨在摆脱对MMORPG大作的依赖、拓展海外与中国合作，预计将减少约300亿韩元的合并净负债。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Kick背后加密赌场平台Stake据报道结束美国业务",
+        "url": "https://kotaku.com/twitch-rival-kicks-sugar-daddy-crypto-casino-is-reportedly-winding-down-u-s-operations-2001006277",
+        "date": "2026-12-14",
+        "summary": "据彭博社报道，赞助大量Kick主播直播的加密赌场平台Stake已于12月11日起结束美国社交赌场业务的新用户注册，此前该平台因未成年人年龄验证薄弱、主播推广涉嫌操纵胜率等问题遭多方监管与法律审查。Stake联合创始人Ed Craven同时也是Kick的所有者。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Kick背后加密赌场平台Stake据报道结束美国业务",
+          "url": "https://kotaku.com/twitch-rival-kicks-sugar-daddy-crypto-casino-is-reportedly-winding-down-u-s-operations-2001006277",
+          "date": "2026-12-14",
+          "summary": "据彭博社报道，赞助大量Kick主播直播的加密赌场平台Stake已于12月11日起结束美国社交赌场业务的新用户注册，此前该平台因未成年人年龄验证薄弱、主播推广涉嫌操纵胜率等问题遭多方监管与法律审查。Stake联合创始人Ed Craven同时也是Kick的所有者。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《逃离塔科夫》服务器已下线近一天，维护时间被无限期延长",
+        "url": "https://kotaku.com/escape-from-tarkov-offline-servers-down-indefinite-battlestate-extraction-shooter-2001008487",
+        "date": "2026-12-14",
+        "summary": "开发商Battlestate Games于12月14日凌晨宣布临时停服约6小时以进行维护，随后将维护时间无限期延长，称是为确保重启后游戏稳定运行所需。截至报道时服务器已离线约14小时，官方承诺将对受影响玩家进行补偿但未公布细节，目前无证据表明是遭受网络攻击所致。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《逃离塔科夫》服务器已下线近一天，维护时间被无限期延长",
+          "url": "https://kotaku.com/escape-from-tarkov-offline-servers-down-indefinite-battlestate-extraction-shooter-2001008487",
+          "date": "2026-12-14",
+          "summary": "开发商Battlestate Games于12月14日凌晨宣布临时停服约6小时以进行维护，随后将维护时间无限期延长，称是为确保重启后游戏稳定运行所需。截至报道时服务器已离线约14小时，官方承诺将对受影响玩家进行补偿但未公布细节，目前无证据表明是遭受网络攻击所致。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "微软Windows自带纸牌游戏订阅价翻倍至20美元/年",
+        "url": "https://kotaku.com/microsoft-solitaire-formerly-free-card-game-has-doubled-annual-subscription-price-to-20-2001008328",
+        "date": "2026-12-13",
+        "summary": "自1990年起随Windows系统内置的《纸牌》游戏，其免广告年度订阅价格由此前标准上调至20美元（月付3美元），较早前价格翻倍。该游戏此前所属的微软休闲游戏部门已于去年9月并入《糖果传奇》开发商King旗下，外媒认为此次调价或与此次整合有关，但官方未证实。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "微软Windows自带纸牌游戏订阅价翻倍至20美元/年",
+          "url": "https://kotaku.com/microsoft-solitaire-formerly-free-card-game-has-doubled-annual-subscription-price-to-20-2001008328",
+          "date": "2026-12-13",
+          "summary": "自1990年起随Windows系统内置的《纸牌》游戏，其免广告年度订阅价格由此前标准上调至20美元（月付3美元），较早前价格翻倍。该游戏此前所属的微软休闲游戏部门已于去年9月并入《糖果传奇》开发商King旗下，外媒认为此次调价或与此次整合有关，但官方未证实。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯《全境封锁2》中国区服务器12月14日正式停运",
+        "url": "https://www.ithome.com/1/041/472.htm",
+        "date": "2026-12-14",
+        "summary": "腾讯代理的《全境封锁2》国服于12月14日11点正式停止运营，服务器与官网同步关闭，玩家无法再登录游戏。腾讯推出补偿方案，截止时账户内剩余高级点数可按比例兑换《和平精英》《云顶之弈》《无畏契约》《穿越火线》《王者荣耀》等五款腾讯游戏的礼包。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "腾讯《全境封锁2》中国区服务器12月14日正式停运",
+          "url": "https://www.ithome.com/1/041/472.htm",
+          "date": "2026-12-14",
+          "summary": "腾讯代理的《全境封锁2》国服于12月14日11点正式停止运营，服务器与官网同步关闭，玩家无法再登录游戏。腾讯推出补偿方案，截止时账户内剩余高级点数可按比例兑换《和平精英》《云顶之弈》《无畏契约》《穿越火线》《王者荣耀》等五款腾讯游戏的礼包。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "据报道，DEI顾问公司Sweet Baby Inc通过加拿大基金资助悄然转型游戏开发",
+        "url": "https://www.ithome.com/1/041/283.htm",
+        "date": "2026-12-14",
+        "summary": "此前官网一度清空、被传可能倒闭的游戏行业DEI顾问公司Sweet Baby Inc，被发现是加拿大媒体基金（CMF）今年8月公布的受资助方之一，获得约13.35万加元用于开发一款代号\"PROJECT ROADSIDE\"的游戏（英法双语版）。报道认为公司可能已从咨询业务转向低调的游戏自研，但该基金信息未披露具体玩法内容。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "据报道，DEI顾问公司Sweet Baby Inc通过加拿大基金资助悄然转型游戏开发",
+          "url": "https://www.ithome.com/1/041/283.htm",
+          "date": "2026-12-14",
+          "summary": "此前官网一度清空、被传可能倒闭的游戏行业DEI顾问公司Sweet Baby Inc，被发现是加拿大媒体基金（CMF）今年8月公布的受资助方之一，获得约13.35万加元用于开发一款代号\"PROJECT ROADSIDE\"的游戏（英法双语版）。报道认为公司可能已从咨询业务转向低调的游戏自研，但该基金信息未披露具体玩法内容。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "微软回应：Xbox玩家因GTA6含脏话成就遭\"误封号\"",
+        "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/",
+        "date": "2026-12-14",
+        "summary": "部分Xbox玩家在解锁《GTA6》一个标题含脏话的成就后遭遇账号\"误封\"，微软回应称这是系统错误触发的不当处罚，将对受影响账号进行修复，与成就内容本身的审核政策无关。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "微软回应：Xbox玩家因GTA6含脏话成就遭\"误封号\"",
+          "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/",
+          "date": "2026-12-14",
+          "summary": "部分Xbox玩家在解锁《GTA6》一个标题含脏话的成就后遭遇账号\"误封\"，微软回应称这是系统错误触发的不当处罚，将对受影响账号进行修复，与成就内容本身的审核政策无关。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Steam 2026年终冬季特卖定档12月18日，第十届Steam Awards进入最终投票",
+        "url": "https://www.ithome.com/1/041/391.htm",
+        "date": "2026-12-14",
+        "summary": "Valve宣布Steam 2026年冬季促销将于12月18日开启，同时第十届Steam Awards（Steam大奖）进入最终阶段投票，玩家可为年度最佳游戏等奖项投票。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Steam 2026年终冬季特卖定档12月18日，第十届Steam Awards进入最终投票",
+          "url": "https://www.ithome.com/1/041/391.htm",
+          "date": "2026-12-14",
+          "summary": "Valve宣布Steam 2026年冬季促销将于12月18日开启，同时第十届Steam Awards（Steam大奖）进入最终阶段投票，玩家可为年度最佳游戏等奖项投票。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯魔方格斗竞技新作《异人之下》开启预下载，12月17日正式开服",
+        "url": "https://www.ithome.com/1/041/326.htm",
+        "date": "2026-12-14",
+        "summary": "腾讯魔方工作室群旗下格斗竞技手游《异人之下》今日在各大应用商店开启预下载，游戏将于12月17日正式开服上线。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "腾讯魔方格斗竞技新作《异人之下》开启预下载，12月17日正式开服",
+          "url": "https://www.ithome.com/1/041/326.htm",
+          "date": "2026-12-14",
+          "summary": "腾讯魔方工作室群旗下格斗竞技手游《异人之下》今日在各大应用商店开启预下载，游戏将于12月17日正式开服上线。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "乐元素UE5侦探开放世界新作《白银之城》今日公测，登陆PC、PS5与移动平台",
+        "url": "https://www.ithome.com/1/041/263.htm",
+        "date": "2026-12-14",
+        "summary": "乐元素研发的UE5引擎侦探题材开放世界游戏《白银之城》于12月14日开启公测，同步登陆PC、PS5与移动平台，为跨平台发行的大型自研项目。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "乐元素UE5侦探开放世界新作《白银之城》今日公测，登陆PC、PS5与移动平台",
+          "url": "https://www.ithome.com/1/041/263.htm",
+          "date": "2026-12-14",
+          "summary": "乐元素研发的UE5引擎侦探题材开放世界游戏《白银之城》于12月14日开启公测，同步登陆PC、PS5与移动平台，为跨平台发行的大型自研项目。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《原神》7.3版本将把iOS最低系统要求从iOS 14提升至iOS 15",
+        "url": "https://www.ithome.com/1/041/537.htm",
+        "date": "2026-12-14",
+        "summary": "米哈游宣布《原神》即将上线的7.3版本将把iOS设备的最低系统版本要求由iOS 14提升至iOS 15，意味着部分使用更旧系统版本的苹果设备玩家更新后将无法继续运行游戏。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《原神》7.3版本将把iOS最低系统要求从iOS 14提升至iOS 15",
+          "url": "https://www.ithome.com/1/041/537.htm",
+          "date": "2026-12-14",
+          "summary": "米哈游宣布《原神》即将上线的7.3版本将把iOS设备的最低系统版本要求由iOS 14提升至iOS 15，意味着部分使用更旧系统版本的苹果设备玩家更新后将无法继续运行游戏。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《GTA6》发售后，《荒野大镖客2》《GTA4》等老游戏在线玩家数创新高",
+        "url": "https://www.ithome.com/1/041/265.htm",
+        "date": "2026-12-14",
+        "summary": "《GTA6》正式发售引发系列老作品关注度回升，《荒野大镖客2》《GTA4》等Rockstar旧作的Steam同时在线玩家数据近期再创历史新高，显示新作热度正带动系列整体玩家回流。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《GTA6》发售后，《荒野大镖客2》《GTA4》等老游戏在线玩家数创新高",
+          "url": "https://www.ithome.com/1/041/265.htm",
+          "date": "2026-12-14",
+          "summary": "《GTA6》正式发售引发系列老作品关注度回升，《荒野大镖客2》《GTA4》等Rockstar旧作的Steam同时在线玩家数据近期再创历史新高，显示新作热度正带动系列整体玩家回流。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "世嘉发起投票，征集哪些经典系列应在2027年\"重回聚光灯\"",
+        "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
+        "date": "2026-12-13",
+        "summary": "世嘉发起粉丝投票活动，邀请玩家从旗下经典IP中票选出10个\"入选作品\"，被选中的系列将在2027年获得新周边与相关活动支持，作为公司\"Sega Universe\"企划的一部分。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "世嘉发起投票，征集哪些经典系列应在2027年\"重回聚光灯\"",
+          "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
+          "date": "2026-12-13",
+          "summary": "世嘉发起粉丝投票活动，邀请玩家从旗下经典IP中票选出10个\"入选作品\"，被选中的系列将在2027年获得新周边与相关活动支持，作为公司\"Sega Universe\"企划的一部分。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "PGL CS2新加坡Major总决赛：FURIA 3:1逆转NAVI夺队史首个Major冠军",
+        "url": "https://www.ithome.com/1/041/256.htm",
+        "date": "2026-12-13",
+        "summary": "PGL CS2新加坡Major 2026总决赛中，FURIA（黑豹）以3:1击败纳维（NAVI），夺得队史首个Major冠军，全程赛事战绩6胜0负；选手molodoy获评MVP，老将FalleN时隔十年再度捧起Major奖杯。赛事总奖金池125万美元，冠军FURIA获50万美元，亚军NAVI获17万美元。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "PGL CS2新加坡Major总决赛：FURIA 3:1逆转NAVI夺队史首个Major冠军",
+          "url": "https://www.ithome.com/1/041/256.htm",
+          "date": "2026-12-13",
+          "summary": "PGL CS2新加坡Major 2026总决赛中，FURIA（黑豹）以3:1击败纳维（NAVI），夺得队史首个Major冠军，全程赛事战绩6胜0负；选手molodoy获评MVP，老将FalleN时隔十年再度捧起Major奖杯。赛事总奖金池125万美元，冠军FURIA获50万美元，亚军NAVI获17万美元。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "据报道，米哈游广州新项目启动UE5招聘",
+        "url": "https://www.youxituoluo.com/535146.html",
+        "date": "2026-12-14",
+        "summary": "据报道，米哈游位于广州的团队近期为一个新项目开放了战斗设计师、UE5客户端开发、角色原画等13个岗位的招聘，职位描述暗示该项目为奇幻或虚构世界题材，具体内容尚未公开。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "据报道，米哈游广州新项目启动UE5招聘",
+          "url": "https://www.youxituoluo.com/535146.html",
+          "date": "2026-12-14",
+          "summary": "据报道，米哈游位于广州的团队近期为一个新项目开放了战斗设计师、UE5客户端开发、角色原画等13个岗位的招聘，职位描述暗示该项目为奇幻或虚构世界题材，具体内容尚未公开。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

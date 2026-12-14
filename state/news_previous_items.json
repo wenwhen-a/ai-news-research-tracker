@@ -1,26 +1,5 @@
 [
  {
-  "title": "泄露画面曝光EA已取消的开放世界《星球大战》项目「Orca」",
-  "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
-  "date": "2026-11-29",
-  "section": 3,
-  "posted": "2026-11-29"
- },
- {
-  "title": "《ArcheAge Chronicles》开发商XL Games因销量不佳面临大规模裁员，公司存续存疑",
-  "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
-  "date": "2026-11-28",
-  "section": 3,
-  "posted": "2026-11-29"
- },
- {
-  "title": "《深海迷航2》首个重大更新将于下周上线，新增巨型机械装甲与深海巨兽",
-  "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
-  "date": "2026-11-28",
-  "section": 3,
-  "posted": "2026-11-29"
- },
- {
   "title": "Unity 为 CLI 新增 Asset Store 接入与 60 多种 AI 生成器，支持 Claude Code 等编程智能体直接调用",
   "url": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
   "date": "2026-11-23",
@@ -1650,5 +1629,138 @@
   "date": "2026-12-11",
   "section": 2,
   "posted": "2026-12-13"
+ },
+ {
+  "title": "OpenAI发布旗舰模型GPT-6.3 Astra，游戏开发者借其快速搭建可玩3D游戏演示",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "date": "2026-12-11",
+  "section": 1,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "微软为Xbox《GTA6》成就引发的AI审核误封号事件道歉并修复",
+  "url": "https://www.ithome.com/1/041/634.htm",
+  "date": "2026-12-14",
+  "section": 2,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "完美世界AI中台入选2026数字文娱行业\"新质生产力\"创新案例",
+  "url": "https://stock.10jqka.com.cn/20261211/c682808459.shtml",
+  "date": "2026-12-11",
+  "section": 2,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "B站\"AI创造公开赛\"第二赛季\"黑马榜\"揭晓，多款玩家自制AI小游戏涌现",
+  "url": "https://www.qbitai.com/2026/12/517224.html",
+  "date": "2026-12-14",
+  "section": 2,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "游戏陀螺解析AI\"1MB级3A游戏\"网页游戏现象：创作门槛降低，分发仍是难题",
+  "url": "https://www.youxituoluo.com/535145.html",
+  "date": "2026-12-14",
+  "section": 2,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "韩国Kakao Games完成收购Me2on 39.56%股权，交易约7400万美元",
+  "url": "https://www.pocketgamer.biz/kakao-games-acquires-3956-stake-in-me2on-for-68m/",
+  "date": "2026-12-14",
+  "section": 3,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "Kick背后加密赌场平台Stake据报道结束美国业务",
+  "url": "https://kotaku.com/twitch-rival-kicks-sugar-daddy-crypto-casino-is-reportedly-winding-down-u-s-operations-2001006277",
+  "date": "2026-12-14",
+  "section": 3,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "《逃离塔科夫》服务器已下线近一天，维护时间被无限期延长",
+  "url": "https://kotaku.com/escape-from-tarkov-offline-servers-down-indefinite-battlestate-extraction-shooter-2001008487",
+  "date": "2026-12-14",
+  "section": 3,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "微软Windows自带纸牌游戏订阅价翻倍至20美元/年",
+  "url": "https://kotaku.com/microsoft-solitaire-formerly-free-card-game-has-doubled-annual-subscription-price-to-20-2001008328",
+  "date": "2026-12-13",
+  "section": 3,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "腾讯《全境封锁2》中国区服务器12月14日正式停运",
+  "url": "https://www.ithome.com/1/041/472.htm",
+  "date": "2026-12-14",
+  "section": 3,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "据报道，DEI顾问公司Sweet Baby Inc通过加拿大基金资助悄然转型游戏开发",
+  "url": "https://www.ithome.com/1/041/283.htm",
+  "date": "2026-12-14",
+  "section": 3,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "Steam 2026年终冬季特卖定档12月18日，第十届Steam Awards进入最终投票",
+  "url": "https://www.ithome.com/1/041/391.htm",
+  "date": "2026-12-14",
+  "section": 3,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "腾讯魔方格斗竞技新作《异人之下》开启预下载，12月17日正式开服",
+  "url": "https://www.ithome.com/1/041/326.htm",
+  "date": "2026-12-14",
+  "section": 3,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "乐元素UE5侦探开放世界新作《白银之城》今日公测，登陆PC、PS5与移动平台",
+  "url": "https://www.ithome.com/1/041/263.htm",
+  "date": "2026-12-14",
+  "section": 3,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "《原神》7.3版本将把iOS最低系统要求从iOS 14提升至iOS 15",
+  "url": "https://www.ithome.com/1/041/537.htm",
+  "date": "2026-12-14",
+  "section": 3,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "《GTA6》发售后，《荒野大镖客2》《GTA4》等老游戏在线玩家数创新高",
+  "url": "https://www.ithome.com/1/041/265.htm",
+  "date": "2026-12-14",
+  "section": 3,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "世嘉发起投票，征集哪些经典系列应在2027年\"重回聚光灯\"",
+  "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
+  "date": "2026-12-13",
+  "section": 3,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "PGL CS2新加坡Major总决赛：FURIA 3:1逆转NAVI夺队史首个Major冠军",
+  "url": "https://www.ithome.com/1/041/256.htm",
+  "date": "2026-12-13",
+  "section": 3,
+  "posted": "2026-12-14"
+ },
+ {
+  "title": "据报道，米哈游广州新项目启动UE5招聘",
+  "url": "https://www.youxituoluo.com/535146.html",
+  "date": "2026-12-14",
+  "section": 3,
+  "posted": "2026-12-14"
  }
 ]
