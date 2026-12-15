@@ -1,194 +1,5 @@
 [
  {
-  "title": "Unity 为 CLI 新增 Asset Store 接入与 60 多种 AI 生成器，支持 Claude Code 等编程智能体直接调用",
-  "url": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
-  "date": "2026-11-23",
-  "section": 1,
-  "posted": "2026-11-30"
- },
- {
-  "title": "腾讯游戏自研AI创作平台\"游点灵\"启动全国AI游戏创作大赛，奖池约百万元",
-  "url": "https://www.youxituoluo.com/535088.html",
-  "date": "2026-11-24",
-  "section": 1,
-  "posted": "2026-11-30"
- },
- {
-  "title": "叠纸游戏《无限暖暖》3.0接入Arm神经超采样技术，手游画质获AI升级",
-  "url": "https://www.youxituoluo.com/535099.html",
-  "date": "2026-11-27",
-  "section": 1,
-  "posted": "2026-11-30"
- },
- {
-  "title": "腾讯ACE联合快手、金山等20余家企业发布AI时代游戏攻防实践，反外挂响应从1-2天缩至30分钟",
-  "url": "https://www.youxituoluo.com/535097.html",
-  "date": "2026-11-26",
-  "section": 1,
-  "posted": "2026-11-30"
- },
- {
-  "title": "日本手游厂商KLab进军AI生成微短剧赛道，首部作品《魔法泥棒RAN》放出预告",
-  "url": "https://www.gamebusiness.jp/article/2026/11/30/28925.html",
-  "date": "2026-11-30",
-  "section": 1,
-  "posted": "2026-11-30"
- },
- {
-  "title": "2026腾讯游戏创作大赛公布获奖结果，AI游戏赛道参赛数同比暴增350%",
-  "url": "https://www.pingwest.com/a/320054",
-  "date": "2026-11-30",
-  "section": 1,
-  "posted": "2026-11-30"
- },
- {
-  "title": "> 说明：本周期经三支检索团队对西方/官方渠道、中国与亚洲及商业角度进行详尽排查，并逐条与过去14天的 `news_previous_items.json` 核对去重，第一、二部分合计仅找到14条真正独立、可验证且未与此前简报重复的\"游戏+AI\"交叉报道，本节在剔除重复与归入第一部分的条目后共余8条，未达到20条的目标，为避免重复旧内容或编造条目，诚实列出全部8条。",
-  "url": "https://unity.com/blog/ai-vibe-coding-vs-buying-managed-infrastructure",
-  "date": "2026-11-23",
-  "section": 2,
-  "posted": "2026-11-30"
- },
- {
-  "title": "NVIDIA对话《燕云十六声》开发商Everstone：DLSS 5神经渲染如何服务于武侠美学而非单纯堆砌视觉效果",
-  "url": "https://developer.nvidia.com/blog/qa-how-everstone-brings-where-winds-meet-to-life-with-nvidia-dlss-5/",
-  "date": "2026-11-24",
-  "section": 2,
-  "posted": "2026-11-30"
- },
- {
-  "title": "前微软地缘战略顾问Kate Edwards谈游戏开发中的AI：警惕创作话语权旁落、呼吁开发者仍是\"文化的作者\"",
-  "url": "https://www.pocketgamer.biz/we-need-to-remain-the-authors-of-our-culture-why-former-microsoft-strategist-kate-edwards-is-wary-of-ai-in-games/",
-  "date": "2026-11-30",
-  "section": 2,
-  "posted": "2026-11-30"
- },
- {
-  "title": "《赛马娘》遭AI仿冒围猎：海外Google Play上仿冒游戏持续增殖",
-  "url": "https://www.gamebusiness.jp/article/2026/11/29/28910.html",
-  "date": "2026-11-29",
-  "section": 2,
-  "posted": "2026-11-30"
- },
- {
-  "title": "更新】G-STAR主赞助商AI角色聊天应用Crack日本代表专访：过去一年营收增长约14-15倍",
-  "url": "https://www.4gamer.net/games/999/G999904/20261121004/",
-  "date": "2026-11-27",
-  "section": 2,
-  "posted": "2026-11-30"
- },
- {
-  "title": "日本AI对话小说游戏《卡塔里斯》上线，玩家可用自己的话左右剧情",
-  "url": "https://www.4gamer.net/games/044/G104423/20261130018/",
-  "date": "2026-11-30",
-  "section": 2,
-  "posted": "2026-11-30"
- },
- {
-  "title": "Take-Two CEO\"《GTA6》零生成式AI参与\"旧论再引热议，玩家争论双重标准",
-  "url": "https://www.gamebusiness.jp/article/2026/11/30/28920.html",
-  "date": "2026-11-30",
-  "section": 2,
-  "posted": "2026-11-30"
- },
- {
-  "title": "中国AI营销公司钛动科技与跨境支付风控平台SecureGo达成战略合作",
-  "url": "https://www.youxituoluo.com/535091.html",
-  "date": "2026-11-25",
-  "section": 2,
-  "posted": "2026-11-30"
- },
- {
-  "title": "Todd Howard谈《上古卷轴6：Sentinel》进度：\"符合我们原定计划\"，工作室多数人力已投入该项目",
-  "url": "https://www.videogameschronicle.com/news/todd-howard-says-the-elder-scrolls-6-sentinels-progress-is-where-we-planned-to-be-with-most-of-the-studio-now-on-it/",
-  "date": "2026-11-30",
-  "section": 3,
-  "posted": "2026-11-30"
- },
- {
-  "title": "《GTA 6》01.003.000号更新上线，修复约120个漏洞与问题",
-  "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues/",
-  "date": "2026-11-30",
-  "section": 3,
-  "posted": "2026-11-30"
- },
- {
-  "title": "英国《每日邮报》旗下Metro关闭运营16年的游戏板块GameCentral",
-  "url": "https://www.videogameschronicle.com/news/metro-closes-gamecentral-after-16-years-of-coverage/",
-  "date": "2026-11-30",
-  "section": 3,
-  "posted": "2026-11-30"
- },
- {
-  "title": "《GTA6》PC版未上线，《荒野大镳客2》Steam同时在线人数创历史新高",
-  "url": "https://www.videogameschronicle.com/news/as-pc-players-continue-to-wait-for-gta-6-red-dead-redemption-hits-its-all-time-highest-steam-concurrent-player-count/",
-  "date": "2026-11-30",
-  "section": 3,
-  "posted": "2026-11-30"
- },
- {
-  "title": "Steam一度下架邪典射击游戏《You Are Empty》，原设计师索要版权引发争议",
-  "url": "https://kotaku.com/steam-temporarily-delists-cult-shooter-after-original-designer-demands-it-be-made-free-of-charge-2001001716",
-  "date": "2026-11-29",
-  "section": 3,
-  "posted": "2026-11-30"
- },
- {
-  "title": "EA彻底关闭BioWare官网，粉丝自发存档其16年历史内容",
-  "url": "https://kotaku.com/bioware-website-mass-effect-save-archive-ea-concept-art-blogs-2001001910",
-  "date": "2026-11-30",
-  "section": 3,
-  "posted": "2026-11-30"
- },
- {
-  "title": "《GTA6》原声大碟登顶Billboard 200，成史上首个夺冠的游戏原声专辑",
-  "url": "https://kotaku.com/grand-theft-auto-vi-gta6-billboard-top-200-album-soundtrack-2001001730",
-  "date": "2026-11-30",
-  "section": 3,
-  "posted": "2026-11-30"
- },
- {
-  "title": "据报道，亚马逊一个月售出逾10万套Switch 2套装，网络星期一促销进一步冲击任天堂库存",
-  "url": "https://kotaku.com/amazon-just-offloaded-100k-switch-2-bundles-in-a-month-and-cyber-monday-is-making-it-worse-for-nintendo-2001001881",
-  "date": "2026-11-30",
-  "section": 3,
-  "posted": "2026-11-30"
- },
- {
-  "title": "韩国电竞战队KRX完成Valorant阵容调整，新任主教练glow首次执掌",
-  "url": "https://news.17173.com/content/11302026/153916434.shtml",
-  "date": "2026-11-30",
-  "section": 3,
-  "posted": "2026-11-30"
- },
- {
-  "title": "卡普空与腾讯天美合作手游《怪物猎人：旷野者》首月流水约2000万美元",
-  "url": "https://www.pocketgamer.biz/monster-hunter-outlanders-makes-20m-in-first-month/",
-  "date": "2026-11-30",
-  "section": 3,
-  "posted": "2026-11-30"
- },
- {
-  "title": "Outfit7任命前Rovio高管Miika Tams领导\"汤姆猫大家族\"IP业务",
-  "url": "https://www.pocketgamer.biz/outfit7-appoints-miika-tams-to-lead-talking-tom-and-friends-franchise/",
-  "date": "2026-11-30",
-  "section": 3,
-  "posted": "2026-11-30"
- },
- {
-  "title": "中东发行商Tamatem与Xsolla签约，探索将支付方案拓展至阿塞拜疆及中亚地区",
-  "url": "https://www.pocketgamer.biz/tamatem-signs-xsolla-deal-to-explore-payments-in-azerbaijan-and-central-asia/",
-  "date": "2026-11-30",
-  "section": 3,
-  "posted": "2026-11-30"
- },
- {
-  "title": "据报道，前BioWare制作人称EA收购BioWare主要为打造\"魔兽世界杀手\"，《质量效应》《龙腾世纪》团队只是\"附带收获\"",
-  "url": "https://gameworldobserver.com/2026/11/30/mark-darrah-ea-acquired-bioware-for-the-sake-of-a-world-of-warcraft-killer-with-the-mass-effect-and-dragon-age-teams-coming-along-as-a-bonus",
-  "date": "2026-11-30",
-  "section": 3,
-  "posted": "2026-11-30"
- },
- {
   "title": "Valve宣布取消2027年2月Steam Next Fest，因AI游戏投稿激增导致审核积压",
   "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
   "date": "2026-12-01",
@@ -1762,5 +1573,138 @@
   "date": "2026-12-14",
   "section": 3,
   "posted": "2026-12-14"
+ },
+ {
+  "title": "Paradox旗下《群星》《欧陆风云5》等多款游戏确认全面使用生成式AI，起因是《十字军之王3》DLC\"AI味\"文本引发玩家差评",
+  "url": "https://gamingonlinux.com/2026/12/paradox-interactive-confirm-theyre-all-in-on-ai-across-their-games-and-teams/",
+  "date": "2026-12-09",
+  "section": 1,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "行业调查：Playtika、Moon Active、Playrix等接连裁员，AI被多家游戏公司列为降本理由之一",
+  "url": "https://www.pocketgamer.biz/ais-existential-threat-to-game-studios/",
+  "date": "2026-12-11",
+  "section": 1,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "育碧新作《雷曼传奇：复刻版》被曝藏有反AI彩蛋台词，借无障碍朗读功能批评公司AI投入",
+  "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+  "date": "2026-12-08",
+  "section": 2,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "《电力游侠：战斗云端》开发商nWay在押注Web3与NFT游戏失败后宣布停止运营",
+  "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
+  "date": "2026-12-14",
+  "section": 3,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "任天堂更新eShop审核政策，禁止低质量换皮游戏上架，新规2027年1月生效",
+  "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
+  "date": "2026-12-14",
+  "section": 3,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "支付平台Coda与Roblox达成合作，将本地化Robux购买服务扩展至东南亚",
+  "url": "https://www.pocketgamer.biz/coda-partners-with-roblox-to-expand-localised-robux-purchases-across-southeast-asia/",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "法国下调游戏税收抵免门槛并新增运营期支持条款，方案尚待欧盟批准",
+  "url": "https://www.pocketgamer.biz/france-lowers-video-game-tax-credit-threshold-and-adds-live-ops-support/",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "Roblox开始在移动端大规模上线贴片视频广告",
+  "url": "https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "美国娱乐软件协会（ESA）呼吁设立联邦层面游戏开发税收抵免政策",
+  "url": "https://www.pocketgamer.biz/esa-calls-for-federal-tax-credit-for-us-game-development/",
+  "date": "2026-12-14",
+  "section": 3,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "Women-Led Games推出最高2万美元资助计划，扶持女性领导的游戏工作室",
+  "url": "https://www.pocketgamer.biz/women-led-games-launches-grants-of-up-to-20000-for-women-led-studios/",
+  "date": "2026-12-14",
+  "section": 3,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "法律科技公司Futura Digital推出维权平台，帮助游戏工作室应对侵权问题",
+  "url": "https://www.pocketgamer.biz/futura-digital-launches-legal-platform-to-help-game-studios-tackle-infringements/",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "据报道，拥有24年历史的电竞俱乐部Fnatic通过\"预打包\"交易易主，正式脱离破产管理程序",
+  "url": "https://www.ithome.com/1/041/985.htm",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "据报道，《流放之路2》全面转为免费后人气暴涨，全平台首周末同时在线人数达95.8万",
+  "url": "https://www.ithome.com/1/042/364.htm",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "据报道，分析机构称《GTA6》推动约210万PS4玩家于2026年升级至PS5平台",
+  "url": "https://www.ithome.com/1/042/332.htm",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "任天堂宣布《密特罗德：绝境嗜生》专题Direct直面会定档2027年1月7日",
+  "url": "https://www.gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "暴雪因近期版本问题频发，宣布放缓《魔兽世界》更新节奏，12.2版本延期上线",
+  "url": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "Valve发布SteamOS 3.9.9测试版，修复Victrix Xbox手柄兼容性回退问题",
+  "url": "https://www.ithome.com/1/041/986.htm",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "《逃离塔科夫》服务器在非计划维护停服近28小时后恢复上线",
+  "url": "https://www.ithome.com/1/041/853.htm",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-15"
+ },
+ {
+  "title": "据报道，腾讯游戏发行线组织架构调整：撤销V7部门、扩充V6职责，K3合作部聚焦DNF系列长线运营",
+  "url": "https://www.ithome.com/1/042/194.htm",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-15"
  }
 ]

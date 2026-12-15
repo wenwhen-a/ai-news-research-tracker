@@ -1,0 +1,352 @@
+{
+  "as_of": "2026-12-15",
+  "cutoff": "2026-12-14",
+  "window_days": 1,
+  "summary": {
+    "input_items": 16,
+    "denied_source": 0,
+    "in_window": 16,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 16,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 16,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 16,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "《电力游侠：战斗云端》开发商nWay在押注Web3与NFT游戏失败后宣布停止运营",
+        "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
+        "date": "2026-12-14",
+        "summary": "《Power Rangers: Battle for the Grid》开发商nWay此前曾转型押注Web3游戏与NFT业务，如今因经营未能持续而宣布工作室关闭。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《电力游侠：战斗云端》开发商nWay在押注Web3与NFT游戏失败后宣布停止运营",
+          "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
+          "date": "2026-12-14",
+          "summary": "《Power Rangers: Battle for the Grid》开发商nWay此前曾转型押注Web3游戏与NFT业务，如今因经营未能持续而宣布工作室关闭。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "任天堂更新eShop审核政策，禁止低质量换皮游戏上架，新规2027年1月生效",
+        "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
+        "date": "2026-12-14",
+        "summary": "任天堂被发现更新了eShop开发者指南，明确禁止资产复用、低成本仿制的\"低努力\"游戏上架，新规将于2027年1月起执行。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "任天堂更新eShop审核政策，禁止低质量换皮游戏上架，新规2027年1月生效",
+          "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
+          "date": "2026-12-14",
+          "summary": "任天堂被发现更新了eShop开发者指南，明确禁止资产复用、低成本仿制的\"低努力\"游戏上架，新规将于2027年1月起执行。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "支付平台Coda与Roblox达成合作，将本地化Robux购买服务扩展至东南亚",
+        "url": "https://www.pocketgamer.biz/coda-partners-with-roblox-to-expand-localised-robux-purchases-across-southeast-asia/",
+        "date": "2026-12-15",
+        "summary": "游戏支付服务商Coda宣布与Roblox合作，为东南亚玩家提供本地化的Robux购买方式，以降低区域内玩家的支付门槛。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "支付平台Coda与Roblox达成合作，将本地化Robux购买服务扩展至东南亚",
+          "url": "https://www.pocketgamer.biz/coda-partners-with-roblox-to-expand-localised-robux-purchases-across-southeast-asia/",
+          "date": "2026-12-15",
+          "summary": "游戏支付服务商Coda宣布与Roblox合作，为东南亚玩家提供本地化的Robux购买方式，以降低区域内玩家的支付门槛。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "法国下调游戏税收抵免门槛并新增运营期支持条款，方案尚待欧盟批准",
+        "url": "https://www.pocketgamer.biz/france-lowers-video-game-tax-credit-threshold-and-adds-live-ops-support/",
+        "date": "2026-12-15",
+        "summary": "法国政府宣布下调本国电子游戏税收抵免的申请门槛，并新增针对游戏长期运营（live ops）阶段的支持条款，该方案仍需获得欧盟批准方可生效。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "法国下调游戏税收抵免门槛并新增运营期支持条款，方案尚待欧盟批准",
+          "url": "https://www.pocketgamer.biz/france-lowers-video-game-tax-credit-threshold-and-adds-live-ops-support/",
+          "date": "2026-12-15",
+          "summary": "法国政府宣布下调本国电子游戏税收抵免的申请门槛，并新增针对游戏长期运营（live ops）阶段的支持条款，该方案仍需获得欧盟批准方可生效。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Roblox开始在移动端大规模上线贴片视频广告",
+        "url": "https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/",
+        "date": "2026-12-15",
+        "summary": "Roblox宣布在移动端平台上开始推广贴片视频广告，作为其广告业务扩张计划的一部分。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Roblox开始在移动端大规模上线贴片视频广告",
+          "url": "https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/",
+          "date": "2026-12-15",
+          "summary": "Roblox宣布在移动端平台上开始推广贴片视频广告，作为其广告业务扩张计划的一部分。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "美国娱乐软件协会（ESA）呼吁设立联邦层面游戏开发税收抵免政策",
+        "url": "https://www.pocketgamer.biz/esa-calls-for-federal-tax-credit-for-us-game-development/",
+        "date": "2026-12-14",
+        "summary": "代表美国游戏行业的娱乐软件协会（ESA）公开呼吁联邦政府设立专门面向游戏开发的税收抵免政策，以提升美国本土游戏产业的国际竞争力。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "美国娱乐软件协会（ESA）呼吁设立联邦层面游戏开发税收抵免政策",
+          "url": "https://www.pocketgamer.biz/esa-calls-for-federal-tax-credit-for-us-game-development/",
+          "date": "2026-12-14",
+          "summary": "代表美国游戏行业的娱乐软件协会（ESA）公开呼吁联邦政府设立专门面向游戏开发的税收抵免政策，以提升美国本土游戏产业的国际竞争力。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Women-Led Games推出最高2万美元资助计划，扶持女性领导的游戏工作室",
+        "url": "https://www.pocketgamer.biz/women-led-games-launches-grants-of-up-to-20000-for-women-led-studios/",
+        "date": "2026-12-14",
+        "summary": "行业组织Women-Led Games宣布推出新一轮资助计划，为女性领导的游戏工作室提供最高2万美元的资金支持。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Women-Led Games推出最高2万美元资助计划，扶持女性领导的游戏工作室",
+          "url": "https://www.pocketgamer.biz/women-led-games-launches-grants-of-up-to-20000-for-women-led-studios/",
+          "date": "2026-12-14",
+          "summary": "行业组织Women-Led Games宣布推出新一轮资助计划，为女性领导的游戏工作室提供最高2万美元的资金支持。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "法律科技公司Futura Digital推出维权平台，帮助游戏工作室应对侵权问题",
+        "url": "https://www.pocketgamer.biz/futura-digital-launches-legal-platform-to-help-game-studios-tackle-infringements/",
+        "date": "2026-12-15",
+        "summary": "Futura Digital推出一款面向游戏行业的法律科技平台，旨在帮助中小型游戏工作室更低成本地监测与处理盗版、抄袭等侵权问题。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "法律科技公司Futura Digital推出维权平台，帮助游戏工作室应对侵权问题",
+          "url": "https://www.pocketgamer.biz/futura-digital-launches-legal-platform-to-help-game-studios-tackle-infringements/",
+          "date": "2026-12-15",
+          "summary": "Futura Digital推出一款面向游戏行业的法律科技平台，旨在帮助中小型游戏工作室更低成本地监测与处理盗版、抄袭等侵权问题。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "据报道，拥有24年历史的电竞俱乐部Fnatic通过\"预打包\"交易易主，正式脱离破产管理程序",
+        "url": "https://www.ithome.com/1/041/985.htm",
+        "date": "2026-12-15",
+        "summary": "据IT之家报道，老牌电竞俱乐部Fnatic此前因连续亏损、战绩不佳陷入破产管理，如今通过由主要债权人Bootstrap Europe牵头的\"预打包\"收购交易完成易主并脱离破产程序，Anna Baumann出任新任CEO。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "据报道，拥有24年历史的电竞俱乐部Fnatic通过\"预打包\"交易易主，正式脱离破产管理程序",
+          "url": "https://www.ithome.com/1/041/985.htm",
+          "date": "2026-12-15",
+          "summary": "据IT之家报道，老牌电竞俱乐部Fnatic此前因连续亏损、战绩不佳陷入破产管理，如今通过由主要债权人Bootstrap Europe牵头的\"预打包\"收购交易完成易主并脱离破产程序，Anna Baumann出任新任CEO。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "据报道，《流放之路2》全面转为免费后人气暴涨，全平台首周末同时在线人数达95.8万",
+        "url": "https://www.ithome.com/1/042/364.htm",
+        "date": "2026-12-15",
+        "summary": "据IT之家报道，《流放之路2》正式转为免费游玩后玩家热情高涨，全平台首个周末同时在线人数达到约95.8万，其中Steam平台峰值约68.2万。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "据报道，《流放之路2》全面转为免费后人气暴涨，全平台首周末同时在线人数达95.8万",
+          "url": "https://www.ithome.com/1/042/364.htm",
+          "date": "2026-12-15",
+          "summary": "据IT之家报道，《流放之路2》正式转为免费游玩后玩家热情高涨，全平台首个周末同时在线人数达到约95.8万，其中Steam平台峰值约68.2万。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "据报道，分析机构称《GTA6》推动约210万PS4玩家于2026年升级至PS5平台",
+        "url": "https://www.ithome.com/1/042/332.htm",
+        "date": "2026-12-15",
+        "summary": "据IT之家援引分析机构数据报道，《GTA6》的发售带动约210万PS4玩家在2026年内升级购买PS5主机，显示出该作对索尼主机硬件销售的显著拉动作用。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "据报道，分析机构称《GTA6》推动约210万PS4玩家于2026年升级至PS5平台",
+          "url": "https://www.ithome.com/1/042/332.htm",
+          "date": "2026-12-15",
+          "summary": "据IT之家援引分析机构数据报道，《GTA6》的发售带动约210万PS4玩家在2026年内升级购买PS5主机，显示出该作对索尼主机硬件销售的显著拉动作用。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "任天堂宣布《密特罗德：绝境嗜生》专题Direct直面会定档2027年1月7日",
+        "url": "https://www.gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027",
+        "date": "2026-12-15",
+        "summary": "任天堂宣布将于2027年1月7日举办专门聚焦新作《密特罗德：绝境嗜生（Metroid Ravenous）》的Direct直面会，预计公布更多游戏细节。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "任天堂宣布《密特罗德：绝境嗜生》专题Direct直面会定档2027年1月7日",
+          "url": "https://www.gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027",
+          "date": "2026-12-15",
+          "summary": "任天堂宣布将于2027年1月7日举办专门聚焦新作《密特罗德：绝境嗜生（Metroid Ravenous）》的Direct直面会，预计公布更多游戏细节。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "暴雪因近期版本问题频发，宣布放缓《魔兽世界》更新节奏，12.2版本延期上线",
+        "url": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
+        "date": "2026-12-15",
+        "summary": "在连续多个版本出现较多漏洞后，暴雪宣布《魔兽世界》将放慢更新发布节奏以保证质量，此前备受关注的12.2\"临界蚀刻\"版本更新也因此延期。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "暴雪因近期版本问题频发，宣布放缓《魔兽世界》更新节奏，12.2版本延期上线",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
+          "date": "2026-12-15",
+          "summary": "在连续多个版本出现较多漏洞后，暴雪宣布《魔兽世界》将放慢更新发布节奏以保证质量，此前备受关注的12.2\"临界蚀刻\"版本更新也因此延期。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Valve发布SteamOS 3.9.9测试版，修复Victrix Xbox手柄兼容性回退问题",
+        "url": "https://www.ithome.com/1/041/986.htm",
+        "date": "2026-12-15",
+        "summary": "Valve推送SteamOS 3.9.9 Beta测试版更新，修复了此前版本中Victrix Xbox手柄出现的兼容性回退问题。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Valve发布SteamOS 3.9.9测试版，修复Victrix Xbox手柄兼容性回退问题",
+          "url": "https://www.ithome.com/1/041/986.htm",
+          "date": "2026-12-15",
+          "summary": "Valve推送SteamOS 3.9.9 Beta测试版更新，修复了此前版本中Victrix Xbox手柄出现的兼容性回退问题。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《逃离塔科夫》服务器在非计划维护停服近28小时后恢复上线",
+        "url": "https://www.ithome.com/1/041/853.htm",
+        "date": "2026-12-15",
+        "summary": "《逃离塔科夫》此前因非计划内维护导致服务器停摆超过28小时，目前已恢复上线运营。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《逃离塔科夫》服务器在非计划维护停服近28小时后恢复上线",
+          "url": "https://www.ithome.com/1/041/853.htm",
+          "date": "2026-12-15",
+          "summary": "《逃离塔科夫》此前因非计划内维护导致服务器停摆超过28小时，目前已恢复上线运营。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "据报道，腾讯游戏发行线组织架构调整：撤销V7部门、扩充V6职责，K3合作部聚焦DNF系列长线运营",
+        "url": "https://www.ithome.com/1/042/194.htm",
+        "date": "2026-12-15",
+        "summary": "据IT之家报道，腾讯游戏发行线进行新一轮组织架构调整，撤销V7工作室群、扩充V6工作室群职责范围，并由K3合作部门专项负责《地下城与勇士》系列IP的长线运营工作。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "据报道，腾讯游戏发行线组织架构调整：撤销V7部门、扩充V6职责，K3合作部聚焦DNF系列长线运营",
+          "url": "https://www.ithome.com/1/042/194.htm",
+          "date": "2026-12-15",
+          "summary": "据IT之家报道，腾讯游戏发行线进行新一轮组织架构调整，撤销V7工作室群、扩充V6工作室群职责范围，并由K3合作部门专项负责《地下城与勇士》系列IP的长线运营工作。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

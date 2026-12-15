@@ -1,0 +1,322 @@
+{
+  "as_of": "2026-12-15",
+  "cutoff": "2026-12-08",
+  "window_days": 7,
+  "summary": {
+    "input_items": 8,
+    "denied_source": 0,
+    "in_window": 8,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 8,
+    "duplicate_clusters": 0,
+    "section1_count": 4,
+    "section2_count": 4,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 3,
+    "previously_covered_count": 5
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Epic发布Unreal Engine 5.9，生成式AI工具与浏览器运行成为核心更新",
+        "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-release-notes",
+        "date": "2026-12-11",
+        "summary": "Epic Games正式发布Unreal Engine 5.9，这是UE6发布前的最后一个主要版本，大幅加强生成式与智能体AI工具：实验性的Unreal Canvas可通过文字提示、参考图或场景截图直接在编辑器内生成图像、3D网格与视频；Unreal Assistant与Unreal MCP支持接入外部AI智能体（经代理客户端协议），并可查看视口截图、渲染场景、调试关卡；新增GaiA动画生成插件（NVIDIA Kimodo提供首个姿态生成模型）。同时引擎新增Web浏览器作为目标平台（基于WebAssembly/WebGPU，实验性）。",
+        "section": 1,
+        "facts": {
+          "core": [
+            "Unreal Engine 5.9于2026年12月11日正式发布（12/9文档标注为最后更新），是UE6到来前的最后一个主要版本",
+            "新增实验性Unreal Canvas：基于卡片式工作区，可用文字提示、参考图或自有场景在编辑器内或独立应用中生成概念图、图像、3D网格和视频，生成不经过Epic服务器，开发者需自带模型提供方密钥",
+            "Unreal Assistant（原Epic Developer Assistant）与Unreal MCP：默认随编辑器启动，可连接外部AI智能体（经Agent Client Protocol，默认关闭需在编辑器偏好设置中开启），智能体可读取视口截图，调用渲染、性能分析、关卡搭建、UI调试等MCP工具集",
+            "新增实验性GaiA动画生成插件，集成进Sequencer，NVIDIA Kimodo作为首个姿态生成模型，支持文字提示、样条或关键帧目标姿态引导动作生成",
+            "MetaHuman Animator全流程可由AI智能体或Python脚本自动化批处理",
+            "新增Web浏览器目标平台（实验性，基于WebAssembly/WebGPU），仅支持纯代码项目，不支持Nanite、虚拟阴影贴图与硬件光线追踪，浏览器最低要求iOS 27与Chromium 133"
+          ],
+          "background": [
+            "UE6已于2026年6月的State of Unreal大会公布，三大支柱为Verse语言、跨游戏内容可移植性与内置AI模型，UE6抢先体验计划于2027年末推出，5.9是过渡期的收尾版本",
+            "Epic此前已更新EULA允许用AI训练Unreal Engine与MetaHuman产出的内容，CEO Tim Sweeney公开表示公司正全面拥抱AI加速开发"
+          ],
+          "results": [
+            "5.9同时发布新EULA，允许开发者公开分发Unreal引擎源码（含修改版本），免单独席位授权的公司营收门槛提高至1000万美元",
+            "行业评论认为UE5.9标志着主流商业引擎首次将AI智能体工作流设为编辑器原生能力而非插件"
+          ]
+        }
+      },
+      "members": [
+        {
+          "title": "Epic发布Unreal Engine 5.9，生成式AI工具与浏览器运行成为核心更新",
+          "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-release-notes",
+          "date": "2026-12-11",
+          "summary": "Epic Games正式发布Unreal Engine 5.9，这是UE6发布前的最后一个主要版本，大幅加强生成式与智能体AI工具：实验性的Unreal Canvas可通过文字提示、参考图或场景截图直接在编辑器内生成图像、3D网格与视频；Unreal Assistant与Unreal MCP支持接入外部AI智能体（经代理客户端协议），并可查看视口截图、渲染场景、调试关卡；新增GaiA动画生成插件（NVIDIA Kimodo提供首个姿态生成模型）。同时引擎新增Web浏览器作为目标平台（基于WebAssembly/WebGPU，实验性）。",
+          "section": 1,
+          "facts": {
+            "core": [
+              "Unreal Engine 5.9于2026年12月11日正式发布（12/9文档标注为最后更新），是UE6到来前的最后一个主要版本",
+              "新增实验性Unreal Canvas：基于卡片式工作区，可用文字提示、参考图或自有场景在编辑器内或独立应用中生成概念图、图像、3D网格和视频，生成不经过Epic服务器，开发者需自带模型提供方密钥",
+              "Unreal Assistant（原Epic Developer Assistant）与Unreal MCP：默认随编辑器启动，可连接外部AI智能体（经Agent Client Protocol，默认关闭需在编辑器偏好设置中开启），智能体可读取视口截图，调用渲染、性能分析、关卡搭建、UI调试等MCP工具集",
+              "新增实验性GaiA动画生成插件，集成进Sequencer，NVIDIA Kimodo作为首个姿态生成模型，支持文字提示、样条或关键帧目标姿态引导动作生成",
+              "MetaHuman Animator全流程可由AI智能体或Python脚本自动化批处理",
+              "新增Web浏览器目标平台（实验性，基于WebAssembly/WebGPU），仅支持纯代码项目，不支持Nanite、虚拟阴影贴图与硬件光线追踪，浏览器最低要求iOS 27与Chromium 133"
+            ],
+            "background": [
+              "UE6已于2026年6月的State of Unreal大会公布，三大支柱为Verse语言、跨游戏内容可移植性与内置AI模型，UE6抢先体验计划于2027年末推出，5.9是过渡期的收尾版本",
+              "Epic此前已更新EULA允许用AI训练Unreal Engine与MetaHuman产出的内容，CEO Tim Sweeney公开表示公司正全面拥抱AI加速开发"
+            ],
+            "results": [
+              "5.9同时发布新EULA，允许开发者公开分发Unreal引擎源码（含修改版本），免单独席位授权的公司营收门槛提高至1000万美元",
+              "行业评论认为UE5.9标志着主流商业引擎首次将AI智能体工作流设为编辑器原生能力而非插件"
+            ]
+          }
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "AI游戏平台Astrocade获6000万美元融资，月活跃用户半年增至1500万",
+        "url": "http://www.pocketgamer.biz/ai-powered-games-platform-astrocade-raises-60m/",
+        "date": "2026-12-11",
+        "summary": "总部位于帕洛阿尔托的AI游戏创作平台Astrocade完成由红杉资本（Sequoia）与Peak XV联合领投、谷歌风投（Google Ventures）参投的6000万美元B轮融资，累计融资达1.25亿美元。公司称月活跃用户从5月的约500万增长至10月的1500万，月游玩次数从约1.4亿增至3.5亿，资金将用于改进生成模型、创作者社区与基础设施。",
+        "section": 1,
+        "facts": {
+          "core": [
+            "Astrocade完成6000万美元B轮融资，由红杉资本与Peak XV联合领投，谷歌风投参投，公司累计融资达1.25亿美元",
+            "公司称月活跃用户从2026年5月的约500万增长至10月的1500万（增至三倍），月游玩次数从约1.4亿增至3.5亿",
+            "平台让用户用自然语言提示构建并发布可玩游戏及互动内容，公司称头部100名创作者年均收入达数万美元",
+            "据AppMagic估算，该应用自2026年4月以来在Google Play已有约550万次下载，其中约51%（280万）来自印度，其后为孟加拉国、巴基斯坦、阿尔及利亚和菲律宾"
+          ],
+          "background": [
+            "Astrocade此前曾于2026年5月完成5600万美元A轮+B轮融资，本轮是在此基础上的追加（B-1轮）",
+            "Peak XV董事总经理Rohit Agarwal将生成式AI降低游戏创作门槛的效应类比为YouTube式的UGC转型"
+          ],
+          "results": [
+            "联合创始人兼CEO Amir Sadeghian表示希望让\"任何有想法的人都能将其变为现实\"，资金将用于扩大模型能力、创作者社区和计算基础设施"
+          ]
+        }
+      },
+      "members": [
+        {
+          "title": "AI游戏平台Astrocade获6000万美元融资，月活跃用户半年增至1500万",
+          "url": "http://www.pocketgamer.biz/ai-powered-games-platform-astrocade-raises-60m/",
+          "date": "2026-12-11",
+          "summary": "总部位于帕洛阿尔托的AI游戏创作平台Astrocade完成由红杉资本（Sequoia）与Peak XV联合领投、谷歌风投（Google Ventures）参投的6000万美元B轮融资，累计融资达1.25亿美元。公司称月活跃用户从5月的约500万增长至10月的1500万，月游玩次数从约1.4亿增至3.5亿，资金将用于改进生成模型、创作者社区与基础设施。",
+          "section": 1,
+          "facts": {
+            "core": [
+              "Astrocade完成6000万美元B轮融资，由红杉资本与Peak XV联合领投，谷歌风投参投，公司累计融资达1.25亿美元",
+              "公司称月活跃用户从2026年5月的约500万增长至10月的1500万（增至三倍），月游玩次数从约1.4亿增至3.5亿",
+              "平台让用户用自然语言提示构建并发布可玩游戏及互动内容，公司称头部100名创作者年均收入达数万美元",
+              "据AppMagic估算，该应用自2026年4月以来在Google Play已有约550万次下载，其中约51%（280万）来自印度，其后为孟加拉国、巴基斯坦、阿尔及利亚和菲律宾"
+            ],
+            "background": [
+              "Astrocade此前曾于2026年5月完成5600万美元A轮+B轮融资，本轮是在此基础上的追加（B-1轮）",
+              "Peak XV董事总经理Rohit Agarwal将生成式AI降低游戏创作门槛的效应类比为YouTube式的UGC转型"
+            ],
+            "results": [
+              "联合创始人兼CEO Amir Sadeghian表示希望让\"任何有想法的人都能将其变为现实\"，资金将用于扩大模型能力、创作者社区和计算基础设施"
+            ]
+          }
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Paradox旗下《群星》《欧陆风云5》等多款游戏确认全面使用生成式AI，起因是《十字军之王3》DLC\"AI味\"文本引发玩家差评",
+        "url": "https://gamingonlinux.com/2026/12/paradox-interactive-confirm-theyre-all-in-on-ai-across-their-games-and-teams/",
+        "date": "2026-12-09",
+        "summary": "Paradox Development Studios负责人Thomas Johansson在论坛发文确认，公司旗下《群星》《欧陆风云5》《维多利亚3》及新作《Afterworld》等多个工作室均已在开发中使用生成式AI（包括代码、美术、剧情文本和原型设计），Claude Code被多次提及。事件源于《十字军之王3》最新DLC中出现\"生成式AI味\"的粗糙文本引发玩家批评，多款Paradox游戏近期遭遇Steam差评潮，《欧陆风云5》在超1.45万条英文评测中评分为\"褒贬不一\"。",
+        "section": 1,
+        "facts": {
+          "core": [
+            "Paradox Development Studios负责人Thomas Johansson于2026年12月9日发布题为\"PDS & AI\"的论坛声明，确认旗下工作室已在开发中使用生成式AI",
+            "声明称AI被用于代码调试、内部工具开发、原型设计及追踪多人联机关键问题等场景，覆盖代码、美术、剧情脚本等多个环节，Claude Code在多篇相关声明中被反复提及",
+            "《群星》《欧陆风云5》《维多利亚3》及新作《Afterworld》等工作室随后相继发布各自AI使用情况的补充说明",
+            "《欧陆风云5》总监在论坛上回应批评者\"不要说这是企业贪婪\"，称自己使用生成式AI是为了\"保住岗位\""
+          ],
+          "background": [
+            "事件导火索是《十字军之王3》最新资料片中出现带有明显\"AI生成痕迹\"的粗糙事件文本，但Paradox此前未对该AI使用进行披露，引发玩家公开批评",
+            "Johansson强调\"伟大的游戏是人类协作、多年积累技能和强烈创作愿景共同作用的结果\"，试图在确认使用AI的同时安抚玩家"
+          ],
+          "results": [
+            "截至12月11日，《欧陆风云5》在Steam超过1.45万条英文评测中评分为\"褒贬不一\"，多款Paradox游戏因AI争议遭遇差评潮",
+            "事件被视为2026年末游戏行业关于AI使用披露与玩家信任矛盾的典型案例之一"
+          ]
+        }
+      },
+      "members": [
+        {
+          "title": "Paradox旗下《群星》《欧陆风云5》等多款游戏确认全面使用生成式AI，起因是《十字军之王3》DLC\"AI味\"文本引发玩家差评",
+          "url": "https://gamingonlinux.com/2026/12/paradox-interactive-confirm-theyre-all-in-on-ai-across-their-games-and-teams/",
+          "date": "2026-12-09",
+          "summary": "Paradox Development Studios负责人Thomas Johansson在论坛发文确认，公司旗下《群星》《欧陆风云5》《维多利亚3》及新作《Afterworld》等多个工作室均已在开发中使用生成式AI（包括代码、美术、剧情文本和原型设计），Claude Code被多次提及。事件源于《十字军之王3》最新DLC中出现\"生成式AI味\"的粗糙文本引发玩家批评，多款Paradox游戏近期遭遇Steam差评潮，《欧陆风云5》在超1.45万条英文评测中评分为\"褒贬不一\"。",
+          "section": 1,
+          "facts": {
+            "core": [
+              "Paradox Development Studios负责人Thomas Johansson于2026年12月9日发布题为\"PDS & AI\"的论坛声明，确认旗下工作室已在开发中使用生成式AI",
+              "声明称AI被用于代码调试、内部工具开发、原型设计及追踪多人联机关键问题等场景，覆盖代码、美术、剧情脚本等多个环节，Claude Code在多篇相关声明中被反复提及",
+              "《群星》《欧陆风云5》《维多利亚3》及新作《Afterworld》等工作室随后相继发布各自AI使用情况的补充说明",
+              "《欧陆风云5》总监在论坛上回应批评者\"不要说这是企业贪婪\"，称自己使用生成式AI是为了\"保住岗位\""
+            ],
+            "background": [
+              "事件导火索是《十字军之王3》最新资料片中出现带有明显\"AI生成痕迹\"的粗糙事件文本，但Paradox此前未对该AI使用进行披露，引发玩家公开批评",
+              "Johansson强调\"伟大的游戏是人类协作、多年积累技能和强烈创作愿景共同作用的结果\"，试图在确认使用AI的同时安抚玩家"
+            ],
+            "results": [
+              "截至12月11日，《欧陆风云5》在Steam超过1.45万条英文评测中评分为\"褒贬不一\"，多款Paradox游戏因AI争议遭遇差评潮",
+              "事件被视为2026年末游戏行业关于AI使用披露与玩家信任矛盾的典型案例之一"
+            ]
+          }
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "育碧新作《雷曼传奇：复刻版》被曝藏有反AI彩蛋台词，借无障碍朗读功能批评公司AI投入",
+        "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+        "date": "2026-12-08",
+        "summary": "有玩家发现育碧新作《雷曼传奇：复刻版》中隐藏着一段需通过特定按键代码解锁、经游戏文字转语音无障碍功能朗读出的反AI独白，批评\"没有开发者就没有游戏\"，称AI永远无法企及人类投入游戏中的\"爱、灵魂与热情\"，并借此呼吁育碧重新考虑远程办公等政策。该代码已知可在PS5和PC上触发，育碧近期成立了名为Motherbrain的AI游戏开发部门。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "育碧新作《雷曼传奇：复刻版》被曝藏有反AI彩蛋台词，借无障碍朗读功能批评公司AI投入",
+          "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+          "date": "2026-12-08",
+          "summary": "有玩家发现育碧新作《雷曼传奇：复刻版》中隐藏着一段需通过特定按键代码解锁、经游戏文字转语音无障碍功能朗读出的反AI独白，批评\"没有开发者就没有游戏\"，称AI永远无法企及人类投入游戏中的\"爱、灵魂与热情\"，并借此呼吁育碧重新考虑远程办公等政策。该代码已知可在PS5和PC上触发，育碧近期成立了名为Motherbrain的AI游戏开发部门。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "索尼PlayStation Studios技术总监警告3A游戏预算\"失控式增长\"威胁行业，称AI是\"真正的解决方案\"",
+        "url": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
+        "date": "2026-12-10",
+        "summary": "PlayStation Studios技术总监Luis Villegas在Globant Converge活动的采访中表示，部分3A游戏预算已飙升至2亿美元以上，若过多高成本项目失败将危及整个行业，他认为AI能提升开发效率、辅助而非取代开发者，但也承认AI省下的时间未必能快速压低预算，因为人力成本、工具和漫长的开发周期才是大头。他还质疑玩家是否真的需要200至300小时才能通关的游戏。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "索尼PlayStation Studios技术总监警告3A游戏预算\"失控式增长\"威胁行业，称AI是\"真正的解决方案\"",
+          "url": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
+          "date": "2026-12-10",
+          "summary": "PlayStation Studios技术总监Luis Villegas在Globant Converge活动的采访中表示，部分3A游戏预算已飙升至2亿美元以上，若过多高成本项目失败将危及整个行业，他认为AI能提升开发效率、辅助而非取代开发者，但也承认AI省下的时间未必能快速压低预算，因为人力成本、工具和漫长的开发周期才是大头。他还质疑玩家是否真的需要200至300小时才能通关的游戏。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "NVIDIA公布《原子之心：The Cube》将支持DLSS 5神经渲染，《流亡黯道2》正式版同步升级最新AI超分模型",
+        "url": "https://www.nvidia.com/en-us/geforce/news/atomic-heart-the-cube-exodus-demo-geforce-rtx-geforce-now-rtx-spark-dlss/",
+        "date": "2026-12-10",
+        "summary": "NVIDIA宣布Mundfish新作《原子之心：The Cube》将支持DLSS 5的3D引导神经渲染（3D-Guided Neural Rendering）以提升画面细节，并搭配完整DLSS技术套件（超分辨率、动态多帧生成、光线重建）及Reflex；同期《流亡黯道2》将于12月11日正式发售并在首发即搭载NVIDIA最新AI超分模型，配合DLAA和Reflex最高可降低57%的PC端延迟。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "NVIDIA公布《原子之心：The Cube》将支持DLSS 5神经渲染，《流亡黯道2》正式版同步升级最新AI超分模型",
+          "url": "https://www.nvidia.com/en-us/geforce/news/atomic-heart-the-cube-exodus-demo-geforce-rtx-geforce-now-rtx-spark-dlss/",
+          "date": "2026-12-10",
+          "summary": "NVIDIA宣布Mundfish新作《原子之心：The Cube》将支持DLSS 5的3D引导神经渲染（3D-Guided Neural Rendering）以提升画面细节，并搭配完整DLSS技术套件（超分辨率、动态多帧生成、光线重建）及Reflex；同期《流亡黯道2》将于12月11日正式发售并在首发即搭载NVIDIA最新AI超分模型，配合DLAA和Reflex最高可降低57%的PC端延迟。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "风投机构Firstpoint合伙人谈AI游戏投资：资本匮乏地区的小团队将凭AI胜出，但聊天机器人式角色设计\"套路化\"仍是常见短板",
+        "url": "https://www.pocketgamer.biz/small-studios-in-undercapitalised-regions-will-win-with-ai-says-firstpoint-vcs-mike-fischer/",
+        "date": "2026-12-11",
+        "summary": "专注游戏投资的风投机构Firstpoint VC普通合伙人Mike Fischer在采访中表示，尼日利亚等\"资本匮乏但人才充裕\"地区的工作室能借助AI弥补资金劣势，AI将制造赢家与输家；但他也提醒AI能加速开发却不保证游戏质量，并点名\"聊天机器人式角色\"是常见却薄弱的创意套路，投资人更看重有机增长留存数据而非单纯的AI效率提升。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "风投机构Firstpoint合伙人谈AI游戏投资：资本匮乏地区的小团队将凭AI胜出，但聊天机器人式角色设计\"套路化\"仍是常见短板",
+          "url": "https://www.pocketgamer.biz/small-studios-in-undercapitalised-regions-will-win-with-ai-says-firstpoint-vcs-mike-fischer/",
+          "date": "2026-12-11",
+          "summary": "专注游戏投资的风投机构Firstpoint VC普通合伙人Mike Fischer在采访中表示，尼日利亚等\"资本匮乏但人才充裕\"地区的工作室能借助AI弥补资金劣势，AI将制造赢家与输家；但他也提醒AI能加速开发却不保证游戏质量，并点名\"聊天机器人式角色\"是常见却薄弱的创意套路，投资人更看重有机增长留存数据而非单纯的AI效率提升。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "行业调查：Playtika、Moon Active、Playrix等接连裁员，AI被多家游戏公司列为降本理由之一",
+        "url": "https://www.pocketgamer.biz/ais-existential-threat-to-game-studios/",
+        "date": "2026-12-11",
+        "summary": "PocketGamer.biz综合Wiggin Games Summit等多方信息报道称，Playtika计划年内第二轮裁员约15%（约400人），CEO称\"AI工具与智能体已经成熟，正在重塑我们的运营方式\"；Moon Active裁员200人（全年累计365人）；Playrix被曝持续缩减团队规模；Krafton此前已推行\"AI优先\"转型并提供自愿离职计划。文章指出主机/PC厂商在AI应用上落后手游厂商约8到9个月，与会高管警告若不拥抱AI公司可能在18个月内消失。",
+        "section": 1,
+        "facts": {
+          "core": [
+            "Playtika计划年内第二轮裁员，涉及约15%员工（约400人），CEO Robert Antokol将其归因于成本调整及\"AI工具与智能体已经成熟，正在重塑我们的运营方式\"",
+            "社交游戏公司Moon Active裁员200人，使其2026年全年裁员总数达到365人，尽管该公司预计将创下数十亿美元收入的纪录年份",
+            "据Mobilegamer.biz消息源，Playrix多年来持续裁员，目标是将员工规模从约4500人降至不足900人，AI被认为是部分原因",
+            "Krafton此前已宣布转型为\"AI优先\"公司并提供自愿离职计划；Epic Games今年早些时候裁员1000人并宣布逾5亿美元成本节省，但CEO Tim Sweeney称裁员与AI无关，主因是Fortnite用户参与度下滑"
+          ],
+          "background": [
+            "报道引用Wiggin Games Summit与会者发言：一位主要发行商高管称若公司未能采用AI，18个月内可能不复存在；多位与会者担心初级员工将在AI普及中首当其冲受损",
+            "文章称主机与PC端发行商在AI应用进度上落后手游同行约8至9个月"
+          ],
+          "results": [
+            "文章总结行业对AI存在三种立场：视其为生存威胁、作为裁员降本的理由，以及作为增强（而非取代）现有团队的工具",
+            "作者认为2027年将检验AI究竟是赋能小团队还是进一步巩固大公司优势，并称这一趋势\"没有回头路\""
+          ]
+        }
+      },
+      "members": [
+        {
+          "title": "行业调查：Playtika、Moon Active、Playrix等接连裁员，AI被多家游戏公司列为降本理由之一",
+          "url": "https://www.pocketgamer.biz/ais-existential-threat-to-game-studios/",
+          "date": "2026-12-11",
+          "summary": "PocketGamer.biz综合Wiggin Games Summit等多方信息报道称，Playtika计划年内第二轮裁员约15%（约400人），CEO称\"AI工具与智能体已经成熟，正在重塑我们的运营方式\"；Moon Active裁员200人（全年累计365人）；Playrix被曝持续缩减团队规模；Krafton此前已推行\"AI优先\"转型并提供自愿离职计划。文章指出主机/PC厂商在AI应用上落后手游厂商约8到9个月，与会高管警告若不拥抱AI公司可能在18个月内消失。",
+          "section": 1,
+          "facts": {
+            "core": [
+              "Playtika计划年内第二轮裁员，涉及约15%员工（约400人），CEO Robert Antokol将其归因于成本调整及\"AI工具与智能体已经成熟，正在重塑我们的运营方式\"",
+              "社交游戏公司Moon Active裁员200人，使其2026年全年裁员总数达到365人，尽管该公司预计将创下数十亿美元收入的纪录年份",
+              "据Mobilegamer.biz消息源，Playrix多年来持续裁员，目标是将员工规模从约4500人降至不足900人，AI被认为是部分原因",
+              "Krafton此前已宣布转型为\"AI优先\"公司并提供自愿离职计划；Epic Games今年早些时候裁员1000人并宣布逾5亿美元成本节省，但CEO Tim Sweeney称裁员与AI无关，主因是Fortnite用户参与度下滑"
+            ],
+            "background": [
+              "报道引用Wiggin Games Summit与会者发言：一位主要发行商高管称若公司未能采用AI，18个月内可能不复存在；多位与会者担心初级员工将在AI普及中首当其冲受损",
+              "文章称主机与PC端发行商在AI应用进度上落后手游同行约8至9个月"
+            ],
+            "results": [
+              "文章总结行业对AI存在三种立场：视其为生存威胁、作为裁员降本的理由，以及作为增强（而非取代）现有团队的工具",
+              "作者认为2027年将检验AI究竟是赋能小团队还是进一步巩固大公司优势，并称这一趋势\"没有回头路\""
+            ]
+          }
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
