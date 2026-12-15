@@ -1,0 +1,9 @@
+**第三部分：24 小时游戏与投资快讯（目标至少 10 条；不限 AI 主题）**
+- **《电力游侠：战斗云端》开发商nWay在押注Web3与NFT游戏失败后宣布停止运营**（2026-12-14）— 《Power Rangers: Battle for the Grid》开发商nWay此前曾转型押注Web3游戏与NFT业务，如今因经营未能持续而宣布工作室关闭。 <https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down>
+- **任天堂更新eShop审核政策，禁止低质量换皮游戏上架，新规2027年1月生效**（2026-12-14）— 任天堂被发现更新了eShop开发者指南，明确禁止资产复用、低成本仿制的"低努力"游戏上架，新规将于2027年1月起执行。 <https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games>
+- **支付平台Coda与Roblox达成合作，将本地化Robux购买服务扩展至东南亚**（2026-12-15）— 游戏支付服务商Coda宣布与Roblox合作，为东南亚玩家提供本地化的Robux购买方式，以降低区域内玩家的支付门槛。 <https://www.pocketgamer.biz/coda-partners-with-roblox-to-expand-localised-robux-purchases-across-southeast-asia/>
+- **法国下调游戏税收抵免门槛并新增运营期支持条款，方案尚待欧盟批准**（2026-12-15）— 法国政府宣布下调本国电子游戏税收抵免的申请门槛，并新增针对游戏长期运营（live ops）阶段的支持条款，该方案仍需获得欧盟批准方可生效。 <https://www.pocketgamer.biz/france-lowers-video-game-tax-credit-threshold-and-adds-live-ops-support/>
+- **Roblox开始在移动端大规模上线贴片视频广告**（2026-12-15）— Roblox宣布在移动端平台上开始推广贴片视频广告，作为其广告业务扩张计划的一部分。 <https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/>
+- **美国娱乐软件协会（ESA）呼吁设立联邦层面游戏开发税收抵免政策**（2026-12-14）— 代表美国游戏行业的娱乐软件协会（ESA）公开呼吁联邦政府设立专门面向游戏开发的税收抵免政策，以提升美国本土游戏产业的国际竞争力。 <https://www.pocketgamer.biz/esa-calls-for-federal-tax-credit-for-us-game-development/>
+- **Women-Led Games推出最高2万美元资助计划，扶持女性领导的游戏工作室**（2026-12-14）— 行业组织Women-Led Games宣布推出新一轮资助计划，为女性领导的游戏工作室提供最高2万美元的资金支持。 <https://www.pocketgamer.biz/women-led-games-launches-grants-of-up-to-20000-for-women-led-studios/>
+- **法律科技公司Futura Digital推出维权平台，帮助游戏工作室应对侵权问题**（2026-12-15）— Futura Digital推出一款面向游戏行业的法律科技平台，旨在帮助中小型游戏工作室更低成本地监测与处理盗版、抄袭等侵权问题。 <https://www.pocketgamer.biz/futura-digital-launches-legal-platform-to-help-game-studios-tackle-infringements/>

@@ -1,0 +1,8 @@
+- **据报道，拥有24年历史的电竞俱乐部Fnatic通过"预打包"交易易主，正式脱离破产管理程序**（2026-12-15）— 据IT之家报道，老牌电竞俱乐部Fnatic此前因连续亏损、战绩不佳陷入破产管理，如今通过由主要债权人Bootstrap Europe牵头的"预打包"收购交易完成易主并脱离破产程序，Anna Baumann出任新任CEO。 <https://www.ithome.com/1/041/985.htm>
+- **据报道，《流放之路2》全面转为免费后人气暴涨，全平台首周末同时在线人数达95.8万**（2026-12-15）— 据IT之家报道，《流放之路2》正式转为免费游玩后玩家热情高涨，全平台首个周末同时在线人数达到约95.8万，其中Steam平台峰值约68.2万。 <https://www.ithome.com/1/042/364.htm>
+- **据报道，分析机构称《GTA6》推动约210万PS4玩家于2026年升级至PS5平台**（2026-12-15）— 据IT之家援引分析机构数据报道，《GTA6》的发售带动约210万PS4玩家在2026年内升级购买PS5主机，显示出该作对索尼主机硬件销售的显著拉动作用。 <https://www.ithome.com/1/042/332.htm>
+- **任天堂宣布《密特罗德：绝境嗜生》专题Direct直面会定档2027年1月7日**（2026-12-15）— 任天堂宣布将于2027年1月7日举办专门聚焦新作《密特罗德：绝境嗜生（Metroid Ravenous）》的Direct直面会，预计公布更多游戏细节。 <https://www.gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027>
+- **暴雪因近期版本问题频发，宣布放缓《魔兽世界》更新节奏，12.2版本延期上线**（2026-12-15）— 在连续多个版本出现较多漏洞后，暴雪宣布《魔兽世界》将放慢更新发布节奏以保证质量，此前备受关注的12.2"临界蚀刻"版本更新也因此延期。 <https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/>
+- **Valve发布SteamOS 3.9.9测试版，修复Victrix Xbox手柄兼容性回退问题**（2026-12-15）— Valve推送SteamOS 3.9.9 Beta测试版更新，修复了此前版本中Victrix Xbox手柄出现的兼容性回退问题。 <https://www.ithome.com/1/041/986.htm>
+- **《逃离塔科夫》服务器在非计划维护停服近28小时后恢复上线**（2026-12-15）— 《逃离塔科夫》此前因非计划内维护导致服务器停摆超过28小时，目前已恢复上线运营。 <https://www.ithome.com/1/041/853.htm>
+- **据报道，腾讯游戏发行线组织架构调整：撤销V7部门、扩充V6职责，K3合作部聚焦DNF系列长线运营**（2026-12-15）— 据IT之家报道，腾讯游戏发行线进行新一轮组织架构调整，撤销V7工作室群、扩充V6工作室群职责范围，并由K3合作部门专项负责《地下城与勇士》系列IP的长线运营工作。 <https://www.ithome.com/1/042/194.htm>
