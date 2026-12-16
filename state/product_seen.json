@@ -331,7 +331,14 @@
   "tier": "GA",
   "first_seen": "2026-09-22",
   "release_date": "2026-09-22",
-  "summary": "NVIDIA's developer blog (dated Sept 22, 2026) bundles new ACE speech models (Nemotron Speech 3.5 streaming ASR, Qwen3 TTS), a round of RTX Kit 2026.3 component updates, and RTX Mega Geometry 2.0, which adds streaming of continuous level-of-detail clusters for high-density meshes."
+  "summary": "NVIDIA's developer blog (dated Sept 22, 2026) bundles new ACE speech models (Nemotron Speech 3.5 streaming ASR, Qwen3 TTS), a round of RTX Kit 2026.3 component updates, and RTX Mega Geometry 2.0, which adds streaming of continuous level-of-detail clusters for high-density meshes.",
+  "last_update": "2026-12-15",
+  "updates": [
+   {
+    "date": "2026-12-15",
+    "change": "NVIDIA states DirectX Linear Algebra (LinAlg, merging the earlier Cooperative Vectors and WaveMMA previews) is now generally available in Shader Model 6.10 via Agility SDK 1.621, and that the RTX Neural Texture Compression SDK 'now includes a platform-independent LinAlg path' where compression 'was previously limited to CUDA' — a new-platform (DirectX, not just CUDA) availability change for RTX Neural Texture Compression. Source: https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/"
+   }
+  ]
  },
  "https://devforum.roblox.com/t/collision-geometry-workflow-improvements-tunable-precision-and-better-visualizations/4878198": {
   "name": "Roblox Studio — Tunable Collision Geometry (CollisionFidelity = Tunable)",
@@ -1123,5 +1130,13 @@
   "first_seen": "2026-12-14",
   "release_date": "2026-12-02",
   "summary": "Roblox previewed new terrain tech (SDFs, virtual texturing, projected decals) via an invite-gated Early Access Program; not usable without joining the program."
+ },
+ "https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control": {
+  "name": "Seed3D 3.0",
+  "company": "ByteDance",
+  "tier": "GA",
+  "first_seen": "2026-12-16",
+  "release_date": "2026-12-14",
+  "summary": "ByteDance shipped Seed3D 3.0, an image-to-3D generation model, live today inside Jimeng's web interface, with five geometry-quality tiers (Low/Medium/High/XHigh/Ultra) generating meshes with up to 4K geometry resolution from 1-6 reference images."
  }
 }
