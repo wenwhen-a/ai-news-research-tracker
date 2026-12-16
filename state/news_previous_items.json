@@ -1,124 +1,5 @@
 [
  {
-  "title": "Valve宣布取消2027年2月Steam Next Fest，因AI游戏投稿激增导致审核积压",
-  "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
-  "date": "2026-12-01",
-  "section": 1,
-  "posted": "2026-12-01"
- },
- {
-  "title": "腾讯光子\"造化工坊\"AI互动影游平台正式上线，一周内已覆盖661部作品",
-  "url": "https://www.ithome.com/1/035/315.htm",
-  "date": "2026-11-24",
-  "section": 1,
-  "posted": "2026-12-01"
- },
- {
-  "title": "米哈游《星布谷地》开启预下载，AI NPC咖啡店老板娘\"娜洛\"将随12月4日公测全量上线",
-  "url": "https://www.ithome.com/1/035/055.htm",
-  "date": "2026-12-01",
-  "section": 1,
-  "posted": "2026-12-01"
- },
- {
-  "title": "更新】EA Sports FC 27 AI复刻解说员声音引发球迷反对AI语音克隆伦理争议",
-  "url": "https://www.pcgamer.com/software/ai/deceased-bbc-football-commentator-resurrected-with-ai-for-ea-sports-fc-the-family-says-its-a-touching-tribute-but-some-fans-call-it-gross-and-bleak/",
-  "date": "2026-11-25",
-  "section": 1,
-  "posted": "2026-12-01"
- },
- {
-  "title": "NVIDIA发布GeForce RTX与RTX Spark Game Ready 621.47驱动，为《流放之路2》提供DLSS支持",
-  "url": "https://www.nvidia.com/en-us/geforce/news/path-of-exile-2-geforce-rtx-spark-game-ready-driver/",
-  "date": "2026-12-01",
-  "section": 2,
-  "posted": "2026-12-01"
- },
- {
-  "title": "NVIDIA GeForce NOW\"GFN Thursday\"：《战争雷霆》DLSS 5神经渲染支持扩展至云端Ultimate会员",
-  "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community/",
-  "date": "2026-11-26",
-  "section": 2,
-  "posted": "2026-12-01"
- },
- {
-  "title": "字节跳动火山引擎推出新一代豆包语音合成模型Seed TTS 3.0",
-  "url": "https://www.ithome.com/1/034/953.htm",
-  "date": "2026-12-01",
-  "section": 2,
-  "posted": "2026-12-01"
- },
- {
-  "title": "英国Innovate UK\"Next Wave\"创意科技试点公布1000万英镑拨款名单，5家游戏AI初创公司入选",
-  "url": "https://www.ukri.org/publications/next-wave-breakthrough-wave-1-winners-profiles/",
-  "date": "2026-11-25",
-  "section": 2,
-  "posted": "2026-12-01"
- },
- {
-  "title": "Animoca Brands推出\"The Sandbox Studio\"，定位AI原生多人游戏创作发布平台",
-  "url": "https://www.pocketgamer.biz/the-sandbox-studio-launches-as-ai-native-multiplayer-game-creation-platform/",
-  "date": "2026-12-01",
-  "section": 2,
-  "posted": "2026-12-01"
- },
- {
-  "title": "任天堂确认《星之卡比：跃然世界》2027年3月4日登陆Switch 2，推出限定粉色Joy-Con 2",
-  "url": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/",
-  "date": "2026-12-01",
-  "section": 3,
-  "posted": "2026-12-01"
- },
- {
-  "title": "LEVEL-5公布系列第九作《雷顿教授与月咏之辉夜姬》，首次将故事舞台设在日本",
-  "url": "https://www.videogameschronicle.com/news/the-ninth-professor-layton-game-has-been-announced-and-will-be-set-in-japan-for-the-first-time/",
-  "date": "2026-12-01",
-  "section": 3,
-  "posted": "2026-12-01"
- },
- {
-  "title": "Huuuge Games公布2026财年Q3财报：广告与内购收入同比下滑，D2C渠道占比创历史新高",
-  "url": "https://www.pocketgamer.biz/ad-revenue-and-player-spending-decline-at-huuuge-games-but-d2c-reaches-record-high/",
-  "date": "2026-12-01",
-  "section": 3,
-  "posted": "2026-12-01"
- },
- {
-  "title": "《EVE Online》开发商Fenris Creations（原CCP Games）裁撤雷克雅未克团队，拟对伦敦工作室实施裁员",
-  "url": "https://www.pocketgamer.biz/fenris-creations-cuts-reykjavk-team-and-proposes-london-layoffs/",
-  "date": "2026-12-01",
-  "section": 3,
-  "posted": "2026-12-01"
- },
- {
-  "title": "Voodoo旗下广告网络Helix结束三年内部运营，正式向全行业移动游戏发行商开放",
-  "url": "https://www.pocketgamer.biz/helix-opens-ad-network-to-mobile-game-publishers-after-three-years-at-voodoo/",
-  "date": "2026-12-01",
-  "section": 3,
-  "posted": "2026-12-01"
- },
- {
-  "title": "《纪念碑谷3》《彩虹岛：经典》等7款进口网络游戏获批上线",
-  "url": "https://www.ithome.com/1/035/166.htm",
-  "date": "2026-12-01",
-  "section": 3,
-  "posted": "2026-12-01"
- },
- {
-  "title": "《我的世界：地下城II》首个付费DLC「哈布勒的觉醒」今日上线，同步推出免费更新",
-  "url": "https://www.minecraft.net/article/the-humblers-awaken",
-  "date": "2026-12-01",
-  "section": 3,
-  "posted": "2026-12-01"
- },
- {
-  "title": "FuRyu公布魂类动作新作《ASTERCORD》，计划2027年登陆PC",
-  "url": "https://www.famitsu.com/article/202612/95739",
-  "date": "2026-12-01",
-  "section": 3,
-  "posted": "2026-12-01"
- },
- {
   "title": "《龙之信条2：黑暗觉者》Switch 2移植专访：随从(Pawn)AI决策与生物AI行为树全解析",
   "url": "https://80.lv/articles/dragon-s-dogma-2-devs-on-switch-2-optimization-and-expanding-the-world-for-dark-arisen/",
   "date": "2026-12-01",
@@ -1706,5 +1587,194 @@
   "date": "2026-12-15",
   "section": 3,
   "posted": "2026-12-15"
+ },
+ {
+  "title": "虚幻引擎5.9正式发布，大举押注生成式AI工具与浏览器导出",
+  "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+  "date": "2026-12-11",
+  "section": 1,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "字节跳动发布三维生成模型Seed3D 3.0，支持多视图参考与零件级编辑",
+  "url": "https://technode.com/2026/12/15/bytedance-launches-seed3d-3-0-with-multi-view-references-and-part-level-editing/",
+  "date": "2026-12-15",
+  "section": 1,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "米哈游联合创始人蔡浩宇AI游戏《星之低语》宣布永久停服",
+  "url": "https://technode.com/2026/12/16/mihoyos-first-ai-game-whispers-from-the-star-closes-after-16-months-as-ai-gaming-faces-challenges/",
+  "date": "2026-12-16",
+  "section": 1,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "猎豹移动CEO傅盛用GPT-6.3在20分钟内复刻网页版《王者荣耀》",
+  "url": "https://www.ithome.com/1/041/165.htm",
+  "date": "2026-12-13",
+  "section": 1,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "36氪：AI正重塑中国游戏行业成本与雇佣结构，11月Steam新游戏逾五成披露使用AI",
+  "url": "https://eu.36kr.com/zh/p/4111911009830664",
+  "date": "2026-12-14",
+  "section": 1,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "NVIDIA公布DirectX着色器模型6.10神经渲染新进展，《战争机器：E日》率先应用RTX Mega Geometry",
+  "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+  "date": "2026-12-15",
+  "section": 2,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "NVIDIA推出MockOptix测试框架，辅助验证AI重构的光线追踪代码",
+  "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+  "date": "2026-12-10",
+  "section": 2,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "Nexon任命姜大贤为新任CEO，提出将IP积累与AI结合巩固竞争优势",
+  "url": "https://sports.khan.co.kr/en/article/202612091625017",
+  "date": "2026-12-09",
+  "section": 2,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "腾讯混元3D上线快速版模型Hy3D 3.6 flash，20秒生成游戏几何模型",
+  "url": "https://www.ithome.com/1/042/208.htm",
+  "date": "2026-12-15",
+  "section": 2,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "快手可灵AI发布Kling 4.5 Preview视频生成模型",
+  "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+  "date": "2026-12-14",
+  "section": 2,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "字节跳动发布交互式世界模型Seed-World 1.0 Preview",
+  "url": "https://technode.com/2026/12/16/bytedance-unveils-seed-world-model-for-interactive-virtual-environments/",
+  "date": "2026-12-16",
+  "section": 2,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "阿里巴巴升级世界模型HappyOyster至1.5版，支持实时文字控制",
+  "url": "https://technode.com/2026/12/16/alibaba-upgrades-happyoyster-world-model-with-real-time-text-control/",
+  "date": "2026-12-16",
+  "section": 2,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "黑神话：悟空制作人冯骥评价GPT-6.3 Astra：\"惨绝人寰\"\"降维打击\"",
+  "url": "https://www.ithome.com/1/041/099.htm",
+  "date": "2026-12-13",
+  "section": 2,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "AI游戏换皮抄袭争议浮现：国内团队借GPT-6.3快速复刻未发售作品",
+  "url": "https://www.youxituoluo.com/535149.html",
+  "date": "2026-12-15",
+  "section": 2,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "独立团队\"星辰无双\"主创谈AI时代单机游戏的生存策略",
+  "url": "https://www.youxituoluo.com/535156.html",
+  "date": "2026-12-16",
+  "section": 2,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "《星际公民》单人战役《中队42》定档2027年6月30日",
+  "url": "https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027",
+  "date": "2026-12-16",
+  "section": 3,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "卡普空《PRAGMATA》全球销量突破300万套",
+  "url": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "珍珠工作室《DokeV》公布实机预告，确认2028年登陆PS5/Xbox Series/PC",
+  "url": "https://www.gematsu.com/2026/12/dokev-launches-in-2028-for-ps5-xbox-series-and-pc-gameplay-trailer",
+  "date": "2026-12-16",
+  "section": 3,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "育碧任命前Total War工作室高管罗杰·科勒姆为创意四部总经理",
+  "url": "https://www.videogameschronicle.com/news/ubisoft-hires-total-war-boss-for-beyond-good-evil-rayman-and-prince-of-persia-division/",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "《007：第一道曙光》登陆亚马逊Luna云游戏，Prime会员可免费畅玩",
+  "url": "https://www.videogameschronicle.com/news/007-first-light-is-free-to-stream-on-amazon-luna-for-all-prime-subscribers/",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "Xbox光盘转数字服务新增万代南梦宫、FromSoftware多款游戏",
+  "url": "https://www.videogameschronicle.com/news/a-number-of-bandai-namco-and-fromsoftware-titles-have-been-added-to-xboxs-disc-to-digital-service/",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "CD Projekt CFO回应《巫师4》登陆Switch 2可能性：现在谈为时尚早",
+  "url": "https://mp1st.com/news/the-witcher-4-could-come-to-switch-2",
+  "date": "2026-12-16",
+  "section": 3,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "据报道《Saros》发售8个月销量刚过55万套，收入约4240万美元",
+  "url": "https://mp1st.com/news/saros-sold-just-over-half-a-million-copies",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "《Stay》系列开发商Windup Minds资金耗尽宣布关闭",
+  "url": "https://www.pocketgamer.biz/stay-developer-windup-minds-to-close/",
+  "date": "2026-12-16",
+  "section": 3,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "Gamefam报告：Roblox品牌联动64%来自回头客，日活跃用户超1.38亿",
+  "url": "https://www.pocketgamer.biz/gamefam-report-64-of-roblox-brand-activations-came-from-returning-brands/",
+  "date": "2026-12-16",
+  "section": 3,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "任天堂Switch Online新增三款SNES游戏，日版《海腹川背》首次西方正式发行",
+  "url": "https://www.videogameschronicle.com/news/three-more-snes-games-arrive-on-switch-online-including-one-japanese-game-getting-its-first-western-release/",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-16"
+ },
+ {
+  "title": "行业观察：合并消除（Merge-2）品类年收入达27亿美元，《Gossip Harbor》独占四成",
+  "url": "https://www.pocketgamer.biz/the-rise-of-merge-2-and-whats-driving-competition-in-the-27bn-market/",
+  "date": "2026-12-15",
+  "section": 3,
+  "posted": "2026-12-16"
  }
 ]

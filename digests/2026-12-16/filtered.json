@@ -1,0 +1,392 @@
+{
+  "as_of": "2026-12-16",
+  "cutoff": "2026-12-09",
+  "window_days": 7,
+  "summary": {
+    "input_items": 18,
+    "denied_source": 0,
+    "in_window": 18,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 18,
+    "duplicate_clusters": 0,
+    "section1_count": 8,
+    "section2_count": 10,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": true,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 15,
+    "previously_covered_count": 3
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "虚幻引擎5.9正式发布,大举押注生成式AI工具与浏览器导出",
+        "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+        "date": "2026-12-11",
+        "summary": "Epic Games正式发布虚幻引擎5.9,新增实验性的Unreal Assistant(可接入Claude Code、Codex等外部AI代理)、扩展版Unreal MCP协议工具集、GaiA动画生成插件(内置NVIDIA Kimodo姿态生成器)以及基于WebAssembly/WebGPU的浏览器导出支持。Epic强调这些AI功能均为实验性且默认关闭,开发者可自行选择是否启用,官方文档详细列出了Python脚本API扩展等配套改动。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "虚幻引擎5.9正式发布,大举押注生成式AI工具与浏览器导出",
+          "url": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+          "date": "2026-12-11",
+          "summary": "Epic Games正式发布虚幻引擎5.9,新增实验性的Unreal Assistant(可接入Claude Code、Codex等外部AI代理)、扩展版Unreal MCP协议工具集、GaiA动画生成插件(内置NVIDIA Kimodo姿态生成器)以及基于WebAssembly/WebGPU的浏览器导出支持。Epic强调这些AI功能均为实验性且默认关闭,开发者可自行选择是否启用,官方文档详细列出了Python脚本API扩展等配套改动。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Unity 6.7 LTS发布,引入神经纹理压缩与命令行AI代理支持,成为通往Unity 7的桥梁",
+        "url": "https://unity.com/blog/unity-6.7-lts-is-now-available",
+        "date": "2026-12-09",
+        "summary": "Unity官方发布Unity 6.7 LTS版本,提供两年长期支持。新版本引入神经纹理压缩(Neural Texture Compression)技术,利用训练后的模型对纹理进行接近无损的压缩以降低运行时内存和下载体积;同时推出Unity CLI命令行工具,使AI编码代理能够直接在Unity项目中自动执行构建等重复性工作。Unity称该版本是迈向明年发布的下一代引擎Unity 7的桥梁。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "Unity 6.7 LTS发布,引入神经纹理压缩与命令行AI代理支持,成为通往Unity 7的桥梁",
+          "url": "https://unity.com/blog/unity-6.7-lts-is-now-available",
+          "date": "2026-12-09",
+          "summary": "Unity官方发布Unity 6.7 LTS版本,提供两年长期支持。新版本引入神经纹理压缩(Neural Texture Compression)技术,利用训练后的模型对纹理进行接近无损的压缩以降低运行时内存和下载体积;同时推出Unity CLI命令行工具,使AI编码代理能够直接在Unity项目中自动执行构建等重复性工作。Unity称该版本是迈向明年发布的下一代引擎Unity 7的桥梁。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "AI游戏创作平台Astrocade获6000万美元融资,月活用户三个月内增至1500万",
+        "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+        "date": "2026-12-09",
+        "summary": "AI游戏生成平台Astrocade宣布获得由红杉资本和Peak XV联合领投的6000万美元B-1轮融资,公司累计融资达1.28亿美元。该公司称月活跃用户已从5月份的约500万增长至10月份的1500万,每月游玩次数超过3.5亿次,目前正与Roblox的Build和谷歌的Pillowfort等竞品正面竞争,凸显AI生成游戏赛道的融资热潮与巨头入局压力。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "AI游戏创作平台Astrocade获6000万美元融资,月活用户三个月内增至1500万",
+          "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+          "date": "2026-12-09",
+          "summary": "AI游戏生成平台Astrocade宣布获得由红杉资本和Peak XV联合领投的6000万美元B-1轮融资,公司累计融资达1.28亿美元。该公司称月活跃用户已从5月份的约500万增长至10月份的1500万,每月游玩次数超过3.5亿次,目前正与Roblox的Build和谷歌的Pillowfort等竞品正面竞争,凸显AI生成游戏赛道的融资热潮与巨头入局压力。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "NVIDIA公布DirectX着色器模型6.10神经渲染新进展,《战争机器:E日》率先应用RTX Mega Geometry",
+        "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+        "date": "2026-12-15",
+        "summary": "NVIDIA开发者博客介绍微软DirectX Agility SDK 1.621正式引入DirectX线性代数(LinAlg)功能,使开发者能在HLSL着色器中直接运行神经网络运算,支持RTX神经着色与神经纹理压缩SDK。The Coalition工作室在《战争机器:E日》中使用RTX Mega Geometry技术,让光线追踪阴影和反射直接作用于高精度Nanite网格,而非简化的替代网格。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "NVIDIA公布DirectX着色器模型6.10神经渲染新进展,《战争机器:E日》率先应用RTX Mega Geometry",
+          "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+          "date": "2026-12-15",
+          "summary": "NVIDIA开发者博客介绍微软DirectX Agility SDK 1.621正式引入DirectX线性代数(LinAlg)功能,使开发者能在HLSL着色器中直接运行神经网络运算,支持RTX神经着色与神经纹理压缩SDK。The Coalition工作室在《战争机器:E日》中使用RTX Mega Geometry技术,让光线追踪阴影和反射直接作用于高精度Nanite网格,而非简化的替代网格。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "NVIDIA推出MockOptix测试框架,辅助验证AI重构的光线追踪代码",
+        "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+        "date": "2026-12-10",
+        "summary": "NVIDIA在OptiX工具包中发布基于Google Mock的MockOptix测试框架,允许开发者在不占用GPU资源的情况下对OptiX API调用进行单元测试。文章指出其用途之一是为经过AI代码重构的渲染逻辑编写特征测试,确保重构后行为与之前保持一致。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "NVIDIA推出MockOptix测试框架,辅助验证AI重构的光线追踪代码",
+          "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+          "date": "2026-12-10",
+          "summary": "NVIDIA在OptiX工具包中发布基于Google Mock的MockOptix测试框架,允许开发者在不占用GPU资源的情况下对OptiX API调用进行单元测试。文章指出其用途之一是为经过AI代码重构的渲染逻辑编写特征测试,确保重构后行为与之前保持一致。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Nexon任命姜大贤为新任CEO,提出将IP积累与AI结合巩固竞争优势",
+        "url": "https://sports.khan.co.kr/en/article/202612091625017",
+        "date": "2026-12-09",
+        "summary": "Nexon宣布现任Nexon Korea CEO姜大贤将接任集团新任CEO,预计2027年3月股东大会后正式就任;现任CEO李政宪将转任董事及顾问。姜大贤表示,将把Nexon长期积累的IP、粉丝基础与live-service运营能力同AI结合,以在“AI时代”保持核心系列的长青竞争力。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Nexon任命姜大贤为新任CEO,提出将IP积累与AI结合巩固竞争优势",
+          "url": "https://sports.khan.co.kr/en/article/202612091625017",
+          "date": "2026-12-09",
+          "summary": "Nexon宣布现任Nexon Korea CEO姜大贤将接任集团新任CEO,预计2027年3月股东大会后正式就任;现任CEO李政宪将转任董事及顾问。姜大贤表示,将把Nexon长期积累的IP、粉丝基础与live-service运营能力同AI结合,以在“AI时代”保持核心系列的长青竞争力。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯混元3D发布智能拓扑模型Hy3D PolyGen 3.0,服务腾讯游戏资产生产",
+        "url": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/",
+        "date": "2026-12-10",
+        "summary": "腾讯混元3D于12月9日发布智能拓扑模型Hy3D PolyGen 3.0及快速版Hy3D PolyGen 3.0 flash,可在最快15秒内将图片或高模重新拓扑为四边面占比超80%的游戏可用低模,面数上限由2万提升至6万。该模型已接入腾讯游戏旗下专业资产生成平台LAP,用于加速游戏美术资产的工业化生产。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "腾讯混元3D发布智能拓扑模型Hy3D PolyGen 3.0,服务腾讯游戏资产生产",
+          "url": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/",
+          "date": "2026-12-10",
+          "summary": "腾讯混元3D于12月9日发布智能拓扑模型Hy3D PolyGen 3.0及快速版Hy3D PolyGen 3.0 flash,可在最快15秒内将图片或高模重新拓扑为四边面占比超80%的游戏可用低模,面数上限由2万提升至6万。该模型已接入腾讯游戏旗下专业资产生成平台LAP,用于加速游戏美术资产的工业化生产。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "字节跳动发布三维生成模型Seed3D 3.0,支持多视图参考与零件级编辑",
+        "url": "https://technode.com/2026/12/15/bytedance-launches-seed3d-3-0-with-multi-view-references-and-part-level-editing/",
+        "date": "2026-12-15",
+        "summary": "字节跳动于12月15日发布三维生成模型Seed3D 3.0,几何分辨率最高支持4K、纹理最高8K,可接受1至6张参考图并支持零件级独立编辑和遮挡面补全。官方演示展示了该模型为生成物体自动添加物理属性和关节用于机器人仿真,API将通过BytePlus开放,成为继腾讯混元3D之后中国大厂在三维资产生成赛道的最新竞品。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "字节跳动发布三维生成模型Seed3D 3.0,支持多视图参考与零件级编辑",
+          "url": "https://technode.com/2026/12/15/bytedance-launches-seed3d-3-0-with-multi-view-references-and-part-level-editing/",
+          "date": "2026-12-15",
+          "summary": "字节跳动于12月15日发布三维生成模型Seed3D 3.0,几何分辨率最高支持4K、纹理最高8K,可接受1至6张参考图并支持零件级独立编辑和遮挡面补全。官方演示展示了该模型为生成物体自动添加物理属性和关节用于机器人仿真,API将通过BytePlus开放,成为继腾讯混元3D之后中国大厂在三维资产生成赛道的最新竞品。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "米哈游联合创始人蔡浩宇AI游戏《星之低语》宣布永久停服",
+        "url": "https://technode.com/2026/12/16/mihoyos-first-ai-game-whispers-from-the-star-closes-after-16-months-as-ai-gaming-faces-challenges/",
+        "date": "2026-12-16",
+        "summary": "由米哈游联合创始人蔡浩宇创立的AI公司Anuttacon在Steam宣布,其AI原生游戏《星之低语》(Whispers from the Star)将于12月24日因“公司政策调整”永久停服,官方已开放退款通道。这是继Anuttacon旗下AnuNeko(2026年7月停运)和米哈游AI陪伴产品《BSide: Olivia Lin》(上线29天即停运)之后,半年内第三款关停的中国AI陪伴/叙事类产品,凸显AI原生游戏在推理成本和内容留存上的共同困境。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "米哈游联合创始人蔡浩宇AI游戏《星之低语》宣布永久停服",
+          "url": "https://technode.com/2026/12/16/mihoyos-first-ai-game-whispers-from-the-star-closes-after-16-months-as-ai-gaming-faces-challenges/",
+          "date": "2026-12-16",
+          "summary": "由米哈游联合创始人蔡浩宇创立的AI公司Anuttacon在Steam宣布,其AI原生游戏《星之低语》(Whispers from the Star)将于12月24日因“公司政策调整”永久停服,官方已开放退款通道。这是继Anuttacon旗下AnuNeko(2026年7月停运)和米哈游AI陪伴产品《BSide: Olivia Lin》(上线29天即停运)之后,半年内第三款关停的中国AI陪伴/叙事类产品,凸显AI原生游戏在推理成本和内容留存上的共同困境。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "猎豹移动CEO傅盛用GPT-6.3在20分钟内复刻网页版《王者荣耀》",
+        "url": "https://www.ithome.com/1/041/165.htm",
+        "date": "2026-12-13",
+        "summary": "猎豹移动董事长兼CEO傅盛在社交平台分享,他用OpenAI新发布的GPT-6.3模型制作了一款网页版《王者荣耀》,耗时约20分钟,包含5个可选英雄、5V5人机对战、小地图和基本战斗系统,英雄立绘等美术资源均由模型自带的图片能力生成。他称上月用旧模型做同样的事花了一整晚还需反复修改,GPT-6.3的多智能体并行能力让他“特别兴奋”,已将工作全面切换到该模型。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "猎豹移动CEO傅盛用GPT-6.3在20分钟内复刻网页版《王者荣耀》",
+          "url": "https://www.ithome.com/1/041/165.htm",
+          "date": "2026-12-13",
+          "summary": "猎豹移动董事长兼CEO傅盛在社交平台分享,他用OpenAI新发布的GPT-6.3模型制作了一款网页版《王者荣耀》,耗时约20分钟,包含5个可选英雄、5V5人机对战、小地图和基本战斗系统,英雄立绘等美术资源均由模型自带的图片能力生成。他称上月用旧模型做同样的事花了一整晚还需反复修改,GPT-6.3的多智能体并行能力让他“特别兴奋”,已将工作全面切换到该模型。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "36氪:AI正重塑中国游戏行业成本与雇佣结构,11月Steam新游戏逾五成披露使用AI",
+        "url": "https://eu.36kr.com/zh/p/4111911009830664",
+        "date": "2026-12-14",
+        "summary": "36氪援引“豹变”文章分析称,AI正大幅压缩游戏开发成本,业内人士估计AI可使美术环节工时缩减50%至60%;2026年11月Steam平台新上线游戏达5551款,其中2956款(约53%)披露使用了AI生成内容,行业供给与分发压力随之增大。文章还提到,网易今年3月曾被传出用AI替代外包并清退相关岗位(后被网易否认),鹰角网络旗下孵化器“开拓芯”正为AI创业者提供资源对接,TapTap已于今年1月推出AI游戏开发工具“TapTap制造”。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "36氪:AI正重塑中国游戏行业成本与雇佣结构,11月Steam新游戏逾五成披露使用AI",
+          "url": "https://eu.36kr.com/zh/p/4111911009830664",
+          "date": "2026-12-14",
+          "summary": "36氪援引“豹变”文章分析称,AI正大幅压缩游戏开发成本,业内人士估计AI可使美术环节工时缩减50%至60%;2026年11月Steam平台新上线游戏达5551款,其中2956款(约53%)披露使用了AI生成内容,行业供给与分发压力随之增大。文章还提到,网易今年3月曾被传出用AI替代外包并清退相关岗位(后被网易否认),鹰角网络旗下孵化器“开拓芯”正为AI创业者提供资源对接,TapTap已于今年1月推出AI游戏开发工具“TapTap制造”。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯混元3D上线快速版模型Hy3D 3.6 flash,20秒生成游戏几何模型",
+        "url": "https://www.ithome.com/1/042/208.htm",
+        "date": "2026-12-15",
+        "summary": "腾讯混元3D于12月15日上线面向快速创作的Hy3D 3.6 flash模型,生成几何模型约20秒、纹理约60秒,耗时不到旗舰版Hy3D 3.6的三分之一,调用成本可降低60%。腾讯称组织数百位专业3D美术师盲测后,flash版质量与旗舰版相当,该模型已同步接入腾讯云TokenHub及腾讯游戏资产生成平台LAP。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "腾讯混元3D上线快速版模型Hy3D 3.6 flash,20秒生成游戏几何模型",
+          "url": "https://www.ithome.com/1/042/208.htm",
+          "date": "2026-12-15",
+          "summary": "腾讯混元3D于12月15日上线面向快速创作的Hy3D 3.6 flash模型,生成几何模型约20秒、纹理约60秒,耗时不到旗舰版Hy3D 3.6的三分之一,调用成本可降低60%。腾讯称组织数百位专业3D美术师盲测后,flash版质量与旗舰版相当,该模型已同步接入腾讯云TokenHub及腾讯游戏资产生成平台LAP。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "快手可灵AI发布Kling 4.5 Preview视频生成模型",
+        "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+        "date": "2026-12-14",
+        "summary": "快手旗下可灵AI于12月14日正式向订阅用户开放Kling 4.5 Preview模型,部分企业客户和开发者可通过API使用,支持MCP和CLI调用。新模型单次最长可生成45秒视频,新增低成本480p“草稿模式”供创作者在正式产出1080p成片前快速测试构思,可用于游戏预告片、过场动画等内容生产。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "快手可灵AI发布Kling 4.5 Preview视频生成模型",
+          "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+          "date": "2026-12-14",
+          "summary": "快手旗下可灵AI于12月14日正式向订阅用户开放Kling 4.5 Preview模型,部分企业客户和开发者可通过API使用,支持MCP和CLI调用。新模型单次最长可生成45秒视频,新增低成本480p“草稿模式”供创作者在正式产出1080p成片前快速测试构思,可用于游戏预告片、过场动画等内容生产。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "字节跳动发布交互式世界模型Seed-World 1.0 Preview",
+        "url": "https://technode.com/2026/12/16/bytedance-unveils-seed-world-model-for-interactive-virtual-environments/",
+        "date": "2026-12-16",
+        "summary": "字节跳动于12月16日在火山引擎FORCE大会上首次公开豆包世界模型Seed-World 1.0 Preview,可将一张图片或文字描述转化为可交互场景,支持键鼠移动、第一/第三人称探索及对话式修改场景,目前为邀测阶段。该模型键鼠探索、实时响应用户输入等设计与游戏交互高度相似,被视为中国大厂布局AI原生交互世界/游戏的最新尝试。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "字节跳动发布交互式世界模型Seed-World 1.0 Preview",
+          "url": "https://technode.com/2026/12/16/bytedance-unveils-seed-world-model-for-interactive-virtual-environments/",
+          "date": "2026-12-16",
+          "summary": "字节跳动于12月16日在火山引擎FORCE大会上首次公开豆包世界模型Seed-World 1.0 Preview,可将一张图片或文字描述转化为可交互场景,支持键鼠移动、第一/第三人称探索及对话式修改场景,目前为邀测阶段。该模型键鼠探索、实时响应用户输入等设计与游戏交互高度相似,被视为中国大厂布局AI原生交互世界/游戏的最新尝试。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "阿里巴巴升级世界模型HappyOyster至1.5版,支持实时文字控制",
+        "url": "https://technode.com/2026/12/16/alibaba-upgrades-happyoyster-world-model-with-real-time-text-control/",
+        "date": "2026-12-16",
+        "summary": "阿里巴巴于12月16日发布世界模型HappyOyster的1.5版本升级,新增实时文字指令控制功能,用户可在探索生成场景时输入文字直接改变角色动作或场景,官方称响应最快1秒,并支持3分钟以上连续生成720P同步音视频内容。该模型是阿里在AI可交互世界赛道上对腾讯、字节等同类产品的最新回应。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "阿里巴巴升级世界模型HappyOyster至1.5版,支持实时文字控制",
+          "url": "https://technode.com/2026/12/16/alibaba-upgrades-happyoyster-world-model-with-real-time-text-control/",
+          "date": "2026-12-16",
+          "summary": "阿里巴巴于12月16日发布世界模型HappyOyster的1.5版本升级,新增实时文字指令控制功能,用户可在探索生成场景时输入文字直接改变角色动作或场景,官方称响应最快1秒,并支持3分钟以上连续生成720P同步音视频内容。该模型是阿里在AI可交互世界赛道上对腾讯、字节等同类产品的最新回应。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "黑神话:悟空制作人冯骥评价GPT-6.3 Astra:“惨绝人寰”“降维打击”",
+        "url": "https://www.ithome.com/1/041/099.htm",
+        "date": "2026-12-13",
+        "summary": "游戏科学(《黑神话:悟空》开发商)制作人冯骥在体验OpenAI新模型GPT-6.3 Astra后发文称感受“惨绝人寰”,形容其工作过程如同“降维打击”。他同时提醒,受算力和产业落地速度限制,AI对各行业的真正冲击尚未全面到来,并分享了一段由该模型一次性生成、全程未调用外部文生视频API、耗时53分钟制作的动画短片。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "黑神话:悟空制作人冯骥评价GPT-6.3 Astra:“惨绝人寰”“降维打击”",
+          "url": "https://www.ithome.com/1/041/099.htm",
+          "date": "2026-12-13",
+          "summary": "游戏科学(《黑神话:悟空》开发商)制作人冯骥在体验OpenAI新模型GPT-6.3 Astra后发文称感受“惨绝人寰”,形容其工作过程如同“降维打击”。他同时提醒,受算力和产业落地速度限制,AI对各行业的真正冲击尚未全面到来,并分享了一段由该模型一次性生成、全程未调用外部文生视频API、耗时53分钟制作的动画短片。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "AI游戏换皮抄袭争议浮现:国内团队借GPT-6.3快速复刻未发售作品",
+        "url": "https://www.youxituoluo.com/535149.html",
+        "date": "2026-12-15",
+        "summary": "游戏陀螺报道称,OpenAI新模型GPT-6.3 Astra上线后,凉屋科技创始人兼CEO李泽阳等业内人士尝试用其快速制作游戏,文章认为在专业人士手中该模型能呈现较好的画面与工程水准,但也让“AI抄袭”问题浮出水面:Steam在售游戏《Dear Passengers: Airline Chaos》被指在名称、玩法和美术风格上与愿望单超200万、尚未发售的《Dear Passengers》高度相似。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "AI游戏换皮抄袭争议浮现:国内团队借GPT-6.3快速复刻未发售作品",
+          "url": "https://www.youxituoluo.com/535149.html",
+          "date": "2026-12-15",
+          "summary": "游戏陀螺报道称,OpenAI新模型GPT-6.3 Astra上线后,凉屋科技创始人兼CEO李泽阳等业内人士尝试用其快速制作游戏,文章认为在专业人士手中该模型能呈现较好的画面与工程水准,但也让“AI抄袭”问题浮出水面:Steam在售游戏《Dear Passengers: Airline Chaos》被指在名称、玩法和美术风格上与愿望单超200万、尚未发售的《Dear Passengers》高度相似。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "独立团队“星辰无双”主创谈AI时代单机游戏的生存策略",
+        "url": "https://www.youxituoluo.com/535156.html",
+        "date": "2026-12-16",
+        "summary": "国产单机新作《时空低语》开发团队“星辰无双”创始人濮冠楠在采访中表示,AI工具链快速迭代可能使既有美术资产贬值,“人工智能时代资本不再是核心壁垒,创意才是”;团队计划用一年时间完成资产整合,抢在AI工具进一步普及、发行门槛被拉平前争取更有利的发行机会。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "独立团队“星辰无双”主创谈AI时代单机游戏的生存策略",
+          "url": "https://www.youxituoluo.com/535156.html",
+          "date": "2026-12-16",
+          "summary": "国产单机新作《时空低语》开发团队“星辰无双”创始人濮冠楠在采访中表示,AI工具链快速迭代可能使既有美术资产贬值,“人工智能时代资本不再是核心壁垒,创意才是”;团队计划用一年时间完成资产整合,抢在AI工具进一步普及、发行门槛被拉平前争取更有利的发行机会。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
