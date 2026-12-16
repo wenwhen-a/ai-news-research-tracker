@@ -1,6 +1,6 @@
 ## Learning to Understand Specified 3D Coordinate Systems for Spatial Reasoning and Action
 - **arXiv:** 2612.24106 · https://arxiv.org/abs/2612.24106
-- **Submitted:** 15 December 2026 (v1)
+- **Submitted:** 2026-12-15 (v1)
 - **Authors:** Xueying Jiang, Wenhao Li, Quanhao Qian, Shijian Lu, Gongjie Zhang, Ran Xu
 - **Qualifying affiliation(s):** Alibaba — DAMO Academy, Alibaba Group (Xueying Jiang, Wenhao Li, Quanhao Qian, Ran Xu); HuPan Lab, Alibaba Group (Gongjie Zhang, Shijian Lu). Co-affiliated with Nanyang Technological University for the first group.
 - **Categories:** cs.CV
@@ -17,7 +17,7 @@
 
 ## CHASER: Consistent Human-Anchored Metric Reconstruction of People, Scene and Camera with Motion Priors
 - **arXiv:** 2612.23448 · https://arxiv.org/abs/2612.23448
-- **Submitted:** 14 December 2026 (v1)
+- **Submitted:** 2026-12-14 (v1)
 - **Authors:** Zhiyin Qian, Siwei Zhang, Bharat Lal Bhatnagar, Federica Bogo, Siyu Tang
 - **Qualifying affiliation(s):** Meta — Meta Reality Labs (Bharat Lal Bhatnagar); other authors are ETH Zürich.
 - **Categories:** cs.CV
@@ -34,7 +34,7 @@
 
 ## Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos
 - **arXiv:** 2612.23185 · https://arxiv.org/abs/2612.23185
-- **Submitted:** 14 December 2026 (v1)
+- **Submitted:** 2026-12-14 (v1)
 - **Authors:** Weijie Shen, Yitian Liu, Zhixuan Liang, Yiming Meng, Yusen Qin, Yichao Yan, XiaoKang Yang, Feng Yang, Lei Xu, Xinping Guan, Yao Mu
 - **Qualifying affiliation(s):** Moore Threads (Weijie Shen, Feng Yang) and D-Robotics (Yusen Qin) — both borderline/flagged, as neither is on the core tracked list but both are notable Chinese AI-hardware/robotics companies; other authors are Shanghai Jiao Tong University and The University of Hong Kong. Note: the original "Meta" regex hit is a **false match** — it comes from the title's "Meta-Human" wordplay, not Meta Platforms; there is no Meta Platforms/Reality Labs affiliation in this paper.
 - **Categories:** cs.RO

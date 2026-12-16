@@ -1,0 +1,9 @@
+**第三部分：24 小时游戏与投资快讯（目标至少 10 条；不限 AI 主题）**
+- **《星际公民》单人战役《中队42》定档2027年6月30日**（2026-12-16）— Cloud Imperium Games宣布旗下《星际公民》单人战役《中队42》将于2027年6月30日通过Steam及RSI平台登陆PC。 <https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027>
+- **卡普空《PRAGMATA》全球销量突破300万套**（2026-12-15）— 卡普空宣布科幻动作游戏《PRAGMATA》全球销量已突破300万套，该作4月发售后两天破百万、16天破200万。 <https://www.gematsu.com/2026/12/pragmata-sales-top-three-million>
+- **珍珠工作室《DokeV》公布实机预告，确认2028年登陆PS5/Xbox Series/PC**（2026-12-16）— 韩国珍珠工作室公布开放世界集怪冒险游戏《DokeV》新实机预告，并确认游戏将于2028年登陆PS5、Xbox Series及PC平台。 <https://www.gematsu.com/2026/12/dokev-launches-in-2028-for-ps5-xbox-series-and-pc-gameplay-trailer>
+- **育碧任命前Total War工作室高管罗杰·科勒姆为创意四部总经理**（2026-12-15）— 育碧宣布聘请Creative Assembly前副总裁罗杰·科勒姆出任负责《超越善恶》《波斯王子》《雷曼》等系列的创意四部总经理，将于明年1月上任。 <https://www.videogameschronicle.com/news/ubisoft-hires-total-war-boss-for-beyond-good-evil-rayman-and-prince-of-persia-division/>
+- **《007：第一道曙光》登陆亚马逊Luna云游戏，Prime会员可免费畅玩**（2026-12-15）— IO Interactive开发的《007：第一道曙光》已加入亚马逊云游戏服务Luna标准档，成为该服务第95款游戏，Prime会员可免费串流游玩。 <https://www.videogameschronicle.com/news/007-first-light-is-free-to-stream-on-amazon-luna-for-all-prime-subscribers/>
+- **Xbox光盘转数字服务新增万代南梦宫、FromSoftware多款游戏**（2026-12-15）— Xbox副总裁Jason Ronald宣布《艾尔登法环》《黑暗之魂2》《黑暗之魂3》及万代南梦宫多款游戏加入光盘转数字服务，插入对应光盘即可获得数字版授权。 <https://www.videogameschronicle.com/news/a-number-of-bandai-namco-and-fromsoftware-titles-have-been-added-to-xboxs-disc-to-digital-service/>
+- **CD Projekt CFO回应《巫师4》登陆Switch 2可能性：现在谈为时尚早**（2026-12-16）— CD Projekt首席财务官在投资者问答中表示，现在谈论《巫师4》是否登陆Switch 2还为时过早，但公司一贯希望作品触及最广泛受众。 <https://mp1st.com/news/the-witcher-4-could-come-to-switch-2>
+- **据报道《Saros》发售8个月销量刚过55万套，收入约4240万美元**（2026-12-15）— 据分析机构Alinea Analytics估算，Housemarque旗下PS5独占游戏《Saros》发售8个月以来销量约55.6万套，收入约4240万美元，该数据尚未获官方证实。 <https://mp1st.com/news/saros-sold-just-over-half-a-million-copies>

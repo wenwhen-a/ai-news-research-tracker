@@ -7,7 +7,7 @@ Each paper was checked against both `arxiv.org/abs/<id>` (submission date, autho
 
 ## Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation
 - **arXiv:** 2612.25124 · https://arxiv.org/abs/2612.25124
-- **Submitted:** 15 December 2026 (v1)
+- **Submitted:** 2026-12-15 (v1)
 - **Authors:** Kevin Sheridan, Andrea Cohen, True Price, Akash Bapat, Luc Oth
 - **Qualifying affiliation(s):** Meta Reality Labs — all listed authors (single shared affiliation line on the HTML page; project page is facebookresearch.github.io/r2r/)
 - **Categories:** cs.CV
@@ -28,7 +28,7 @@ Each paper was checked against both `arxiv.org/abs/<id>` (submission date, autho
 
 ## HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling
 - **arXiv:** 2612.24933 · https://arxiv.org/abs/2612.24933
-- **Submitted:** 15 December 2026 (v1)
+- **Submitted:** 2026-12-15 (v1)
 - **Authors:** Xinjiang Wang, Xia Chen, Zhihao Sun, Taojun Ding, Wenhao Hu, Tingyang Xiao, Wei Feng, Yuhan Guo, Haoyi Jiang, Yu Zhong, Wenkang Hu, Jiawei Li, Yiwei Jin, Sicheng Yu, Mengao Zhao, Ziang Li, Chaodong Huang, Hongyu Xie, Xinjie Wang, Sen Wang, Mengchen Ma, Zihao Chen, Zhengmao Sun, Kun Wu, Haoran Wang, Jinchuan Zhang, Wei Xu, Ruigang Yang, Liu Liu, Zhizhong Su (listed as "Horizon Robotics World Model Team" on the HTML author line; no per-author affiliation breakdown given)
 - **Qualifying affiliation(s):** Horizon Robotics — **flagged borderline** (not on the core qualified list; a prominent Chinese AI/robotics-chip company expanding into embodied world models — keeping per "flag if unsure" rule rather than dropping)
 - **Categories:** cs.RO
@@ -49,7 +49,7 @@ Each paper was checked against both `arxiv.org/abs/<id>` (submission date, autho
 
 ## Predicting Semantic Latents for Robust and Efficient World-Action Models
 - **arXiv:** 2612.24777 · https://arxiv.org/abs/2612.24777
-- **Submitted:** 15 December 2026 (v1)
+- **Submitted:** 2026-12-15 (v1)
 - **Authors:** Yiming Gong, Peter Schaldenbrand, Sandeep Zachariah, Kaihua Chen, Tarasha Khurana, Deva Ramanan
 - **Qualifying affiliation(s):** Bosch — Peter Schaldenbrand — **flagged borderline** (Bosch is not on the core qualified list and is not primarily an AI/3D/gaming research lab; the HTML author block was ambiguous — a footnote referencing CMU could apply to Schaldenbrand's internship, so this affiliation should be treated cautiously). Remaining co-authors are Carnegie Mellon University / Oxford University (academic).
 - **Categories:** cs.RO
@@ -70,7 +70,7 @@ Each paper was checked against both `arxiv.org/abs/<id>` (submission date, autho
 
 ## Film World Model: Films as Observations of Executable Worlds
 - **arXiv:** 2612.24488 · https://arxiv.org/abs/2612.24488
-- **Submitted:** 15 December 2026 (v1)
+- **Submitted:** 2026-12-15 (v1)
 - **Authors:** Jialong Zuo, Haotong Zuo, Yongtai Deng, Akide Liu, Ziyun Dai, Chen Li, Yujie Wei, Quanhao Li, Yuchen Zhong, Jiyuan Xia, Nong Sang, Chenwei Xie, Chaojie Mao, Xiang Wang, Shiwei Zhang, Changxin Gao
 - **Qualifying affiliation(s):** Alibaba — the paper's 7th affiliation entry renders verbatim as "HappyWan Team, Alibaba Token Hub" (an HTML-rendering artifact of the Alibaba video-generation ["Wan"/Tongyi] team name); co-authors Chaojie Mao, Xiang Wang, and Shiwei Zhang are the Alibaba-affiliated authors. Remaining co-authors list academic affiliations (Huazhong University of Science and Technology, Monash University, Shanghai University, Fudan University, Cornell University, University of Science and Technology of China).
 - **Categories:** cs.CV
