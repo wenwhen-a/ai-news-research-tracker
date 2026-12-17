@@ -1,0 +1,4 @@
+- **小岛秀夫：新作《OD》已进入打磨与完善阶段**（2026-12-17）— 小岛秀夫在接受日本杂志《anan》采访时透露，与Xbox Game Studios合作开发的新作《OD》目前已进入"打磨和完善阶段"，但他本人也表示尚不确定最终成品效果。 <https://www.ithome.com/1/043/773.htm>
+- **米哈游子公司申请"61号行动组"商标，疑似指向UE5硬核射击新项目**（2026-12-17）— 据报道，米哈游全资子公司近期申请注册"61号行动组""61号行动队"等商标，目前处于等待实质审查阶段；此前曾有招聘信息指向一款虚幻引擎5硬核写实射击预研项目，但二者关联未经官方证实。 <https://www.ithome.com/1/043/709.htm>
+- **《马拉松》将推出免费入门版以庆祝上线一周年**（2026-12-16）— Bungie开发的《马拉松》将在上线一周年之际推出免费入门版，让更多玩家无需购买完整版即可体验游戏。 <https://kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008>
+- **据报道，TGA主办方曾要求Saber付费以保留《旧共和国武士》重制版预告泄露后的颁奖礼曝光环节**（2026-12-16）— 据报道，在《星球大战：旧共和国武士》重制版预告片提前泄露后，The Game Awards主办方Geoff Keighley一方要求开发商Saber Interactive付费以保留该作在颁奖礼上的曝光环节，此说法尚未获双方官方证实。 <https://kotaku.com/star-wars-knights-of-the-old-republic-remake-game-awards-saber-geoff-keighley-2001009926>

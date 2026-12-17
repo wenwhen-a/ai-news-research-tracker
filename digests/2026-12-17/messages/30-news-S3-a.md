@@ -1,0 +1,9 @@
+**第三部分：24 小时游戏与投资快讯（目标至少 10 条；不限 AI 主题）**
+- **AppLovin出价15亿美元收购广告技术公司Criteo**（2026-12-16）— AppLovin向法国广告技术公司Criteo提出每股27.50美元的约束性收购要约，交易股权价值约15亿美元，较其此前30日成交量加权均价溢价约55%。 <https://www.pocketgamer.biz/applovin-makes-15bn-offer-to-acquire-criteo/>
+- **沙特PIF正式成立Savvy Entertainment，EA CEO安德鲁·威尔逊兼任CEO**（2026-12-16）— 沙特主权基金PIF宣布成立Savvy Entertainment，作为Savvy Games Group新阶段，计划将EA、Scopely与ESL FACEIT Group纳入其游戏版图；EA CEO安德鲁·威尔逊将在保留EA职务同时兼任该公司CEO，接替9月已卸任的Brian Ward。 <https://www.pocketgamer.biz/pif-launches-savvy-entertainment-with-eas-andrew-wilson-as-ceo/>
+- **欧盟放宽游戏产业国家援助审批，2027年起成员国可直接拨款**（2026-12-17）— 欧盟委员会通过新规，允许成员国自2027年1月1日起无需事先获布鲁塞尔批准即可资助游戏工作室的预制作、制作及发行阶段，游戏首次被明确纳入范围，但文化类扶持计划年度上限为2200万欧元。 <https://www.pocketgamer.biz/eu-opens-door-to-faster-state-aid-for-game-studios/>
+- **Circana：GTA6刷新美国游戏史上最大规模首发，推动11月行业收入创纪录**（2026-12-17）— 据Circana数据，《GTA6》以美元销售额计成为美国游戏史上最大规模首发，带动美国11月游戏总支出达71.4亿美元，同比增长31%，创下11月历史新高。 <https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/>
+- **初代《光环》主创加盟动视新设Halo工作室，助力系列重振**（2026-12-16）— 一位参与初代《光环》开发的资深设计师已加入动视新成立、负责主导下一部《光环》游戏的工作室Methodical Games。 <https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/>
+- **《铁拳》角色King与Nike推出低多边形风格Air Max 1联名球鞋**（2026-12-17）— 万代南梦宫《铁拳》角色King与Nike推出联名合作款球鞋，设计采用低多边形（low-poly）风格呈现经典Air Max 1鞋型。 <https://www.videogameschronicle.com/news/tekkens-king-gets-a-nike-sneaker-collab-with-low-poly-air-max-1-trainers/>
+- **街机经典《山脊赛车2》首次推出家用主机版本**（2026-12-16）— 万代南梦宫旗下街机经典《山脊赛车2》将以"Arcade Archives"系列形式于12月17日推出，为该街机作品首次正式登陆家用主机平台。 <https://www.gematsu.com/2026/12/arcade-archives-ridge-racer-2-launches-december-17>
+- **《洛克人：Dual Override》公布2027年4月发售日及新配音阵容**（2026-12-16）— 卡普空公布《洛克人：Dual Override》将于2027年4月23日发售，并确认该作新配音演员阵容。 <https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027>

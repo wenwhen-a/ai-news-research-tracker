@@ -1,0 +1,330 @@
+{
+  "as_of": "2026-12-17",
+  "cutoff": "2026-12-10",
+  "window_days": 7,
+  "summary": {
+    "input_items": 13,
+    "denied_source": 0,
+    "in_window": 13,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 13,
+    "duplicate_clusters": 0,
+    "section1_count": 4,
+    "section2_count": 9,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 13,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Epic COO称AI数月内即可做出《GTA6》级游戏，CEO Sweeney力挺引发业界强烈反弹",
+        "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
+        "secondary_url": "https://www.tweaktown.com/news/115304/rockstar-spent-a-decade-making-gta-6-but-epic-games-execs-think-ai-could-do-it-in-months/index.html",
+        "date": "2026-12-15",
+        "summary": "Epic Games首席运营官Daniel Vogel在The Game Awards 2026前后、围绕OpenAI新模型GPT-6.3 Astra的讨论中表示，制作一款《GTA6》规模的游戏\"并非AI能力所不及\"，团队若在2-3月启动、数月后即可\"发货\"，人类的作用主要是对最终成果做\"是否好玩的验证\"（validation of fun）。Epic CEO Tim Sweeney随后在X上回应\"It's true\"（这是真的），将唯一的不确定因素归结为\"是几周还是几个月\"。此番言论被外界普遍解读为对Rockstar耗时十年打造《GTA6》的贬低，引发行业内强烈批评，甚至有Epic自己的程序员公开表示Vogel的说法\"对Rockstar的人才不尊重\"。这是继Elon Musk今年早些时候类似言论、以及Take-Two CEO Strauss Zelnick此前反驳之后，AI是否能够取代3A级游戏开发团队这一争论在年末的再度升温，发生在《GTA6》发售后业内对AI与开发者价值关系高度敏感的背景下。",
+        "section": 1,
+        "outlet": "PC Gamer"
+      },
+      "members": [
+        {
+          "title": "Epic COO称AI数月内即可做出《GTA6》级游戏，CEO Sweeney力挺引发业界强烈反弹",
+          "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
+          "secondary_url": "https://www.tweaktown.com/news/115304/rockstar-spent-a-decade-making-gta-6-but-epic-games-execs-think-ai-could-do-it-in-months/index.html",
+          "date": "2026-12-15",
+          "summary": "Epic Games首席运营官Daniel Vogel在The Game Awards 2026前后、围绕OpenAI新模型GPT-6.3 Astra的讨论中表示，制作一款《GTA6》规模的游戏\"并非AI能力所不及\"，团队若在2-3月启动、数月后即可\"发货\"，人类的作用主要是对最终成果做\"是否好玩的验证\"（validation of fun）。Epic CEO Tim Sweeney随后在X上回应\"It's true\"（这是真的），将唯一的不确定因素归结为\"是几周还是几个月\"。此番言论被外界普遍解读为对Rockstar耗时十年打造《GTA6》的贬低，引发行业内强烈批评，甚至有Epic自己的程序员公开表示Vogel的说法\"对Rockstar的人才不尊重\"。这是继Elon Musk今年早些时候类似言论、以及Take-Two CEO Strauss Zelnick此前反驳之后，AI是否能够取代3A级游戏开发团队这一争论在年末的再度升温，发生在《GTA6》发售后业内对AI与开发者价值关系高度敏感的背景下。",
+          "section": 1,
+          "outlet": "PC Gamer"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Unity内部黑客松展示Spark AI工具成果：5名非程序员员工各自独立做出一款完整游戏",
+        "url": "https://unity.com/blog/unity-spark-internal-game-jam-2026",
+        "date": "2026-12-15",
+        "summary": "Unity官方博客介绍了公司内部一场game jam活动，参与者使用目前仍处于邀请制封闭测试阶段的AI游戏创作工具Unity Spark进行开发。5名获奖者多数此前没有游戏开发经验（如产品设计师、资深技术美术等），通过与AI聊天描述创意、生成3D模型与游戏逻辑，各自在活动期间独立完成了一款可玩游戏，包括合作解谜游戏《Brock and Hazel》、像素风地牢探险《Nether Moss》、非暴力潜入游戏《Biscuit Hill》及竞速游戏《ApexLoop》等。Unity借此案例说明Spark能让不同背景的员工更快地把创意变成可玩原型。",
+        "section": 2,
+        "outlet": "Unity (unity.com)"
+      },
+      "members": [
+        {
+          "title": "Unity内部黑客松展示Spark AI工具成果：5名非程序员员工各自独立做出一款完整游戏",
+          "url": "https://unity.com/blog/unity-spark-internal-game-jam-2026",
+          "date": "2026-12-15",
+          "summary": "Unity官方博客介绍了公司内部一场game jam活动，参与者使用目前仍处于邀请制封闭测试阶段的AI游戏创作工具Unity Spark进行开发。5名获奖者多数此前没有游戏开发经验（如产品设计师、资深技术美术等），通过与AI聊天描述创意、生成3D模型与游戏逻辑，各自在活动期间独立完成了一款可玩游戏，包括合作解谜游戏《Brock and Hazel》、像素风地牢探险《Nether Moss》、非暴力潜入游戏《Biscuit Hill》及竞速游戏《ApexLoop》等。Unity借此案例说明Spark能让不同背景的员工更快地把创意变成可玩原型。",
+          "section": 2,
+          "outlet": "Unity (unity.com)"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《星球大战：旧共和国武士》重制版开发者称连编程环节都未使用AI",
+        "url": "https://www.pcgamer.com/software/ai/kotor-remake-devs-say-they-arent-using-ai-even-for-coding/",
+        "date": "2026-12-15",
+        "summary": "由Saber Interactive开发的《星球大战：旧共和国武士》重制版一名项目总监向PC Gamer表示，团队制作该作全程未使用AI，包括编程环节，并以游戏中的机器人角色开玩笑称\"我们喜欢Droid（机器人），但不用AI\"。该表态正值业内围绕生成式AI能否、该不该用于制作3A级游戏的争论持续升温之际。",
+        "section": 2,
+        "outlet": "PC Gamer"
+      },
+      "members": [
+        {
+          "title": "《星球大战：旧共和国武士》重制版开发者称连编程环节都未使用AI",
+          "url": "https://www.pcgamer.com/software/ai/kotor-remake-devs-say-they-arent-using-ai-even-for-coding/",
+          "date": "2026-12-15",
+          "summary": "由Saber Interactive开发的《星球大战：旧共和国武士》重制版一名项目总监向PC Gamer表示，团队制作该作全程未使用AI，包括编程环节，并以游戏中的机器人角色开玩笑称\"我们喜欢Droid（机器人），但不用AI\"。该表态正值业内围绕生成式AI能否、该不该用于制作3A级游戏的争论持续升温之际。",
+          "section": 2,
+          "outlet": "PC Gamer"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Xbox Labs首个项目：Rust重写PC客户端启动仅1.7秒，官方只字不提AI引发玩家猜测",
+        "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/",
+        "secondary_url": "https://kotaku.com/xboxs-experimental-ai-division-unveils-its-first-big-project-oh-a-faster-xbox-pc-app-2001009299",
+        "date": "2026-12-15",
+        "summary": "微软今年10月成立、旨在探索AI辅助开发等新技术的实验团队Xbox Labs公布了其首个项目：用Rust语言重写的Xbox PC客户端，目前以预览版形式向Xbox Insider开放测试。微软称该版本在ROG Xbox Ally X20上的启动时间从现版本的10.7秒降至1.7秒，内存占用最高降低70%，初始加载时间最高提升60%。Xbox CEO Asha Sharma的公告帖及官方介绍均未出现\"AI\"字样，Kotaku等媒体指出，鉴于Xbox Labs本身的AI定位，这种刻意回避反而引发玩家在社交媒体上猜测该客户端是\"氛围编程\"（vibe-coded）产物。",
+        "section": 2,
+        "outlet": "PC Gamer / Kotaku"
+      },
+      "members": [
+        {
+          "title": "Xbox Labs首个项目：Rust重写PC客户端启动仅1.7秒，官方只字不提AI引发玩家猜测",
+          "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/",
+          "secondary_url": "https://kotaku.com/xboxs-experimental-ai-division-unveils-its-first-big-project-oh-a-faster-xbox-pc-app-2001009299",
+          "date": "2026-12-15",
+          "summary": "微软今年10月成立、旨在探索AI辅助开发等新技术的实验团队Xbox Labs公布了其首个项目：用Rust语言重写的Xbox PC客户端，目前以预览版形式向Xbox Insider开放测试。微软称该版本在ROG Xbox Ally X20上的启动时间从现版本的10.7秒降至1.7秒，内存占用最高降低70%，初始加载时间最高提升60%。Xbox CEO Asha Sharma的公告帖及官方介绍均未出现\"AI\"字样，Kotaku等媒体指出，鉴于Xbox Labs本身的AI定位，这种刻意回避反而引发玩家在社交媒体上猜测该客户端是\"氛围编程\"（vibe-coded）产物。",
+          "section": 2,
+          "outlet": "PC Gamer / Kotaku"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "索尼公布两项面向次世代主机的AI图形技术专利：GAN降噪与全局光照风格迁移",
+        "url": "https://patents.google.com/patent/US20260398177A1",
+        "date": "2026-12-10",
+        "summary": "美国专利商标局12月10日公开了索尼互动娱乐的两项AI图形技术专利申请。其一题为《基于生成对抗网络的时间稳定蒙特卡洛降噪》（公开号US20260398177A1），用生成对抗网络为光线追踪渲染结果降噪并保持帧间稳定，被外媒视为对标NVIDIA DLSS Ray Reconstruction的技术；另一项《全局光照风格迁移》专利描述用训练好的模型，把仅含直接光的快速渲染画面转换为接近离线全局光照效果的画面，而无需替换材质与表面信息。两项专利均未点名具体搭载机型，但多家媒体将其与传闻中的PlayStation 6联系起来；索尼尚未公布PS6的规格或发布时间。",
+        "section": 2,
+        "outlet": "USPTO (Google Patents)"
+      },
+      "members": [
+        {
+          "title": "索尼公布两项面向次世代主机的AI图形技术专利：GAN降噪与全局光照风格迁移",
+          "url": "https://patents.google.com/patent/US20260398177A1",
+          "date": "2026-12-10",
+          "summary": "美国专利商标局12月10日公开了索尼互动娱乐的两项AI图形技术专利申请。其一题为《基于生成对抗网络的时间稳定蒙特卡洛降噪》（公开号US20260398177A1），用生成对抗网络为光线追踪渲染结果降噪并保持帧间稳定，被外媒视为对标NVIDIA DLSS Ray Reconstruction的技术；另一项《全局光照风格迁移》专利描述用训练好的模型，把仅含直接光的快速渲染画面转换为接近离线全局光照效果的画面，而无需替换材质与表面信息。两项专利均未点名具体搭载机型，但多家媒体将其与传闻中的PlayStation 6联系起来；索尼尚未公布PS6的规格或发布时间。",
+          "section": 2,
+          "outlet": "USPTO (Google Patents)"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Krafton收紧内部游戏项目\"栏杆审查\"，AI优先战略下淘汰项目重组为5人以下小队",
+        "url": "https://news.mtn.co.kr/article/2026121414423141199",
+        "date": "2026-12-14",
+        "summary": "据韩国财经媒体MTN独家报道，Krafton（蓝洞）要求旗下子公司提交人力运营方案，用于判断各游戏项目是继续开发还是终止，评判标准除项目特质与质量外，新增\"人力运用效率\"这一关键指标，被解读为与AI替代人力的考量有关。审查不合格的项目将被终止，相关人员及被子公司裁减的员工须组成5人以下小队重新策划新游戏原型。背景是CEO金昌汉10月在全员大会上宣布\"AI优先\"方针，此后公司收紧招聘，强调目标是提升生产力而非单纯削减成本。报道称，目前接受审查的既有按常规周期该审查的子公司，也包括近期刚通过审查的子公司；未来类似的\"栏杆\"审查机制预计还将扩展到以PUBG为核心的总部团队。Krafton方面计划无论项目是否被叫停，仍按人头数维持对子公司的资金投入。",
+        "section": 1,
+        "outlet": "news.mtn.co.kr (MTN머니투데이방송)"
+      },
+      "members": [
+        {
+          "title": "Krafton收紧内部游戏项目\"栏杆审查\"，AI优先战略下淘汰项目重组为5人以下小队",
+          "url": "https://news.mtn.co.kr/article/2026121414423141199",
+          "date": "2026-12-14",
+          "summary": "据韩国财经媒体MTN独家报道，Krafton（蓝洞）要求旗下子公司提交人力运营方案，用于判断各游戏项目是继续开发还是终止，评判标准除项目特质与质量外，新增\"人力运用效率\"这一关键指标，被解读为与AI替代人力的考量有关。审查不合格的项目将被终止，相关人员及被子公司裁减的员工须组成5人以下小队重新策划新游戏原型。背景是CEO金昌汉10月在全员大会上宣布\"AI优先\"方针，此后公司收紧招聘，强调目标是提升生产力而非单纯削减成本。报道称，目前接受审查的既有按常规周期该审查的子公司，也包括近期刚通过审查的子公司；未来类似的\"栏杆\"审查机制预计还将扩展到以PUBG为核心的总部团队。Krafton方面计划无论项目是否被叫停，仍按人头数维持对子公司的资金投入。",
+          "section": 1,
+          "outlet": "news.mtn.co.kr (MTN머니투데이방송)"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "心动公司(TapTap母公司)港股单日暴涨17%，市场归因于AI做游戏能力突破",
+        "url": "https://wap.stockstar.com/detail/IG2026121400032569",
+        "secondary_url": "https://www.itiger.com/news/1188072177",
+        "date": "2026-12-14",
+        "summary": "据时代财经报道（经证券之星转载），心动公司（02400.HK）12月14日盘中一度暴涨18.32%至45.6港元，收盘涨17.18%报45.16港元。报道将涨幅与AI游戏制作能力进展相关联：CEO黄一孟12月12日（美东时间）发文称\"GPT-6.3 Astra留给手搓游戏的时间不多了\"，该模型发布后多位测评者展示了其生成可运行3D游戏的能力。报道援引心动中期报告数据称，2026年上半年TapTap新发行可玩游戏达5002款，其中超4000款借助AI制作（较2025年同期530款增长约843.8%）；心动自身的AI游戏创作智能体TapTap Maker自2026年1月邀请测试以来，用户已用其在TapTap发布超6000款游戏。需注意：报道用\"或与……有关\"表述，股价上涨与AI消息的因果关系为市场解读，未见券商或公司官方说明。",
+        "section": 2,
+        "outlet": "stockstar.com（证券之星/时代财经）"
+      },
+      "members": [
+        {
+          "title": "心动公司(TapTap母公司)港股单日暴涨17%，市场归因于AI做游戏能力突破",
+          "url": "https://wap.stockstar.com/detail/IG2026121400032569",
+          "secondary_url": "https://www.itiger.com/news/1188072177",
+          "date": "2026-12-14",
+          "summary": "据时代财经报道（经证券之星转载），心动公司（02400.HK）12月14日盘中一度暴涨18.32%至45.6港元，收盘涨17.18%报45.16港元。报道将涨幅与AI游戏制作能力进展相关联：CEO黄一孟12月12日（美东时间）发文称\"GPT-6.3 Astra留给手搓游戏的时间不多了\"，该模型发布后多位测评者展示了其生成可运行3D游戏的能力。报道援引心动中期报告数据称，2026年上半年TapTap新发行可玩游戏达5002款，其中超4000款借助AI制作（较2025年同期530款增长约843.8%）；心动自身的AI游戏创作智能体TapTap Maker自2026年1月邀请测试以来，用户已用其在TapTap发布超6000款游戏。需注意：报道用\"或与……有关\"表述，股价上涨与AI消息的因果关系为市场解读，未见券商或公司官方说明。",
+          "section": 2,
+          "outlet": "stockstar.com（证券之星/时代财经）"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯应用宝推出网吧AI产品\"游游多\"与\"Marvis网吧版\"，与微软、英特尔共研端侧模型",
+        "url": "https://www.youxituoluo.com/535158.html",
+        "date": "2026-12-16",
+        "summary": "据游戏陀螺报道，腾讯应用宝12月15日在深圳举办业务说明会，推出自研网吧产品\"游游多\"，整合无盘系统、游戏菜单、官方游戏内容与AI服务，可对网吧终端进行集中管理与游戏更新，据称菜单加载时间1.8秒、单机时长提升22.5%。会上同时发布网吧运营系统\"Marvis网吧版\"，提供7x24小时AI监控与故障诊断、远程协助、自动化运营报告及AI经营分析，底层技术基于端侧模型，由腾讯与微软、英特尔共同研发。双方还公布与腾讯ACE团队的游戏安全共建计划，目标在2027年前覆盖超1万家网吧门店、70万台终端。",
+        "section": 2,
+        "outlet": "游戏陀螺 (youxituoluo.com)"
+      },
+      "members": [
+        {
+          "title": "腾讯应用宝推出网吧AI产品\"游游多\"与\"Marvis网吧版\"，与微软、英特尔共研端侧模型",
+          "url": "https://www.youxituoluo.com/535158.html",
+          "date": "2026-12-16",
+          "summary": "据游戏陀螺报道，腾讯应用宝12月15日在深圳举办业务说明会，推出自研网吧产品\"游游多\"，整合无盘系统、游戏菜单、官方游戏内容与AI服务，可对网吧终端进行集中管理与游戏更新，据称菜单加载时间1.8秒、单机时长提升22.5%。会上同时发布网吧运营系统\"Marvis网吧版\"，提供7x24小时AI监控与故障诊断、远程协助、自动化运营报告及AI经营分析，底层技术基于端侧模型，由腾讯与微软、英特尔共同研发。双方还公布与腾讯ACE团队的游戏安全共建计划，目标在2027年前覆盖超1万家网吧门店、70万台终端。",
+          "section": 2,
+          "outlet": "游戏陀螺 (youxituoluo.com)"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "三七互娱连续七年登创业邦企业创投100强，披露已建600余个AI智能体、整合超240种模型工具",
+        "url": "https://stock.10jqka.com.cn/20261215/c682905032.shtml",
+        "date": "2026-12-15",
+        "summary": "据同花顺财经12月15日报道，三七互娱在创业邦2026企业创投100强榜单中位列第37位，为连续第七年上榜。报道称公司自2022年起自主研发游戏行业垂类大模型\"小七\"，以其为核心搭建起涵盖\"模型、知识、智能体、应用\"的AI技术体系，目前已整合超过240种模型与工具，并建设了600余个智能体。",
+        "section": 2,
+        "outlet": "10jqka.com.cn (同花顺财经)"
+      },
+      "members": [
+        {
+          "title": "三七互娱连续七年登创业邦企业创投100强，披露已建600余个AI智能体、整合超240种模型工具",
+          "url": "https://stock.10jqka.com.cn/20261215/c682905032.shtml",
+          "date": "2026-12-15",
+          "summary": "据同花顺财经12月15日报道，三七互娱在创业邦2026企业创投100强榜单中位列第37位，为连续第七年上榜。报道称公司自2022年起自主研发游戏行业垂类大模型\"小七\"，以其为核心搭建起涵盖\"模型、知识、智能体、应用\"的AI技术体系，目前已整合超过240种模型与工具，并建设了600余个智能体。",
+          "section": 2,
+          "outlet": "10jqka.com.cn (同花顺财经)"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "乌克兰RetroStyle Games裁撤全部内部开发与QA团队，改由AI智能体写代码、测试与上线",
+        "url": "https://dev.ua/en/news/retrostyle-games-zaminyla-rozrobnykiv-shi-ahentamy-1797241376",
+        "date": "2026-12-14",
+        "summary": "据乌克兰科技媒体dev.ua报道，外包游戏工作室RetroStyle Games在其移动游戏《Last Pirates: Die Together》于11月12日登陆Xbox后，裁撤了7名程序员、3名QA工程师及1名策划（共约10人），转为\"AI优先\"模式：由AI智能体负责写代码、测试与上线部署，公司CEO称此后发布的一次热修复\"相当于过去五名程序员的工作量\"，且\"没有出任何问题，构建版本没有崩溃\"。报道称该工作室约200名员工多为美术外包人员，公司已购买200个AI工具订阅席位；采用AI流程后，该游戏此前困扰团队一年多的崩溃率（ANR）从1.85%降至0.7%，并在一个周末内于7款测试机型上将帧率稳定在30FPS。CEO表示，公司此后将转为招聘\"有审美判断力\"、能够管理流程并向AI下达正确指令的人才，而非传统程序员。该游戏此前移动版本下载量超4000万次。",
+        "section": 1,
+        "outlet": "dev.ua"
+      },
+      "members": [
+        {
+          "title": "乌克兰RetroStyle Games裁撤全部内部开发与QA团队，改由AI智能体写代码、测试与上线",
+          "url": "https://dev.ua/en/news/retrostyle-games-zaminyla-rozrobnykiv-shi-ahentamy-1797241376",
+          "date": "2026-12-14",
+          "summary": "据乌克兰科技媒体dev.ua报道，外包游戏工作室RetroStyle Games在其移动游戏《Last Pirates: Die Together》于11月12日登陆Xbox后，裁撤了7名程序员、3名QA工程师及1名策划（共约10人），转为\"AI优先\"模式：由AI智能体负责写代码、测试与上线部署，公司CEO称此后发布的一次热修复\"相当于过去五名程序员的工作量\"，且\"没有出任何问题，构建版本没有崩溃\"。报道称该工作室约200名员工多为美术外包人员，公司已购买200个AI工具订阅席位；采用AI流程后，该游戏此前困扰团队一年多的崩溃率（ANR）从1.85%降至0.7%，并在一个周末内于7款测试机型上将帧率稳定在30FPS。CEO表示，公司此后将转为招聘\"有审美判断力\"、能够管理流程并向AI下达正确指令的人才，而非传统程序员。该游戏此前移动版本下载量超4000万次。",
+          "section": 1,
+          "outlet": "dev.ua"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Riot反作弊负责人警告：使用OpenAI新Agent \"Skydive\" 代打排位将被封号",
+        "url": "https://x.com/deteccphilippe/status/2132684901287874584",
+        "secondary_url": "https://vibegamer.io/blog/openai-skydive-games",
+        "date": "2026-12-17",
+        "summary": "此前有玩家声称使用OpenAI新发布的计算机操作型AI智能体Skydive代打并赢下一局《英雄联盟》排位赛后，Riot Games反作弊负责人Phillip Koskinas在X平台公开回应称：\"提醒一下，不要在匹配对局中使用Skydive（或其他智能体），'非人类'的输入特征会导致账号被封，作弊者用类似手法已经玩了好几年了。\"由于Skydive不注入代码、也不读取游戏内存，传统反作弊的检测方式对其effectiveness存疑，媒体分析认为未来检测可能需转向操作时序与决策模式等行为特征。Riot的用户条款本已禁止代打、脚本与自动化工具，代打AI亦落入该范畴，处罚可包括永久封号及没收赛季奖励。",
+        "section": 1,
+        "outlet": "X (Phillip Koskinas, Riot Games) / vibegamer.io"
+      },
+      "members": [
+        {
+          "title": "Riot反作弊负责人警告：使用OpenAI新Agent \"Skydive\" 代打排位将被封号",
+          "url": "https://x.com/deteccphilippe/status/2132684901287874584",
+          "secondary_url": "https://vibegamer.io/blog/openai-skydive-games",
+          "date": "2026-12-17",
+          "summary": "此前有玩家声称使用OpenAI新发布的计算机操作型AI智能体Skydive代打并赢下一局《英雄联盟》排位赛后，Riot Games反作弊负责人Phillip Koskinas在X平台公开回应称：\"提醒一下，不要在匹配对局中使用Skydive（或其他智能体），'非人类'的输入特征会导致账号被封，作弊者用类似手法已经玩了好几年了。\"由于Skydive不注入代码、也不读取游戏内存，传统反作弊的检测方式对其effectiveness存疑，媒体分析认为未来检测可能需转向操作时序与决策模式等行为特征。Riot的用户条款本已禁止代打、脚本与自动化工具，代打AI亦落入该范畴，处罚可包括永久封号及没收赛季奖励。",
+          "section": 1,
+          "outlet": "X (Phillip Koskinas, Riot Games) / vibegamer.io"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Liftoff旗下GameRefinery推出\"Creative Intelligence\"，用AI打通玩家动机数据与广告素材策略",
+        "url": "https://www.globenewswire.com/news-release/2026/12/15/3421676/0/en/liftoff-s-gamerefinery-launches-creative-intelligence-to-close-the-gap-between-user-motivations-and-ad-strategy.html",
+        "secondary_url": "https://gamesbeat.com/liftoff-launches-ai-based-creative-intelligence-to-close-gap-between-user-motivations-and-ad-strategy/",
+        "date": "2026-12-15",
+        "summary": "移动广告平台Liftoff于12月15日宣布，旗下游戏数据情报产品GameRefinery新增\"Creative Intelligence\"功能，面向用户增长（UA）团队，整合核心玩法动机、限时活动等\"元动机\"及广告素材传达的\"创意动机\"三层数据，自动识别广告素材与玩家真实动机之间的错位并生成改进建议。该功能已向Liftoff现有客户开放，通过其Accelerate平台投放素材；Liftoff表示该产品历时约六个月开发，并援引使用过早期版本的手游工作室FamilyAlbum创意团队负责人称分析结果为下一轮素材测试提供了\"更精准的起点\"。",
+        "section": 2,
+        "outlet": "GlobeNewswire / GamesBeat"
+      },
+      "members": [
+        {
+          "title": "Liftoff旗下GameRefinery推出\"Creative Intelligence\"，用AI打通玩家动机数据与广告素材策略",
+          "url": "https://www.globenewswire.com/news-release/2026/12/15/3421676/0/en/liftoff-s-gamerefinery-launches-creative-intelligence-to-close-the-gap-between-user-motivations-and-ad-strategy.html",
+          "secondary_url": "https://gamesbeat.com/liftoff-launches-ai-based-creative-intelligence-to-close-gap-between-user-motivations-and-ad-strategy/",
+          "date": "2026-12-15",
+          "summary": "移动广告平台Liftoff于12月15日宣布，旗下游戏数据情报产品GameRefinery新增\"Creative Intelligence\"功能，面向用户增长（UA）团队，整合核心玩法动机、限时活动等\"元动机\"及广告素材传达的\"创意动机\"三层数据，自动识别广告素材与玩家真实动机之间的错位并生成改进建议。该功能已向Liftoff现有客户开放，通过其Accelerate平台投放素材；Liftoff表示该产品历时约六个月开发，并援引使用过早期版本的手游工作室FamilyAlbum创意团队负责人称分析结果为下一轮素材测试提供了\"更精准的起点\"。",
+          "section": 2,
+          "outlet": "GlobeNewswire / GamesBeat"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Com2uS Holdings为MMORPG《ASVALD: THE UNSEEN》开启全球预约，AI伙伴\"Echo\"可离线自动养成角色长达8小时",
+        "url": "https://holdings.com2us.com/en",
+        "secondary_url": "https://www.invenglobal.com/articles/30057/com2us-holdings-opens-global-pre-registration-for-asvald-the-unseen",
+        "date": "2026-12-16",
+        "summary": "Com2uS Holdings于12月16日宣布，由UTPlus Interactive开发（双方此前曾合作《Talion》）的新作MMORPG《ASVALD: THE UNSEEN》（韩媒亦称《Asvald: Afterimage》）已在Google Play与App Store开启全球预约。游戏核心卖点是AI伙伴\"Echo\"：玩家可设定装备强化、制作素材等目标后，由Echo按计划自动完成狩猎、副本与资源收集等\"Hyper Mode\"托管养成，最长支持离线8小时运行，区别于传统固定路线的挂机刷怪。游戏计划登陆移动端与PC，支持韩、英、日、简中、繁中五种语言，预约玩家将获得外观与坐骑召唤券等开服奖励；具体上线日期尚未公布。",
+        "section": 2,
+        "outlet": "Com2uS Holdings / Inven Global"
+      },
+      "members": [
+        {
+          "title": "Com2uS Holdings为MMORPG《ASVALD: THE UNSEEN》开启全球预约，AI伙伴\"Echo\"可离线自动养成角色长达8小时",
+          "url": "https://holdings.com2us.com/en",
+          "secondary_url": "https://www.invenglobal.com/articles/30057/com2us-holdings-opens-global-pre-registration-for-asvald-the-unseen",
+          "date": "2026-12-16",
+          "summary": "Com2uS Holdings于12月16日宣布，由UTPlus Interactive开发（双方此前曾合作《Talion》）的新作MMORPG《ASVALD: THE UNSEEN》（韩媒亦称《Asvald: Afterimage》）已在Google Play与App Store开启全球预约。游戏核心卖点是AI伙伴\"Echo\"：玩家可设定装备强化、制作素材等目标后，由Echo按计划自动完成狩猎、副本与资源收集等\"Hyper Mode\"托管养成，最长支持离线8小时运行，区别于传统固定路线的挂机刷怪。游戏计划登陆移动端与PC，支持韩、英、日、简中、繁中五种语言，预约玩家将获得外观与坐骑召唤券等开服奖励；具体上线日期尚未公布。",
+          "section": 2,
+          "outlet": "Com2uS Holdings / Inven Global"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

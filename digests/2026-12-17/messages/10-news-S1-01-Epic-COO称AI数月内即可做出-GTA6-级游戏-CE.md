@@ -1,0 +1,15 @@
+**[新闻 1] Epic COO称AI数月内即可做出《GTA6》级游戏，CEO Sweeney力挺引发业界强烈反弹**
+- **日期：** 2026-12-15
+- **来源链接：** <https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/> （另见 <https://www.tweaktown.com/news/115304/rockstar-spent-a-decade-making-gta-6-but-epic-games-execs-think-ai-could-do-it-in-months/index.html> ）
+- **核心事实：**
+  - Epic Games首席运营官Daniel Vogel表示，制作一款《GTA6》规模的游戏"并非AI能力所不及"，团队若在2-3个月内启动，数月后即可"发货"
+  - Vogel称人类的作用主要是对最终成果做"是否好玩的验证"（validation of fun）
+  - Epic CEO Tim Sweeney随后在X上回应"It's true"（这是真的），称唯一的不确定因素是"几周还是几个月"
+- **背景与起因：**
+  - 言论发生在The Game Awards 2026前后、围绕OpenAI新模型GPT-6.3 Astra能力的讨论中
+  - 此前Elon Musk今年早些时候发表过类似言论，Take-Two CEO Strauss Zelnick曾公开反驳
+  - 争论发生在《GTA6》发售后，业内对AI与开发者价值关系高度敏感的背景下
+- **结果与进展：**
+  - 言论被外界普遍解读为对Rockstar耗时十年打造《GTA6》的贬低，引发行业内强烈批评
+  - 甚至有Epic自己的程序员公开表示，Vogel的说法"对Rockstar的人才不尊重"
+  - AI是否能够取代3A级游戏开发团队这一争论在年末再度升温

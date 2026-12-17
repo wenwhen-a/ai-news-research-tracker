@@ -1,0 +1,362 @@
+{
+  "as_of": "2026-12-17",
+  "cutoff": "2026-12-16",
+  "window_days": 1,
+  "summary": {
+    "input_items": 15,
+    "denied_source": 0,
+    "in_window": 15,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 15,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 15,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 15,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "AppLovin出价15亿美元收购广告技术公司Criteo",
+        "url": "https://www.pocketgamer.biz/applovin-makes-15bn-offer-to-acquire-criteo/",
+        "date": "2026-12-16",
+        "summary": "AppLovin向法国广告技术公司Criteo提出每股27.50美元的约束性收购要约，交易股权价值约15亿美元，较Criteo此前30日成交量加权均价溢价约55%。该交易为认沽期权安排，需Criteo完成与员工代表的信息沟通程序后行使认沽权方可达成。",
+        "section": 3,
+        "outlet": "PocketGamer.biz"
+      },
+      "members": [
+        {
+          "title": "AppLovin出价15亿美元收购广告技术公司Criteo",
+          "url": "https://www.pocketgamer.biz/applovin-makes-15bn-offer-to-acquire-criteo/",
+          "date": "2026-12-16",
+          "summary": "AppLovin向法国广告技术公司Criteo提出每股27.50美元的约束性收购要约，交易股权价值约15亿美元，较Criteo此前30日成交量加权均价溢价约55%。该交易为认沽期权安排，需Criteo完成与员工代表的信息沟通程序后行使认沽权方可达成。",
+          "section": 3,
+          "outlet": "PocketGamer.biz"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "沙特PIF正式成立Savvy Entertainment，EA CEO安德鲁·威尔逊兼任CEO",
+        "url": "https://www.pocketgamer.biz/pif-launches-savvy-entertainment-with-eas-andrew-wilson-as-ceo/",
+        "date": "2026-12-16",
+        "summary": "沙特阿拉伯主权基金PIF宣布成立Savvy Entertainment，作为Savvy Games Group的新阶段，计划将EA与Scopely、ESL FACEIT Group一同纳入其游戏版图；EA CEO安德鲁·威尔逊将在保留EA职务的同时兼任Savvy Entertainment CEO，接替已于9月卸任的Brian Ward。",
+        "section": 3,
+        "outlet": "pocketgamer.biz"
+      },
+      "members": [
+        {
+          "title": "沙特PIF正式成立Savvy Entertainment，EA CEO安德鲁·威尔逊兼任CEO",
+          "url": "https://www.pocketgamer.biz/pif-launches-savvy-entertainment-with-eas-andrew-wilson-as-ceo/",
+          "date": "2026-12-16",
+          "summary": "沙特阿拉伯主权基金PIF宣布成立Savvy Entertainment，作为Savvy Games Group的新阶段，计划将EA与Scopely、ESL FACEIT Group一同纳入其游戏版图；EA CEO安德鲁·威尔逊将在保留EA职务的同时兼任Savvy Entertainment CEO，接替已于9月卸任的Brian Ward。",
+          "section": 3,
+          "outlet": "pocketgamer.biz"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Circana：GTA6刷新美国游戏史上最大规模首发，推动11月行业收入创纪录",
+        "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+        "date": "2026-12-17",
+        "summary": "据市场调研机构Circana数据，《GTA6》以美元销售额计成为美国游戏史上最大规模首发，并在发售首月成为PS5与Xbox Series平台销量最高的游戏；带动美国11月游戏总支出达71.4亿美元，同比增长31%，创下11月历史新高（超过2020年11月69.7亿美元的此前纪录）。",
+        "section": 3,
+        "outlet": "Video Games Chronicle"
+      },
+      "members": [
+        {
+          "title": "Circana：GTA6刷新美国游戏史上最大规模首发，推动11月行业收入创纪录",
+          "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+          "date": "2026-12-17",
+          "summary": "据市场调研机构Circana数据，《GTA6》以美元销售额计成为美国游戏史上最大规模首发，并在发售首月成为PS5与Xbox Series平台销量最高的游戏；带动美国11月游戏总支出达71.4亿美元，同比增长31%，创下11月历史新高（超过2020年11月69.7亿美元的此前纪录）。",
+          "section": 3,
+          "outlet": "Video Games Chronicle"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Roblox与VideoAmp合作，测量视频广告的触达与频次",
+        "url": "https://www.pocketgamer.biz/roblox-partners-with-videoamp-to-measure-reach-of-video-ads/",
+        "date": "2026-12-17",
+        "summary": "Roblox宣布与广告测量公司VideoAmp合作，测量其平台视频广告在家庭层面的触达率与频次，包括相对于线性电视等渠道带来的增量触达，旨在为广告主提供独立数据以便与其他媒体渠道比较。",
+        "section": 3,
+        "outlet": "PocketGamer.biz"
+      },
+      "members": [
+        {
+          "title": "Roblox与VideoAmp合作，测量视频广告的触达与频次",
+          "url": "https://www.pocketgamer.biz/roblox-partners-with-videoamp-to-measure-reach-of-video-ads/",
+          "date": "2026-12-17",
+          "summary": "Roblox宣布与广告测量公司VideoAmp合作，测量其平台视频广告在家庭层面的触达率与频次，包括相对于线性电视等渠道带来的增量触达，旨在为广告主提供独立数据以便与其他媒体渠道比较。",
+          "section": 3,
+          "outlet": "PocketGamer.biz"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "欧盟放宽游戏产业国家援助审批，2027年起成员国可直接拨款",
+        "url": "https://www.pocketgamer.biz/eu-opens-door-to-faster-state-aid-for-game-studios/",
+        "date": "2026-12-17",
+        "summary": "欧盟委员会通过新规，允许成员国自2027年1月1日起无需事先获得布鲁塞尔批准，即可为游戏工作室的预制作、制作及发行阶段提供资金支持，游戏首次被明确纳入范围，但文化类游戏扶持计划年度上限为2200万欧元。",
+        "section": 3,
+        "outlet": "PocketGamer.biz"
+      },
+      "members": [
+        {
+          "title": "欧盟放宽游戏产业国家援助审批，2027年起成员国可直接拨款",
+          "url": "https://www.pocketgamer.biz/eu-opens-door-to-faster-state-aid-for-game-studios/",
+          "date": "2026-12-17",
+          "summary": "欧盟委员会通过新规，允许成员国自2027年1月1日起无需事先获得布鲁塞尔批准，即可为游戏工作室的预制作、制作及发行阶段提供资金支持，游戏首次被明确纳入范围，但文化类游戏扶持计划年度上限为2200万欧元。",
+          "section": 3,
+          "outlet": "PocketGamer.biz"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Esports Foundation与Roblox达成合作，《Rivals》将登陆首届电竞国家杯",
+        "url": "https://www.pocketgamer.biz/esports-foundation-pen-roblox-deal-to-bring-rivals-to-the-esports-nations-cup/",
+        "date": "2026-12-17",
+        "summary": "Esports Foundation宣布与Roblox合作，将射击游戏《Rivals》带入2027年11月首届\"电竞国家杯\"（Esports Nations Cup），使其成为首款进入以国家为单位的全球电竞赛事的Roblox游戏，赛事设32名选手单挑对决，奖金池为25万美元。",
+        "section": 3,
+        "outlet": "PocketGamer.biz"
+      },
+      "members": [
+        {
+          "title": "Esports Foundation与Roblox达成合作，《Rivals》将登陆首届电竞国家杯",
+          "url": "https://www.pocketgamer.biz/esports-foundation-pen-roblox-deal-to-bring-rivals-to-the-esports-nations-cup/",
+          "date": "2026-12-17",
+          "summary": "Esports Foundation宣布与Roblox合作，将射击游戏《Rivals》带入2027年11月首届\"电竞国家杯\"（Esports Nations Cup），使其成为首款进入以国家为单位的全球电竞赛事的Roblox游戏，赛事设32名选手单挑对决，奖金池为25万美元。",
+          "section": 3,
+          "outlet": "PocketGamer.biz"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《皇室战争》推出\"举报暴富\"活动，奖励玩家举报AI外挂机器人",
+        "url": "https://www.pocketgamer.biz/clash-royale-is-rewarding-players-for-reporting-ai-bot-cheaters/",
+        "date": "2026-12-17",
+        "summary": "Supercell为《皇室战争》推出名为\"Snitch to Get Rich\"的活动，玩家举报疑似外挂机器人账号可获得游戏表情与金币奖励，若举报最终导致账号被封禁，还可提升其\"举报等级\"。",
+        "section": 3,
+        "outlet": "PocketGamer.biz"
+      },
+      "members": [
+        {
+          "title": "《皇室战争》推出\"举报暴富\"活动，奖励玩家举报AI外挂机器人",
+          "url": "https://www.pocketgamer.biz/clash-royale-is-rewarding-players-for-reporting-ai-bot-cheaters/",
+          "date": "2026-12-17",
+          "summary": "Supercell为《皇室战争》推出名为\"Snitch to Get Rich\"的活动，玩家举报疑似外挂机器人账号可获得游戏表情与金币奖励，若举报最终导致账号被封禁，还可提升其\"举报等级\"。",
+          "section": 3,
+          "outlet": "PocketGamer.biz"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "初代《光环》主创加盟动视新设Halo工作室，助力系列重振",
+        "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
+        "date": "2026-12-16",
+        "summary": "一位参与初代《光环》开发的资深设计师已加入动视新成立、负责主导下一部《光环》游戏的工作室Methodical Games，Kotaku同日也报道了此事。",
+        "section": 3,
+        "outlet": "Video Games Chronicle"
+      },
+      "members": [
+        {
+          "title": "初代《光环》主创加盟动视新设Halo工作室，助力系列重振",
+          "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
+          "date": "2026-12-16",
+          "summary": "一位参与初代《光环》开发的资深设计师已加入动视新成立、负责主导下一部《光环》游戏的工作室Methodical Games，Kotaku同日也报道了此事。",
+          "section": 3,
+          "outlet": "Video Games Chronicle"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "街机经典《山脊赛车2》首次推出家用主机版本",
+        "url": "https://www.gematsu.com/2026/12/arcade-archives-ridge-racer-2-launches-december-17",
+        "date": "2026-12-16",
+        "summary": "万代南梦宫旗下街机经典《山脊赛车2》将以\"Arcade Archives\"系列形式于12月17日推出，这是该街机作品首次正式登陆家用主机平台。",
+        "section": 3,
+        "outlet": "Gematsu"
+      },
+      "members": [
+        {
+          "title": "街机经典《山脊赛车2》首次推出家用主机版本",
+          "url": "https://www.gematsu.com/2026/12/arcade-archives-ridge-racer-2-launches-december-17",
+          "date": "2026-12-16",
+          "summary": "万代南梦宫旗下街机经典《山脊赛车2》将以\"Arcade Archives\"系列形式于12月17日推出，这是该街机作品首次正式登陆家用主机平台。",
+          "section": 3,
+          "outlet": "Gematsu"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "小岛秀夫：新作《OD》已进入打磨与完善阶段",
+        "url": "https://www.ithome.com/1/043/773.htm",
+        "date": "2026-12-17",
+        "summary": "小岛秀夫在接受日本杂志《anan》采访时透露，由小岛制作与Xbox Game Studios合作开发的新作《OD》目前已进入\"打磨和完善阶段\"，但他本人也表示尚不确定最终成品效果。",
+        "section": 3,
+        "outlet": "IT之家"
+      },
+      "members": [
+        {
+          "title": "小岛秀夫：新作《OD》已进入打磨与完善阶段",
+          "url": "https://www.ithome.com/1/043/773.htm",
+          "date": "2026-12-17",
+          "summary": "小岛秀夫在接受日本杂志《anan》采访时透露，由小岛制作与Xbox Game Studios合作开发的新作《OD》目前已进入\"打磨和完善阶段\"，但他本人也表示尚不确定最终成品效果。",
+          "section": 3,
+          "outlet": "IT之家"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "米哈游子公司申请\"61号行动组\"商标，疑似指向UE5硬核射击新项目",
+        "url": "https://www.ithome.com/1/043/709.htm",
+        "date": "2026-12-17",
+        "summary": "据报道，米哈游全资子公司上海米哈游元初海科技近期申请注册\"61号行动组\"\"61号行动队\"等商标，目前处于等待实质审查阶段；米哈游官方尚未正式公布该项目，此前曾有招聘信息指向一款虚幻引擎5硬核写实射击预研项目，但二者关联未经官方证实。",
+        "section": 3,
+        "outlet": "IT之家"
+      },
+      "members": [
+        {
+          "title": "米哈游子公司申请\"61号行动组\"商标，疑似指向UE5硬核射击新项目",
+          "url": "https://www.ithome.com/1/043/709.htm",
+          "date": "2026-12-17",
+          "summary": "据报道，米哈游全资子公司上海米哈游元初海科技近期申请注册\"61号行动组\"\"61号行动队\"等商标，目前处于等待实质审查阶段；米哈游官方尚未正式公布该项目，此前曾有招聘信息指向一款虚幻引擎5硬核写实射击预研项目，但二者关联未经官方证实。",
+          "section": 3,
+          "outlet": "IT之家"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《洛克人：Dual Override》公布2027年4月发售日及新配音阵容",
+        "url": "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027",
+        "date": "2026-12-16",
+        "summary": "卡普空公布《洛克人：Dual Override》将于2027年4月23日发售，并确认了该作的新配音演员阵容。",
+        "section": 3,
+        "outlet": "Gematsu"
+      },
+      "members": [
+        {
+          "title": "《洛克人：Dual Override》公布2027年4月发售日及新配音阵容",
+          "url": "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027",
+          "date": "2026-12-16",
+          "summary": "卡普空公布《洛克人：Dual Override》将于2027年4月23日发售，并确认了该作的新配音演员阵容。",
+          "section": 3,
+          "outlet": "Gematsu"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《马拉松》将推出免费入门版以庆祝上线一周年",
+        "url": "https://kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008",
+        "date": "2026-12-16",
+        "summary": "Bungie开发的《马拉松》将在上线一周年之际推出免费入门版，让更多玩家无需购买完整版即可体验游戏。",
+        "section": 3,
+        "outlet": "Kotaku"
+      },
+      "members": [
+        {
+          "title": "《马拉松》将推出免费入门版以庆祝上线一周年",
+          "url": "https://kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008",
+          "date": "2026-12-16",
+          "summary": "Bungie开发的《马拉松》将在上线一周年之际推出免费入门版，让更多玩家无需购买完整版即可体验游戏。",
+          "section": 3,
+          "outlet": "Kotaku"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "据报道，TGA主办方曾要求Saber付费以保留《旧共和国武士》重制版预告泄露后的颁奖礼曝光环节",
+        "url": "https://kotaku.com/star-wars-knights-of-the-old-republic-remake-game-awards-saber-geoff-keighley-2001009926",
+        "date": "2026-12-16",
+        "summary": "据报道，在《星球大战：旧共和国武士》重制版预告片提前泄露后，The Game Awards主办方Geoff Keighley一方要求开发商Saber Interactive付费以保留该作在颁奖礼上的曝光环节，此说法尚未获双方官方证实。",
+        "section": 3,
+        "outlet": "Kotaku"
+      },
+      "members": [
+        {
+          "title": "据报道，TGA主办方曾要求Saber付费以保留《旧共和国武士》重制版预告泄露后的颁奖礼曝光环节",
+          "url": "https://kotaku.com/star-wars-knights-of-the-old-republic-remake-game-awards-saber-geoff-keighley-2001009926",
+          "date": "2026-12-16",
+          "summary": "据报道，在《星球大战：旧共和国武士》重制版预告片提前泄露后，The Game Awards主办方Geoff Keighley一方要求开发商Saber Interactive付费以保留该作在颁奖礼上的曝光环节，此说法尚未获双方官方证实。",
+          "section": 3,
+          "outlet": "Kotaku"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《铁拳》角色King与Nike推出低多边形风格Air Max 1联名球鞋",
+        "url": "https://www.videogameschronicle.com/news/tekkens-king-gets-a-nike-sneaker-collab-with-low-poly-air-max-1-trainers/",
+        "date": "2026-12-17",
+        "summary": "万代南梦宫《铁拳》角色King与Nike推出联名合作款球鞋，设计采用低多边形（low-poly）风格呈现经典Air Max 1鞋型。",
+        "section": 3,
+        "outlet": "Video Games Chronicle"
+      },
+      "members": [
+        {
+          "title": "《铁拳》角色King与Nike推出低多边形风格Air Max 1联名球鞋",
+          "url": "https://www.videogameschronicle.com/news/tekkens-king-gets-a-nike-sneaker-collab-with-low-poly-air-max-1-trainers/",
+          "date": "2026-12-17",
+          "summary": "万代南梦宫《铁拳》角色King与Nike推出联名合作款球鞋，设计采用低多边形（low-poly）风格呈现经典Air Max 1鞋型。",
+          "section": 3,
+          "outlet": "Video Games Chronicle"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
