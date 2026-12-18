@@ -1,0 +1,265 @@
+{
+  "as_of": "2026-12-18",
+  "cutoff": "2026-12-17",
+  "window_days": 1,
+  "summary": {
+    "input_items": 14,
+    "denied_source": 0,
+    "in_window": 10,
+    "out_of_window": 4,
+    "invalid_date": 0,
+    "unique_after_dedup": 10,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 10,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 5,
+    "previously_covered_count": 5
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "AppLovin向法国广告技术公司Criteo提出15亿美元收购要约",
+        "url": "https://www.pocketgamer.biz/applovin-makes-15bn-offer-to-acquire-criteo/",
+        "date": "2026-12-17",
+        "summary": "移动广告与游戏变现公司AppLovin向Criteo提出每股27.50美元、总计约15亿美元的具约束力现金收购要约,旨在借助Criteo拓展其欧盟消费者广告业务,预计2027年年中完成交割。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "AppLovin向法国广告技术公司Criteo提出15亿美元收购要约",
+          "url": "https://www.pocketgamer.biz/applovin-makes-15bn-offer-to-acquire-criteo/",
+          "date": "2026-12-17",
+          "summary": "移动广告与游戏变现公司AppLovin向Criteo提出每股27.50美元、总计约15亿美元的具约束力现金收购要约,旨在借助Criteo拓展其欧盟消费者广告业务,预计2027年年中完成交割。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "欧盟纳入游戏产业集体豁免规则,加快国家援助落地速度",
+        "url": "https://www.pocketgamer.biz/eu-opens-door-to-faster-state-aid-for-game-studios/",
+        "date": "2026-12-17",
+        "summary": "欧盟委员会将游戏产业首次纳入《一般集体豁免条例》(GBER),符合条件的成员国扶持计划无需提前向欧盟报备即可向本地游戏工作室提供资金支持,行业协会EGDF此前曾抱怨游戏扶持审批流程过长。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "欧盟纳入游戏产业集体豁免规则,加快国家援助落地速度",
+          "url": "https://www.pocketgamer.biz/eu-opens-door-to-faster-state-aid-for-game-studios/",
+          "date": "2026-12-17",
+          "summary": "欧盟委员会将游戏产业首次纳入《一般集体豁免条例》(GBER),符合条件的成员国扶持计划无需提前向欧盟报备即可向本地游戏工作室提供资金支持,行业协会EGDF此前曾抱怨游戏扶持审批流程过长。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "游戏引擎厂商GameMaker因调整商业模式宣布裁员并重组",
+        "url": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
+        "date": "2026-12-17",
+        "summary": "游戏引擎开发商GameMaker宣布裁员,称公司需要改变商业模式并进行重组,未透露具体裁员人数。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "游戏引擎厂商GameMaker因调整商业模式宣布裁员并重组",
+          "url": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
+          "date": "2026-12-17",
+          "summary": "游戏引擎开发商GameMaker宣布裁员,称公司需要改变商业模式并进行重组,未透露具体裁员人数。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《神偷》VR游戏开发商因实际营收远低于预期而进入破产管理程序",
+        "url": "https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/",
+        "date": "2026-12-17",
+        "summary": "据报道,一家开发《神偷》VR游戏的工作室实际营收仅约10万英镑,远低于预期的200万英镑,目前已进入破产管理程序。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《神偷》VR游戏开发商因实际营收远低于预期而进入破产管理程序",
+          "url": "https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/",
+          "date": "2026-12-17",
+          "summary": "据报道,一家开发《神偷》VR游戏的工作室实际营收仅约10万英镑,远低于预期的200万英镑,目前已进入破产管理程序。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《神秘岛》创作者兰德·米勒宣布从Cyan Worlds退休",
+        "url": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/",
+        "date": "2026-12-18",
+        "summary": "经典解谜游戏《神秘岛》(Myst)创作者兰德·米勒宣布将从其创立的工作室Cyan Worlds退休,结束数十年的领导生涯。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《神秘岛》创作者兰德·米勒宣布从Cyan Worlds退休",
+          "url": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/",
+          "date": "2026-12-18",
+          "summary": "经典解谜游戏《神秘岛》(Myst)创作者兰德·米勒宣布将从其创立的工作室Cyan Worlds退休,结束数十年的领导生涯。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《GTA6》刷新美国销售纪录,带动游戏业11月创历史最佳月度表现",
+        "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+        "date": "2026-12-17",
+        "summary": "据报道,《侠盗猎车手6》在美国市场刷新销售纪录,推动整个游戏行业在2026年11月创下有史以来表现最佳的单月业绩。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《GTA6》刷新美国销售纪录,带动游戏业11月创历史最佳月度表现",
+          "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+          "date": "2026-12-17",
+          "summary": "据报道,《侠盗猎车手6》在美国市场刷新销售纪录,推动整个游戏行业在2026年11月创下有史以来表现最佳的单月业绩。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "索尼CEO表示无需急于力推PS6,内存涨价持续推高硬件成本",
+        "url": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/",
+        "date": "2026-12-18",
+        "summary": "索尼互动娱乐总裁兼CEO表示,目前没有必要急于推动PS6上市,全球内存芯片短缺正持续推高硬件成本。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "索尼CEO表示无需急于力推PS6,内存涨价持续推高硬件成本",
+          "url": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/",
+          "date": "2026-12-18",
+          "summary": "索尼互动娱乐总裁兼CEO表示,目前没有必要急于推动PS6上市,全球内存芯片短缺正持续推高硬件成本。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "动视新Halo工作室邀请初代《光环》老将加盟,助力系列重启",
+        "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
+        "date": "2026-12-17",
+        "summary": "动视新成立的Halo工作室宣布,一名参与初代《光环》开发的资深老将加入团队协助塑造新作方向,此前Xbox已对Halo Studios进行过裁员重组。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "动视新Halo工作室邀请初代《光环》老将加盟,助力系列重启",
+          "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
+          "date": "2026-12-17",
+          "summary": "动视新成立的Halo工作室宣布,一名参与初代《光环》开发的资深老将加入团队协助塑造新作方向,此前Xbox已对Halo Studios进行过裁员重组。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "《Stay:我的永远宠物》开发商Windup Minds因资金耗尽关闭游戏工作室",
+        "url": "https://gamesbeat.com/windup-minds-studio-shuts-down-aftre-running-low-on-cash-bernard-yee-exclusive-interview/",
+        "date": "2026-12-17",
+        "summary": "虚拟宠物游戏《Stay:我的永远宠物》开发商Windup Minds宣布关闭游戏工作室,CEO兼创始人Bernard Yee表示公司资金已耗尽,团队此前已获得约300万美元投资,未来将以小规模团队继续运营该游戏IP。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《Stay:我的永远宠物》开发商Windup Minds因资金耗尽关闭游戏工作室",
+          "url": "https://gamesbeat.com/windup-minds-studio-shuts-down-aftre-running-low-on-cash-bernard-yee-exclusive-interview/",
+          "date": "2026-12-17",
+          "summary": "虚拟宠物游戏《Stay:我的永远宠物》开发商Windup Minds宣布关闭游戏工作室,CEO兼创始人Bernard Yee表示公司资金已耗尽,团队此前已获得约300万美元投资,未来将以小规模团队继续运营该游戏IP。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "美泰游戏工作室East任命戴文·南比亚为新任总经理",
+        "url": "https://gamesbeat.com/mattel-game-studios-east-appoints-devin-nambiar-as-amy-huang-steps-down/",
+        "date": "2026-12-17",
+        "summary": "玩具巨头美泰宣布戴文·南比亚(Devin Nambiar)将接任Mattel Game Studios East总经理一职,接替已执掌该业务八年、即将离任的黄怡文(Amy Huang),南比亚预计于2027年2月正式上任。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "美泰游戏工作室East任命戴文·南比亚为新任总经理",
+          "url": "https://gamesbeat.com/mattel-game-studios-east-appoints-devin-nambiar-as-amy-huang-steps-down/",
+          "date": "2026-12-17",
+          "summary": "玩具巨头美泰宣布戴文·南比亚(Devin Nambiar)将接任Mattel Game Studios East总经理一职,接替已执掌该业务八年、即将离任的黄怡文(Amy Huang),南比亚预计于2027年2月正式上任。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [
+    {
+      "title": "PIF推出Savvy Entertainment,EA CEO安德鲁·威尔逊出任新公司CEO",
+      "url": "https://www.pocketgamer.biz/pif-launches-savvy-entertainment-with-eas-andrew-wilson-as-ceo/",
+      "date": "2026-12-16",
+      "summary": "沙特公共投资基金(PIF)正式推出Savvy Entertainment,整合旗下Savvy Games Group业务并将EA纳入其中,EA CEO安德鲁·威尔逊兼任新公司CEO,交易仍需监管及其他条件批准。",
+      "section": 3,
+      "_date_parsed": "2026-12-16"
+    },
+    {
+      "title": "《金刚战士:格斗之力》开发商nWay运营15年后宣布关闭",
+      "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
+      "date": "2026-12-14",
+      "summary": "由Animoca Brands控股的游戏开发商nWay宣布运营15年后关闭公司,旗下《金刚战士:格斗之力》及手游《金刚战士:传奇之战》的在线服务将于2026年12月31日停运。",
+      "section": 3,
+      "_date_parsed": "2026-12-14"
+    },
+    {
+      "title": "电竞基金会与Roblox达成合作,《Rivals》成首个加入电竞国家杯的Roblox游戏",
+      "url": "https://gamesbeat.com/esports-foundation-and-roblox-partner-to-widen-the-pool-of-esports-players-with-rivals-game/",
+      "date": "2026-12-16",
+      "summary": "电竞基金会(Esports Foundation)宣布与Roblox达成战略合作,热门Roblox射击游戏《Rivals》将成为首个加入2027年电竞国家杯(Esports Nations Cup)的Roblox游戏,该项目设32人单挑赛制及25万美元奖金池。",
+      "section": 3,
+      "_date_parsed": "2026-12-16"
+    },
+    {
+      "title": "《星际公民》单人战役《中队42》宣布2027年6月30日发售",
+      "url": "https://www.techpowerup.com/355877/squadron-42-sets-course-for-june-30-2027-release",
+      "date": "2026-12-16",
+      "summary": "云帝国游戏(Cloud Imperium Games)宣布旗下酝酿十余年的单人太空题材战役《中队42》将于2027年6月30日在PC平台(Steam及RSI平台)正式发售。",
+      "section": 3,
+      "_date_parsed": "2026-12-16"
+    }
+  ],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

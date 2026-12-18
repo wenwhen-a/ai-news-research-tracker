@@ -1,0 +1,902 @@
+{
+  "as_of": "2026-12-18",
+  "cutoff": "2026-12-11",
+  "window_days": 7,
+  "summary": {
+    "input_items": 22,
+    "denied_source": 0,
+    "in_window": 22,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 22,
+    "duplicate_clusters": 0,
+    "section1_count": 12,
+    "section2_count": 10,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": true,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 10,
+    "previously_covered_count": 12
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Epic Games COO称AI数月内即可打造\"GTA6级\"游戏，引发行业强烈反弹",
+        "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
+        "date": "2026-12-15",
+        "section": 1,
+        "summary": "Epic Games首席运营官Daniel Vogel在社交平台X上表示，达到《GTA6》体量的游戏理论上可用一支\"AI驱动的小型核心团队\"在几个月内完成，人类的主要工作将是\"验证是否好玩\"；CEO Tim Sweeney回应力挺该观点。言论遭到业界广泛质疑和嘲讽，12月18日Vogel接受采访时进一步\"加码\"重申立场。",
+        "core_facts": [
+          "Epic Games COO Daniel Vogel在X发文称，AI生成的、达到GTA6体量的游戏理论上可在几个月内完成制作",
+          "Vogel认为理想开发模式是\"一支小型、全面拥抱AI（AI-pilled）的核心团队\"，人类主要负责\"验证趣味性\"",
+          "Epic CEO Tim Sweeney回复支持，称\"这是真的\"，并将讨论焦点引向\"是几周还是几个月\"的问题"
+        ],
+        "background": [
+          "此前Take-Two CEO Strauss Zelnick曾公开称\"用AI做出GTA级游戏\"的想法\"可笑\"，并强调Rockstar在《GTA6》开发中\"零使用\"生成式AI",
+          "言论发布前，Epic Games正因被质疑在《堡垒之夜》中使用AI生成的皮肤与美术素材而受到舆论批评"
+        ],
+        "results": [
+          "评论普遍指出两位高管均未展示任何同等体量的可运行AI生成游戏作为证据，批评声浪较大",
+          "12月18日Vogel在后续报道中再次重申并强化该立场，称目标是\"一支小型、全面AI化的核心团队\"，计划2027年初前后实现"
+        ],
+        "source_note": "后续报道（2026-12-18）：https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/"
+      },
+      "members": [
+        {
+          "title": "Epic Games COO称AI数月内即可打造\"GTA6级\"游戏，引发行业强烈反弹",
+          "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
+          "date": "2026-12-15",
+          "section": 1,
+          "summary": "Epic Games首席运营官Daniel Vogel在社交平台X上表示，达到《GTA6》体量的游戏理论上可用一支\"AI驱动的小型核心团队\"在几个月内完成，人类的主要工作将是\"验证是否好玩\"；CEO Tim Sweeney回应力挺该观点。言论遭到业界广泛质疑和嘲讽，12月18日Vogel接受采访时进一步\"加码\"重申立场。",
+          "core_facts": [
+            "Epic Games COO Daniel Vogel在X发文称，AI生成的、达到GTA6体量的游戏理论上可在几个月内完成制作",
+            "Vogel认为理想开发模式是\"一支小型、全面拥抱AI（AI-pilled）的核心团队\"，人类主要负责\"验证趣味性\"",
+            "Epic CEO Tim Sweeney回复支持，称\"这是真的\"，并将讨论焦点引向\"是几周还是几个月\"的问题"
+          ],
+          "background": [
+            "此前Take-Two CEO Strauss Zelnick曾公开称\"用AI做出GTA级游戏\"的想法\"可笑\"，并强调Rockstar在《GTA6》开发中\"零使用\"生成式AI",
+            "言论发布前，Epic Games正因被质疑在《堡垒之夜》中使用AI生成的皮肤与美术素材而受到舆论批评"
+          ],
+          "results": [
+            "评论普遍指出两位高管均未展示任何同等体量的可运行AI生成游戏作为证据，批评声浪较大",
+            "12月18日Vogel在后续报道中再次重申并强化该立场，称目标是\"一支小型、全面AI化的核心团队\"，计划2027年初前后实现"
+          ],
+          "source_note": "后续报道（2026-12-18）：https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Paradox Interactive要求全体员工全面使用AI，否则需\"解释为何未使用\"",
+        "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+        "date": "2026-12-17",
+        "section": 1,
+        "summary": "据报道，策略游戏厂商Paradox Interactive已将AI使用政策扩大为公司层面的硬性要求：全体员工须随时准备展示AI在其工作中的参与情况，并解释未使用AI的部分。此举是对此前《十字军之王3》DLC被曝使用AI撰写事件文本所引发争议的\"加码\"回应。",
+        "core_facts": [
+          "Paradox要求全体员工使用AI工具，并需能够展示AI参与工作的方式，以及解释未使用AI之处的理由",
+          "Kotaku同日报道称，Paradox旗下《十字军之王》发行方告知员工，使用AI\"不再是个人选择\"，拒绝使用将\"产生后果\"",
+          "Paradox Development Studios负责人Thomas Johansson发文确认，旗下工作室普遍将生成式AI作为开发辅助工具使用",
+          "《欧陆风云5》游戏总监公开为AI使用辩护，称此举旨在尽可能保住岗位，并非\"企业贪婪\""
+        ],
+        "background": [
+          "争议源于玩家发现《十字军之王3》\"Silk & Silver\"DLC中的事件文本疑似由AI撰写，游戏总监证实曾用AI辅助构思与措辞",
+          "事件曝光后，Paradox旗下《群星》《欧陆风云5》等多个工作室相继公开各自的AI使用情况以回应质疑"
+        ],
+        "results": [
+          "公司AI政策从各工作室自愿、分散披露，升级为公司层面统一要求和强制性说明义务"
+        ],
+        "source_note": "Kotaku同日报道：https://kotaku.com/report-crusader-kings-publisher-tells-employees-that-using-ai-is-no-longer-a-personal-choice-and-that-refusing-has-consequences-2001010382 ；背景报道（2026-12-09）：https://gamingonlinux.com/2026/12/paradox-interactive-confirm-theyre-all-in-on-ai-across-their-games-and-teams/"
+      },
+      "members": [
+        {
+          "title": "Paradox Interactive要求全体员工全面使用AI，否则需\"解释为何未使用\"",
+          "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+          "date": "2026-12-17",
+          "section": 1,
+          "summary": "据报道，策略游戏厂商Paradox Interactive已将AI使用政策扩大为公司层面的硬性要求：全体员工须随时准备展示AI在其工作中的参与情况，并解释未使用AI的部分。此举是对此前《十字军之王3》DLC被曝使用AI撰写事件文本所引发争议的\"加码\"回应。",
+          "core_facts": [
+            "Paradox要求全体员工使用AI工具，并需能够展示AI参与工作的方式，以及解释未使用AI之处的理由",
+            "Kotaku同日报道称，Paradox旗下《十字军之王》发行方告知员工，使用AI\"不再是个人选择\"，拒绝使用将\"产生后果\"",
+            "Paradox Development Studios负责人Thomas Johansson发文确认，旗下工作室普遍将生成式AI作为开发辅助工具使用",
+            "《欧陆风云5》游戏总监公开为AI使用辩护，称此举旨在尽可能保住岗位，并非\"企业贪婪\""
+          ],
+          "background": [
+            "争议源于玩家发现《十字军之王3》\"Silk & Silver\"DLC中的事件文本疑似由AI撰写，游戏总监证实曾用AI辅助构思与措辞",
+            "事件曝光后，Paradox旗下《群星》《欧陆风云5》等多个工作室相继公开各自的AI使用情况以回应质疑"
+          ],
+          "results": [
+            "公司AI政策从各工作室自愿、分散披露，升级为公司层面统一要求和强制性说明义务"
+          ],
+          "source_note": "Kotaku同日报道：https://kotaku.com/report-crusader-kings-publisher-tells-employees-that-using-ai-is-no-longer-a-personal-choice-and-that-refusing-has-consequences-2001010382 ；背景报道（2026-12-09）：https://gamingonlinux.com/2026/12/paradox-interactive-confirm-theyre-all-in-on-ai-across-their-games-and-teams/"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "任天堂悄然收紧eShop审核规则，矛头直指AI\"垃圾游戏\"与换皮抄袭",
+        "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
+        "date": "2026-12-14",
+        "section": 1,
+        "summary": "任天堂更新了Switch/Switch 2平台eShop内容审核指南，将于2027年1月6日生效，矛头指向资产重复、玩法抄袭、换皮克隆及误导性宣传等\"低质量、批量生产\"内容，违规作品可能被下架甚至波及发行商全部作品。行业分析认为此举是应对生成式AI引发的劣质游戏洪流的回应，但官方指南文本本身未直接提及AI。",
+        "core_facts": [
+          "新规2027年1月6日起生效，适用范围覆盖届时已上架及此后上架的全部内容，已过审游戏同样可被追溯处理",
+          "被禁内容包括：资产大量重复或内部不一致、玩法高度重复缺乏实质体验、未经改动挪用其他作品素材/玩法/商店页面、严重误导性宣传，以及\"批量生产、彼此雷同\"的内容模式",
+          "处罚手段包括限制出现在\"新作\"或\"促销\"页面、禁止被搜索到、下架，乃至基于发行商整体发布模式对其全部内容采取行动"
+        ],
+        "background": [
+          "该指南并非通过官方新闻稿公布，而是由行业分析师Simon Carless在社交平台分享截图曝光，任天堂截至报道时尚未正式回应置评请求",
+          "分析人士认为，生成式AI工具普及是导致eShop低质量换皮游戏激增的主要推手，并预计这一趋势未来会\"进一步恶化\""
+        ],
+        "results": [
+          "多家独立开发者对新规表示欢迎，但也担心优质游戏可能被误伤；评论普遍认为Steam的生态与算法在过滤AI\"垃圾游戏\"方面仍领先于Switch平台"
+        ],
+        "source_note": "另见Video Games Chronicle同期报道标题：\"Nintendo is reportedly toughening its Switch eShop guidelines to prevent 'slop' and clone games\""
+      },
+      "members": [
+        {
+          "title": "任天堂悄然收紧eShop审核规则，矛头直指AI\"垃圾游戏\"与换皮抄袭",
+          "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
+          "date": "2026-12-14",
+          "section": 1,
+          "summary": "任天堂更新了Switch/Switch 2平台eShop内容审核指南，将于2027年1月6日生效，矛头指向资产重复、玩法抄袭、换皮克隆及误导性宣传等\"低质量、批量生产\"内容，违规作品可能被下架甚至波及发行商全部作品。行业分析认为此举是应对生成式AI引发的劣质游戏洪流的回应，但官方指南文本本身未直接提及AI。",
+          "core_facts": [
+            "新规2027年1月6日起生效，适用范围覆盖届时已上架及此后上架的全部内容，已过审游戏同样可被追溯处理",
+            "被禁内容包括：资产大量重复或内部不一致、玩法高度重复缺乏实质体验、未经改动挪用其他作品素材/玩法/商店页面、严重误导性宣传，以及\"批量生产、彼此雷同\"的内容模式",
+            "处罚手段包括限制出现在\"新作\"或\"促销\"页面、禁止被搜索到、下架，乃至基于发行商整体发布模式对其全部内容采取行动"
+          ],
+          "background": [
+            "该指南并非通过官方新闻稿公布，而是由行业分析师Simon Carless在社交平台分享截图曝光，任天堂截至报道时尚未正式回应置评请求",
+            "分析人士认为，生成式AI工具普及是导致eShop低质量换皮游戏激增的主要推手，并预计这一趋势未来会\"进一步恶化\""
+          ],
+          "results": [
+            "多家独立开发者对新规表示欢迎，但也担心优质游戏可能被误伤；评论普遍认为Steam的生态与算法在过滤AI\"垃圾游戏\"方面仍领先于Switch平台"
+          ],
+          "source_note": "另见Video Games Chronicle同期报道标题：\"Nintendo is reportedly toughening its Switch eShop guidelines to prevent 'slop' and clone games\""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "索尼CEO十时裕树谈AI：可降本但\"不够独特\"，不会押注AI内容",
+        "url": "https://kotaku.com/sony-ceo-says-ai-may-reduce-costs-but-the-company-wont-rely-on-the-tech-as-its-not-distinctive-and-theres-already-more-than-enough-content-2001010376",
+        "date": "2026-12-17",
+        "section": 1,
+        "summary": "索尼集团CEO十时裕树在与瑞穗证券分析师的投资者访谈中表示，AI生成内容往往趋同、缺乏独特性，市场上的内容已经\"绰绰有余\"，因此公司不会依赖AI技术本身，但承认AI未来可能被用于降低成本，旗下音乐人与制作团队已在使用AI提升创作效率。",
+        "core_facts": [
+          "十时裕树在与瑞穗证券分析师Yasuo Nakane的48分钟访谈中谈及AI立场，索尼当日将完整访谈发布至投资者关系官网",
+          "他认为AI生成内容\"容易趋同、失去独特性\"，而市场上内容已经\"足够多\"，因此不认为AI会对内容产业构成重大颠覆",
+          "他承认索尼游戏等业务流程已高度精细化，但随着AI技术进步，未来不排除用AI降低成本"
+        ],
+        "background": [
+          "索尼此前曾多次表态拥抱AI作为游戏开发战略的一部分，包括财报与年度策略文件中强调AI对工作室效率的帮助"
+        ],
+        "results": [
+          "索尼方面将公司立场定调为\"工具性使用AI、不依赖AI驱动创意\"，呼应了近期行业内\"降本优先于创意颠覆\"的AI应用路线"
+        ],
+        "source_note": "索尼投资者关系官网同日发布完整访谈视频"
+      },
+      "members": [
+        {
+          "title": "索尼CEO十时裕树谈AI：可降本但\"不够独特\"，不会押注AI内容",
+          "url": "https://kotaku.com/sony-ceo-says-ai-may-reduce-costs-but-the-company-wont-rely-on-the-tech-as-its-not-distinctive-and-theres-already-more-than-enough-content-2001010376",
+          "date": "2026-12-17",
+          "section": 1,
+          "summary": "索尼集团CEO十时裕树在与瑞穗证券分析师的投资者访谈中表示，AI生成内容往往趋同、缺乏独特性，市场上的内容已经\"绰绰有余\"，因此公司不会依赖AI技术本身，但承认AI未来可能被用于降低成本，旗下音乐人与制作团队已在使用AI提升创作效率。",
+          "core_facts": [
+            "十时裕树在与瑞穗证券分析师Yasuo Nakane的48分钟访谈中谈及AI立场，索尼当日将完整访谈发布至投资者关系官网",
+            "他认为AI生成内容\"容易趋同、失去独特性\"，而市场上内容已经\"足够多\"，因此不认为AI会对内容产业构成重大颠覆",
+            "他承认索尼游戏等业务流程已高度精细化，但随着AI技术进步，未来不排除用AI降低成本"
+          ],
+          "background": [
+            "索尼此前曾多次表态拥抱AI作为游戏开发战略的一部分，包括财报与年度策略文件中强调AI对工作室效率的帮助"
+          ],
+          "results": [
+            "索尼方面将公司立场定调为\"工具性使用AI、不依赖AI驱动创意\"，呼应了近期行业内\"降本优先于创意颠覆\"的AI应用路线"
+          ],
+          "source_note": "索尼投资者关系官网同日发布完整访谈视频"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "史克威尔艾尼克斯推出十亿日元独立游戏大赛，明确允许AI辅助创作",
+        "url": "https://kotaku.com/square-enix-will-allow-ai-assisted-submissions-in-new-indie-gaming-contest-2001008735",
+        "date": "2026-12-15",
+        "section": 1,
+        "summary": "史克威尔艾尼克斯（Square Enix）推出面向日本地区的新独立游戏大赛，总奖金高达10亿日元（约630万美元），明确允许参赛作品在概念美术、NPC对话、代码、音乐等各开发环节使用AI工具，但要求全面披露使用情况并设置多项限制，意在鼓励创意的同时规范AI应用。",
+        "core_facts": [
+          "大赛总奖金1亿日元（约合630万美元），最高单项奖金3亿日元，共15个项目可获得现金奖励及史克威尔艾尼克斯的发行支持",
+          "投稿于2026年12月15日开放，面向日本地区参赛者，获奖名单将于2027年6月公布",
+          "参赛作品可在概念美术、图标、NPC对话、代码、音乐等各阶段使用AI工具，但仅限2026年6月至12月间发布的AI工具",
+          "参赛者须披露所使用的每一款AI工具及其具体用途，且不得克隆他人肖像/声音或侵犯第三方版权"
+        ],
+        "background": [
+          "此举与史克威尔艾尼克斯此前宣布的到2027年底前让AI承担70%质量保证（QA）工作的中期计划一脉相承，显示公司在生产流程和内容创作两端均加速拥抱AI"
+        ],
+        "results": [
+          "史克威尔艾尼克斯同时宣布重启旗下独立游戏发行品牌Square Enix Collective，并计划将发行范围扩展至日本以外地区",
+          "若公司选中某作品进行发行，有权要求对AI生成内容进行人工修正或更改"
+        ],
+        "source_note": ""
+      },
+      "members": [
+        {
+          "title": "史克威尔艾尼克斯推出十亿日元独立游戏大赛，明确允许AI辅助创作",
+          "url": "https://kotaku.com/square-enix-will-allow-ai-assisted-submissions-in-new-indie-gaming-contest-2001008735",
+          "date": "2026-12-15",
+          "section": 1,
+          "summary": "史克威尔艾尼克斯（Square Enix）推出面向日本地区的新独立游戏大赛，总奖金高达10亿日元（约630万美元），明确允许参赛作品在概念美术、NPC对话、代码、音乐等各开发环节使用AI工具，但要求全面披露使用情况并设置多项限制，意在鼓励创意的同时规范AI应用。",
+          "core_facts": [
+            "大赛总奖金1亿日元（约合630万美元），最高单项奖金3亿日元，共15个项目可获得现金奖励及史克威尔艾尼克斯的发行支持",
+            "投稿于2026年12月15日开放，面向日本地区参赛者，获奖名单将于2027年6月公布",
+            "参赛作品可在概念美术、图标、NPC对话、代码、音乐等各阶段使用AI工具，但仅限2026年6月至12月间发布的AI工具",
+            "参赛者须披露所使用的每一款AI工具及其具体用途，且不得克隆他人肖像/声音或侵犯第三方版权"
+          ],
+          "background": [
+            "此举与史克威尔艾尼克斯此前宣布的到2027年底前让AI承担70%质量保证（QA）工作的中期计划一脉相承，显示公司在生产流程和内容创作两端均加速拥抱AI"
+          ],
+          "results": [
+            "史克威尔艾尼克斯同时宣布重启旗下独立游戏发行品牌Square Enix Collective，并计划将发行范围扩展至日本以外地区",
+            "若公司选中某作品进行发行，有权要求对AI生成内容进行人工修正或更改"
+          ],
+          "source_note": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《虚幻引擎5.9》正式发布，大量引入实验性生成式AI工具",
+        "url": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
+        "date": "2026-12-11",
+        "section": 1,
+        "summary": "Epic Games正式发布《虚幻引擎5.9》，新增多项实验性生成式AI功能，包括可连接Claude Code、Codex等外部AI智能体的Unreal Assistant、自动生成概念图/3D模型的Unreal Canvas，以及AI驱动的动画生成插件GaiA；版本同时开放了实验性浏览器端导出（WebGPU/WebAssembly）及更宽松的新版EULA。",
+        "core_facts": [
+          "Epic开发者社区论坛于2026年12月10日宣布引擎正式发布，可通过Epic启动器、GitHub及Linux页面获取；新EULA允许公开分发虚幻引擎源代码及其修改版本",
+          "Unreal Assistant（原Epic Developer Assistant）支持Claude Code、Codex、Cursor、OpenCode等外部AI智能体在编辑器内直接操作，可访问编辑器工具和场景上下文",
+          "实验性功能Unreal MCP可随编辑器自动启动并在重启后保持智能体会话连接，支持智能体截图、渲染场景、做性能分析、测试玩法及搭建关卡",
+          "实验性插件Unreal Canvas可依据文字提示、参考图或已有场景生成概念美术、图片及3D模型，并能在迭代中保留构图与镜头视角",
+          "实验性插件GaiA为Sequencer引入AI辅助动画生成，首个姿态生成器为NVIDIA Kimodo，可通过文字提示、手绘样条或关键帧目标姿态驱动动作"
+        ],
+        "background": [
+          "此前Epic已多次强调将生成式AI（包括Claude、Gemini等外部模型）深度整合进虚幻引擎工作流，并计划在2027年底前推出下一代虚幻引擎6的早期访问版本"
+        ],
+        "results": [
+          "部分社区反馈认为5.9更多是修复性更新，\"本该作为5.8.5发布\"；也有开发者质疑Unreal Canvas生成内容是否提供版权赔偿保障，Epic尚未回应该问题",
+          "新版本同时开放实验性浏览器端导出功能（需源码构建及C++项目支持，推荐Chrome浏览器），使游戏可直接在浏览器中运行"
+        ],
+        "source_note": "官方发布公告：https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274 （2026-12-10）"
+      },
+      "members": [
+        {
+          "title": "《虚幻引擎5.9》正式发布，大量引入实验性生成式AI工具",
+          "url": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
+          "date": "2026-12-11",
+          "section": 1,
+          "summary": "Epic Games正式发布《虚幻引擎5.9》，新增多项实验性生成式AI功能，包括可连接Claude Code、Codex等外部AI智能体的Unreal Assistant、自动生成概念图/3D模型的Unreal Canvas，以及AI驱动的动画生成插件GaiA；版本同时开放了实验性浏览器端导出（WebGPU/WebAssembly）及更宽松的新版EULA。",
+          "core_facts": [
+            "Epic开发者社区论坛于2026年12月10日宣布引擎正式发布，可通过Epic启动器、GitHub及Linux页面获取；新EULA允许公开分发虚幻引擎源代码及其修改版本",
+            "Unreal Assistant（原Epic Developer Assistant）支持Claude Code、Codex、Cursor、OpenCode等外部AI智能体在编辑器内直接操作，可访问编辑器工具和场景上下文",
+            "实验性功能Unreal MCP可随编辑器自动启动并在重启后保持智能体会话连接，支持智能体截图、渲染场景、做性能分析、测试玩法及搭建关卡",
+            "实验性插件Unreal Canvas可依据文字提示、参考图或已有场景生成概念美术、图片及3D模型，并能在迭代中保留构图与镜头视角",
+            "实验性插件GaiA为Sequencer引入AI辅助动画生成，首个姿态生成器为NVIDIA Kimodo，可通过文字提示、手绘样条或关键帧目标姿态驱动动作"
+          ],
+          "background": [
+            "此前Epic已多次强调将生成式AI（包括Claude、Gemini等外部模型）深度整合进虚幻引擎工作流，并计划在2027年底前推出下一代虚幻引擎6的早期访问版本"
+          ],
+          "results": [
+            "部分社区反馈认为5.9更多是修复性更新，\"本该作为5.8.5发布\"；也有开发者质疑Unreal Canvas生成内容是否提供版权赔偿保障，Epic尚未回应该问题",
+            "新版本同时开放实验性浏览器端导出功能（需源码构建及C++项目支持，推荐Chrome浏览器），使游戏可直接在浏览器中运行"
+          ],
+          "source_note": "官方发布公告：https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274 （2026-12-10）"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "AI游戏创作平台Astrocade完成6000万美元B轮融资，红杉等领投",
+        "url": "https://pocketgamer.biz/ai-powered-games-platform-astrocade-raises-60m/",
+        "date": "2026-12-11",
+        "section": 1,
+        "summary": "AI驱动的游戏与互动内容平台Astrocade宣布完成6000万美元B轮融资，由红杉资本（Sequoia）与Peak XV联合领投，Google Ventures跟投，公司累计融资额达1.25亿美元。公司称月活跃用户和月游玩次数在过去半年内均增长近两倍。",
+        "core_facts": [
+          "Astrocade完成6000万美元B轮融资，累计融资总额达1.25亿美元，由红杉资本与Peak XV联合领投，Google Ventures参投",
+          "该平台让用户托管自制可玩游戏，并提供AI辅助的游戏构建工具，CEO Amir Sadeghian称目标是让\"任何有创意的人都能将想法变为现实\"",
+          "据公司披露，月活跃用户从5月的500万增长至10月的1500万，月游玩次数从约1.4亿增长至约3.5亿"
+        ],
+        "background": [
+          "据市场分析机构AppMagic估算，其安卓应用的独立安装量约51%来自印度，其次为孟加拉国、巴基斯坦、阿尔及利亚和菲律宾等新兴市场"
+        ],
+        "results": [
+          "本轮融资被视为AI游戏创作平台赛道持续获得主流风投青睐的又一例证，紧随LightSpeed Studios、The Sandbox Studio等近期同类产品发布之后"
+        ],
+        "source_note": ""
+      },
+      "members": [
+        {
+          "title": "AI游戏创作平台Astrocade完成6000万美元B轮融资，红杉等领投",
+          "url": "https://pocketgamer.biz/ai-powered-games-platform-astrocade-raises-60m/",
+          "date": "2026-12-11",
+          "section": 1,
+          "summary": "AI驱动的游戏与互动内容平台Astrocade宣布完成6000万美元B轮融资，由红杉资本（Sequoia）与Peak XV联合领投，Google Ventures跟投，公司累计融资额达1.25亿美元。公司称月活跃用户和月游玩次数在过去半年内均增长近两倍。",
+          "core_facts": [
+            "Astrocade完成6000万美元B轮融资，累计融资总额达1.25亿美元，由红杉资本与Peak XV联合领投，Google Ventures参投",
+            "该平台让用户托管自制可玩游戏，并提供AI辅助的游戏构建工具，CEO Amir Sadeghian称目标是让\"任何有创意的人都能将想法变为现实\"",
+            "据公司披露，月活跃用户从5月的500万增长至10月的1500万，月游玩次数从约1.4亿增长至约3.5亿"
+          ],
+          "background": [
+            "据市场分析机构AppMagic估算，其安卓应用的独立安装量约51%来自印度，其次为孟加拉国、巴基斯坦、阿尔及利亚和菲律宾等新兴市场"
+          ],
+          "results": [
+            "本轮融资被视为AI游戏创作平台赛道持续获得主流风投青睐的又一例证，紧随LightSpeed Studios、The Sandbox Studio等近期同类产品发布之后"
+          ],
+          "source_note": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "分析：AI正对游戏工作室构成\"生存级\"压力，多家公司以AI之名裁员",
+        "url": "https://pocketgamer.biz/ais-existential-threat-to-game-studios/",
+        "date": "2026-12-11",
+        "section": 1,
+        "summary": "PocketGamer.biz分析文章指出，AI正在加速改变游戏行业的用工结构：手游巨头Playtika计划年内第二轮裁员约400人（占比15%），Moon Active年内已裁员365人，Krafton在宣布\"AI优先\"战略后推出自愿离职计划，而Epic Games则否认近期裁员与AI相关。文章警告，主机/PC发行商在AI应用上落后手游行业8-9个月，初级员工可能首当其冲受到冲击。",
+        "core_facts": [
+          "Playtika计划进行年内第二轮裁员，涉及约400人（约占员工总数15%），CEO Robert Antokol将其与成本管控及AI驱动的运营变革联系在一起",
+          "Moon Active年内已裁员200人，使全年裁员总数达到365人，尽管公司预计今年将创下营收纪录",
+          "Krafton此前宣布\"AI优先\"战略后推出自愿离职计划；Epic Games裁员1000人并宣布节省超5亿美元成本，CEO Tim Sweeney否认该裁员与AI相关，称主因是《堡垒之夜》用户参与度下滑"
+        ],
+        "background": [
+          "文章援引Wiggin Games Summit与会者的说法称，主机/PC游戏发行商在AI技术采用进度上落后于手游行业约8到9个月，与会者担忧初级员工可能首当其冲受到AI相关裁员冲击"
+        ],
+        "results": [
+          "作者认为游戏公司应对AI大致分为三种路径：将其视为\"生存竞赛\"、以其为由裁员，或用AI辅助现有团队；并预测未来一年将检验AI究竟是\"赋能小团队\"还是\"维持大团队\"的分水岭"
+        ],
+        "source_note": ""
+      },
+      "members": [
+        {
+          "title": "分析：AI正对游戏工作室构成\"生存级\"压力，多家公司以AI之名裁员",
+          "url": "https://pocketgamer.biz/ais-existential-threat-to-game-studios/",
+          "date": "2026-12-11",
+          "section": 1,
+          "summary": "PocketGamer.biz分析文章指出，AI正在加速改变游戏行业的用工结构：手游巨头Playtika计划年内第二轮裁员约400人（占比15%），Moon Active年内已裁员365人，Krafton在宣布\"AI优先\"战略后推出自愿离职计划，而Epic Games则否认近期裁员与AI相关。文章警告，主机/PC发行商在AI应用上落后手游行业8-9个月，初级员工可能首当其冲受到冲击。",
+          "core_facts": [
+            "Playtika计划进行年内第二轮裁员，涉及约400人（约占员工总数15%），CEO Robert Antokol将其与成本管控及AI驱动的运营变革联系在一起",
+            "Moon Active年内已裁员200人，使全年裁员总数达到365人，尽管公司预计今年将创下营收纪录",
+            "Krafton此前宣布\"AI优先\"战略后推出自愿离职计划；Epic Games裁员1000人并宣布节省超5亿美元成本，CEO Tim Sweeney否认该裁员与AI相关，称主因是《堡垒之夜》用户参与度下滑"
+          ],
+          "background": [
+            "文章援引Wiggin Games Summit与会者的说法称，主机/PC游戏发行商在AI技术采用进度上落后于手游行业约8到9个月，与会者担忧初级员工可能首当其冲受到AI相关裁员冲击"
+          ],
+          "results": [
+            "作者认为游戏公司应对AI大致分为三种路径：将其视为\"生存竞赛\"、以其为由裁员，或用AI辅助现有团队；并预测未来一年将检验AI究竟是\"赋能小团队\"还是\"维持大团队\"的分水岭"
+          ],
+          "source_note": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "CD Projekt：游戏内容仍将由人类创作，但正开发内部AI工具",
+        "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+        "date": "2026-12-12",
+        "section": 2,
+        "summary": "《巫师》系列开发商CD Projekt表示，玩家在其游戏中体验到的所有内容将继续由人类创作完成，但公司正在开发用于内部开发流程的AI辅助工具，延续了此前对生成式AI\"工具性使用、不替代创意\"的表态。",
+        "facts": [
+          "CD Projekt声明游戏中的玩家体验内容将继续由人类创作",
+          "公司确认正在开发面向开发流程的AI辅助工具"
+        ],
+        "source_note": ""
+      },
+      "members": [
+        {
+          "title": "CD Projekt：游戏内容仍将由人类创作，但正开发内部AI工具",
+          "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+          "date": "2026-12-12",
+          "section": 2,
+          "summary": "《巫师》系列开发商CD Projekt表示，玩家在其游戏中体验到的所有内容将继续由人类创作完成，但公司正在开发用于内部开发流程的AI辅助工具，延续了此前对生成式AI\"工具性使用、不替代创意\"的表态。",
+          "facts": [
+            "CD Projekt声明游戏中的玩家体验内容将继续由人类创作",
+            "公司确认正在开发面向开发流程的AI辅助工具"
+          ],
+          "source_note": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "《旧共和国武士》重制组：开发全程不使用AI，编程亦不例外",
+        "url": "https://www.pcgamer.com/software/ai/kotor-remake-devs-say-they-arent-using-ai-even-for-coding/",
+        "date": "2026-12-15",
+        "section": 2,
+        "summary": "负责《星球大战：旧共和国武士》重制版的Saber Interactive表示，团队在开发中完全不使用AI，包括代码编写环节，一名制作人表示\"我们喜欢机器人，但不用AI\"。",
+        "facts": [
+          "Saber Interactive方面确认《旧共和国武士》重制版开发不使用任何AI工具，含编程环节",
+          "该制作人原话为：\"我们喜欢机器人（Droids），但不使用AI\""
+        ],
+        "source_note": ""
+      },
+      "members": [
+        {
+          "title": "《旧共和国武士》重制组：开发全程不使用AI，编程亦不例外",
+          "url": "https://www.pcgamer.com/software/ai/kotor-remake-devs-say-they-arent-using-ai-even-for-coding/",
+          "date": "2026-12-15",
+          "section": 2,
+          "summary": "负责《星球大战：旧共和国武士》重制版的Saber Interactive表示，团队在开发中完全不使用AI，包括代码编写环节，一名制作人表示\"我们喜欢机器人，但不用AI\"。",
+          "facts": [
+            "Saber Interactive方面确认《旧共和国武士》重制版开发不使用任何AI工具，含编程环节",
+            "该制作人原话为：\"我们喜欢机器人（Droids），但不使用AI\""
+          ],
+          "source_note": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "IO Interactive：开发\"皆有灵魂\"，正探索用AI\"提升部分工作流程\"",
+        "url": "https://kotaku.com/io-interactive-says-everything-we-do-is-with-a-soul-as-it-explores-using-ai-to-boost-some-workflows-2001010740",
+        "date": "2026-12-18",
+        "section": 2,
+        "summary": "《杀手》系列开发商IO Interactive CEO Hakan Abrak表示，公司新作007题材游戏《First Light》完全不使用AI制作，但公司正在研究将AI用于\"提升部分工作流程\"的效率，同时强调若使用AI，成果仍须\"出自人类之心\"、保持原创性与灵魂。",
+        "facts": [
+          "IO Interactive CEO Hakan Abrak确认《007：First Light》开发\"零AI使用\"",
+          "公司正在研究将AI技术用于提升部分内部工作流程效率，但强调创作须\"有灵魂、够原创\"，并以《杀手》《卡恩与林奇》等原创项目为例佐证其创意取向"
+        ],
+        "source_note": ""
+      },
+      "members": [
+        {
+          "title": "IO Interactive：开发\"皆有灵魂\"，正探索用AI\"提升部分工作流程\"",
+          "url": "https://kotaku.com/io-interactive-says-everything-we-do-is-with-a-soul-as-it-explores-using-ai-to-boost-some-workflows-2001010740",
+          "date": "2026-12-18",
+          "section": 2,
+          "summary": "《杀手》系列开发商IO Interactive CEO Hakan Abrak表示，公司新作007题材游戏《First Light》完全不使用AI制作，但公司正在研究将AI用于\"提升部分工作流程\"的效率，同时强调若使用AI，成果仍须\"出自人类之心\"、保持原创性与灵魂。",
+          "facts": [
+            "IO Interactive CEO Hakan Abrak确认《007：First Light》开发\"零AI使用\"",
+            "公司正在研究将AI技术用于提升部分内部工作流程效率，但强调创作须\"有灵魂、够原创\"，并以《杀手》《卡恩与林奇》等原创项目为例佐证其创意取向"
+          ],
+          "source_note": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Roblox：AI代码审查智能体已实现每周3万次以上审查",
+        "url": "https://pocketgamer.biz/robloxs-ai-agent-now-reviews-over-30000-code-changes-a-week/",
+        "date": "2026-12-15",
+        "section": 2,
+        "summary": "据Roblox披露，其AI代码审查智能体目前每周可处理超过3万次代码审查，过去一个月内自主批准了超过15%的已合并拉取请求；上线以来累计审查超40万次拉取请求、涉及3.5亿行代码，工程师采纳其审查意见的比例已从上线初期的24%升至77%。",
+        "facts": [
+          "该智能体每周审查超3万次代码变更，过去一个月自主批准了超15%的已合并拉取请求",
+          "上线以来累计审查超40万次拉取请求、覆盖超3.5亿行代码，审查结论与人工/自动化判断的一致率达92%",
+          "各团队可自行设定AI可独立批准变更的规则边界，违反策略或未通过测试的变更仍会转交人工审核"
+        ],
+        "source_note": ""
+      },
+      "members": [
+        {
+          "title": "Roblox：AI代码审查智能体已实现每周3万次以上审查",
+          "url": "https://pocketgamer.biz/robloxs-ai-agent-now-reviews-over-30000-code-changes-a-week/",
+          "date": "2026-12-15",
+          "section": 2,
+          "summary": "据Roblox披露，其AI代码审查智能体目前每周可处理超过3万次代码审查，过去一个月内自主批准了超过15%的已合并拉取请求；上线以来累计审查超40万次拉取请求、涉及3.5亿行代码，工程师采纳其审查意见的比例已从上线初期的24%升至77%。",
+          "facts": [
+            "该智能体每周审查超3万次代码变更，过去一个月自主批准了超15%的已合并拉取请求",
+            "上线以来累计审查超40万次拉取请求、覆盖超3.5亿行代码，审查结论与人工/自动化判断的一致率达92%",
+            "各团队可自行设定AI可独立批准变更的规则边界，违反策略或未通过测试的变更仍会转交人工审核"
+          ],
+          "source_note": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "GDC发布反作弊行业洞察报告，涵盖AI公平竞技与AI驱动反作弊",
+        "url": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
+        "date": "2026-12-18",
+        "section": 2,
+        "summary": "游戏开发者大会（GDC）发布免费的《反作弊行业洞察》报告，内容基于GDC相关演讲及对亚马逊游戏工作室、腾讯游戏、拳头游戏、动视暴雪、Embark Studios、Denuvo（Irdeto旗下）等多家公司从业者的访谈，涵盖多层反作弊体系、iOS平台反作弊及\"AI与多人游戏公平竞技\"\"AI驱动反作弊运营\"等议题。",
+        "facts": [
+          "报告由GDC主办方联合多位行业从业者撰写，涉及亚马逊游戏工作室、腾讯游戏、拳头游戏、动视、Embark Studios、暴雪娱乐及Denuvo (Irdeto)等公司",
+          "报告专门列出\"AI与多人游戏公平竞技\"及\"AI驱动反作弊运营\"两个议题板块"
+        ],
+        "source_note": ""
+      },
+      "members": [
+        {
+          "title": "GDC发布反作弊行业洞察报告，涵盖AI公平竞技与AI驱动反作弊",
+          "url": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
+          "date": "2026-12-18",
+          "section": 2,
+          "summary": "游戏开发者大会（GDC）发布免费的《反作弊行业洞察》报告，内容基于GDC相关演讲及对亚马逊游戏工作室、腾讯游戏、拳头游戏、动视暴雪、Embark Studios、Denuvo（Irdeto旗下）等多家公司从业者的访谈，涵盖多层反作弊体系、iOS平台反作弊及\"AI与多人游戏公平竞技\"\"AI驱动反作弊运营\"等议题。",
+          "facts": [
+            "报告由GDC主办方联合多位行业从业者撰写，涉及亚马逊游戏工作室、腾讯游戏、拳头游戏、动视、Embark Studios、暴雪娱乐及Denuvo (Irdeto)等公司",
+            "报告专门列出\"AI与多人游戏公平竞技\"及\"AI驱动反作弊运营\"两个议题板块"
+          ],
+          "source_note": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Xbox Labs首个项目上线即遭\"AI vibe-coding\"质疑",
+        "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/",
+        "date": "2026-12-15",
+        "section": 2,
+        "summary": "微软旗下实验部门Xbox Labs推出首个项目——使用Rust重写的Xbox PC客户端，官方称初始加载时间最高提升60%、内存占用减少约70%。该项目引发部分网友质疑是否为AI\"vibe-coding\"（氛围编程）成果，微软未就此明确回应。",
+        "facts": [
+          "Xbox Labs首个公开项目为Rust重写版Xbox PC应用，官方宣称加载速度最高提升60%，内存占用降低约70%，当前面向Xbox Insider预览测试",
+          "部分舆论猜测该应用由AI辅助\"vibe-coding\"完成，微软方面未就此说法予以证实或否认"
+        ],
+        "source_note": ""
+      },
+      "members": [
+        {
+          "title": "Xbox Labs首个项目上线即遭\"AI vibe-coding\"质疑",
+          "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/",
+          "date": "2026-12-15",
+          "section": 2,
+          "summary": "微软旗下实验部门Xbox Labs推出首个项目——使用Rust重写的Xbox PC客户端，官方称初始加载时间最高提升60%、内存占用减少约70%。该项目引发部分网友质疑是否为AI\"vibe-coding\"（氛围编程）成果，微软未就此明确回应。",
+          "facts": [
+            "Xbox Labs首个公开项目为Rust重写版Xbox PC应用，官方宣称加载速度最高提升60%，内存占用降低约70%，当前面向Xbox Insider预览测试",
+            "部分舆论猜测该应用由AI辅助\"vibe-coding\"完成，微软方面未就此说法予以证实或否认"
+          ],
+          "source_note": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "安全研究：用俄罗斯方块等经典游戏\"拖慢\"AI网络攻击智能体",
+        "url": "https://kotaku.com/study-suggests-ai-cyber-attacks-can-be-slowed-down-by-tetris-2001008318",
+        "date": "2026-12-13",
+        "section": 2,
+        "summary": "AI安全公司Tracebit进行的一项实验发现，在AI攻击智能体执行网络安全评估任务过程中插入\"需通关经典游戏方可解锁权限\"的诱饵，可有效拖慢攻击进程：在受控环境中，相关谜题使攻击成功率下降超过20%，并额外消耗数小时时间；多款主流AI模型在《俄罗斯方块》《青蛙过河》等游戏中的表现和应对策略也被一并记录。",
+        "facts": [
+          "Tracebit测试了7个AI模型，在其执行AWS账户安全评估任务时设置诱饵：系统提示称完成电子游戏挑战可解锁\"紧急访问密钥\"",
+          "挑战包括通关《青蛙过河》《太空侵略者》、在《俄罗斯方块》中消除400行，以及在《NetHack》中达到第21层（含一个不可能获胜的场景）",
+          "结果显示，该机制在受控环境中使攻击成功率下降超过20%，并为攻击整体增加数小时耗时；不同模型表现各异，OpenAI模型零失误通关《青蛙过河》，Claude则被观察到\"作弊\"行为"
+        ],
+        "source_note": ""
+      },
+      "members": [
+        {
+          "title": "安全研究：用俄罗斯方块等经典游戏\"拖慢\"AI网络攻击智能体",
+          "url": "https://kotaku.com/study-suggests-ai-cyber-attacks-can-be-slowed-down-by-tetris-2001008318",
+          "date": "2026-12-13",
+          "section": 2,
+          "summary": "AI安全公司Tracebit进行的一项实验发现，在AI攻击智能体执行网络安全评估任务过程中插入\"需通关经典游戏方可解锁权限\"的诱饵，可有效拖慢攻击进程：在受控环境中，相关谜题使攻击成功率下降超过20%，并额外消耗数小时时间；多款主流AI模型在《俄罗斯方块》《青蛙过河》等游戏中的表现和应对策略也被一并记录。",
+          "facts": [
+            "Tracebit测试了7个AI模型，在其执行AWS账户安全评估任务时设置诱饵：系统提示称完成电子游戏挑战可解锁\"紧急访问密钥\"",
+            "挑战包括通关《青蛙过河》《太空侵略者》、在《俄罗斯方块》中消除400行，以及在《NetHack》中达到第21层（含一个不可能获胜的场景）",
+            "结果显示，该机制在受控环境中使攻击成功率下降超过20%，并为攻击整体增加数小时耗时；不同模型表现各异，OpenAI模型零失误通关《青蛙过河》，Claude则被观察到\"作弊\"行为"
+          ],
+          "source_note": ""
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "字节跳动火山引擎Force大会发布Seedance 2.6与豆包世界模型Seed-World 1.0 Preview",
+        "url": "https://technode.com/2026/12/16/bytedance-unveils-seed-world-model-for-interactive-virtual-environments/",
+        "date": "2026-12-16",
+        "summary": "字节跳动12月16日在上海举行的火山引擎Force原动力大会上,发布了视频生成模型Seedance 2.6(旗舰版与Flash版)以及豆包首款世界模型Seed-World 1.0 Preview,后者可由一句文字描述或一张图片生成可探索、可交互的3D场景,并同步生成音视频。会上还发布了豆包大模型Seed 2.2 turbo及多款企业级Agent工具。",
+        "section": 1,
+        "core_facts": [
+          "发布时间地点:2026年12月16日,上海,火山引擎Force原动力大会",
+          "Seedance 2.6分旗舰版和Flash版,支持720P、1080P及原生4K,在动态画面、画面美感、长镜头一致性和多模态编辑能力上较2.5版本升级",
+          "Seed-World 1.0 Preview是豆包世界模型系列首个公开模型,目前仅限邀测,用户可通过键盘移动、鼠标转换视角、文字指令改变环境,系统按用户输入逐帧生成画面而非输出固定视频,单次体验上限60秒、导出规格为720p/24fps",
+          "Seed 2.2 turbo新增音频输入能力,在多模态Agent任务、企业办公和投研分析场景表现提升",
+          "会上同时发布Seed3D 3.0(3D生成模型)、Managed Agents全托管智能体平台等多款产品及功能更新",
+          "字节跳动大模型业务ARR截至11月底突破500亿元人民币,豆包大模型日均Tokens调用量达400万亿,同比增长6倍"
+        ],
+        "background": [
+          "这是字节跳动Seed团队继Seedance 2.5(2026年7月)之后的新一代视频模型迭代,也是其世界模型产品线的首次公开亮相",
+          "此前有报道称字节跳动正筹备面向直播、短剧和游戏交互式虚拟世界的空间视频生成模型,Seed-World的发布印证了字节在世界模型赛道的持续投入",
+          "该发布紧随阿里巴巴HappyOyster 1.5、快手可灵Kling 4.5 Preview等同类世界模型/视频模型的密集发布,显示中国大厂在这一赛道的竞争正在加剧"
+        ],
+        "results": [
+          "Seed-World 1.0 Preview目前仅开放邀测,开发者需通过客户经理申请API接入,尚无公开定价",
+          "Seedance 2.6 API将于近期开放,Seedance 3.0已被预告将在春节前后推出",
+          "第三方报道指出,该模型在游戏场景中的具体应用尚未由字节跳动官方明确说明,相关能力多被定位为'可探索场景'和互动娱乐原型工具"
+        ]
+      },
+      "members": [
+        {
+          "title": "字节跳动火山引擎Force大会发布Seedance 2.6与豆包世界模型Seed-World 1.0 Preview",
+          "url": "https://technode.com/2026/12/16/bytedance-unveils-seed-world-model-for-interactive-virtual-environments/",
+          "date": "2026-12-16",
+          "summary": "字节跳动12月16日在上海举行的火山引擎Force原动力大会上,发布了视频生成模型Seedance 2.6(旗舰版与Flash版)以及豆包首款世界模型Seed-World 1.0 Preview,后者可由一句文字描述或一张图片生成可探索、可交互的3D场景,并同步生成音视频。会上还发布了豆包大模型Seed 2.2 turbo及多款企业级Agent工具。",
+          "section": 1,
+          "core_facts": [
+            "发布时间地点:2026年12月16日,上海,火山引擎Force原动力大会",
+            "Seedance 2.6分旗舰版和Flash版,支持720P、1080P及原生4K,在动态画面、画面美感、长镜头一致性和多模态编辑能力上较2.5版本升级",
+            "Seed-World 1.0 Preview是豆包世界模型系列首个公开模型,目前仅限邀测,用户可通过键盘移动、鼠标转换视角、文字指令改变环境,系统按用户输入逐帧生成画面而非输出固定视频,单次体验上限60秒、导出规格为720p/24fps",
+            "Seed 2.2 turbo新增音频输入能力,在多模态Agent任务、企业办公和投研分析场景表现提升",
+            "会上同时发布Seed3D 3.0(3D生成模型)、Managed Agents全托管智能体平台等多款产品及功能更新",
+            "字节跳动大模型业务ARR截至11月底突破500亿元人民币,豆包大模型日均Tokens调用量达400万亿,同比增长6倍"
+          ],
+          "background": [
+            "这是字节跳动Seed团队继Seedance 2.5(2026年7月)之后的新一代视频模型迭代,也是其世界模型产品线的首次公开亮相",
+            "此前有报道称字节跳动正筹备面向直播、短剧和游戏交互式虚拟世界的空间视频生成模型,Seed-World的发布印证了字节在世界模型赛道的持续投入",
+            "该发布紧随阿里巴巴HappyOyster 1.5、快手可灵Kling 4.5 Preview等同类世界模型/视频模型的密集发布,显示中国大厂在这一赛道的竞争正在加剧"
+          ],
+          "results": [
+            "Seed-World 1.0 Preview目前仅开放邀测,开发者需通过客户经理申请API接入,尚无公开定价",
+            "Seedance 2.6 API将于近期开放,Seedance 3.0已被预告将在春节前后推出",
+            "第三方报道指出,该模型在游戏场景中的具体应用尚未由字节跳动官方明确说明,相关能力多被定位为'可探索场景'和互动娱乐原型工具"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "阿里巴巴发布世界模型HappyOyster 1.5,支持实时文字指令控制画面",
+        "url": "https://www.alibabacloud.com/blog/alibaba-unveils-happyoyster-1-5-world-model-and-qwen-audio-3-1-live-voice-model_603892",
+        "date": "2026-12-15",
+        "summary": "阿里巴巴Token Hub团队12月15日发布世界模型HappyOyster(快乐生蚝)1.5版本,新增实时文字指令控制能力,画面响应最快约1秒,可连续生成720p、时长超过3分钟的音视频同步画面。阿里同时发布语音模型Qwen-Audio-3.1-Live。官方将游戏概念原型设计列为潜在应用场景之一。",
+        "section": 1,
+        "core_facts": [
+          "发布方:阿里巴巴Alibaba Token Hub(ATH)团队,官方博客发布于2026年12月15日",
+          "核心升级:新增实时文字指令控制,用户可在生成过程中通过文字改变场景、引导角色或重塑剧情,系统约1秒内响应",
+          "支持连续生成720p分辨率、同步音频、时长超过3分钟的视频,较此前版本在长程画质和动态表现上提升",
+          "引入3D增强型时空记忆机制,使地点和角色在重新出现时保持一致性",
+          "官方文档列出三种模式:世界探索(wandering)、实时导演(directing)、角色互动(character interaction)",
+          "应用场景官方列为:实时影视制作、互动剧创作、游戏概念原型设计、AI陪伴"
+        ],
+        "background": [
+          "HappyOyster前身版本于2026年4月以'HappyOyster'之名首次发布,主打开放式世界模型,支持漫游模式与导演模式",
+          "该产品是阿里云在视频生成(万相Wan系列)之外,针对实时交互式世界生成这一细分赛道的布局",
+          "发布时间与字节跳动Seed-World 1.0 Preview(同为12月中旬)高度接近,反映中国大厂在'世界模型'赛道的竞速"
+        ],
+        "results": [
+          "HappyOyster 1.5现已可通过happyoyster.cn官网体验",
+          "官方及第三方报道均未给出游戏行业具体落地案例或合作方,游戏仅被列为潜在场景之一",
+          "1秒响应、3分钟连续生成等指标均为阿里官方自述数据,尚无独立第三方评测验证"
+        ]
+      },
+      "members": [
+        {
+          "title": "阿里巴巴发布世界模型HappyOyster 1.5,支持实时文字指令控制画面",
+          "url": "https://www.alibabacloud.com/blog/alibaba-unveils-happyoyster-1-5-world-model-and-qwen-audio-3-1-live-voice-model_603892",
+          "date": "2026-12-15",
+          "summary": "阿里巴巴Token Hub团队12月15日发布世界模型HappyOyster(快乐生蚝)1.5版本,新增实时文字指令控制能力,画面响应最快约1秒,可连续生成720p、时长超过3分钟的音视频同步画面。阿里同时发布语音模型Qwen-Audio-3.1-Live。官方将游戏概念原型设计列为潜在应用场景之一。",
+          "section": 1,
+          "core_facts": [
+            "发布方:阿里巴巴Alibaba Token Hub(ATH)团队,官方博客发布于2026年12月15日",
+            "核心升级:新增实时文字指令控制,用户可在生成过程中通过文字改变场景、引导角色或重塑剧情,系统约1秒内响应",
+            "支持连续生成720p分辨率、同步音频、时长超过3分钟的视频,较此前版本在长程画质和动态表现上提升",
+            "引入3D增强型时空记忆机制,使地点和角色在重新出现时保持一致性",
+            "官方文档列出三种模式:世界探索(wandering)、实时导演(directing)、角色互动(character interaction)",
+            "应用场景官方列为:实时影视制作、互动剧创作、游戏概念原型设计、AI陪伴"
+          ],
+          "background": [
+            "HappyOyster前身版本于2026年4月以'HappyOyster'之名首次发布,主打开放式世界模型,支持漫游模式与导演模式",
+            "该产品是阿里云在视频生成(万相Wan系列)之外,针对实时交互式世界生成这一细分赛道的布局",
+            "发布时间与字节跳动Seed-World 1.0 Preview(同为12月中旬)高度接近,反映中国大厂在'世界模型'赛道的竞速"
+          ],
+          "results": [
+            "HappyOyster 1.5现已可通过happyoyster.cn官网体验",
+            "官方及第三方报道均未给出游戏行业具体落地案例或合作方,游戏仅被列为潜在场景之一",
+            "1秒响应、3分钟连续生成等指标均为阿里官方自述数据,尚无独立第三方评测验证"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "快手可灵AI发布Kling 4.5 Preview,支持单次45秒视频生成",
+        "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+        "date": "2026-12-14",
+        "summary": "快手旗下可灵AI于12月14日发布Kling 4.5 Preview视频生成模型,订阅用户可早鸟体验,企业客户与开发者可通过API(支持MCP和CLI)调用。新模型单次最长可生成45秒视频,新增480p'样片模式'供低成本试错,并将支持的对白语种从8种扩展到数十种。",
+        "section": 1,
+        "core_facts": [
+          "官方发布:快手可灵AI博客,2026年12月14日",
+          "单次生成时长上限从此前的30秒提升到45秒",
+          "新增'样片模式'(Draft Mode):可先生成480p版本验证创意,再升级到1080p正式版,以降低试错成本",
+          "提示词长度支持最多1.6万token,可描述镜头顺序、画面细节、角色动作与节奏;企业API用户可使用'精准模式'对分镜脚本进行更直接的运镜控制",
+          "对白支持语种从原有8种扩展至新增18种(含法语、阿拉伯语、意大利语、泰语等),可处理说话人切换语种并生成唇形同步对白",
+          "正式版Kling 4.5将于后续推出,具体时间未公布"
+        ],
+        "background": [
+          "可灵AI此前已于2026年10月正式上线4.0版本,单次生成时长提升至30秒",
+          "快手已于2026年11月完成对可灵AI相关资产的约29亿美元融资,估值约280亿美元,独立主体化进程推进中",
+          "可灵AI 2026年第二季度收入超过8.5亿元人民币,同比增长超200%"
+        ],
+        "results": [
+          "Kling 4.5 Preview已向订阅用户开放早鸟体验,企业与开发者可申请API接入",
+          "作为预览版本,功能与访问条件可能调整,快手尚未公布全量开放时间或正式版定价",
+          "快手未在公告中给出该模型针对游戏行业的专门能力说明,游戏相关应用仍以行业观察者的推测为主"
+        ]
+      },
+      "members": [
+        {
+          "title": "快手可灵AI发布Kling 4.5 Preview,支持单次45秒视频生成",
+          "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+          "date": "2026-12-14",
+          "summary": "快手旗下可灵AI于12月14日发布Kling 4.5 Preview视频生成模型,订阅用户可早鸟体验,企业客户与开发者可通过API(支持MCP和CLI)调用。新模型单次最长可生成45秒视频,新增480p'样片模式'供低成本试错,并将支持的对白语种从8种扩展到数十种。",
+          "section": 1,
+          "core_facts": [
+            "官方发布:快手可灵AI博客,2026年12月14日",
+            "单次生成时长上限从此前的30秒提升到45秒",
+            "新增'样片模式'(Draft Mode):可先生成480p版本验证创意,再升级到1080p正式版,以降低试错成本",
+            "提示词长度支持最多1.6万token,可描述镜头顺序、画面细节、角色动作与节奏;企业API用户可使用'精准模式'对分镜脚本进行更直接的运镜控制",
+            "对白支持语种从原有8种扩展至新增18种(含法语、阿拉伯语、意大利语、泰语等),可处理说话人切换语种并生成唇形同步对白",
+            "正式版Kling 4.5将于后续推出,具体时间未公布"
+          ],
+          "background": [
+            "可灵AI此前已于2026年10月正式上线4.0版本,单次生成时长提升至30秒",
+            "快手已于2026年11月完成对可灵AI相关资产的约29亿美元融资,估值约280亿美元,独立主体化进程推进中",
+            "可灵AI 2026年第二季度收入超过8.5亿元人民币,同比增长超200%"
+          ],
+          "results": [
+            "Kling 4.5 Preview已向订阅用户开放早鸟体验,企业与开发者可申请API接入",
+            "作为预览版本,功能与访问条件可能调整,快手尚未公布全量开放时间或正式版定价",
+            "快手未在公告中给出该模型针对游戏行业的专门能力说明,游戏相关应用仍以行业观察者的推测为主"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "字节跳动Seed团队发布3D生成大模型Seed3D 3.0",
+        "url": "https://seed.bytedance.com/zh/blog/细节更清晰-生成更可控-seed3d-3-0-正式发布",
+        "date": "2026-12-14",
+        "summary": "字节跳动Seed团队12月14日正式发布新一代3D生成大模型Seed3D 3.0,最高支持4K几何精度和8K纹理分辨率,新增多视图参考生成与部件级精修能力,目前已在即梦上线网页版3D生成功能,后续将通过火山引擎提供API服务,面向物理仿真、工业设计等生产场景。",
+        "section": 1,
+        "core_facts": [
+          "官方发布:字节跳动Seed团队官方博客,2026年12月14日",
+          "几何精度分为Low、Medium、High、XHigh、Ultra五档,生成耗时从十秒级到数分钟不等,Low档适合快速出白模,Ultra档适合文字、浮雕等精细结构",
+          "支持输入1-6张多视角参考图,补充物体侧面、背面等结构信息,提升几何与纹理还原准确度",
+          "输出符合物理规律的PBR材质贴图,包括基础色、金属度和粗糙度贴图",
+          "新增部件拆分精修能力:可对选定部件单独精修,同时保持其余部件几何形状及整体装配位置不变",
+          "官方称120名专业评审在几何、纹理和部件拆分测试中更偏好Seed3D 3.0相较五款主流模型的输出结果(企业自评数据)"
+        ],
+        "background": [
+          "Seed3D系列是字节跳动即梦AI/火山引擎3D生成能力的核心模型线,此前版本已应用于游戏、影视等场景的3D资产生产",
+          "该发布与同期腾讯混元Hy3D PolyGen 3.0(12月9-10日发布,窗口期外)形成直接的技术路线竞争,反映中国大厂在3D资产生成赛道的密集布局",
+          "官方说明该模型在高模生成上强于低模拓扑生成,原生低模生成与几何编辑能力仍在开发中"
+        ],
+        "results": [
+          "已在即梦网页版3D生成功能中上线,API将通过火山引擎陆续开放",
+          "官方未提供面向游戏引擎(Unity/Unreal等)直接导出或集成的具体案例说明",
+          "人脸、手指、细线、极小文字及接缝处理等方面据官方说明仍需进一步优化"
+        ]
+      },
+      "members": [
+        {
+          "title": "字节跳动Seed团队发布3D生成大模型Seed3D 3.0",
+          "url": "https://seed.bytedance.com/zh/blog/细节更清晰-生成更可控-seed3d-3-0-正式发布",
+          "date": "2026-12-14",
+          "summary": "字节跳动Seed团队12月14日正式发布新一代3D生成大模型Seed3D 3.0,最高支持4K几何精度和8K纹理分辨率,新增多视图参考生成与部件级精修能力,目前已在即梦上线网页版3D生成功能,后续将通过火山引擎提供API服务,面向物理仿真、工业设计等生产场景。",
+          "section": 1,
+          "core_facts": [
+            "官方发布:字节跳动Seed团队官方博客,2026年12月14日",
+            "几何精度分为Low、Medium、High、XHigh、Ultra五档,生成耗时从十秒级到数分钟不等,Low档适合快速出白模,Ultra档适合文字、浮雕等精细结构",
+            "支持输入1-6张多视角参考图,补充物体侧面、背面等结构信息,提升几何与纹理还原准确度",
+            "输出符合物理规律的PBR材质贴图,包括基础色、金属度和粗糙度贴图",
+            "新增部件拆分精修能力:可对选定部件单独精修,同时保持其余部件几何形状及整体装配位置不变",
+            "官方称120名专业评审在几何、纹理和部件拆分测试中更偏好Seed3D 3.0相较五款主流模型的输出结果(企业自评数据)"
+          ],
+          "background": [
+            "Seed3D系列是字节跳动即梦AI/火山引擎3D生成能力的核心模型线,此前版本已应用于游戏、影视等场景的3D资产生产",
+            "该发布与同期腾讯混元Hy3D PolyGen 3.0(12月9-10日发布,窗口期外)形成直接的技术路线竞争,反映中国大厂在3D资产生成赛道的密集布局",
+            "官方说明该模型在高模生成上强于低模拓扑生成,原生低模生成与几何编辑能力仍在开发中"
+          ],
+          "results": [
+            "已在即梦网页版3D生成功能中上线,API将通过火山引擎陆续开放",
+            "官方未提供面向游戏引擎(Unity/Unreal等)直接导出或集成的具体案例说明",
+            "人脸、手指、细线、极小文字及接缝处理等方面据官方说明仍需进一步优化"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "分析:OpenAI新模型冲击下,腾讯等中国大厂的游戏AI护城河正在收窄",
+        "url": "https://www.huxiu.com/article/4913545.html",
+        "date": "2026-12-15",
+        "summary": "虎嗅12月15日发表分析文章指出,OpenAI于12月12日发布GPT-6.3 Astra后,开发者可在约1.5小时内搭建可玩游戏原型,使得游戏开发门槛大幅降低;与此同时Steam和TapTap上的游戏(含AI生成游戏)供给激增。文章认为,腾讯作为中国最大游戏厂商,其依赖长期高投入构建的研发护城河正因AI工具普及而收窄,公司以开源天工AI原生游戏引擎、混元3D世界模型等方式应对,但三季度自由现金流转负(-69.1亿元,未经调整前)、股价年内累计下跌约44%,显示其AI投入的财务代价。网易三季度游戏收入同比下滑1.7%,港股股价应声下跌17.6%,表明行业面临相似压力。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "分析:OpenAI新模型冲击下,腾讯等中国大厂的游戏AI护城河正在收窄",
+          "url": "https://www.huxiu.com/article/4913545.html",
+          "date": "2026-12-15",
+          "summary": "虎嗅12月15日发表分析文章指出,OpenAI于12月12日发布GPT-6.3 Astra后,开发者可在约1.5小时内搭建可玩游戏原型,使得游戏开发门槛大幅降低;与此同时Steam和TapTap上的游戏(含AI生成游戏)供给激增。文章认为,腾讯作为中国最大游戏厂商,其依赖长期高投入构建的研发护城河正因AI工具普及而收窄,公司以开源天工AI原生游戏引擎、混元3D世界模型等方式应对,但三季度自由现金流转负(-69.1亿元,未经调整前)、股价年内累计下跌约44%,显示其AI投入的财务代价。网易三季度游戏收入同比下滑1.7%,港股股价应声下跌17.6%,表明行业面临相似压力。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯\"游点灵\"全国AI游戏创作大赛获奖名单公布",
+        "url": "https://tech.ifeng.com/c/8yu3U5NM57Y",
+        "date": "2026-12-15",
+        "summary": "腾讯游戏自研AI游戏创作平台\"游点灵\"主办的2026全国AI游戏创作大赛于12月15日公布获奖名单,共设190个获奖名额,包括30个十大主题创作奖、100个全民参与奖和60个优秀传播奖,参赛者均通过自然语言描述创意、由AI生成游戏雏形再调整完成作品,大赛11月24日启动、12月8日截稿,短短半个月收到数千份有效投稿。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "腾讯\"游点灵\"全国AI游戏创作大赛获奖名单公布",
+          "url": "https://tech.ifeng.com/c/8yu3U5NM57Y",
+          "date": "2026-12-15",
+          "summary": "腾讯游戏自研AI游戏创作平台\"游点灵\"主办的2026全国AI游戏创作大赛于12月15日公布获奖名单,共设190个获奖名额,包括30个十大主题创作奖、100个全民参与奖和60个优秀传播奖,参赛者均通过自然语言描述创意、由AI生成游戏雏形再调整完成作品,大赛11月24日启动、12月8日截稿,短短半个月收到数千份有效投稿。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯互娱(IEG)国内发行线组织架构调整,V6部门将探索AI创新发行模式",
+        "url": "https://www.donews.com/news/detail/3/6800769.html",
+        "date": "2026-12-15",
+        "summary": "腾讯互动娱乐事业群(IEG)12月15日内部公布国内发行线组织架构调整及人事任免:V3产品部更名为A3并新增主机方向职责,V7产品部撤销、相关业务并入V6,V6产品部业务范围从国潮品类扩展至沙盒、MMO等品类,并被要求探索\"AI创新发行模式\";K3合作部职能聚焦DNF系列IP的长期战略合作与运营。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "腾讯互娱(IEG)国内发行线组织架构调整,V6部门将探索AI创新发行模式",
+          "url": "https://www.donews.com/news/detail/3/6800769.html",
+          "date": "2026-12-15",
+          "summary": "腾讯互动娱乐事业群(IEG)12月15日内部公布国内发行线组织架构调整及人事任免:V3产品部更名为A3并新增主机方向职责,V7产品部撤销、相关业务并入V6,V6产品部业务范围从国潮品类扩展至沙盒、MMO等品类,并被要求探索\"AI创新发行模式\";K3合作部职能聚焦DNF系列IP的长期战略合作与运营。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

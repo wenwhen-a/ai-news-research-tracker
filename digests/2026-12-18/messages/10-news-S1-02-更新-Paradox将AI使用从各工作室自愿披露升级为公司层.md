@@ -1,0 +1,13 @@
+**[新闻 2] 更新】Paradox将AI使用从各工作室自愿披露升级为公司层面硬性要求**
+- **日期：** 2026-12-17
+- **来源链接：** <https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/> ；Kotaku同日报道：<https://kotaku.com/report-crusader-kings-publisher-tells-employees-that-using-ai-is-no-longer-a-personal-choice-and-that-refusing-has-consequences-2001010382>
+- **核心事实：**
+  - Paradox要求全体员工使用AI工具，须能展示AI参与工作的方式，并解释未使用AI之处
+  - Kotaku报道称，Paradox旗下《十字军之王》发行方告知员工，使用AI"不再是个人选择"，拒绝使用将"产生后果"
+  - Paradox Development Studios负责人Thomas Johansson确认旗下工作室普遍将生成式AI作为开发辅助工具
+- **背景与起因：**
+  - 争议源于玩家发现《十字军之王3》"Silk & Silver" DLC事件文本疑似由AI撰写，游戏总监证实曾用AI辅助构思与措辞（12月9日已有相关报道）
+  - 事件曝光后，Paradox旗下《群星》《欧陆风云5》等多个工作室相继公开各自的AI使用情况以回应质疑
+- **结果与进展：**
+  - 公司AI政策从各工作室自愿、分散披露，升级为公司层面统一要求和强制性说明义务（此为12月9日报道后的最新进展）
+  - 《欧陆风云5》游戏总监公开为AI使用辩护，称此举旨在尽可能保住岗位，并非"企业贪婪"

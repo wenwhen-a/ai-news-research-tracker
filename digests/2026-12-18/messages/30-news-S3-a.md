@@ -1,0 +1,8 @@
+**第三部分：24 小时游戏与投资快讯（目标至少 10 条；不限 AI 主题）**
+- **[AppLovin向法国广告技术公司Criteo提出15亿美元收购要约]**（2026-12-17）— AppLovin宣布已向法国广告技术公司Criteo提出约15亿美元的收购要约，若达成将进一步扩展其在移动广告与游戏变现领域的布局。 <https://www.pocketgamer.biz/applovin-makes-15bn-offer-to-acquire-criteo/>
+- **[游戏引擎厂商GameMaker宣布裁员并重组商业模式]**（2026-12-17）— GameMaker开发商表示公司需要"调整商业模式并重组"，随即宣布裁员，具体裁员人数未披露。 <https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/>
+- **[《神偷》VR游戏开发商实际营收远低于预期，进入破产管理程序]**（2026-12-17）— 一款《神偷》题材VR游戏的开发商因实际营收仅约10万英镑、远低于预期的200万英镑，已进入破产管理（administration）程序。 <https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/>
+- **[《神秘岛》创作者兰德·米勒宣布从Cyan Worlds退休]**（2026-12-18）— 《神秘岛》（Myst）系列创作者兰德·米勒（Rand Miller）宣布从其联合创立的工作室Cyan Worlds退休，工作室将迎来新任CEO。 <https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/>
+- **[索尼CEO：无需急于力推PS6，内存涨价持续推高硬件成本]**（2026-12-18）— 索尼总裁兼CEO表示公司目前无需急于推出PS6，并称持续的存储芯片涨价正在推高硬件制造成本。 <https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/>
+- **[《Stay：我的永远宠物》开发商Windup Minds因资金耗尽关闭]**（2026-12-17）— 据报道，独立游戏《Stay: Ever Lasting》开发商Windup Minds因资金耗尽宣布关闭工作室，创始人接受采访谈及倒闭经过。 <https://gamesbeat.com/windup-minds-studio-shuts-down-aftre-running-low-on-cash-bernard-yee-exclusive-interview/>
+- **[美泰游戏工作室East任命戴文·南比亚为新任总经理]**（2026-12-17）— 美泰（Mattel）旗下游戏工作室Mattel Game Studios East任命戴文·南比亚（Devin Nambiar）为新任总经理，接替离任的现任总经理。 <https://gamesbeat.com/mattel-game-studios-east-appoints-devin-nambiar-as-amy-huang-steps-down/>

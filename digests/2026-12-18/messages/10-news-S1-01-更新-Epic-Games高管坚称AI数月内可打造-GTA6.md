@@ -1,0 +1,13 @@
+**[新闻 1] 更新】Epic Games高管坚称AI数月内可打造"GTA6级"游戏，12月18日进一步加码重申**
+- **日期：** 2026-12-15（12月18日最新进展）
+- **来源链接：** <https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/> ；后续报道（2026-12-18）：<https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/>
+- **核心事实：**
+  - Epic Games首席运营官Daniel Vogel在X发文称，达到《GTA6》体量的游戏理论上可用一支"AI驱动的小型核心团队"在几个月内完成，人类主要工作是"验证是否好玩"
+  - Epic CEO Tim Sweeney回应力挺该观点，称"这是真的"
+  - 12月18日Vogel接受采访进一步重申并"加码"立场，首次给出"2027年初前后"的具体目标时间，称目标是打造一支"小型、全面AI化的核心团队"
+- **背景与起因：**
+  - 此前Take-Two CEO Strauss Zelnick曾公开称"用AI做出GTA级游戏"的想法"可笑"，并强调Rockstar在《GTA6》开发中"零使用"生成式AI
+  - 言论发布前，Epic Games正因被质疑在《堡垒之夜》中使用AI生成的皮肤与美术素材而受到舆论批评
+- **结果与进展：**
+  - 评论普遍指出两位高管均未展示任何同等体量的可运行AI生成游戏作为证据，批评声浪较大
+  - 12月18日Vogel重申并升级表态，是本轮争议首次给出具体时间目标
