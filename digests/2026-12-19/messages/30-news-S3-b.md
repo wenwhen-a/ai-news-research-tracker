@@ -1,0 +1,1 @@
+- **《Rabi x Laby：被遗忘的故事》确认2027年4月22日登陆Switch 2（日本地区）**（2026-12-18）— 《Rabi x Laby：被遗忘的故事》公布将于2027年4月22日在日本地区登陆Nintendo Switch 2平台。 <https://www.gematsu.com/2026/12/rabi-x-laby-the-forgotten-story-launches-april-22-2027-in-japan-for-switch-2>

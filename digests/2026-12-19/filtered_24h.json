@@ -1,0 +1,301 @@
+{
+  "as_of": "2026-12-19",
+  "cutoff": "2026-12-18",
+  "window_days": 1,
+  "summary": {
+    "input_items": 17,
+    "denied_source": 0,
+    "in_window": 11,
+    "out_of_window": 6,
+    "invalid_date": 0,
+    "unique_after_dedup": 11,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 11,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 9,
+    "previously_covered_count": 2
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "《007：第一道光》确认开发续作",
+        "url": "https://www.gematsu.com/2026/12/007-first-light-sequel-in-development",
+        "date": "2026-12-18",
+        "section": 3,
+        "summary": "据Gematsu报道，亚马逊MGM与IO Interactive确认为《007：第一道光》开发续作，具体细节尚未公布。"
+      },
+      "members": [
+        {
+          "title": "《007：第一道光》确认开发续作",
+          "url": "https://www.gematsu.com/2026/12/007-first-light-sequel-in-development",
+          "date": "2026-12-18",
+          "section": 3,
+          "summary": "据Gematsu报道，亚马逊MGM与IO Interactive确认为《007：第一道光》开发续作，具体细节尚未公布。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "世嘉RGG工作室负责人横山昌义谈《如龙》系列女性玩家引发争议",
+        "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
+        "date": "2026-12-18",
+        "section": 3,
+        "summary": "RGG工作室负责人横山昌义在日本直播节目中回应《如龙》系列女性玩家比例上升（约四成）的数据时表示，即使这些玩家流失也\"没关系\"，相关言论在玩家群体中引发争议。"
+      },
+      "members": [
+        {
+          "title": "世嘉RGG工作室负责人横山昌义谈《如龙》系列女性玩家引发争议",
+          "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
+          "date": "2026-12-18",
+          "section": 3,
+          "summary": "RGG工作室负责人横山昌义在日本直播节目中回应《如龙》系列女性玩家比例上升（约四成）的数据时表示，即使这些玩家流失也\"没关系\"，相关言论在玩家群体中引发争议。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "据报道，光环工作室（Halo Studios）负责人皮埃尔·欣策离职",
+        "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
+        "date": "2026-12-18",
+        "section": 3,
+        "summary": "据Variety报道并经Game Developer证实，光环工作室负责人皮埃尔·欣策即将离职，将由执行制作人达蒙·康恩与运营总监安吉拉·赫森共同接掌领导权；此前有前美术总监指控欣策存在欺凌与管理不善问题，微软方面未就个人事宜置评。"
+      },
+      "members": [
+        {
+          "title": "据报道，光环工作室（Halo Studios）负责人皮埃尔·欣策离职",
+          "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
+          "date": "2026-12-18",
+          "section": 3,
+          "summary": "据Variety报道并经Game Developer证实，光环工作室负责人皮埃尔·欣策即将离职，将由执行制作人达蒙·康恩与运营总监安吉拉·赫森共同接掌领导权；此前有前美术总监指控欣策存在欺凌与管理不善问题，微软方面未就个人事宜置评。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Epic Games指控苹果在App Store反垄断诉讼中隐瞒数百份文件",
+        "url": "https://www.pocketgamer.biz/epic-games-accuses-apple-of-withholding-hundreds-of-app-store-documents/",
+        "date": "2026-12-18",
+        "section": 3,
+        "summary": "Epic Games称苹果在链接外支付佣金纠纷中，对蒂姆·库克等七名高管邮件按约定关键词搜索后仅披露不到1%的结果；Epic在已获的3808份文件中发现至少390份本应披露但未披露的文件，并要求法院责令苹果按原搜索条件全面提交。"
+      },
+      "members": [
+        {
+          "title": "Epic Games指控苹果在App Store反垄断诉讼中隐瞒数百份文件",
+          "url": "https://www.pocketgamer.biz/epic-games-accuses-apple-of-withholding-hundreds-of-app-store-documents/",
+          "date": "2026-12-18",
+          "section": 3,
+          "summary": "Epic Games称苹果在链接外支付佣金纠纷中，对蒂姆·库克等七名高管邮件按约定关键词搜索后仅披露不到1%的结果；Epic在已获的3808份文件中发现至少390份本应披露但未披露的文件，并要求法院责令苹果按原搜索条件全面提交。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Netflix在安卓平台测试免下载即玩小游戏功能",
+        "url": "https://www.pocketgamer.biz/netflix-tests-instantly-playable-mini-games-on-android/",
+        "date": "2026-12-18",
+        "section": 3,
+        "summary": "据PocketGamer.biz报道，Netflix正在安卓设备上测试无需下载、可直接试玩的小游戏功能，旨在降低用户体验其游戏业务的门槛。"
+      },
+      "members": [
+        {
+          "title": "Netflix在安卓平台测试免下载即玩小游戏功能",
+          "url": "https://www.pocketgamer.biz/netflix-tests-instantly-playable-mini-games-on-android/",
+          "date": "2026-12-18",
+          "section": 3,
+          "summary": "据PocketGamer.biz报道，Netflix正在安卓设备上测试无需下载、可直接试玩的小游戏功能，旨在降低用户体验其游戏业务的门槛。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "华为AppGallery公布2026年度\"编辑精选\"获奖名单",
+        "url": "https://www.pocketgamer.biz/meet-the-winners-of-the-huawei-appgallery-editors-choice-awards-2026/",
+        "date": "2026-12-18",
+        "section": 3,
+        "summary": "华为应用商店AppGallery公布2026年度编辑精选奖获奖应用与游戏名单。"
+      },
+      "members": [
+        {
+          "title": "华为AppGallery公布2026年度\"编辑精选\"获奖名单",
+          "url": "https://www.pocketgamer.biz/meet-the-winners-of-the-huawei-appgallery-editors-choice-awards-2026/",
+          "date": "2026-12-18",
+          "section": 3,
+          "summary": "华为应用商店AppGallery公布2026年度编辑精选奖获奖应用与游戏名单。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "任天堂公布聚焦真人电影《塞尔达传说》的Direct直面会，定档12月22日",
+        "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22",
+        "date": "2026-12-18",
+        "section": 3,
+        "summary": "任天堂宣布将于12月22日举行一场专门介绍真人电影《塞尔达传说》的Direct直面会。"
+      },
+      "members": [
+        {
+          "title": "任天堂公布聚焦真人电影《塞尔达传说》的Direct直面会，定档12月22日",
+          "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22",
+          "date": "2026-12-18",
+          "section": 3,
+          "summary": "任天堂宣布将于12月22日举行一场专门介绍真人电影《塞尔达传说》的Direct直面会。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "独立开发商poncle推出四人派对游戏《Vampire Party》，登陆PC",
+        "url": "https://www.gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available",
+        "date": "2026-12-18",
+        "section": 3,
+        "summary": "《吸血鬼幸存者》开发商poncle公布全新四人派对游戏《Vampire Party》，现已在PC平台上线。"
+      },
+      "members": [
+        {
+          "title": "独立开发商poncle推出四人派对游戏《Vampire Party》，登陆PC",
+          "url": "https://www.gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available",
+          "date": "2026-12-18",
+          "section": 3,
+          "summary": "《吸血鬼幸存者》开发商poncle公布全新四人派对游戏《Vampire Party》，现已在PC平台上线。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "3D银河恶魔城新作《Moonblade: The Goddess of the Abyss》公布，登陆PC",
+        "url": "https://www.gematsu.com/2026/12/3d-metroidvania-moonblade-the-goddess-of-the-abyss-announced-for-pc",
+        "date": "2026-12-18",
+        "section": 3,
+        "summary": "3D银河恶魔城风格新作《Moonblade: The Goddess of the Abyss》正式公布，确认将登陆PC平台。"
+      },
+      "members": [
+        {
+          "title": "3D银河恶魔城新作《Moonblade: The Goddess of the Abyss》公布，登陆PC",
+          "url": "https://www.gematsu.com/2026/12/3d-metroidvania-moonblade-the-goddess-of-the-abyss-announced-for-pc",
+          "date": "2026-12-18",
+          "section": 3,
+          "summary": "3D银河恶魔城风格新作《Moonblade: The Goddess of the Abyss》正式公布，确认将登陆PC平台。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《女神异闻录3 Reload》出货量与数字销量合计突破400万份",
+        "url": "https://www.gematsu.com/2026/12/persona-3-reload-shipments-and-digital-sales-top-four-million",
+        "date": "2026-12-18",
+        "section": 3,
+        "summary": "世嘉旗下Atlus公布，《女神异闻录3 Reload》全球出货量与数字下载量合计已突破400万份。"
+      },
+      "members": [
+        {
+          "title": "《女神异闻录3 Reload》出货量与数字销量合计突破400万份",
+          "url": "https://www.gematsu.com/2026/12/persona-3-reload-shipments-and-digital-sales-top-four-million",
+          "date": "2026-12-18",
+          "section": 3,
+          "summary": "世嘉旗下Atlus公布，《女神异闻录3 Reload》全球出货量与数字下载量合计已突破400万份。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《Rabi x Laby：被遗忘的故事》确认2027年4月22日登陆Switch 2（日本地区）",
+        "url": "https://www.gematsu.com/2026/12/rabi-x-laby-the-forgotten-story-launches-april-22-2027-in-japan-for-switch-2",
+        "date": "2026-12-18",
+        "section": 3,
+        "summary": "《Rabi x Laby：被遗忘的故事》公布将于2027年4月22日在日本地区登陆Nintendo Switch 2平台。"
+      },
+      "members": [
+        {
+          "title": "《Rabi x Laby：被遗忘的故事》确认2027年4月22日登陆Switch 2（日本地区）",
+          "url": "https://www.gematsu.com/2026/12/rabi-x-laby-the-forgotten-story-launches-april-22-2027-in-japan-for-switch-2",
+          "date": "2026-12-18",
+          "section": 3,
+          "summary": "《Rabi x Laby：被遗忘的故事》公布将于2027年4月22日在日本地区登陆Nintendo Switch 2平台。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [
+    {
+      "title": "《Homeworld 3》开发商Blackbird Interactive员工完成工会认证",
+      "url": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada",
+      "date": "2026-12-17",
+      "section": 3,
+      "summary": "不列颠哥伦比亚、安大略与魁北克三省劳工委员会确认Blackbird Interactive逾160名员工的工会认证获多数支持，员工将加入CWA Canada；公司CEO表示期待与工会建立积极合作关系。",
+      "_date_parsed": "2026-12-17"
+    },
+    {
+      "title": "《皇室战争》将奖励举报AI外挂机器人玩家的用户",
+      "url": "https://www.pocketgamer.biz/clash-royale-is-rewarding-players-for-reporting-ai-bot-cheaters/",
+      "date": "2026-12-17",
+      "section": 3,
+      "summary": "Supercell宣布《皇室战争》将对成功举报AI外挂机器人账号的玩家给予奖励，作为打击游戏内自动化作弊行为的新举措。",
+      "_date_parsed": "2026-12-17"
+    },
+    {
+      "title": "Esports Foundation与Roblox达成合作，将《Rivals》带入电竞国家杯",
+      "url": "https://www.pocketgamer.biz/esports-foundation-pen-roblox-deal-to-bring-rivals-to-the-esports-nations-cup/",
+      "date": "2026-12-17",
+      "section": 3,
+      "summary": "Esports Foundation宣布与Roblox签署合作协议，将Roblox射击游戏《Rivals》纳入电竞国家杯（Esports Nations Cup）赛事体系。",
+      "_date_parsed": "2026-12-17"
+    },
+    {
+      "title": "Roblox与VideoAmp合作衡量平台视频广告触达效果",
+      "url": "https://www.pocketgamer.biz/roblox-partners-with-videoamp-to-measure-reach-of-video-ads/",
+      "date": "2026-12-17",
+      "section": 3,
+      "summary": "Roblox宣布与广告测量公司VideoAmp达成合作，为平台内视频广告提供独立的触达与效果测量服务。",
+      "_date_parsed": "2026-12-17"
+    },
+    {
+      "title": "东方Project衍生格斗新作《东方肉弹幕》公布，登陆PC",
+      "url": "https://www.gematsu.com/2026/12/touhou-project-fighting-game-touhou-niku-danmaku-announced-for-pc",
+      "date": "2026-12-17",
+      "section": 3,
+      "summary": "东方Project衍生格斗新作《东方肉弹幕》正式公布，确认将登陆PC平台。",
+      "_date_parsed": "2026-12-17"
+    },
+    {
+      "title": "《勇者斗恶龙怪兽：枯萎的世界》将于2027年1月初推出免费更新",
+      "url": "https://www.gematsu.com/2026/12/dragon-quest-monsters-the-withered-world-free-update-announced-for-early-january-2027",
+      "date": "2026-12-17",
+      "section": 3,
+      "summary": "史克威尔艾尼克斯宣布《勇者斗恶龙怪兽：枯萎的世界》将于2027年1月初推出免费内容更新。",
+      "_date_parsed": "2026-12-17"
+    }
+  ],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

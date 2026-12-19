@@ -1,0 +1,13 @@
+**[新闻 1] 更新】Epic Games高管再次力挺"AI数月内造出GTA6级游戏"言论，CEO称其为"事实陈述"**
+- **日期：** 2026-12-18
+- **来源链接：** <https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/>（另见：<https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/>）
+- **核心事实：**
+  - Epic Games首席运营官Daniel Vogel 12月15日表示，《GTA6》这类游戏的"可拆解特性"没有一项是AI无法企及的，人类只需负责"验证是否好玩"，由此推算AI数月内即可做出同级别游戏。
+  - 12月18日，Vogel进一步明确时间线：此类AI生成的GTA6级游戏最早可于2027年2-3月开始开发，数月后即可上线，他主张团队应由一小群"AI重度信徒（AI-pilled）"核心成员组成。
+  - Epic CEO Tim Sweeney此前在X上以"It's true!"力挺Vogel的12月15日言论，随后进一步将该说法称为"事实陈述（a statement of fact）"。
+- **背景与起因：**
+  - 该言论出现在Epic大举推进AI战略的背景下：Unreal Engine 6将内置Claude、Gemini等生成式AI模型，UEFN此前也上线了可一键生成角色的"Unreal Canvas"工具，同时《堡垒之夜》近期因疑似使用AI生成皮肤和美术资源持续遭受质疑。
+  - 该言论与《GTA6》开发商母公司Take-Two CEO Strauss Zelnick此前的公开表态直接矛盾——Zelnick曾明确表示生成式AI在Rockstar打造《GTA6》的过程中"毫无参与（zero part）"。
+- **结果与进展：**
+  - 言论引发业内强烈反弹，IGN资深编辑Ryan McCaffrey公开称该说法对Rockstar开发团队"极具侮辱性"且"荒谬"；截至12月18日，Vogel和Sweeney均未展示过任何达到该规模的AI生成游戏实例或演示。
+  - 面对批评，Vogel和Sweeney不仅未撤回言论，反而在12月18日进一步细化了具体时间表，使争议持续升温。

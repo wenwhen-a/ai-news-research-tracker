@@ -1169,5 +1169,21 @@
   "first_seen": "2026-12-18",
   "release_date": "2026-12-15",
   "summary": "Alibaba's Model Studio (Bailian) added three PixVerse V7 video-generation endpoints to its self-serve model catalog on 2026-12-15, covering text-to-video, image-to-video and reference-to-video."
+ },
+ "https://devforum.roblox.com/t/early-access-improved-navigation-better-pathfinding-for-npcs-of-every-size/5035446": {
+  "name": "Improved Navigation (rebuilt NPC pathfinding/navmesh system)",
+  "company": "Roblox",
+  "tier": "Announced only",
+  "first_seen": "2026-12-19",
+  "release_date": "2026-12-16",
+  "summary": "Roblox announced a rebuilt NPC pathfinding system (Recast-based navmesh generation, per-size NavigationMeshConfiguration, ~90% lower navmesh memory), admitted via survey-gated Early Access with its first wave on 2026-12-18; Studio-only, experiences can't yet be published."
+ },
+ "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555": {
+  "name": "Headless Roblox Studio MCP",
+  "company": "Roblox",
+  "tier": "Announced only",
+  "first_seen": "2026-12-19",
+  "release_date": "2026-12-18",
+  "summary": "Roblox announced a headless (windowless) Studio mode launched via a --headless flag so AI agents can open/edit/playtest/save places without a viewport, reducing memory/CPU and allowing more parallel agent sessions; survey-gated Early Access Program, Windows/Mac only."
  }
 }

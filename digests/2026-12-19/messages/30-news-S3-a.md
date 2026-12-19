@@ -1,0 +1,9 @@
+**第三部分：24 小时游戏与投资快讯（目标至少 10 条；不限 AI 主题）**
+- **世嘉RGG工作室负责人横山昌义谈《如龙》系列女性玩家引发争议**（2026-12-18）— RGG工作室负责人横山昌义在日本直播节目中回应《如龙》系列女性玩家比例上升（约四成）的数据时表示，即使这些玩家流失也"没关系"，相关言论在玩家群体中引发争议。 <https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance>
+- **据报道，光环工作室（Halo Studios）负责人皮埃尔·欣策离职**（2026-12-18）— 据Variety报道并经Game Developer证实，光环工作室负责人皮埃尔·欣策即将离职，将由执行制作人达蒙·康恩与运营总监安吉拉·赫森共同接掌领导权；此前有前美术总监指控欣策存在欺凌与管理不善问题，微软方面未就个人事宜置评。 <https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company>
+- **Epic Games指控苹果在App Store反垄断诉讼中隐瞒数百份文件**（2026-12-18）— Epic Games称苹果在链接外支付佣金纠纷中，对蒂姆·库克等七名高管邮件按约定关键词搜索后仅披露不到1%的结果；Epic在已获的3808份文件中发现至少390份本应披露但未披露的文件，并要求法院责令苹果按原搜索条件全面提交。 <https://www.pocketgamer.biz/epic-games-accuses-apple-of-withholding-hundreds-of-app-store-documents/>
+- **Netflix在安卓平台测试免下载即玩小游戏功能**（2026-12-18）— 据PocketGamer.biz报道，Netflix正在安卓设备上测试无需下载、可直接试玩的小游戏功能，旨在降低用户体验其游戏业务的门槛。 <https://www.pocketgamer.biz/netflix-tests-instantly-playable-mini-games-on-android/>
+- **任天堂公布聚焦真人电影《塞尔达传说》的Direct直面会，定档12月22日**（2026-12-18）— 任天堂宣布将于12月22日举行一场专门介绍真人电影《塞尔达传说》的Direct直面会。 <https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22>
+- **独立开发商poncle推出四人派对游戏《Vampire Party》，登陆PC**（2026-12-18）— 《吸血鬼幸存者》开发商poncle公布全新四人派对游戏《Vampire Party》，现已在PC平台上线。 <https://www.gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available>
+- **3D银河恶魔城新作《Moonblade: The Goddess of the Abyss》公布，登陆PC**（2026-12-18）— 3D银河恶魔城风格新作《Moonblade: The Goddess of the Abyss》正式公布，确认将登陆PC平台。 <https://www.gematsu.com/2026/12/3d-metroidvania-moonblade-the-goddess-of-the-abyss-announced-for-pc>
+- **《女神异闻录3 Reload》出货量与数字销量合计突破400万份**（2026-12-18）— 世嘉旗下Atlus公布，《女神异闻录3 Reload》全球出货量与数字下载量合计已突破400万份。 <https://www.gematsu.com/2026/12/persona-3-reload-shipments-and-digital-sales-top-four-million>
