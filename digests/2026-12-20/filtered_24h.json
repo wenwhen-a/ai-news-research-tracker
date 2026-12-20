@@ -1,0 +1,332 @@
+{
+  "as_of": "2026-12-20",
+  "cutoff": "2026-12-19",
+  "window_days": 1,
+  "summary": {
+    "input_items": 15,
+    "denied_source": 0,
+    "in_window": 15,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 15,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 15,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 13,
+    "previously_covered_count": 2
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "国产修仙游戏《黄天逆途》获得腾讯投资，望虚社称将扩充研发团队",
+        "url": "https://www.ithome.com/1/044/708.htm",
+        "date": "2026-12-20",
+        "summary": "UE5单机游戏《黄天逆途》开发商望虚社宣布取消原计划的众筹并透露已获得腾讯投资（具体金额未披露），称团队将有序扩充但不会盲目扩张，预计玩家还需再等待约两年。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "国产修仙游戏《黄天逆途》获得腾讯投资，望虚社称将扩充研发团队",
+          "url": "https://www.ithome.com/1/044/708.htm",
+          "date": "2026-12-20",
+          "summary": "UE5单机游戏《黄天逆途》开发商望虚社宣布取消原计划的众筹并透露已获得腾讯投资（具体金额未披露），称团队将有序扩充但不会盲目扩张，预计玩家还需再等待约两年。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "索尼PSN客服渠道疑似出内鬼，英国博主账号遭盗刷超百款游戏",
+        "url": "https://www.ithome.com/1/044/698.htm",
+        "date": "2026-12-20",
+        "summary": "英国YouTuber SpawnPoiint称其开启双重验证与通行密钥的PSN账号仍被黑客通过客服渠道篡改绑定邮箱并盗刷超百款游戏，索尼已恢复账号并退款，正调查是否有内部客服人员泄露信息。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "索尼PSN客服渠道疑似出内鬼，英国博主账号遭盗刷超百款游戏",
+          "url": "https://www.ithome.com/1/044/698.htm",
+          "date": "2026-12-20",
+          "summary": "英国YouTuber SpawnPoiint称其开启双重验证与通行密钥的PSN账号仍被黑客通过客服渠道篡改绑定邮箱并盗刷超百款游戏，索尼已恢复账号并退款，正调查是否有内部客服人员泄露信息。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Esports Charts发布2026电竞奖金榜：《CS2》约3381万美元称冠，《DOTA2》《英雄联盟》分列二三",
+        "url": "https://www.ithome.com/1/044/612.htm",
+        "date": "2026-12-19",
+        "summary": "数据机构Esports Charts统计显示，2026年《反恐精英2》以约3381万美元总奖金位列PC电竞项目第一，若计入手游则《王者荣耀》以约2072万美元升至第二，《英雄联盟》观赛时长仍居榜首。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Esports Charts发布2026电竞奖金榜：《CS2》约3381万美元称冠，《DOTA2》《英雄联盟》分列二三",
+          "url": "https://www.ithome.com/1/044/612.htm",
+          "date": "2026-12-19",
+          "summary": "数据机构Esports Charts统计显示，2026年《反恐精英2》以约3381万美元总奖金位列PC电竞项目第一，若计入手游则《王者荣耀》以约2072万美元升至第二，《英雄联盟》观赛时长仍居榜首。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "乐元素《白银之城》公测遇问题公开致歉，发放五星角色等补偿",
+        "url": "https://www.ithome.com/1/044/630.htm",
+        "date": "2026-12-19",
+        "summary": "UE5侦探开放世界手游《白银之城》开发商乐元素就公测后的玩家体验问题发布致歉信，于当晚18点通过邮件发放自选五星角色及修复抽卡保底重置异常等补偿，并表示鸿蒙适配与云游戏版本正在开发中。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "乐元素《白银之城》公测遇问题公开致歉，发放五星角色等补偿",
+          "url": "https://www.ithome.com/1/044/630.htm",
+          "date": "2026-12-19",
+          "summary": "UE5侦探开放世界手游《白银之城》开发商乐元素就公测后的玩家体验问题发布致歉信，于当晚18点通过邮件发放自选五星角色及修复抽卡保底重置异常等补偿，并表示鸿蒙适配与云游戏版本正在开发中。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "独立游戏《酒鬼女神的酒诡》全球销量突破300万份",
+        "url": "https://www.ithome.com/1/044/840.htm",
+        "date": "2026-12-20",
+        "summary": "由Alliance Arts与WHO YOU开发的独立游戏《酒鬼女神的酒诡》官方宣布全球累计销量已突破300万份，开发者同时表示暂无推出付费DLC的计划。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "独立游戏《酒鬼女神的酒诡》全球销量突破300万份",
+          "url": "https://www.ithome.com/1/044/840.htm",
+          "date": "2026-12-20",
+          "summary": "由Alliance Arts与WHO YOU开发的独立游戏《酒鬼女神的酒诡》官方宣布全球累计销量已突破300万份，开发者同时表示暂无推出付费DLC的计划。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Nexon《洛奇英雄传：反抗命运》公布预告片，2027年1月7日开启公测",
+        "url": "https://www.ithome.com/1/044/627.htm",
+        "date": "2026-12-19",
+        "summary": "Nexon旗下新作《洛奇英雄传：反抗命运》发布最新预告片，确认将于2027年1月7日正式开启公开测试。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Nexon《洛奇英雄传：反抗命运》公布预告片，2027年1月7日开启公测",
+          "url": "https://www.ithome.com/1/044/627.htm",
+          "date": "2026-12-19",
+          "summary": "Nexon旗下新作《洛奇英雄传：反抗命运》发布最新预告片，确认将于2027年1月7日正式开启公开测试。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《英雄联盟》S16中国战队BLG连斩4支韩国队夺冠，纪录片《风起今朝》播出",
+        "url": "https://www.ithome.com/1/044/615.htm",
+        "date": "2026-12-19",
+        "summary": "《英雄联盟》S16全球总决赛中国LPL战队BLG连续击败四支韩国LCK战队夺得冠军，记录这段历程的纪录片《风起今朝》于当日播出。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《英雄联盟》S16中国战队BLG连斩4支韩国队夺冠，纪录片《风起今朝》播出",
+          "url": "https://www.ithome.com/1/044/615.htm",
+          "date": "2026-12-19",
+          "summary": "《英雄联盟》S16全球总决赛中国LPL战队BLG连续击败四支韩国LCK战队夺得冠军，记录这段历程的纪录片《风起今朝》于当日播出。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "网易《逆水寒》手游官宣双人动作系统，支持与搭子自创舞蹈",
+        "url": "https://www.ithome.com/1/044/601.htm",
+        "date": "2026-12-19",
+        "summary": "网易《逆水寒》手游宣布新增双人动作玩法，支持玩家与好友自定义创作舞蹈内容，进一步丰富社交互动系统。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "网易《逆水寒》手游官宣双人动作系统，支持与搭子自创舞蹈",
+          "url": "https://www.ithome.com/1/044/601.htm",
+          "date": "2026-12-19",
+          "summary": "网易《逆水寒》手游宣布新增双人动作玩法，支持玩家与好友自定义创作舞蹈内容，进一步丰富社交互动系统。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "NetherRealm《不义联盟3》公布Switch 2宣传片，2027年4月27日登陆",
+        "url": "https://www.ithome.com/1/044/773.htm",
+        "date": "2026-12-20",
+        "summary": "任天堂与NetherRealm Studios联合发布《不义联盟3》Nintendo Switch 2平台宣传片，确认该版本将于2027年4月27日发售。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "NetherRealm《不义联盟3》公布Switch 2宣传片，2027年4月27日登陆",
+          "url": "https://www.ithome.com/1/044/773.htm",
+          "date": "2026-12-20",
+          "summary": "任天堂与NetherRealm Studios联合发布《不义联盟3》Nintendo Switch 2平台宣传片，确认该版本将于2027年4月27日发售。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "索尼SIE公布2027年PS5游戏阵容预热片，《直到黎明2》《战神：劳菲》领衔",
+        "url": "https://www.ithome.com/1/044/722.htm",
+        "date": "2026-12-20",
+        "summary": "索尼互动娱乐发布2027年PlayStation 5游戏阵容预热宣传片，《直到黎明2》与《战神：劳菲》等第一方及第三方大作位列其中。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "索尼SIE公布2027年PS5游戏阵容预热片，《直到黎明2》《战神：劳菲》领衔",
+          "url": "https://www.ithome.com/1/044/722.htm",
+          "date": "2026-12-20",
+          "summary": "索尼互动娱乐发布2027年PlayStation 5游戏阵容预热宣传片，《直到黎明2》与《战神：劳菲》等第一方及第三方大作位列其中。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "据报道，CD Projekt Red开发者称《巫师4》将为新三部曲埋下伏笔",
+        "url": "https://www.ithome.com/1/044/830.htm",
+        "date": "2026-12-20",
+        "summary": "据Insider Gaming报道，CD Projekt Red开发者Philipp Weber透露《巫师4》剧情将为希里主角的新三部曲埋下不易察觉的伏笔，工作室希望缩短后续作品之间的发售间隔，目前该作仍计划于2028年发售。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "据报道，CD Projekt Red开发者称《巫师4》将为新三部曲埋下伏笔",
+          "url": "https://www.ithome.com/1/044/830.htm",
+          "date": "2026-12-20",
+          "summary": "据Insider Gaming报道，CD Projekt Red开发者Philipp Weber透露《巫师4》剧情将为希里主角的新三部曲埋下不易察觉的伏笔，工作室希望缩短后续作品之间的发售间隔，目前该作仍计划于2028年发售。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "华为鸿蒙游戏生态论坛：平台适配游戏超3.6万款，玩家渗透率超50%",
+        "url": "https://www.youxituoluo.com/535173.html",
+        "date": "2026-12-19",
+        "summary": "2026鸿蒙游戏产业论坛披露，截至2026年11月底HarmonyOS 5及以上设备超1亿台，已有超3.6万款游戏完成鸿蒙适配，玩家渗透率超50%，约九成头部新游已实现鸿蒙同步首发。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "华为鸿蒙游戏生态论坛：平台适配游戏超3.6万款，玩家渗透率超50%",
+          "url": "https://www.youxituoluo.com/535173.html",
+          "date": "2026-12-19",
+          "summary": "2026鸿蒙游戏产业论坛披露，截至2026年11月底HarmonyOS 5及以上设备超1亿台，已有超3.6万款游戏完成鸿蒙适配，玩家渗透率超50%，约九成头部新游已实现鸿蒙同步首发。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "《GTA6》玩家发现隐藏BUG，可永久保留并自由改装坦克载具",
+        "url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+        "date": "2026-12-19",
+        "summary": "《GTA6》玩家社区发现一处此前未被记录的漏洞，利用该漏洞可以在完成相关任务后永久保留游戏内的坦克载具并对其进行自定义改装。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《GTA6》玩家发现隐藏BUG，可永久保留并自由改装坦克载具",
+          "url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+          "date": "2026-12-19",
+          "summary": "《GTA6》玩家社区发现一处此前未被记录的漏洞，利用该漏洞可以在完成相关任务后永久保留游戏内的坦克载具并对其进行自定义改装。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "手游《咒术回战乱舞：生存》新增角色多多良元伸、东堂葵",
+        "url": "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo",
+        "date": "2026-12-19",
+        "summary": "万代南梦宫旗下手游《咒术回战乱舞：生存》宣布新增可玩角色多多良元伸（Panda）与东堂葵（Aoi Todo），为游戏角色阵容带来扩充。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "手游《咒术回战乱舞：生存》新增角色多多良元伸、东堂葵",
+          "url": "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo",
+          "date": "2026-12-19",
+          "summary": "万代南梦宫旗下手游《咒术回战乱舞：生存》宣布新增可玩角色多多良元伸（Panda）与东堂葵（Aoi Todo），为游戏角色阵容带来扩充。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "神舟战神T10游戏本上新：i7-13650HX+RTX 5070Ti起售10999元",
+        "url": "https://www.ithome.com/1/044/628.htm",
+        "date": "2026-12-19",
+        "summary": "神舟战神T10系列游戏本新增配置，搭载i7-13650HX处理器与RTX 5070Ti显卡，配备16GB内存与1TB SSD，首发价格10999元起。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "神舟战神T10游戏本上新：i7-13650HX+RTX 5070Ti起售10999元",
+          "url": "https://www.ithome.com/1/044/628.htm",
+          "date": "2026-12-19",
+          "summary": "神舟战神T10系列游戏本新增配置，搭载i7-13650HX处理器与RTX 5070Ti显卡，配备16GB内存与1TB SSD，首发价格10999元起。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

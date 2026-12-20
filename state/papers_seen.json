@@ -25794,7 +25794,7 @@
   "status": "screened-out",
   "first_seen": "2026-11-23",
   "title": "StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning",
-  "submitted": "2026-11-20"
+  "submitted": "2026-11-20T17:52:02Z"
  },
  "2611.27870": {
   "status": "qualified",
@@ -25887,7 +25887,7 @@
   "status": "screened-out",
   "first_seen": "2026-11-23",
   "title": "BladeR: Scalable, Shape-Guided 3D Reconstruction of Wind Turbine Blades from UAV Imagery",
-  "submitted": "2026-11-20"
+  "submitted": "2026-11-20T10:14:00Z"
  },
  "2611.27344": {
   "status": "screened-out",
@@ -26044,7 +26044,7 @@
  "2611.31222": {
   "status": "screened-out",
   "first_seen": "2026-11-24",
-  "submitted": "2026-11-23",
+  "submitted": "2026-11-23T18:57:26Z",
   "title": "CTLink: A Text-Prompted Segmentation Model for Linking Radiology Report Findings to 3D Chest CT Scans"
  },
  "2611.31184": {
@@ -26359,7 +26359,7 @@
  "2611.29678": {
   "status": "screened-out",
   "first_seen": "2026-11-24",
-  "submitted": "2026-11-22",
+  "submitted": "2026-11-22T18:32:33Z",
   "title": "Ref2Light: From One Image to Interactive Glasses-Free 3D Characters"
  },
  "2611.29630": {
@@ -26380,7 +26380,7 @@
  "2611.29609": {
   "status": "screened-out",
   "first_seen": "2026-11-24",
-  "submitted": "2026-11-22",
+  "submitted": "2026-11-22T17:00:07Z",
   "title": "JEPA-Shield: Safe Diffusion Planning with Latent World Models via Conformal Shielding"
  },
  "2611.29553": {
@@ -26470,7 +26470,7 @@
  "2611.29218": {
   "status": "screened-out",
   "first_seen": "2026-11-24",
-  "submitted": "2026-11-22",
+  "submitted": "2026-11-22T04:34:37Z",
   "title": "Ego-HMB: Human Motion Bridging from Egocentric Images via A Motion Bridge Diffusion Model"
  },
  "2611.29213": {
@@ -26521,7 +26521,7 @@
  "2611.28917": {
   "status": "screened-out",
   "first_seen": "2026-11-24",
-  "submitted": "2026-11-21",
+  "submitted": "2026-11-21T16:46:02Z",
   "title": "Div3DAfford: Diverse 3D affordance grounding"
  },
  "2611.28913": {
@@ -26563,7 +26563,7 @@
  "2611.28802": {
   "status": "screened-out",
   "first_seen": "2026-11-24",
-  "submitted": "2026-11-21",
+  "submitted": "2026-11-21T13:39:09Z",
   "title": "Not All Directions Are Flat: Decomposed-Gradient Flatness for Sparse-View 3D Gaussian Splatting"
  },
  "2611.28793": {
@@ -26854,7 +26854,7 @@
  "2611.33118": {
   "status": "screened-out",
   "first_seen": "2026-11-25",
-  "submitted": "2026-11-24",
+  "submitted": "2026-11-24T18:49:18Z",
   "title": "Neural Implicit Representation for Bathymetry Estimation using Sidescan Sonar Imagery"
  },
  "2611.33042": {
@@ -27085,7 +27085,7 @@
  "2611.32431": {
   "status": "screened-out",
   "first_seen": "2026-11-25",
-  "submitted": "2026-11-24",
+  "submitted": "2026-11-24T11:32:50Z",
   "title": "NRG-Twins: Pixel-Level Ground Truth for Rigidity Violations in Generated Videos"
  },
  "2611.32357": {
@@ -27133,7 +27133,7 @@
  "2611.32171": {
   "status": "screened-out",
   "first_seen": "2026-11-25",
-  "submitted": "2026-11-24",
+  "submitted": "2026-11-24T08:21:24Z",
   "title": "Mind the Band: The Hidden Frequency Variable in Geometric RoPE"
  },
  "2611.32152": {
@@ -27157,7 +27157,7 @@
  "2611.32094": {
   "status": "screened-out",
   "first_seen": "2026-11-25",
-  "submitted": "2026-11-24",
+  "submitted": "2026-11-24T07:14:47Z",
   "title": "Clinical3D-Bench: Evaluating and Improving Spatial Intelligence of Multimodal LLMs in Hospital Environments"
  },
  "2611.32054": {
@@ -27187,13 +27187,13 @@
  "2611.32029": {
   "status": "screened-out",
   "first_seen": "2026-11-25",
-  "submitted": "2026-11-24",
+  "submitted": "2026-11-24T06:10:28Z",
   "title": "Do Occupancy World Models Really Follow Actions?"
  },
  "2611.32025": {
   "status": "screened-out",
   "first_seen": "2026-11-25",
-  "submitted": "2026-11-24",
+  "submitted": "2026-11-24T06:08:33Z",
   "title": "View Management with Gaussian Placement and Opacity Regularization for Online 3DGS"
  },
  "2611.32017": {
@@ -27319,7 +27319,7 @@
  "2611.31475": {
   "status": "screened-out",
   "first_seen": "2026-11-25",
-  "submitted": "2026-11-23",
+  "submitted": "2026-11-23T19:47:57Z",
   "title": "SpatialCraft: Evolving Procedural Intelligence from Experience and Skills for Spatial Reasoning Agents"
  },
  "2611.31466": {
@@ -27478,7 +27478,7 @@
  "2611.34489": {
   "status": "screened-out",
   "first_seen": "2026-11-26",
-  "submitted": "2026-11-25",
+  "submitted": "2026-11-25T14:48:48Z",
   "title": "Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans"
  },
  "2611.34478": {
@@ -27718,7 +27718,7 @@
  "2611.33775": {
   "status": "screened-out",
   "first_seen": "2026-11-26",
-  "submitted": "2026-11-25",
+  "submitted": "2026-11-25T05:00:19Z",
   "title": "CHD-Bench: Diagnosing Congenital Heart Disease through Interactive Examination"
  },
  "2611.33764": {
@@ -27817,7 +27817,7 @@
  "2611.33380": {
   "status": "screened-out",
   "first_seen": "2026-11-26",
-  "submitted": "2026-11-24",
+  "submitted": "2026-11-24T20:05:59Z",
   "title": "FOCI: Trajectory Optimization on Gaussian Splats for Gaussian Robots"
  },
  "2611.33378": {
@@ -27862,7 +27862,7 @@
  "2611.37929": {
   "status": "screened-out",
   "first_seen": "2026-11-30",
-  "submitted": "2026-11-27",
+  "submitted": "2026-11-27T18:56:01Z",
   "title": "Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image"
  },
  "2611.37898": {
@@ -27895,7 +27895,7 @@
  "2611.37674": {
   "status": "screened-out",
   "first_seen": "2026-11-30",
-  "submitted": "2026-11-27",
+  "submitted": "2026-11-27T16:09:44Z",
   "title": "M-WAM: Motion-Centric World Action Model"
  },
  "2611.37632": {
@@ -27943,7 +27943,7 @@
  "2611.37444": {
   "status": "screened-out",
   "first_seen": "2026-11-30",
-  "submitted": "2026-11-27",
+  "submitted": "2026-11-27T13:31:27Z",
   "title": "Geometry-Aware Keyframe Selection for Efficient Gaussian Splatting SLAM"
  },
  "2611.37387": {
@@ -28102,7 +28102,7 @@
  "2611.36923": {
   "status": "screened-out",
   "first_seen": "2026-11-30",
-  "submitted": "2026-11-27",
+  "submitted": "2026-11-27T05:35:00Z",
   "title": "Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes"
  },
  "2611.36916": {
@@ -28276,13 +28276,13 @@
  "2611.36220": {
   "status": "screened-out",
   "first_seen": "2026-11-30",
-  "submitted": "2026-11-26",
+  "submitted": "2026-11-26T15:14:16Z",
   "title": "ARCH3D: Agentic Reconstruction of hierarCHical 3D building models"
  },
  "2611.36206": {
   "status": "screened-out",
   "first_seen": "2026-11-30",
-  "submitted": "2026-11-26",
+  "submitted": "2026-11-26T15:03:36Z",
   "title": "ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes"
  },
  "2611.36186": {
@@ -28324,7 +28324,7 @@
  "2611.36051": {
   "status": "screened-out",
   "first_seen": "2026-11-30",
-  "submitted": "2026-11-26",
+  "submitted": "2026-11-26T13:09:18Z",
   "title": "GazeSplat: Binding Instantaneous Gaze to Persistent Object Instances for Out-of-View Mobile Manipulation"
  },
  "2611.36037": {
@@ -28462,7 +28462,7 @@
  "2611.35452": {
   "status": "screened-out",
   "first_seen": "2026-11-30",
-  "submitted": "2026-11-26",
+  "submitted": "2026-11-26T03:03:42Z",
   "title": "SplatTether: Tightly Coupled Visual-Inertial Localization with 3D Gaussian Splatting Maps via Learned Correspondence Uncertainty"
  },
  "2611.35382": {
@@ -28531,7 +28531,7 @@
  "2611.35174": {
   "status": "screened-out",
   "first_seen": "2026-11-30",
-  "submitted": "2026-11-25",
+  "submitted": "2026-11-25T20:07:03Z",
   "title": "$S^3$: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM"
  },
  "2611.35124": {
@@ -28639,13 +28639,13 @@
  "2611.41753": {
   "status": "screened-out",
   "first_seen": "2026-12-01",
-  "submitted": "2026-11-30",
+  "submitted": "2026-11-30T17:56:32Z",
   "title": "Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography"
  },
  "2611.41729": {
   "status": "screened-out",
   "first_seen": "2026-12-01",
-  "submitted": "2026-11-30",
+  "submitted": "2026-11-30T17:44:56Z",
   "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering"
  },
  "2611.41728": {
@@ -28753,7 +28753,7 @@
  "2611.41449": {
   "status": "screened-out",
   "first_seen": "2026-12-01",
-  "submitted": "2026-11-30",
+  "submitted": "2026-11-30T15:49:34Z",
   "title": "A Dataset and Benchmark for End-of-Life Desktop Disassembly"
  },
  "2611.41353": {
@@ -28804,7 +28804,7 @@
  "2611.41251": {
   "status": "screened-out",
   "first_seen": "2026-12-01",
-  "submitted": "2026-11-30",
+  "submitted": "2026-11-30T14:14:30Z",
   "title": "CoAgent3D: Relation-Guided Cooperative Repair for Agentic 3D Scene Reconstruction"
  },
  "2611.41220": {
@@ -28828,7 +28828,7 @@
  "2611.41137": {
   "status": "screened-out",
   "first_seen": "2026-12-01",
-  "submitted": "2026-11-30",
+  "submitted": "2026-11-30T13:10:42Z",
   "title": "VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction"
  },
  "2611.41122": {
@@ -28888,7 +28888,7 @@
  "2611.40922": {
   "status": "screened-out",
   "first_seen": "2026-12-01",
-  "submitted": "2026-11-30",
+  "submitted": "2026-11-30T11:12:29Z",
   "title": "Adversarial Procedural Modeling: Learning Programs for Building Interiors"
  },
  "2611.40887": {
@@ -28906,7 +28906,7 @@
  "2611.40836": {
   "status": "screened-out",
   "first_seen": "2026-12-01",
-  "submitted": "2026-11-30",
+  "submitted": "2026-11-30T10:02:33Z",
   "title": "MotionPatch: Motion-Aware Adversarial Patch Optimization in 4D Driving Scenes"
  },
  "2611.40830": {
@@ -28936,7 +28936,7 @@
  "2611.40722": {
   "status": "screened-out",
   "first_seen": "2026-12-01",
-  "submitted": "2026-11-30",
+  "submitted": "2026-11-30T09:04:13Z",
   "title": "FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry"
  },
  "2611.40705": {
@@ -29266,7 +29266,7 @@
  "2611.39478": {
   "status": "screened-out",
   "first_seen": "2026-12-01",
-  "submitted": "2026-11-29",
+  "submitted": "2026-11-29T09:16:58Z",
   "title": "FoundationCov: Making Geometric Foundation Models Probabilistic with Predictive Covariances"
  },
  "2611.39442": {
@@ -29338,7 +29338,7 @@
  "2611.39251": {
   "status": "screened-out",
   "first_seen": "2026-12-01",
-  "submitted": "2026-11-29",
+  "submitted": "2026-11-29T02:30:38Z",
   "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World"
  },
  "2611.39246": {
@@ -29356,7 +29356,7 @@
  "2611.39215": {
   "status": "screened-out",
   "first_seen": "2026-12-01",
-  "submitted": "2026-11-29",
+  "submitted": "2026-11-29T01:29:25Z",
   "title": "ActPrune: Action-Sensitive Pruning of Gaussian World Models for Robotic Manipulation"
  },
  "2611.39194": {
@@ -29641,7 +29641,7 @@
  "2611.38361": {
   "status": "screened-out",
   "first_seen": "2026-12-01",
-  "submitted": "2026-11-27",
+  "submitted": "2026-11-27T23:20:43Z",
   "title": "WorldEdge: Persistent Task-Driven World Expansion"
  },
  "2611.38333": {
@@ -29695,7 +29695,7 @@
  "2611.38107": {
   "status": "screened-out",
   "first_seen": "2026-12-01",
-  "submitted": "2026-11-27",
+  "submitted": "2026-11-27T03:38:19Z",
   "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom"
  },
  "2611.38065": {
@@ -29911,7 +29911,7 @@
  "2612.01632": {
   "status": "screened-out",
   "first_seen": "2026-12-02",
-  "submitted": "2026-12-01",
+  "submitted": "2026-12-01T12:01:52Z",
   "title": "Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data"
  },
  "2612.01602": {
@@ -29929,7 +29929,7 @@
  "2612.01566": {
   "status": "screened-out",
   "first_seen": "2026-12-02",
-  "submitted": "2026-12-01",
+  "submitted": "2026-12-01T11:21:19Z",
   "title": "Make Diffusion Models Quasi-Autoregressive for 3D Reconstruction"
  },
  "2612.01530": {
@@ -29944,7 +29944,7 @@
  "2612.01495": {
   "status": "screened-out",
   "first_seen": "2026-12-02",
-  "submitted": "2026-12-01",
+  "submitted": "2026-12-01T10:37:03Z",
   "title": "PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes"
  },
  "2612.01465": {
@@ -30019,7 +30019,7 @@
  "2612.01342": {
   "status": "screened-out",
   "first_seen": "2026-12-02",
-  "submitted": "2026-12-01",
+  "submitted": "2026-12-01T09:12:28Z",
   "title": "GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation"
  },
  "2612.01307": {
@@ -30079,7 +30079,7 @@
  "2612.01170": {
   "status": "screened-out",
   "first_seen": "2026-12-02",
-  "submitted": "2026-12-01",
+  "submitted": "2026-12-01T07:27:09Z",
   "title": "USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting"
  },
  "2612.01144": {
@@ -30109,7 +30109,7 @@
  "2612.00969": {
   "status": "screened-out",
   "first_seen": "2026-12-02",
-  "submitted": "2026-12-01",
+  "submitted": "2026-12-01T04:58:35Z",
   "title": "WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image"
  },
  "2612.00916": {
@@ -30453,7 +30453,7 @@
  "2612.06255": {
   "status": "screened-out",
   "first_seen": "2026-12-04",
-  "submitted": "2026-12-03",
+  "submitted": "2026-12-03T18:44:55Z",
   "title": "Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes"
  },
  "2612.06207": {
@@ -30555,7 +30555,7 @@
  "2612.05802": {
   "status": "screened-out",
   "first_seen": "2026-12-04",
-  "submitted": "2026-12-03",
+  "submitted": "2026-12-03T14:28:26Z",
   "title": "Beyond Joint Angles: Exploring Structured Kinematic Representations for LLM-Based Motion Understanding"
  },
  "2612.05724": {
@@ -30636,7 +30636,7 @@
  "2612.05465": {
   "status": "screened-out",
   "first_seen": "2026-12-04",
-  "submitted": "2026-12-03",
+  "submitted": "2026-12-03T10:54:16Z",
   "title": "MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting"
  },
  "2612.05429": {
@@ -30738,7 +30738,7 @@
  "2612.05073": {
   "status": "screened-out",
   "first_seen": "2026-12-04",
-  "submitted": "2026-12-03",
+  "submitted": "2026-12-03T06:22:34Z",
   "title": "A Simulation Framework for Evaluating Deep-Sea Nodule Collection Using Digital Asset Decoupling and Robot-Centric Streaming"
  },
  "2612.05011": {
@@ -30840,7 +30840,7 @@
  "2612.04822": {
   "status": "screened-out",
   "first_seen": "2026-12-04",
-  "submitted": "2026-12-03",
+  "submitted": "2026-12-03T02:00:51Z",
   "title": "UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains"
  },
  "2612.04781": {
@@ -30873,7 +30873,7 @@
  "2612.04702": {
   "status": "screened-out",
   "first_seen": "2026-12-04",
-  "submitted": "2026-12-02",
+  "submitted": "2026-12-02T22:39:07Z",
   "title": "Teaching Robots to Grasp Unknown Objects using Foundation Models and Quality-Diversity Algorithms"
  },
  "2612.04646": {
@@ -30921,7 +30921,7 @@
  "2612.04330": {
   "status": "screened-out",
   "first_seen": "2026-12-04",
-  "submitted": "2026-12-02",
+  "submitted": "2026-12-02T18:52:12Z",
   "title": "Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation"
  },
  "2612.04225": {
@@ -31011,7 +31011,7 @@
  "2612.03899": {
   "status": "screened-out",
   "first_seen": "2026-12-04",
-  "submitted": "2026-12-02",
+  "submitted": "2026-12-02T14:18:25Z",
   "title": "BRepFacetGen: Reverse Engineering B-Reps By Generative Face Segmentation"
  },
  "2612.03884": {
@@ -31113,7 +31113,7 @@
  "2612.03233": {
   "status": "screened-out",
   "first_seen": "2026-12-04",
-  "submitted": "2026-12-02",
+  "submitted": "2026-12-02T06:10:52Z",
   "title": "Articulating Static Splats: Skill-Evolving Agents for Parameterized 3DGS via Replay-based Policy Improvement"
  },
  "2612.03230": {
@@ -31137,13 +31137,13 @@
  "2612.03196": {
   "status": "screened-out",
   "first_seen": "2026-12-04",
-  "submitted": "2026-12-02",
+  "submitted": "2026-12-02T05:32:50Z",
   "title": "LoopT$^3$: Looped Test-Time Training as a Neural Optimizer for Feed-forward 3DGS Reconstruction"
  },
  "2612.03175": {
   "status": "screened-out",
   "first_seen": "2026-12-04",
-  "submitted": "2026-12-02",
+  "submitted": "2026-12-02T05:13:11Z",
   "title": "Vistral: Streaming Egocentric Video Generation Grounded in Exocentric 3D"
  },
  "2612.03164": {
@@ -31227,7 +31227,7 @@
  "2612.02807": {
   "status": "screened-out",
   "first_seen": "2026-12-04",
-  "submitted": "2026-12-01",
+  "submitted": "2026-12-01T21:40:38Z",
   "title": "RACE: Real-Time Adaptive Camera Calibration via Control Theory"
  },
  "2612.02440": {
@@ -31389,13 +31389,13 @@
  "2612.07129": {
   "status": "screened-out",
   "first_seen": "2026-12-07",
-  "submitted": "2026-12-04",
+  "submitted": "2026-12-04T09:20:54Z",
   "title": "LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision"
  },
  "2612.07126": {
   "status": "screened-out",
   "first_seen": "2026-12-07",
-  "submitted": "2026-12-04",
+  "submitted": "2026-12-04T09:18:46Z",
   "title": "A natural language interface for urban 3DGS scene representations using large language models"
  },
  "2612.07108": {
@@ -31476,7 +31476,7 @@
  "2612.06674": {
   "status": "screened-out",
   "first_seen": "2026-12-07",
-  "submitted": "2026-12-04",
+  "submitted": "2026-12-04T00:57:25Z",
   "title": "PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association"
  },
  "2612.06670": {
@@ -32451,7 +32451,7 @@
  "2612.12850": {
   "status": "screened-out",
   "first_seen": "2026-12-09",
-  "submitted": "2026-12-08",
+  "submitted": "2026-12-08T10:00:39Z",
   "title": "XR and AI for Sustainable Building Renovation: An Integrated Measure-Model-Make Approach"
  },
  "2612.12358": {
@@ -32499,7 +32499,7 @@
  "2612.09664": {
   "status": "screened-out",
   "first_seen": "2026-12-09",
-  "submitted": "2026-12-06",
+  "submitted": "2026-12-06T12:08:24Z",
   "title": "SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control"
  },
  "2612.09709": {
@@ -32511,7 +32511,7 @@
  "2612.09755": {
   "status": "screened-out",
   "first_seen": "2026-12-09",
-  "submitted": "2026-12-06",
+  "submitted": "2026-12-06T14:15:52Z",
   "title": "CityLoop: Sandbox for Tool-Grounded Urban Navigation"
  },
  "2612.13701": {
@@ -33093,7 +33093,7 @@
  "2612.14840": {
   "status": "screened-out",
   "first_seen": "2026-12-10",
-  "submitted": "2026-12-09",
+  "submitted": "2026-12-09T11:55:16Z",
   "title": "DUO: Detailing Unknown Objects via Active Mapping on Online Semantic Gaussian Splatting"
  },
  "2612.14830": {
@@ -33141,7 +33141,7 @@
  "2612.14572": {
   "status": "screened-out",
   "first_seen": "2026-12-10",
-  "submitted": "2026-12-09",
+  "submitted": "2026-12-09T08:39:53Z",
   "title": "Wait and Go: Emergent Social Navigation Learned from Unrendered Crowds"
  },
  "2612.14568": {
@@ -33159,7 +33159,7 @@
  "2612.14477": {
   "status": "screened-out",
   "first_seen": "2026-12-10",
-  "submitted": "2026-12-09",
+  "submitted": "2026-12-09T07:16:27Z",
   "title": "HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices"
  },
  "2612.14469": {
@@ -33390,7 +33390,7 @@
  "2612.17240": {
   "status": "screened-out",
   "first_seen": "2026-12-11",
-  "submitted": "2026-12-10",
+  "submitted": "2026-12-10T18:20:54Z",
   "title": "PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents"
  },
  "2612.17162": {
@@ -33462,7 +33462,7 @@
  "2612.16913": {
   "status": "screened-out",
   "first_seen": "2026-12-11",
-  "submitted": "2026-12-10",
+  "submitted": "2026-12-10T15:18:22Z",
   "title": "SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes"
  },
  "2612.16863": {
@@ -33732,7 +33732,7 @@
  "2612.18862": {
   "status": "screened-out",
   "first_seen": "2026-12-14",
-  "submitted": "2026-12-11",
+  "submitted": "2026-12-11T17:15:46Z",
   "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models"
  },
  "2612.18840": {
@@ -33747,13 +33747,13 @@
  "2612.18731": {
   "status": "screened-out",
   "first_seen": "2026-12-14",
-  "submitted": "2026-12-11",
+  "submitted": "2026-12-11T15:56:23Z",
   "title": "Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing"
  },
  "2612.18683": {
   "status": "screened-out",
   "first_seen": "2026-12-14",
-  "submitted": "2026-12-11",
+  "submitted": "2026-12-11T15:24:15Z",
   "title": "Photometric Stereo Prior Boosted Sparse Multi-View Stereo"
  },
  "2612.18668": {
@@ -33771,7 +33771,7 @@
  "2612.18550": {
   "status": "screened-out",
   "first_seen": "2026-12-14",
-  "submitted": "2026-12-11",
+  "submitted": "2026-12-11T14:13:04Z",
   "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI"
  },
  "2612.18506": {
@@ -33789,7 +33789,7 @@
  "2612.18421": {
   "status": "screened-out",
   "first_seen": "2026-12-14",
-  "submitted": "2026-12-11",
+  "submitted": "2026-12-11T12:28:13Z",
   "title": "ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation"
  },
  "2612.18396": {
@@ -33834,37 +33834,37 @@
  "2612.18211": {
   "status": "screened-out",
   "first_seen": "2026-12-14",
-  "submitted": "2026-12-11",
+  "submitted": "2026-12-11T09:25:52Z",
   "title": "ObsOcc: Observation-Structured Gaussian Occupancy for Embodied Scenes"
  },
  "2612.18148": {
   "status": "screened-out",
   "first_seen": "2026-12-14",
-  "submitted": "2026-12-11",
+  "submitted": "2026-12-11T08:24:25Z",
   "title": "PolySplat: Workload-Regime-Aware Rasterization for 3D Gaussian Splatting"
  },
  "2612.18142": {
   "status": "screened-out",
   "first_seen": "2026-12-14",
-  "submitted": "2026-12-11",
+  "submitted": "2026-12-11T08:22:32Z",
   "title": "GenByCode: Can Coding Agents Do the Job of Image Generation Models?"
  },
  "2612.18122": {
   "status": "screened-out",
   "first_seen": "2026-12-14",
-  "submitted": "2026-12-11",
+  "submitted": "2026-12-11T08:06:49Z",
   "title": "Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting"
  },
  "2612.18033": {
   "status": "screened-out",
   "first_seen": "2026-12-14",
-  "submitted": "2026-12-11",
+  "submitted": "2026-12-11T06:22:47Z",
   "title": "3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction"
  },
  "2612.17894": {
   "status": "screened-out",
   "first_seen": "2026-12-14",
-  "submitted": "2026-12-11",
+  "submitted": "2026-12-11T02:49:35Z",
   "title": "RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation"
  },
  "2612.17889": {
@@ -33885,7 +33885,7 @@
  "2612.17828": {
   "status": "screened-out",
   "first_seen": "2026-12-14",
-  "submitted": "2026-12-11",
+  "submitted": "2026-12-11T01:11:36Z",
   "title": "Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting"
  },
  "2612.17804": {
@@ -33903,7 +33903,7 @@
  "2612.17748": {
   "status": "screened-out",
   "first_seen": "2026-12-14",
-  "submitted": "2026-12-10",
+  "submitted": "2026-12-10T22:46:38Z",
   "title": "NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation"
  },
  "2612.17737": {
@@ -33936,7 +33936,7 @@
  "2612.17656": {
   "status": "screened-out",
   "first_seen": "2026-12-14",
-  "submitted": "2026-12-10",
+  "submitted": "2026-12-10T20:52:17Z",
   "title": "ObjBridge: Bridging Object-Level Language-3D Models to Text-to-Scene Retrieval"
  },
  "2612.22962": {
@@ -34098,7 +34098,7 @@
  "2612.22300": {
   "status": "screened-out",
   "first_seen": "2026-12-15",
-  "submitted": "2026-12-14",
+  "submitted": "2026-12-14T14:02:47Z",
   "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering"
  },
  "2612.22282": {
@@ -34146,7 +34146,7 @@
  "2612.21997": {
   "status": "screened-out",
   "first_seen": "2026-12-15",
-  "submitted": "2026-12-14",
+  "submitted": "2026-12-14T11:12:11Z",
   "title": "FunFrame: Function-Centric Role Frames for Embodied Interaction"
  },
  "2612.21869": {
@@ -34179,13 +34179,13 @@
  "2612.21763": {
   "status": "screened-out",
   "first_seen": "2026-12-15",
-  "submitted": "2026-12-14",
+  "submitted": "2026-12-14T08:38:03Z",
   "title": "Degradation-Aware HRSI-Guided DSM Super-Resolution with Bidirectional Cross-Scale Interaction and Anisotropic Diffusion"
  },
  "2612.21741": {
   "status": "screened-out",
   "first_seen": "2026-12-15",
-  "submitted": "2026-12-14",
+  "submitted": "2026-12-14T08:23:53Z",
   "title": "OS-Omni: Optimal Selection of Geometric Features for Unsupervised Omnidirectional Stereo Matching"
  },
  "2612.21739": {
@@ -34233,7 +34233,7 @@
  "2612.21400": {
   "status": "screened-out",
   "first_seen": "2026-12-15",
-  "submitted": "2026-12-14",
+  "submitted": "2026-12-14T03:10:06Z",
   "title": "Better Starts, Better Splats: Rethinking Initialization during 3D Gaussian Densification"
  },
  "2612.21326": {
@@ -34245,7 +34245,7 @@
  "2612.21286": {
   "status": "screened-out",
   "first_seen": "2026-12-15",
-  "submitted": "2026-12-14",
+  "submitted": "2026-12-14T01:08:34Z",
   "title": "CC-GS: Low-Memory 3D Gaussian Splatting Training via CPU-GPU Block-Wise Context Compositing"
  },
  "2612.21260": {
@@ -34290,7 +34290,7 @@
  "2612.20969": {
   "status": "screened-out",
   "first_seen": "2026-12-15",
-  "submitted": "2026-12-13",
+  "submitted": "2026-12-13T17:00:03Z",
   "title": "High-Speed Human Reconstruction with Events and Frames"
  },
  "2612.20963": {
@@ -34335,7 +34335,7 @@
  "2612.20635": {
   "status": "screened-out",
   "first_seen": "2026-12-15",
-  "submitted": "2026-12-13",
+  "submitted": "2026-12-13T10:48:04Z",
   "title": "ArtiLogic: Manual-Grounded Generation of 3D Appliances with Physically Executable Logic"
  },
  "2612.20533": {
@@ -34386,7 +34386,7 @@
  "2612.20084": {
   "status": "screened-out",
   "first_seen": "2026-12-15",
-  "submitted": "2026-12-12",
+  "submitted": "2026-12-12T16:09:48Z",
   "title": "IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity"
  },
  "2612.19990": {
@@ -34410,7 +34410,7 @@
  "2612.19778": {
   "status": "screened-out",
   "first_seen": "2026-12-15",
-  "submitted": "2026-12-12",
+  "submitted": "2026-12-12T09:03:07Z",
   "title": "Observation-Supported Geometry for Visual Localization with 3D Gaussian Splatting"
  },
  "2612.19749": {
@@ -34440,13 +34440,13 @@
  "2612.19636": {
   "status": "screened-out",
   "first_seen": "2026-12-15",
-  "submitted": "2026-12-12",
+  "submitted": "2026-12-12T04:34:23Z",
   "title": "LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting"
  },
  "2612.19511": {
   "status": "screened-out",
   "first_seen": "2026-12-15",
-  "submitted": "2026-12-12",
+  "submitted": "2026-12-12T00:27:58Z",
   "title": "From Scenes to Semantics: PersianClevr for Bilingual 3D Visual Reasoning"
  },
  "2612.19482": {
@@ -34464,7 +34464,7 @@
  "2612.19402": {
   "status": "screened-out",
   "first_seen": "2026-12-15",
-  "submitted": "2026-12-11",
+  "submitted": "2026-12-11T21:21:45Z",
   "title": "VIREO: Visual-Inertial-based Reconstruction with Euclidean-Distance Optimization"
  },
  "2612.19374": {
@@ -34620,7 +34620,7 @@
  "2612.24560": {
   "status": "screened-out",
   "first_seen": "2026-12-16",
-  "submitted": "2026-12-15",
+  "submitted": "2026-12-15T14:31:32Z",
   "title": "On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery"
  },
  "2612.24557": {
@@ -34632,7 +34632,7 @@
  "2612.24555": {
   "status": "screened-out",
   "first_seen": "2026-12-16",
-  "submitted": "2026-12-15",
+  "submitted": "2026-12-15T14:28:46Z",
   "title": "RSSS: Real-to-Sim-to-Swarm for Scalable Vision-Only Elastic Formation Navigation"
  },
  "2612.24488": {
@@ -34659,13 +34659,13 @@
  "2612.24299": {
   "status": "screened-out",
   "first_seen": "2026-12-16",
-  "submitted": "2026-12-15",
+  "submitted": "2026-12-15T11:47:12Z",
   "title": "CountRnG: Make Every Training Sample Count in Unified 3D Reconstruction"
  },
  "2612.24289": {
   "status": "screened-out",
   "first_seen": "2026-12-16",
-  "submitted": "2026-12-15",
+  "submitted": "2026-12-15T11:40:29Z",
   "title": "Pro3D-Editor++: Proactive View Grounding for 3D Editing by Reframing Video Priors"
  },
  "2612.24283": {
@@ -34689,7 +34689,7 @@
  "2612.24275": {
   "status": "screened-out",
   "first_seen": "2026-12-16",
-  "submitted": "2026-12-15",
+  "submitted": "2026-12-15T11:33:12Z",
   "title": "StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos"
  },
  "2612.24271": {
@@ -34713,7 +34713,7 @@
  "2612.24195": {
   "status": "screened-out",
   "first_seen": "2026-12-16",
-  "submitted": "2026-12-15",
+  "submitted": "2026-12-15T10:40:52Z",
   "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body"
  },
  "2612.24126": {
@@ -34725,7 +34725,7 @@
  "2612.24119": {
   "status": "screened-out",
   "first_seen": "2026-12-16",
-  "submitted": "2026-12-15",
+  "submitted": "2026-12-15T09:51:14Z",
   "title": "Magnifier3R: A Feed-Forward 3R Framework for Ultra High-Resolution Aerial Imagery"
  },
  "2612.24106": {
@@ -34740,7 +34740,7 @@
  "2612.24039": {
   "status": "screened-out",
   "first_seen": "2026-12-16",
-  "submitted": "2026-12-15",
+  "submitted": "2026-12-15T08:58:32Z",
   "title": "ScatterFoam: Relightable 3D Shape Reconstruction of Translucent Objects with Subsurface Scattering on Voronoi Tessellations"
  },
  "2612.24029": {
@@ -34800,7 +34800,7 @@
  "2612.23760": {
   "status": "screened-out",
   "first_seen": "2026-12-16",
-  "submitted": "2026-12-15",
+  "submitted": "2026-12-15T05:25:00Z",
   "title": "Invers3R: Streaming Scene-scale Inverse Rendering"
  },
  "2612.23678": {
@@ -34812,13 +34812,13 @@
  "2612.23658": {
   "status": "screened-out",
   "first_seen": "2026-12-16",
-  "submitted": "2026-12-15",
+  "submitted": "2026-12-15T03:35:49Z",
   "title": "Construct3R: Constructivist Perception for Long-Sequence 3D Reconstruction"
  },
  "2612.23639": {
   "status": "screened-out",
   "first_seen": "2026-12-16",
-  "submitted": "2026-12-15",
+  "submitted": "2026-12-15T03:13:20Z",
   "title": "GAMES: Hierarchical Graph-Guided Agentic Modeling for Editable Scenes from Multi-View RGB Images"
  },
  "2612.23627": {
@@ -34836,7 +34836,7 @@
  "2612.23577": {
   "status": "screened-out",
   "first_seen": "2026-12-16",
-  "submitted": "2026-12-15",
+  "submitted": "2026-12-15T02:10:15Z",
   "title": "PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views"
  },
  "2612.23561": {
@@ -34854,7 +34854,7 @@
  "2612.23454": {
   "status": "screened-out",
   "first_seen": "2026-12-16",
-  "submitted": "2026-12-14",
+  "submitted": "2026-12-14T23:38:59Z",
   "title": "TV-GS: Triplane Video-based Dynamic 3D Gaussian Splatting Representation for 2D Video Coding"
  },
  "2612.23448": {
@@ -34869,7 +34869,7 @@
  "2612.23390": {
   "status": "screened-out",
   "first_seen": "2026-12-16",
-  "submitted": "2026-12-14",
+  "submitted": "2026-12-14T22:23:25Z",
   "title": "Anchor Tracking and Prediction with Triplane Channel-to-Spatial Mapping for Dynamic Gaussian Splatting Compression"
  },
  "2612.23371": {
@@ -34881,7 +34881,7 @@
  "2612.23281": {
   "status": "screened-out",
   "first_seen": "2026-12-16",
-  "submitted": "2026-12-14",
+  "submitted": "2026-12-14T20:17:47Z",
   "title": "SlicerCR: Open-Source Continuum Robot Visualization and Control Architecture in 3D Slicer"
  },
  "2612.23233": {
@@ -34914,7 +34914,7 @@
  "2612.21012": {
   "status": "screened-out",
   "first_seen": "2026-12-16",
-  "submitted": "2026-12-13",
+  "submitted": "2026-12-13T17:52:49Z",
   "title": "Agentic Real-to-Sim Mapping for Robot Localisation"
  },
  "2612.23083": {
@@ -34932,7 +34932,7 @@
  "2612.19342": {
   "status": "screened-out",
   "first_seen": "2026-12-16",
-  "submitted": "2026-12-11",
+  "submitted": "2026-12-11T20:10:44Z",
   "title": "3D Value Maps from Human Demonstrations for Learning Scene-Aware Humanoid Locomotion"
  },
  "2612.27215": {
@@ -34974,7 +34974,7 @@
  "2612.27041": {
   "status": "screened-out",
   "first_seen": "2026-12-17",
-  "submitted": "2026-12-16",
+  "submitted": "2026-12-16T17:44:58Z",
   "title": "GXSplat: High performance GPU accelerated 3DGS-based X-ray imaging"
  },
  "2612.27022": {
@@ -34986,7 +34986,7 @@
  "2612.26984": {
   "status": "screened-out",
   "first_seen": "2026-12-17",
-  "submitted": "2026-12-16",
+  "submitted": "2026-12-16T17:14:57Z",
   "title": "Ω-GS: Learned Directional Culling for 3D Gaussian Splatting"
  },
  "2612.26977": {
@@ -34998,7 +34998,7 @@
  "2612.26967": {
   "status": "screened-out",
   "first_seen": "2026-12-17",
-  "submitted": "2026-12-16",
+  "submitted": "2026-12-16T17:04:55Z",
   "title": "Efficient Graph-based Tactile Processing with Canonical Marker Coding"
  },
  "2612.26960": {
@@ -35112,7 +35112,7 @@
  "2612.26485": {
   "status": "screened-out",
   "first_seen": "2026-12-17",
-  "submitted": "2026-12-16",
+  "submitted": "2026-12-16T12:37:19Z",
   "title": "RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis"
  },
  "2612.26477": {
@@ -35163,7 +35163,7 @@
  "2612.26210": {
   "status": "screened-out",
   "first_seen": "2026-12-17",
-  "submitted": "2026-12-16",
+  "submitted": "2026-12-16T09:25:33Z",
   "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos"
  },
  "2612.26194": {
@@ -35181,7 +35181,7 @@
  "2612.26093": {
   "status": "screened-out",
   "first_seen": "2026-12-17",
-  "submitted": "2026-12-16",
+  "submitted": "2026-12-16T07:57:04Z",
   "title": "Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration"
  },
  "2612.26064": {
@@ -35208,7 +35208,7 @@
  "2612.25956": {
   "status": "screened-out",
   "first_seen": "2026-12-17",
-  "submitted": "2026-12-16",
+  "submitted": "2026-12-16T06:00:28Z",
   "title": "Fast-SAM3Dv2: 3Dfy Anything in Images Faster with High-Fidelity Reconstruction"
  },
  "2612.25931": {
@@ -35226,7 +35226,7 @@
  "2612.25825": {
   "status": "screened-out",
   "first_seen": "2026-12-17",
-  "submitted": "2026-12-16",
+  "submitted": "2026-12-16T03:34:07Z",
   "title": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs"
  },
  "2612.25794": {
@@ -35244,7 +35244,7 @@
  "2612.25705": {
   "status": "screened-out",
   "first_seen": "2026-12-17",
-  "submitted": "2026-12-16",
+  "submitted": "2026-12-16T00:59:59Z",
   "title": "Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors"
  },
  "2612.25700": {
@@ -35256,7 +35256,7 @@
  "2612.25685": {
   "status": "screened-out",
   "first_seen": "2026-12-17",
-  "submitted": "2026-12-16",
+  "submitted": "2026-12-16T00:36:29Z",
   "title": "ReSurf-Endo: Relightable 2D Gaussian Splatting with Progressive Normal Refinement and Cross-Surfel Coupling for Endoscopy"
  },
  "2612.25656": {
@@ -35298,7 +35298,7 @@
  "2612.25372": {
   "status": "screened-out",
   "first_seen": "2026-12-17",
-  "submitted": "2026-12-15",
+  "submitted": "2026-12-15T19:18:34Z",
   "title": "AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting"
  },
  "2612.25314": {
@@ -35717,5 +35717,83 @@
   "first_seen": "2026-12-18",
   "submitted": "2026-12-10T06:17:42Z",
   "title": "PhysOne 1.0: Geometry-Aware Attention and Mixture-of-Experts for Physics Foundation Model"
+ },
+ "2612.29443": {
+  "status": "screened-out",
+  "first_seen": "2026-12-20",
+  "submitted": "2026-12-17T18:59:51Z",
+  "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images"
+ },
+ "2612.29442": {
+  "status": "qualified",
+  "first_seen": "2026-12-20",
+  "submitted": "2026-12-17",
+  "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
+  "affiliation": "Alibaba Group (Alibaba Token Hub) — Xin Zhou, Zongchuang Zhao, Zhibo Yang, Zhaohai Li; also Huazhong University of Science and Technology (academic co-authors)",
+  "url": "https://arxiv.org/abs/2612.29442",
+  "summary": "The authors introduce DriveMirror, a benchmark testing whether coding agents can construct dynamic driving scenes as executable Blender (bpy) programs from either a front-camera video or from an image, text description, and future ego trajectory."
+ },
+ "2612.29421": {
+  "status": "screened-out",
+  "first_seen": "2026-12-20",
+  "submitted": "2026-12-17T18:57:40Z",
+  "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding"
+ },
+ "2612.29386": {
+  "status": "screened-out",
+  "first_seen": "2026-12-20",
+  "submitted": "2026-12-17T18:50:09Z",
+  "title": "LatentSurflo: Generative Model of Consistent 3D Surface Flows"
+ },
+ "2612.28885": {
+  "status": "screened-out",
+  "first_seen": "2026-12-20",
+  "submitted": "2026-12-17T15:11:02Z",
+  "title": "MoM: Metric World Mapping on Maps"
+ },
+ "2612.28724": {
+  "status": "qualified",
+  "first_seen": "2026-12-20",
+  "submitted": "2026-12-17",
+  "title": "Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences",
+  "affiliation": "Ant Group (listed alongside Huazhong University of Science and Technology and vivo Mobile Communication Co., Ltd. for Qi Zhang, with no exact per-author mapping given). FLAG: borderline — Ant Group is a comparable top-tier industry lab per the tracker's borderline list, but is a distinct company from Alibaba Group (no Alibaba Group affiliation found on this paper); vivo is not on the tracked/borderline list either. Other co-authors are at Westlake University (academic).",
+  "url": "https://arxiv.org/abs/2612.28724",
+  "summary": "The authors present PAGE (Perception-Anchored Generation), which recovers a 3D scene from a single image by jointly handling faithful reconstruction of visible surfaces and plausible generation of occluded regions."
+ },
+ "2612.28722": {
+  "status": "screened-out",
+  "first_seen": "2026-12-20",
+  "submitted": "2026-12-17T14:01:28Z",
+  "title": "High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence"
+ },
+ "2612.28589": {
+  "status": "screened-out",
+  "first_seen": "2026-12-20",
+  "submitted": "2026-12-17T13:00:28Z",
+  "title": "ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement"
+ },
+ "2612.28172": {
+  "status": "screened-out",
+  "first_seen": "2026-12-20",
+  "submitted": "2026-12-17T08:28:32Z",
+  "title": "CrossViewReasoner: Spatial Reasoning for Active Perception"
+ },
+ "2612.27679": {
+  "status": "screened-out",
+  "first_seen": "2026-12-20",
+  "submitted": "2026-12-17T00:20:46Z",
+  "title": "Pantin: Predicting 3D Articulations From Continuous Representations"
+ },
+ "2612.27441": {
+  "status": "screened-out",
+  "first_seen": "2026-12-20",
+  "submitted": "2026-12-16T19:25:37Z",
+  "title": "Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission"
+ },
+ "2612.27421": {
+  "status": "screened-out",
+  "first_seen": "2026-12-20",
+  "submitted": "2026-12-16T19:10:57Z",
+  "title": "Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression"
  }
 }

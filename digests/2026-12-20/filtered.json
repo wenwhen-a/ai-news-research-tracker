@@ -1,0 +1,152 @@
+{
+  "as_of": "2026-12-20",
+  "cutoff": "2026-12-13",
+  "window_days": 7,
+  "summary": {
+    "input_items": 6,
+    "denied_source": 0,
+    "in_window": 6,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 6,
+    "duplicate_clusters": 0,
+    "section1_count": 2,
+    "section2_count": 4,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 6,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "独立开发者用AI辅助工具制作的RTS《Defilade》登顶Steam全球畅销榜",
+        "url": "https://www.youxituoluo.com/535157.html",
+        "date": "2026-12-16",
+        "summary": "南非音乐人开发的现代战争RTS独立游戏《Defilade》12月15日以19美元在Steam抢先体验上线，首日登顶全球畅销榜第一，峰值同时在线超1.6万人，好评率84%，两周内愿望单破20万。Steam页面披露部分特效、动画、文本和建筑素材使用了AI工具辅助制作，士兵与载具模型、约99%动作捕捉及音乐为人工完成。《战争机器》创作者Cliff Bleszinski等业界人士公开评论称玩家可能已不再在意AI参与程度。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "独立开发者用AI辅助工具制作的RTS《Defilade》登顶Steam全球畅销榜",
+          "url": "https://www.youxituoluo.com/535157.html",
+          "date": "2026-12-16",
+          "summary": "南非音乐人开发的现代战争RTS独立游戏《Defilade》12月15日以19美元在Steam抢先体验上线，首日登顶全球畅销榜第一，峰值同时在线超1.6万人，好评率84%，两周内愿望单破20万。Steam页面披露部分特效、动画、文本和建筑素材使用了AI工具辅助制作，士兵与载具模型、约99%动作捕捉及音乐为人工完成。《战争机器》创作者Cliff Bleszinski等业界人士公开评论称玩家可能已不再在意AI参与程度。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Sensor Tower：2026年手游上线数量激增至逾13万款，AI降低开发门槛但整体营收下滑",
+        "url": "https://gameworldobserver.com/2026/12/17/in-2026-mobile-games-are-being-released-much-more-frequently-than-before-but-they-are-earning-less-according-to-analytics",
+        "date": "2026-12-17",
+        "summary": "据Sensor Tower数据，2026年迄今App Store与Google Play合计上线手游超13万款，远高于2025年全年的8.89万款和2024年的7.92万款，报道将这一激增归因于AI开发工具的普及。但同期全球玩家手游消费约720亿美元，低于2025全年的817.5亿美元，北美和亚洲市场消费分别下滑11.3%和5.2%，下载量同比下降10%。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "Sensor Tower：2026年手游上线数量激增至逾13万款，AI降低开发门槛但整体营收下滑",
+          "url": "https://gameworldobserver.com/2026/12/17/in-2026-mobile-games-are-being-released-much-more-frequently-than-before-but-they-are-earning-less-according-to-analytics",
+          "date": "2026-12-17",
+          "summary": "据Sensor Tower数据，2026年迄今App Store与Google Play合计上线手游超13万款，远高于2025年全年的8.89万款和2024年的7.92万款，报道将这一激增归因于AI开发工具的普及。但同期全球玩家手游消费约720亿美元，低于2025全年的817.5亿美元，北美和亚洲市场消费分别下滑11.3%和5.2%，下载量同比下降10%。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "任天堂新专利曝光：用神经网络实现游戏数据无损压缩，意在缓解卡带成本压力",
+        "url": "https://www.ithome.com/1/044/781.htm",
+        "date": "2026-12-20",
+        "summary": "据IT之家援引Wccftech报道，任天堂一项新公开的美国专利（US 2026/0406103 A1）描述了一种为游戏每个数据片段训练专属小型神经网络、逐字节预测后以熵编码存储差值的无损压缩方法，解码时重建同一模型即可还原原始数据，模型体积约1KB至40KB。报道称此举意在应对64GB Switch 2卡带约17-20美元的成本压力，但任天堂尚未说明具体节省幅度或量产计划。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "任天堂新专利曝光：用神经网络实现游戏数据无损压缩，意在缓解卡带成本压力",
+          "url": "https://www.ithome.com/1/044/781.htm",
+          "date": "2026-12-20",
+          "summary": "据IT之家援引Wccftech报道，任天堂一项新公开的美国专利（US 2026/0406103 A1）描述了一种为游戏每个数据片段训练专属小型神经网络、逐字节预测后以熵编码存储差值的无损压缩方法，解码时重建同一模型即可还原原始数据，模型体积约1KB至40KB。报道称此举意在应对64GB Switch 2卡带约17-20美元的成本压力，但任天堂尚未说明具体节省幅度或量产计划。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "PS1经典《Alundra》疑似\"流氓AI移植\"登陆Steam，社区质疑开发商身份存疑",
+        "url": "https://kotaku.com/a-ps1-rpg-classic-has-mysteriously-appeared-on-steam-and-everyones-worried-its-a-rogue-ai-port-2001010807",
+        "date": "2026-12-18",
+        "summary": "1997年PS1动作RPG《Alundra》近日以\"Matrix Software\"名义现身Steam，但已下架的预告片署名却是查无网站、联系方式或注册记录的\"Kawasaki Studios\"，且Sony作为版权方未出现在页面中。玩家发现贴图疑似低质量放大、商店图标由老旧低分辨率素材拼接而成，部分截图存在明显错位，怀疑这是未经授权的AI辅助\"vibe coding\"重制版而非官方移植。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "PS1经典《Alundra》疑似\"流氓AI移植\"登陆Steam，社区质疑开发商身份存疑",
+          "url": "https://kotaku.com/a-ps1-rpg-classic-has-mysteriously-appeared-on-steam-and-everyones-worried-its-a-rogue-ai-port-2001010807",
+          "date": "2026-12-18",
+          "summary": "1997年PS1动作RPG《Alundra》近日以\"Matrix Software\"名义现身Steam，但已下架的预告片署名却是查无网站、联系方式或注册记录的\"Kawasaki Studios\"，且Sony作为版权方未出现在页面中。玩家发现贴图疑似低质量放大、商店图标由老旧低分辨率素材拼接而成，部分截图存在明显错位，怀疑这是未经授权的AI辅助\"vibe coding\"重制版而非官方移植。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "2026中国游戏产业年会\"游戏+\"分论坛：AI降低创作门槛，游戏正加速破圈影响教育、医疗等领域",
+        "url": "https://www.sfccn.com/2026/12-18/0NMDE0MDdfMjM0MjU0NQ.html",
+        "date": "2026-12-18",
+        "summary": "2026中国游戏产业年会\"游戏+\"分论坛12月17日在上海举行，MiniMax高级AI解决方案架构师葛明放在会上引用腾讯游戏创作大赛数据称，AI游戏赛道投稿同比增长350%；并援引GDC数据称40%的游戏从业者每天使用AI、56%用AI写过代码，但仅8%的工作室在量产环节使用AI生成美术资产，认为AI目前只改变了游戏创作的入口而非交付环节。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "2026中国游戏产业年会\"游戏+\"分论坛：AI降低创作门槛，游戏正加速破圈影响教育、医疗等领域",
+          "url": "https://www.sfccn.com/2026/12-18/0NMDE0MDdfMjM0MjU0NQ.html",
+          "date": "2026-12-18",
+          "summary": "2026中国游戏产业年会\"游戏+\"分论坛12月17日在上海举行，MiniMax高级AI解决方案架构师葛明放在会上引用腾讯游戏创作大赛数据称，AI游戏赛道投稿同比增长350%；并援引GDC数据称40%的游戏从业者每天使用AI、56%用AI写过代码，但仅8%的工作室在量产环节使用AI生成美术资产，认为AI目前只改变了游戏创作的入口而非交付环节。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "网易官宣新作《天下：无限》，玩家共创数值养成并用AI+DLSS重做美术资产",
+        "url": "https://www.ithome.com/1/044/509.htm",
+        "date": "2026-12-19",
+        "summary": "网易正式公布新作《天下：无限》，称将开放数值与养成系统的玩家共创机制，并使用AI结合DLSS技术重做美术资产，游戏计划于2028年上线。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "网易官宣新作《天下：无限》，玩家共创数值养成并用AI+DLSS重做美术资产",
+          "url": "https://www.ithome.com/1/044/509.htm",
+          "date": "2026-12-19",
+          "summary": "网易正式公布新作《天下：无限》，称将开放数值与养成系统的玩家共创机制，并使用AI结合DLSS技术重做美术资产，游戏计划于2028年上线。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
