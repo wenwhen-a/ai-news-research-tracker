@@ -1,0 +1,670 @@
+{
+  "as_of": "2026-12-21",
+  "cutoff": "2026-12-14",
+  "window_days": 7,
+  "summary": {
+    "input_items": 29,
+    "denied_source": 0,
+    "in_window": 29,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 29,
+    "duplicate_clusters": 0,
+    "section1_count": 9,
+    "section2_count": 20,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": true,
+    "section2_floor_met": true,
+    "section3_target_met": false,
+    "new_vs_previous": 19,
+    "previously_covered_count": 10
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Sony CEO Says AI May 'Reduce Costs,' But The Company Won't Rely On The Tech As It's Not 'Distinctive'",
+        "url": "https://kotaku.com/sony-ceo-says-ai-may-reduce-costs-but-the-company-wont-rely-on-the-tech-as-its-not-distinctive-and-theres-already-more-than-enough-content-2001010376",
+        "date": "2026-12-17",
+        "summary": "In a published interview on Sony's Investors Portal, Sony Interactive Entertainment President and Sony Group CEO Hiroki Totoki said Sony's creative teams already use AI to work more efficiently but doubted AI would disrupt creative industries, arguing AI-generated work lacks distinctiveness. He said Sony may use AI to cut costs as the technology advances, while value still comes from human-made stories.",
+        "section": 1,
+        "outlet": "Kotaku"
+      },
+      "members": [
+        {
+          "title": "Sony CEO Says AI May 'Reduce Costs,' But The Company Won't Rely On The Tech As It's Not 'Distinctive'",
+          "url": "https://kotaku.com/sony-ceo-says-ai-may-reduce-costs-but-the-company-wont-rely-on-the-tech-as-its-not-distinctive-and-theres-already-more-than-enough-content-2001010376",
+          "date": "2026-12-17",
+          "summary": "In a published interview on Sony's Investors Portal, Sony Interactive Entertainment President and Sony Group CEO Hiroki Totoki said Sony's creative teams already use AI to work more efficiently but doubted AI would disrupt creative industries, arguing AI-generated work lacks distinctiveness. He said Sony may use AI to cut costs as the technology advances, while value still comes from human-made stories.",
+          "section": 1,
+          "outlet": "Kotaku"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "What's New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+        "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+        "date": "2026-12-15",
+        "summary": "NVIDIA announced that Microsoft's DirectX Agility SDK has made DirectX Linear Algebra (LinAlg) generally available in Shader Model 6.10, letting neural network operations run directly inside HLSL shaders on RTX GPUs. The update underpins NVIDIA's RTX Neural Shading SDK and RTX Neural Texture Compression, which train and evaluate small neural networks in-shader to reproduce materials and decode compressed textures, reducing texture memory use.",
+        "section": 1,
+        "outlet": "NVIDIA Developer Blog"
+      },
+      "members": [
+        {
+          "title": "What's New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+          "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+          "date": "2026-12-15",
+          "summary": "NVIDIA announced that Microsoft's DirectX Agility SDK has made DirectX Linear Algebra (LinAlg) generally available in Shader Model 6.10, letting neural network operations run directly inside HLSL shaders on RTX GPUs. The update underpins NVIDIA's RTX Neural Shading SDK and RTX Neural Texture Compression, which train and evaluate small neural networks in-shader to reproduce materials and decode compressed textures, reducing texture memory use.",
+          "section": 1,
+          "outlet": "NVIDIA Developer Blog"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Roblox Expands AI Capabilities Through Acquisition of Customuse and Flowstate",
+        "url": "https://about.roblox.com/newsroom/2026/12/roblox-expands-ai-capabilities-through-acquisition-of-customuse-and-flowstate",
+        "date": "2026-12-18",
+        "summary": "Roblox announced it acquired Customuse, an AI platform for generating and editing 3D content via prompts, and the technology/team of video-AI company Flowstate. Customuse's agentic asset-creation workflows are planned to reach Roblox Studio and Build, while Flowstate's team joins Roblox's Foundation AI organization to apply evaluation methods to Roblox's 3D models; Roblox said creators behind over 80% of its top 100 games already use AI tools.",
+        "section": 1,
+        "outlet": "Roblox Newsroom"
+      },
+      "members": [
+        {
+          "title": "Roblox Expands AI Capabilities Through Acquisition of Customuse and Flowstate",
+          "url": "https://about.roblox.com/newsroom/2026/12/roblox-expands-ai-capabilities-through-acquisition-of-customuse-and-flowstate",
+          "date": "2026-12-18",
+          "summary": "Roblox announced it acquired Customuse, an AI platform for generating and editing 3D content via prompts, and the technology/team of video-AI company Flowstate. Customuse's agentic asset-creation workflows are planned to reach Roblox Studio and Build, while Flowstate's team joins Roblox's Foundation AI organization to apply evaluation methods to Roblox's 3D models; Roblox said creators behind over 80% of its top 100 games already use AI tools.",
+          "section": 1,
+          "outlet": "Roblox Newsroom"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "How Roblox Uses AI to Review 30,000 Code Changes a Week",
+        "url": "https://about.roblox.com/newsroom/2026/12/how-roblox-uses-ai-to-review-30000-code-changes-a-week",
+        "date": "2026-12-14",
+        "summary": "Roblox detailed its AI code-review agent, which has reviewed more than 400,000 pull requests since launch and now handles over 30,000 reviews a week across thousands of repositories. Engineers now act on 77% of the agent's findings (up from 24% at launch), and over the past month it autonomously approved more than 15% of all merged pull requests with safeguards like sandboxed execution and automatic rollback.",
+        "section": 1,
+        "outlet": "Roblox Newsroom"
+      },
+      "members": [
+        {
+          "title": "How Roblox Uses AI to Review 30,000 Code Changes a Week",
+          "url": "https://about.roblox.com/newsroom/2026/12/how-roblox-uses-ai-to-review-30000-code-changes-a-week",
+          "date": "2026-12-14",
+          "summary": "Roblox detailed its AI code-review agent, which has reviewed more than 400,000 pull requests since launch and now handles over 30,000 reviews a week across thousands of repositories. Engineers now act on 77% of the agent's findings (up from 24% at launch), and over the past month it autonomously approved more than 15% of all merged pull requests with safeguards like sandboxed execution and automatic rollback.",
+          "section": 1,
+          "outlet": "Roblox Newsroom"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "The State Of Steam In 2026",
+        "url": "https://kotaku.com/the-state-of-steam-in-2026-2001010055",
+        "date": "2026-12-18",
+        "summary": "Kotaku's year-end review reported that over 12,000 of the roughly 34,000 games released on Steam in 2026 carried an AI-use disclosure, up sharply from about 2,200 of ~21,000 games in 2025. The flood of AI-disclosed releases has slowed Valve's store review process, contributing to Valve's decision to cancel the February 2027 Steam Next Fest.",
+        "section": 1,
+        "outlet": "Kotaku"
+      },
+      "members": [
+        {
+          "title": "The State Of Steam In 2026",
+          "url": "https://kotaku.com/the-state-of-steam-in-2026-2001010055",
+          "date": "2026-12-18",
+          "summary": "Kotaku's year-end review reported that over 12,000 of the roughly 34,000 games released on Steam in 2026 carried an AI-use disclosure, up sharply from about 2,200 of ~21,000 games in 2025. The flood of AI-disclosed releases has slowed Valve's store review process, contributing to Valve's decision to cancel the February 2027 Steam Next Fest.",
+          "section": 1,
+          "outlet": "Kotaku"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI'; humans only needed for 'validation of fun'",
+        "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
+        "date": "2026-12-15",
+        "summary": "Epic Games COO Daniel Vogel said a game on the scale of GTA 6 is \"not out of the reach of AI\" and could be built in a few months with a small AI-focused team, with humans needed mainly to validate that the result is fun; CEO Tim Sweeney publicly backed the claim. Take-Two CEO Strauss Zelnick has said generative AI has \"zero part\" in Rockstar's development of GTA 6, and the comments drew criticism from developers who called the claim unrealistic and dismissive of Rockstar's work.",
+        "section": 2,
+        "outlet": "PC Gamer"
+      },
+      "members": [
+        {
+          "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI'; humans only needed for 'validation of fun'",
+          "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
+          "date": "2026-12-15",
+          "summary": "Epic Games COO Daniel Vogel said a game on the scale of GTA 6 is \"not out of the reach of AI\" and could be built in a few months with a small AI-focused team, with humans needed mainly to validate that the result is fun; CEO Tim Sweeney publicly backed the claim. Take-Two CEO Strauss Zelnick has said generative AI has \"zero part\" in Rockstar's development of GTA 6, and the comments drew criticism from developers who called the claim unrealistic and dismissive of Rockstar's work.",
+          "section": 2,
+          "outlet": "PC Gamer"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Tim Sweeney Digs Himself A Deeper Hole, Attempting To Explain A Hypocritical Stance On AI",
+        "url": "https://kotaku.com/tim-sweeney-digs-himself-a-deeper-hole-attempting-to-explain-a-hypocritical-stance-on-ai-2001011653",
+        "date": "2026-12-21",
+        "summary": "After Epic emailed users on December 18 about Terms of Service changes that left unchanged its rule barring use of Fortnite content to train generative AI, Sweeney posted on X defending the policy, saying Epic is fine with AI training on content it makes publicly available (like Unreal Engine source and Fab assets) but not on Fortnite's mixed third-party IP. Critics noted the contradiction with Sweeney's October statement that Epic was working to remove that same EULA restriction, and with Epic's own heavy use of AI.",
+        "section": 2,
+        "outlet": "Kotaku"
+      },
+      "members": [
+        {
+          "title": "Tim Sweeney Digs Himself A Deeper Hole, Attempting To Explain A Hypocritical Stance On AI",
+          "url": "https://kotaku.com/tim-sweeney-digs-himself-a-deeper-hole-attempting-to-explain-a-hypocritical-stance-on-ai-2001011653",
+          "date": "2026-12-21",
+          "summary": "After Epic emailed users on December 18 about Terms of Service changes that left unchanged its rule barring use of Fortnite content to train generative AI, Sweeney posted on X defending the policy, saying Epic is fine with AI training on content it makes publicly available (like Unreal Engine source and Fab assets) but not on Fortnite's mixed third-party IP. Critics noted the contradiction with Sweeney's October statement that Epic was working to remove that same EULA restriction, and with Epic's own heavy use of AI.",
+          "section": 2,
+          "outlet": "Kotaku"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Paradox employees told to embrace AI or else, be ready to show where AI is part of your work and to explain where it is not",
+        "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+        "date": "2026-12-17",
+        "summary": "Paradox Interactive told staff at a December 17 town hall that using generative AI is now a company direction rather than a personal choice, requiring employees to show where they use AI and explain where they don't; one anonymous employee said refusal could affect promotions and raises. The policy follows backlash over undisclosed AI-written narrative text in the Crusader Kings III \"Silk and Silver\" expansion, which game director Alexander Oltner had admitted to on December 4.",
+        "section": 2,
+        "outlet": "PC Gamer"
+      },
+      "members": [
+        {
+          "title": "Paradox employees told to embrace AI or else, be ready to show where AI is part of your work and to explain where it is not",
+          "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+          "date": "2026-12-17",
+          "summary": "Paradox Interactive told staff at a December 17 town hall that using generative AI is now a company direction rather than a personal choice, requiring employees to show where they use AI and explain where they don't; one anonymous employee said refusal could affect promotions and raises. The policy follows backlash over undisclosed AI-written narrative text in the Crusader Kings III \"Silk and Silver\" expansion, which game director Alexander Oltner had admitted to on December 4.",
+          "section": 2,
+          "outlet": "PC Gamer"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "PS1 classics show up on Steam without mention of their original creators; players accuse them of being low-effort 'vibe coded' ports",
+        "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+        "date": "2026-12-21",
+        "summary": "Steam store pages appeared with no official announcement for PS1-era games Alundra and Team Buddies, crediting neither Matrix Software nor Sony as original creators; players accused the listings of being low-effort, AI/\"vibe coded\" ports. Kotaku separately reported on December 18 that a mysterious PS1 RPG port appearing on Steam raised similar suspicions of a \"rogue AI port.\"",
+        "section": 2,
+        "outlet": "PC Gamer"
+      },
+      "members": [
+        {
+          "title": "PS1 classics show up on Steam without mention of their original creators; players accuse them of being low-effort 'vibe coded' ports",
+          "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+          "date": "2026-12-21",
+          "summary": "Steam store pages appeared with no official announcement for PS1-era games Alundra and Team Buddies, crediting neither Matrix Software nor Sony as original creators; players accused the listings of being low-effort, AI/\"vibe coded\" ports. Kotaku separately reported on December 18 that a mysterious PS1 RPG port appearing on Steam raised similar suspicions of a \"rogue AI port.\"",
+          "section": 2,
+          "outlet": "PC Gamer"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Square Enix Will Allow AI-Assisted Submissions In New Indie Gaming Contest",
+        "url": "https://kotaku.com/square-enix-will-allow-ai-assisted-submissions-in-new-indie-gaming-contest-2001008735",
+        "date": "2026-12-15",
+        "summary": "Square Enix opened its new Square Enix Games Contest for Japan-based developers on December 15, offering a combined prize pool of 1 billion yen (about $6.3 million) with winners announced in June 2027. Contest rules permit generative AI at every development stage (concept art, code, music, NPC dialogue) as long as entrants disclose which tools were used, restrict use to AI tools released between June and December 2026, and avoid cloning real people's likeness or voice.",
+        "section": 2,
+        "outlet": "Kotaku"
+      },
+      "members": [
+        {
+          "title": "Square Enix Will Allow AI-Assisted Submissions In New Indie Gaming Contest",
+          "url": "https://kotaku.com/square-enix-will-allow-ai-assisted-submissions-in-new-indie-gaming-contest-2001008735",
+          "date": "2026-12-15",
+          "summary": "Square Enix opened its new Square Enix Games Contest for Japan-based developers on December 15, offering a combined prize pool of 1 billion yen (about $6.3 million) with winners announced in June 2027. Contest rules permit generative AI at every development stage (concept art, code, music, NPC dialogue) as long as entrants disclose which tools were used, restrict use to AI tools released between June and December 2026, and avoid cloning real people's likeness or voice.",
+          "section": 2,
+          "outlet": "Kotaku"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Cygames Have 'Absolutely No Intention Of Using AI' For Its Creative Works",
+        "url": "https://kotaku.com/cygames-have-absolutely-no-intention-of-using-ai-for-its-creative-works-2001011437",
+        "date": "2026-12-21",
+        "summary": "At a shareholder meeting with parent company CyberAgent, Cygames executive Yuko Ishida said the studio has \"absolutely no intention of using AI\" in its creative works for now, while continuing to research AI for development efficiency. The disclosure came alongside Cygames' acknowledgment of recent AI-powered cyberattacks that took its mobile games offline for nearly two weeks and an AI-cheating scandal at a competitive Shadowverse event.",
+        "section": 2,
+        "outlet": "Kotaku"
+      },
+      "members": [
+        {
+          "title": "Cygames Have 'Absolutely No Intention Of Using AI' For Its Creative Works",
+          "url": "https://kotaku.com/cygames-have-absolutely-no-intention-of-using-ai-for-its-creative-works-2001011437",
+          "date": "2026-12-21",
+          "summary": "At a shareholder meeting with parent company CyberAgent, Cygames executive Yuko Ishida said the studio has \"absolutely no intention of using AI\" in its creative works for now, while continuing to research AI for development efficiency. The disclosure came alongside Cygames' acknowledgment of recent AI-powered cyberattacks that took its mobile games offline for nearly two weeks and an AI-cheating scandal at a competitive Shadowverse event.",
+          "section": 2,
+          "outlet": "Kotaku"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Give yourself a game security primer with GDC's anti-cheat report",
+        "url": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
+        "date": "2026-12-18",
+        "summary": "Game Developer covered GDC's new free report \"GDC Insights: Anti-Cheat,\" built from sessions and interviews with security professionals from companies including Activision, Blizzard, Riot Games, Tencent Games, and Embark Studios, which lists \"AI and fair play in multiplayer games\" and \"AI-powered anti-cheat operations\" among its topics. The report argues cheat detection should focus on patterns of player behavior over time rather than single actions, comparing the commercial cheat market to a ransomware-as-a-service model.",
+        "section": 2,
+        "outlet": "Game Developer"
+      },
+      "members": [
+        {
+          "title": "Give yourself a game security primer with GDC's anti-cheat report",
+          "url": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
+          "date": "2026-12-18",
+          "summary": "Game Developer covered GDC's new free report \"GDC Insights: Anti-Cheat,\" built from sessions and interviews with security professionals from companies including Activision, Blizzard, Riot Games, Tencent Games, and Embark Studios, which lists \"AI and fair play in multiplayer games\" and \"AI-powered anti-cheat operations\" among its topics. The report argues cheat detection should focus on patterns of player behavior over time rather than single actions, comparing the commercial cheat market to a ransomware-as-a-service model.",
+          "section": 2,
+          "outlet": "Game Developer"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "字节跳动发布豆包世界模型Seed-World 1.0 Preview,支持单图构建可交互场景",
+        "url": "https://technode.com/2026/12/16/bytedance-unveils-seed-world-model-for-interactive-virtual-environments/",
+        "date": "2026-12-16",
+        "summary": "字节跳动在火山引擎FORCE原动力大会上发布豆包首个世界模型Seed-World 1.0 Preview,可将单张图片或文字描述转化为可交互的三维环境,并实时生成同步的视频与音频画面。用户可通过键鼠移动、文字指令改变场景或拖拽路径引导物体,模型在长时间交互中仍能保持场景结构与物体特征的一致性。目前为邀测阶段,开发者需通过客户经理申请API访问。",
+        "section": 1,
+        "outlet": "TechNode"
+      },
+      "members": [
+        {
+          "title": "字节跳动发布豆包世界模型Seed-World 1.0 Preview,支持单图构建可交互场景",
+          "url": "https://technode.com/2026/12/16/bytedance-unveils-seed-world-model-for-interactive-virtual-environments/",
+          "date": "2026-12-16",
+          "summary": "字节跳动在火山引擎FORCE原动力大会上发布豆包首个世界模型Seed-World 1.0 Preview,可将单张图片或文字描述转化为可交互的三维环境,并实时生成同步的视频与音频画面。用户可通过键鼠移动、文字指令改变场景或拖拽路径引导物体,模型在长时间交互中仍能保持场景结构与物体特征的一致性。目前为邀测阶段,开发者需通过客户经理申请API访问。",
+          "section": 1,
+          "outlet": "TechNode"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "字节跳动Seed3D 3.0正式发布,支持4K几何精度与PBR材质输出",
+        "url": "https://seed.bytedance.com/zh/blog/细节更清晰-生成更可控-seed3d-3-0-正式发布",
+        "date": "2026-12-14",
+        "summary": "字节跳动Seed团队发布新一代3D生成大模型Seed3D 3.0,最高支持4K几何分辨率与8K纹理分辨率,新增多视图参考生成与部件级精修能力,并可输出符合物理规律的PBR材质(基础色、金属度、粗糙度贴图)。官方应用场景聚焦物理仿真、工业设计与具身智能训练,目前已在即梦上线,后续将提供火山引擎API服务。",
+        "section": 1,
+        "outlet": "字节跳动Seed(官方)"
+      },
+      "members": [
+        {
+          "title": "字节跳动Seed3D 3.0正式发布,支持4K几何精度与PBR材质输出",
+          "url": "https://seed.bytedance.com/zh/blog/细节更清晰-生成更可控-seed3d-3-0-正式发布",
+          "date": "2026-12-14",
+          "summary": "字节跳动Seed团队发布新一代3D生成大模型Seed3D 3.0,最高支持4K几何分辨率与8K纹理分辨率,新增多视图参考生成与部件级精修能力,并可输出符合物理规律的PBR材质(基础色、金属度、粗糙度贴图)。官方应用场景聚焦物理仿真、工业设计与具身智能训练,目前已在即梦上线,后续将提供火山引擎API服务。",
+          "section": 1,
+          "outlet": "字节跳动Seed(官方)"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "GPT-6.3 Astra冲击游戏制作成本,心动公司股价单日大涨17.18%,Make Cindy宣布适配",
+        "url": "https://news.10jqka.com.cn/20261215/c682878576.shtml",
+        "date": "2026-12-15",
+        "summary": "OpenAI于12月11日(美国当地时间)发布GPT-6.3 Astra后,有测评者展示其可在约半小时内复刻《王者荣耀》风格游戏原型,较此前AI工具耗时大幅缩短。12月14日,TapTap运营方、港股上市公司心动公司股价盘中一度大涨18.32%,收盘涨17.18%;心动CEO黄一孟12日发文称新模型\"留给游戏公司的时间不多了\",旗下开源AI游戏开发工具Make Cindy随后宣布支持该模型。据报道,截至9月使用TapTap Maker制作并发布的游戏已超过6000款。",
+        "section": 1,
+        "outlet": "同花顺财经(10jqka.com.cn)"
+      },
+      "members": [
+        {
+          "title": "GPT-6.3 Astra冲击游戏制作成本,心动公司股价单日大涨17.18%,Make Cindy宣布适配",
+          "url": "https://news.10jqka.com.cn/20261215/c682878576.shtml",
+          "date": "2026-12-15",
+          "summary": "OpenAI于12月11日(美国当地时间)发布GPT-6.3 Astra后,有测评者展示其可在约半小时内复刻《王者荣耀》风格游戏原型,较此前AI工具耗时大幅缩短。12月14日,TapTap运营方、港股上市公司心动公司股价盘中一度大涨18.32%,收盘涨17.18%;心动CEO黄一孟12日发文称新模型\"留给游戏公司的时间不多了\",旗下开源AI游戏开发工具Make Cindy随后宣布支持该模型。据报道,截至9月使用TapTap Maker制作并发布的游戏已超过6000款。",
+          "section": 1,
+          "outlet": "同花顺财经(10jqka.com.cn)"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "字节跳动大模型业务ARR突破500亿元,火山引擎FORCE大会同步发布Seedance 2.6等多款新模型",
+        "url": "https://www.donews.com/news/detail/1/6801552.html",
+        "date": "2026-12-16",
+        "summary": "字节跳动在火山引擎FORCE原动力大会上披露,截至11月底其大模型业务ARR已突破500亿元,豆包12月日均Token消耗量同比增长6倍。大会同期发布视频生成模型Seedance 2.6(旗舰版与Flash版)、具备音频输入能力的Seed 2.2 turbo(称在游戏开发任务上表现更优)以及面向游戏等行业的3D资产生成模型Seed3D 3.0。",
+        "section": 2,
+        "outlet": "DoNews"
+      },
+      "members": [
+        {
+          "title": "字节跳动大模型业务ARR突破500亿元,火山引擎FORCE大会同步发布Seedance 2.6等多款新模型",
+          "url": "https://www.donews.com/news/detail/1/6801552.html",
+          "date": "2026-12-16",
+          "summary": "字节跳动在火山引擎FORCE原动力大会上披露,截至11月底其大模型业务ARR已突破500亿元,豆包12月日均Token消耗量同比增长6倍。大会同期发布视频生成模型Seedance 2.6(旗舰版与Flash版)、具备音频输入能力的Seed 2.2 turbo(称在游戏开发任务上表现更优)以及面向游戏等行业的3D资产生成模型Seed3D 3.0。",
+          "section": 2,
+          "outlet": "DoNews"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "字节跳动发布Seedance 2.6视频生成模型,主打视频编辑与镜头延展能力",
+        "url": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/",
+        "date": "2026-12-16",
+        "summary": "字节跳动火山引擎在FORCE大会上推出Seedance 2.6及其轻量版Seedance 2.6 Flash,相比前代在动作稳定性、指令遵循与跨镜头一致性上有所提升,并强化了基于参考图的生成、视频编辑与片段延展能力,面向角色表演、剪辑、运镜与特效等专业制作场景(含游戏预告片/过场动画制作)。火山引擎总裁谭待表示,下一代Seedance 3.0计划于明年春节前后推出。",
+        "section": 2,
+        "outlet": "TechNode"
+      },
+      "members": [
+        {
+          "title": "字节跳动发布Seedance 2.6视频生成模型,主打视频编辑与镜头延展能力",
+          "url": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/",
+          "date": "2026-12-16",
+          "summary": "字节跳动火山引擎在FORCE大会上推出Seedance 2.6及其轻量版Seedance 2.6 Flash,相比前代在动作稳定性、指令遵循与跨镜头一致性上有所提升,并强化了基于参考图的生成、视频编辑与片段延展能力,面向角色表演、剪辑、运镜与特效等专业制作场景(含游戏预告片/过场动画制作)。火山引擎总裁谭待表示,下一代Seedance 3.0计划于明年春节前后推出。",
+          "section": 2,
+          "outlet": "TechNode"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "快手可灵AI发布Kling 4.5 Preview,单次可生成45秒视频,字节即梦AI同步接入",
+        "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+        "date": "2026-12-14",
+        "summary": "快手旗下可灵AI发布视频生成模型Kling 4.5 Preview,单次最长可生成45秒视频,在快速运动、复杂运镜、多语言对白唇形同步等方面有所提升,并新增低成本480P「样片模式」供用户在渲染1080P正式画面前先验证创意方向。该版本目前面向会员开放体验,部分企业客户与开发者可通过API接入。据凤凰科技报道,字节跳动旗下即梦AI同期也接入了这一竞争对手模型。",
+        "section": 2,
+        "outlet": "可灵AI(官方)"
+      },
+      "members": [
+        {
+          "title": "快手可灵AI发布Kling 4.5 Preview,单次可生成45秒视频,字节即梦AI同步接入",
+          "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+          "date": "2026-12-14",
+          "summary": "快手旗下可灵AI发布视频生成模型Kling 4.5 Preview,单次最长可生成45秒视频,在快速运动、复杂运镜、多语言对白唇形同步等方面有所提升,并新增低成本480P「样片模式」供用户在渲染1080P正式画面前先验证创意方向。该版本目前面向会员开放体验,部分企业客户与开发者可通过API接入。据凤凰科技报道,字节跳动旗下即梦AI同期也接入了这一竞争对手模型。",
+          "section": 2,
+          "outlet": "可灵AI(官方)"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "腾讯游戏AI创作平台「游点灵」公布2026全国AI游戏创作大赛获奖名单",
+        "url": "https://tech.ifeng.com/c/8yu3U5NM57Y",
+        "date": "2026-12-15",
+        "summary": "腾讯游戏旗下无代码AI游戏创作平台「游点灵」(玩家用自然语言描述创意,AI即可生成可玩原型)公布2026全国AI游戏创作大赛获奖结果,设置超百万元奖金、190个获奖名额,半个月内收到数千份有效投稿。获奖作品覆盖深圳印象、游戏电竞、国风历史等十大主题,其中模因梗图类作品《基米斗》同时拿下主题金奖与B站优秀传播奖第一名。",
+        "section": 2,
+        "outlet": "凤凰科技(tech.ifeng.com)"
+      },
+      "members": [
+        {
+          "title": "腾讯游戏AI创作平台「游点灵」公布2026全国AI游戏创作大赛获奖名单",
+          "url": "https://tech.ifeng.com/c/8yu3U5NM57Y",
+          "date": "2026-12-15",
+          "summary": "腾讯游戏旗下无代码AI游戏创作平台「游点灵」(玩家用自然语言描述创意,AI即可生成可玩原型)公布2026全国AI游戏创作大赛获奖结果,设置超百万元奖金、190个获奖名额,半个月内收到数千份有效投稿。获奖作品覆盖深圳印象、游戏电竞、国风历史等十大主题,其中模因梗图类作品《基米斗》同时拿下主题金奖与B站优秀传播奖第一名。",
+          "section": 2,
+          "outlet": "凤凰科技(tech.ifeng.com)"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "腾讯互娱(IEG)国内发行线重组:撤销V7部门,V6明确探索「AI创新发行」",
+        "url": "https://cj.sina.com.cn/articles/view/1750070171/684ff39b02001jbo6",
+        "date": "2026-12-15",
+        "summary": "腾讯互娱(IEG)12月15日宣布国内发行线组织架构调整:原V3产品部更名为A3,聚焦射击与主机品类;V7产品部被撤销,其修仙产品中心改为直接向国内发行线汇报,其余业务并入V6;V6业务范围从\"国潮\"扩展至沙盒、MMO与融合品类,并被明确赋予\"探索AI创新发行\"的任务,同时将加强研发管线与渠道合作。",
+        "section": 2,
+        "outlet": "新浪财经(转36氪)"
+      },
+      "members": [
+        {
+          "title": "腾讯互娱(IEG)国内发行线重组:撤销V7部门,V6明确探索「AI创新发行」",
+          "url": "https://cj.sina.com.cn/articles/view/1750070171/684ff39b02001jbo6",
+          "date": "2026-12-15",
+          "summary": "腾讯互娱(IEG)12月15日宣布国内发行线组织架构调整:原V3产品部更名为A3,聚焦射击与主机品类;V7产品部被撤销,其修仙产品中心改为直接向国内发行线汇报,其余业务并入V6;V6业务范围从\"国潮\"扩展至沙盒、MMO与融合品类,并被明确赋予\"探索AI创新发行\"的任务,同时将加强研发管线与渠道合作。",
+          "section": 2,
+          "outlet": "新浪财经(转36氪)"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "米哈游完成自研大模型「无用」官网工信部备案",
+        "url": "https://technode.com/2026/12/18/genshin-impact-developer-mihoyo-registers-website-for-in-house-ai-model-wuyong/",
+        "date": "2026-12-18",
+        "summary": "工信部备案信息显示,《原神》开发商米哈游旗下自研大模型「无用」(Wuyong)的官网wuyong.com已于12月16日获批备案,距离该模型完成中国生成式AI服务备案已过去约七个月。米哈游同时已申请多项相关商标,包括\"HoYoWuyong\"与英文直译\"HoYoUseless\"。此前5月,公司联合创始人兼总裁刘伟曾表示未来三年计划在AI领域投入最多1000亿元人民币。",
+        "section": 2,
+        "outlet": "TechNode"
+      },
+      "members": [
+        {
+          "title": "米哈游完成自研大模型「无用」官网工信部备案",
+          "url": "https://technode.com/2026/12/18/genshin-impact-developer-mihoyo-registers-website-for-in-house-ai-model-wuyong/",
+          "date": "2026-12-18",
+          "summary": "工信部备案信息显示,《原神》开发商米哈游旗下自研大模型「无用」(Wuyong)的官网wuyong.com已于12月16日获批备案,距离该模型完成中国生成式AI服务备案已过去约七个月。米哈游同时已申请多项相关商标,包括\"HoYoWuyong\"与英文直译\"HoYoUseless\"。此前5月,公司联合创始人兼总裁刘伟曾表示未来三年计划在AI领域投入最多1000亿元人民币。",
+          "section": 2,
+          "outlet": "TechNode"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "三七互娱连续七年登榜创业邦企业创投100强,游戏垂类大模型「小七」已整合超240种工具",
+        "url": "https://stock.10jqka.com.cn/20261215/c682905032.shtml",
+        "date": "2026-12-15",
+        "summary": "三七互娱在创业邦2026企业创投100强榜单中排名第37位,连续七年上榜,公司称已投资超50家前沿科技企业,累计投资额超40亿元,方向涵盖AI、XR、具身智能与商业航天等。公司自2022年起自主研发游戏行业垂类大模型「小七」,目前已整合超过240种模型与工具,搭建600余个智能体。",
+        "section": 2,
+        "outlet": "同花顺财经(10jqka.com.cn)"
+      },
+      "members": [
+        {
+          "title": "三七互娱连续七年登榜创业邦企业创投100强,游戏垂类大模型「小七」已整合超240种工具",
+          "url": "https://stock.10jqka.com.cn/20261215/c682905032.shtml",
+          "date": "2026-12-15",
+          "summary": "三七互娱在创业邦2026企业创投100强榜单中排名第37位,连续七年上榜,公司称已投资超50家前沿科技企业,累计投资额超40亿元,方向涵盖AI、XR、具身智能与商业航天等。公司自2022年起自主研发游戏行业垂类大模型「小七」,目前已整合超过240种模型与工具,搭建600余个智能体。",
+          "section": 2,
+          "outlet": "同花顺财经(10jqka.com.cn)"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "AI互动内容公司清智创游寻求天使轮融资,此前已获水木创投种子轮投资",
+        "url": "https://eu.36kr.com/zh/p/4116033336133125",
+        "date": "2026-12-17",
+        "summary": "北京清智创游科技有限公司是一家从事AI互动内容MCN业务、同时开发AI辅助游戏的创业公司,此前已获得由水木创投领投的种子轮融资,目前正在寻求天使轮融资。据报道,公司定制项目月收入超5万元人民币,AI游戏业务月收入超1万元人民币。",
+        "section": 2,
+        "outlet": "36氪"
+      },
+      "members": [
+        {
+          "title": "AI互动内容公司清智创游寻求天使轮融资,此前已获水木创投种子轮投资",
+          "url": "https://eu.36kr.com/zh/p/4116033336133125",
+          "date": "2026-12-17",
+          "summary": "北京清智创游科技有限公司是一家从事AI互动内容MCN业务、同时开发AI辅助游戏的创业公司,此前已获得由水木创投领投的种子轮融资,目前正在寻求天使轮融资。据报道,公司定制项目月收入超5万元人民币,AI游戏业务月收入超1万元人民币。",
+          "section": 2,
+          "outlet": "36氪"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Roblox Studio 推出全新版 OBJ 导出工具(Studio Beta)",
+        "url": "https://devforum.roblox.com/t/studio-beta-export-large-scenes-to-obj-with-the-revamped-exporter/5033771",
+        "date": "2026-12-15",
+        "summary": "Roblox于12月15日在开发者论坛推出全新版OBJ导出工具的Studio Beta测试,采用异步方式重写导出流程,使Studio在处理大型场景导出时保持响应不卡顿。该功能目前以可选退出(opt-out)测试形式向创作者开放。",
+        "section": 2,
+        "outlet": "Roblox DevForum"
+      },
+      "members": [
+        {
+          "title": "Roblox Studio 推出全新版 OBJ 导出工具(Studio Beta)",
+          "url": "https://devforum.roblox.com/t/studio-beta-export-large-scenes-to-obj-with-the-revamped-exporter/5033771",
+          "date": "2026-12-15",
+          "summary": "Roblox于12月15日在开发者论坛推出全新版OBJ导出工具的Studio Beta测试,采用异步方式重写导出流程,使Studio在处理大型场景导出时保持响应不卡顿。该功能目前以可选退出(opt-out)测试形式向创作者开放。",
+          "section": 2,
+          "outlet": "Roblox DevForum"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "阿里云百炼模型广场上线 PixVerse V7 视频生成模型",
+        "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+        "date": "2026-12-15",
+        "summary": "阿里云百炼(Model Studio)12月15日在其自助式模型目录中新增PixVerse V7系列视频生成模型,包含文生视频、图生视频与参考生视频三种接口,开发者可通过云端API直接调用该第三方模型。",
+        "section": 2,
+        "outlet": "阿里云官方文档"
+      },
+      "members": [
+        {
+          "title": "阿里云百炼模型广场上线 PixVerse V7 视频生成模型",
+          "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+          "date": "2026-12-15",
+          "summary": "阿里云百炼(Model Studio)12月15日在其自助式模型目录中新增PixVerse V7系列视频生成模型,包含文生视频、图生视频与参考生视频三种接口,开发者可通过云端API直接调用该第三方模型。",
+          "section": 2,
+          "outlet": "阿里云官方文档"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Roblox 推出重建版 NPC 寻路系统「Improved Navigation」早期测试",
+        "url": "https://devforum.roblox.com/t/early-access-improved-navigation-better-pathfinding-for-npcs-of-every-size/5035446",
+        "date": "2026-12-16",
+        "summary": "Roblox在开发者论坛宣布重建基于Recast的NPC寻路与导航网格生成系统,新增按体型配置的导航网格参数,并称可将导航网格内存占用降低约90%。该功能以问卷筛选方式开放早期测试,首批测试者于12月18日开始接入,目前仅限Studio内使用。",
+        "section": 2,
+        "outlet": "Roblox DevForum"
+      },
+      "members": [
+        {
+          "title": "Roblox 推出重建版 NPC 寻路系统「Improved Navigation」早期测试",
+          "url": "https://devforum.roblox.com/t/early-access-improved-navigation-better-pathfinding-for-npcs-of-every-size/5035446",
+          "date": "2026-12-16",
+          "summary": "Roblox在开发者论坛宣布重建基于Recast的NPC寻路与导航网格生成系统,新增按体型配置的导航网格参数,并称可将导航网格内存占用降低约90%。该功能以问卷筛选方式开放早期测试,首批测试者于12月18日开始接入,目前仅限Studio内使用。",
+          "section": 2,
+          "outlet": "Roblox DevForum"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Roblox 推出无界面「Headless Studio」模式,便于 AI 代理操作",
+        "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
+        "date": "2026-12-18",
+        "summary": "Roblox上线通过--headless启动参数运行的无窗口版Studio模式早期测试,使AI代理可在无需图形界面的情况下打开、编辑、试玩并保存地图,据称可降低内存与CPU占用并支持更多并行代理会话。该功能以问卷筛选方式开放早期测试,目前仅支持Windows与Mac。",
+        "section": 2,
+        "outlet": "Roblox DevForum"
+      },
+      "members": [
+        {
+          "title": "Roblox 推出无界面「Headless Studio」模式,便于 AI 代理操作",
+          "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
+          "date": "2026-12-18",
+          "summary": "Roblox上线通过--headless启动参数运行的无窗口版Studio模式早期测试,使AI代理可在无需图形界面的情况下打开、编辑、试玩并保存地图,据称可降低内存与CPU占用并支持更多并行代理会话。该功能以问卷筛选方式开放早期测试,目前仅支持Windows与Mac。",
+          "section": 2,
+          "outlet": "Roblox DevForum"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "NVIDIA Isaac Sim 6.3.0 正式发布",
+        "url": "https://github.com/isaac-sim/IsaacSim/releases/tag/v6.3.0",
+        "date": "2026-12-18",
+        "summary": "NVIDIA于12月18日发布机器人仿真平台Isaac Sim 6.3.0正式版,将Kit SDK升级至110.4.2、omni.physics升级至110.4.8,新增支持闭环Kamino求解器的Newton物理引擎1.9版本,并扩展了NuRec与Cosmos工作流程指引,同时以「Isaac Capture」替代原有的「Isaac Teleop」功能。",
+        "section": 2,
+        "outlet": "NVIDIA(GitHub官方发布页)"
+      },
+      "members": [
+        {
+          "title": "NVIDIA Isaac Sim 6.3.0 正式发布",
+          "url": "https://github.com/isaac-sim/IsaacSim/releases/tag/v6.3.0",
+          "date": "2026-12-18",
+          "summary": "NVIDIA于12月18日发布机器人仿真平台Isaac Sim 6.3.0正式版,将Kit SDK升级至110.4.2、omni.physics升级至110.4.8,新增支持闭环Kamino求解器的Newton物理引擎1.9版本,并扩展了NuRec与Cosmos工作流程指引,同时以「Isaac Capture」替代原有的「Isaac Teleop」功能。",
+          "section": 2,
+          "outlet": "NVIDIA(GitHub官方发布页)"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "AI生成游戏《Aftershock》意外走红,25万玩家涌入体验可破坏城市",
+        "url": "https://tech.ifeng.com/c/8ysESuY01Wg",
+        "date": "2026-12-15",
+        "summary": "独立开发者Matt Shumer利用OpenAI新模型GPT-6.3 Astra辅助编程制作的浏览器游戏《Aftershock》意外走红,玩家可用火箭筒攻击并摧毁城市建筑。Shumer在12月13日发文称当日预计总游玩人次将达到约25万,游戏可在浏览器直接运行、无需下载。该游戏仍有不少功能存在明显瑕疵、尚未完成,Shumer承认早期测试已消耗数千亿Token,若按商业定价计算成本可达数百万美元。",
+        "section": 1,
+        "outlet": "凤凰科技(tech.ifeng.com)"
+      },
+      "members": [
+        {
+          "title": "AI生成游戏《Aftershock》意外走红,25万玩家涌入体验可破坏城市",
+          "url": "https://tech.ifeng.com/c/8ysESuY01Wg",
+          "date": "2026-12-15",
+          "summary": "独立开发者Matt Shumer利用OpenAI新模型GPT-6.3 Astra辅助编程制作的浏览器游戏《Aftershock》意外走红,玩家可用火箭筒攻击并摧毁城市建筑。Shumer在12月13日发文称当日预计总游玩人次将达到约25万,游戏可在浏览器直接运行、无需下载。该游戏仍有不少功能存在明显瑕疵、尚未完成,Shumer承认早期测试已消耗数千亿Token,若按商业定价计算成本可达数百万美元。",
+          "section": 1,
+          "outlet": "凤凰科技(tech.ifeng.com)"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

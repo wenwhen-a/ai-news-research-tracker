@@ -1,0 +1,368 @@
+{
+  "as_of": "2026-12-21",
+  "cutoff": "2026-12-20",
+  "window_days": 1,
+  "summary": {
+    "input_items": 14,
+    "denied_source": 0,
+    "in_window": 14,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 14,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 14,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 14,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "NC to acquire Scrambly for $126m to expand mobile casual business",
+        "url": "https://www.pocketgamer.biz/nc-to-acquire-scrambly-for-126m-to-expand-mobile-casual-business/",
+        "date": "2026-12-21",
+        "summary": "韩国NCSOFT旗下NC宣布将收购总部位于米兰的移动休闲奖励平台Scrambly 70%股权，交易金额约1.26亿美元，由其休闲游戏子公司VeroPlay推进，预计2027年1月完成交割。",
+        "section": 3,
+        "outlet": "PocketGamer.biz",
+        "single_source_unconfirmed": false
+      },
+      "members": [
+        {
+          "title": "NC to acquire Scrambly for $126m to expand mobile casual business",
+          "url": "https://www.pocketgamer.biz/nc-to-acquire-scrambly-for-126m-to-expand-mobile-casual-business/",
+          "date": "2026-12-21",
+          "summary": "韩国NCSOFT旗下NC宣布将收购总部位于米兰的移动休闲奖励平台Scrambly 70%股权，交易金额约1.26亿美元，由其休闲游戏子公司VeroPlay推进，预计2027年1月完成交割。",
+          "section": 3,
+          "outlet": "PocketGamer.biz",
+          "single_source_unconfirmed": false
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Roblox acquires Customuse and Flowstate to expand AI capabilities",
+        "url": "https://www.pocketgamer.biz/roblox-acquires-customuse-and-flowstate-to-expand-ai-capabilities/",
+        "date": "2026-12-21",
+        "summary": "Roblox收购3D内容生成工具Customuse及AI视频评估公司Flowstate的技术与团队，两家公司创始人将加入Roblox的Foundation AI团队，相关能力将逐步整合进Roblox Studio。",
+        "section": 3,
+        "outlet": "PocketGamer.biz",
+        "single_source_unconfirmed": false
+      },
+      "members": [
+        {
+          "title": "Roblox acquires Customuse and Flowstate to expand AI capabilities",
+          "url": "https://www.pocketgamer.biz/roblox-acquires-customuse-and-flowstate-to-expand-ai-capabilities/",
+          "date": "2026-12-21",
+          "summary": "Roblox收购3D内容生成工具Customuse及AI视频评估公司Flowstate的技术与团队，两家公司创始人将加入Roblox的Foundation AI团队，相关能力将逐步整合进Roblox Studio。",
+          "section": 3,
+          "outlet": "PocketGamer.biz",
+          "single_source_unconfirmed": false
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Zynga reveals 2026 player stats across its games",
+        "url": "https://www.pocketgamer.biz/zynga-reveals-2026-player-stats-across-its-games/",
+        "date": "2026-12-21",
+        "summary": "Zynga公布2026年度玩家数据，称《Toon Blast》玩家全年共通关128亿次，《Color Block Jam》玩家累计清除25.5亿次关卡。",
+        "section": 3,
+        "outlet": "PocketGamer.biz",
+        "single_source_unconfirmed": false
+      },
+      "members": [
+        {
+          "title": "Zynga reveals 2026 player stats across its games",
+          "url": "https://www.pocketgamer.biz/zynga-reveals-2026-player-stats-across-its-games/",
+          "date": "2026-12-21",
+          "summary": "Zynga公布2026年度玩家数据，称《Toon Blast》玩家全年共通关128亿次，《Color Block Jam》玩家累计清除25.5亿次关卡。",
+          "section": 3,
+          "outlet": "PocketGamer.biz",
+          "single_source_unconfirmed": false
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Sony doesn't have to pay back PlayStation customers for tariff refunds from the US government, judge rules",
+        "url": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
+        "date": "2026-12-21",
+        "summary": "一名美国法官裁定，索尼无需向此前因关税加价购买PlayStation产品的消费者退还其后续从美国政府获得的关税退款。",
+        "section": 3,
+        "outlet": "Video Games Chronicle",
+        "single_source_unconfirmed": false
+      },
+      "members": [
+        {
+          "title": "Sony doesn't have to pay back PlayStation customers for tariff refunds from the US government, judge rules",
+          "url": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
+          "date": "2026-12-21",
+          "summary": "一名美国法官裁定，索尼无需向此前因关税加价购买PlayStation产品的消费者退还其后续从美国政府获得的关税退款。",
+          "section": 3,
+          "outlet": "Video Games Chronicle",
+          "single_source_unconfirmed": false
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Cliff Bleszinski says the vast majority of devs he knows use AI but it's 'a scarlet letter' so nobody admits it",
+        "url": "https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/",
+        "date": "2026-12-21",
+        "summary": "《战争机器》设计师Cliff Bleszinski表示，他认识的绝大多数开发者都在使用AI，但由于担心被污名化，几乎没人愿意公开承认。",
+        "section": 3,
+        "outlet": "Video Games Chronicle",
+        "single_source_unconfirmed": false
+      },
+      "members": [
+        {
+          "title": "Cliff Bleszinski says the vast majority of devs he knows use AI but it's 'a scarlet letter' so nobody admits it",
+          "url": "https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/",
+          "date": "2026-12-21",
+          "summary": "《战争机器》设计师Cliff Bleszinski表示，他认识的绝大多数开发者都在使用AI，但由于担心被污名化，几乎没人愿意公开承认。",
+          "section": 3,
+          "outlet": "Video Games Chronicle",
+          "single_source_unconfirmed": false
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Physical Disc Sales Are Surging All Over Except For Gaming",
+        "url": "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422",
+        "date": "2026-12-20",
+        "summary": "据报道，尽管电影蓝光光盘销量近期有所回暖，游戏实体光盘销量仍在持续下滑，走势与其他娱乐媒介相反。",
+        "section": 3,
+        "outlet": "Kotaku",
+        "single_source_unconfirmed": true
+      },
+      "members": [
+        {
+          "title": "Physical Disc Sales Are Surging All Over Except For Gaming",
+          "url": "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422",
+          "date": "2026-12-20",
+          "summary": "据报道，尽管电影蓝光光盘销量近期有所回暖，游戏实体光盘销量仍在持续下滑，走势与其他娱乐媒介相反。",
+          "section": 3,
+          "outlet": "Kotaku",
+          "single_source_unconfirmed": true
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Cygames Have 'Absolutely No Intention Of Using AI' For Its Creative Works",
+        "url": "https://kotaku.com/cygames-have-absolutely-no-intention-of-using-ai-for-its-creative-works-2001011437",
+        "date": "2026-12-21",
+        "summary": "日本游戏厂商Cygames公开表示，公司完全不打算在角色设计等创意工作中使用AI技术。",
+        "section": 3,
+        "outlet": "Kotaku",
+        "single_source_unconfirmed": false
+      },
+      "members": [
+        {
+          "title": "Cygames Have 'Absolutely No Intention Of Using AI' For Its Creative Works",
+          "url": "https://kotaku.com/cygames-have-absolutely-no-intention-of-using-ai-for-its-creative-works-2001011437",
+          "date": "2026-12-21",
+          "summary": "日本游戏厂商Cygames公开表示，公司完全不打算在角色设计等创意工作中使用AI技术。",
+          "section": 3,
+          "outlet": "Kotaku",
+          "single_source_unconfirmed": false
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Gacha Spin-Off Destiny: Rising Will Officially Go Offline Less Than Three Years After Launching",
+        "url": "https://kotaku.com/gacha-spin-off-destiny-rising-will-officially-go-offline-less-than-three-years-after-launching-2001011651",
+        "date": "2026-12-21",
+        "summary": "手游《命运：崛起》（Destiny: Rising）官方宣布将停止运营，距其上线不到三年。",
+        "section": 3,
+        "outlet": "Kotaku",
+        "single_source_unconfirmed": false
+      },
+      "members": [
+        {
+          "title": "Gacha Spin-Off Destiny: Rising Will Officially Go Offline Less Than Three Years After Launching",
+          "url": "https://kotaku.com/gacha-spin-off-destiny-rising-will-officially-go-offline-less-than-three-years-after-launching-2001011651",
+          "date": "2026-12-21",
+          "summary": "手游《命运：崛起》（Destiny: Rising）官方宣布将停止运营，距其上线不到三年。",
+          "section": 3,
+          "outlet": "Kotaku",
+          "single_source_unconfirmed": false
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Indie dev 'will be thinking very hard about my future' after an AI slop clone of their racing game rattled them",
+        "url": "https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them/",
+        "date": "2026-12-21",
+        "summary": "据报道，一名独立开发者的赛车游戏被他人用AI生成技术快速仿制并上架，该事件让其对今后的创作方向感到担忧。",
+        "section": 3,
+        "outlet": "PC Gamer",
+        "single_source_unconfirmed": true
+      },
+      "members": [
+        {
+          "title": "Indie dev 'will be thinking very hard about my future' after an AI slop clone of their racing game rattled them",
+          "url": "https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them/",
+          "date": "2026-12-21",
+          "summary": "据报道，一名独立开发者的赛车游戏被他人用AI生成技术快速仿制并上架，该事件让其对今后的创作方向感到担忧。",
+          "section": 3,
+          "outlet": "PC Gamer",
+          "single_source_unconfirmed": true
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation has struggled to feel next-gen",
+        "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
+        "date": "2026-12-21",
+        "summary": "《生化奇兵》创作者肯·莱文表示，《GTA6》真正带来了次世代级体验，而本世代其他大多数作品未能做到这一点。",
+        "section": 3,
+        "outlet": "PC Gamer",
+        "single_source_unconfirmed": false
+      },
+      "members": [
+        {
+          "title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation has struggled to feel next-gen",
+          "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
+          "date": "2026-12-21",
+          "summary": "《生化奇兵》创作者肯·莱文表示，《GTA6》真正带来了次世代级体验，而本世代其他大多数作品未能做到这一点。",
+          "section": 3,
+          "outlet": "PC Gamer",
+          "single_source_unconfirmed": false
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Irish Game Makers Association elects Denman Rooke and Lorna McFall to its board",
+        "url": "https://www.pocketgamer.biz/imirt-elects-denman-rooke-and-lorna-mcfall-to-its-board/",
+        "date": "2026-12-21",
+        "summary": "爱尔兰游戏开发者协会Imirt宣布Denman Rooke和Lorna McFall当选为新一届理事会成员。",
+        "section": 3,
+        "outlet": "PocketGamer.biz",
+        "single_source_unconfirmed": false
+      },
+      "members": [
+        {
+          "title": "Irish Game Makers Association elects Denman Rooke and Lorna McFall to its board",
+          "url": "https://www.pocketgamer.biz/imirt-elects-denman-rooke-and-lorna-mcfall-to-its-board/",
+          "date": "2026-12-21",
+          "summary": "爱尔兰游戏开发者协会Imirt宣布Denman Rooke和Lorna McFall当选为新一届理事会成员。",
+          "section": 3,
+          "outlet": "PocketGamer.biz",
+          "single_source_unconfirmed": false
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "God Save Birmingham to be published by Devolver Digital",
+        "url": "https://www.gematsu.com/2026/12/god-save-birmingham-to-be-published-by-devolver-digital",
+        "date": "2026-12-21",
+        "summary": "独立游戏《God Save Birmingham》宣布将由Devolver Digital发行。",
+        "section": 3,
+        "outlet": "Gematsu",
+        "single_source_unconfirmed": false
+      },
+      "members": [
+        {
+          "title": "God Save Birmingham to be published by Devolver Digital",
+          "url": "https://www.gematsu.com/2026/12/god-save-birmingham-to-be-published-by-devolver-digital",
+          "date": "2026-12-21",
+          "summary": "独立游戏《God Save Birmingham》宣布将由Devolver Digital发行。",
+          "section": 3,
+          "outlet": "Gematsu",
+          "single_source_unconfirmed": false
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "ReStory now available for iOS, Android",
+        "url": "https://www.gematsu.com/2026/12/restory-now-available-for-ios-android",
+        "date": "2026-12-21",
+        "summary": "手游《ReStory》现已正式登陆iOS与Android平台。",
+        "section": 3,
+        "outlet": "Gematsu",
+        "single_source_unconfirmed": false
+      },
+      "members": [
+        {
+          "title": "ReStory now available for iOS, Android",
+          "url": "https://www.gematsu.com/2026/12/restory-now-available-for-ios-android",
+          "date": "2026-12-21",
+          "summary": "手游《ReStory》现已正式登陆iOS与Android平台。",
+          "section": 3,
+          "outlet": "Gematsu",
+          "single_source_unconfirmed": false
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Navinosuke: The Yo-kai Buster demo for PC launches January 7, 2027",
+        "url": "https://www.gematsu.com/2026/12/navinosuke-the-yo-kai-buster-demo-for-pc-launches-january-7-2027",
+        "date": "2026-12-21",
+        "summary": "游戏《Navinosuke: The Yo-kai Buster》PC试玩demo宣布将于2027年1月7日推出。",
+        "section": 3,
+        "outlet": "Gematsu",
+        "single_source_unconfirmed": false
+      },
+      "members": [
+        {
+          "title": "Navinosuke: The Yo-kai Buster demo for PC launches January 7, 2027",
+          "url": "https://www.gematsu.com/2026/12/navinosuke-the-yo-kai-buster-demo-for-pc-launches-january-7-2027",
+          "date": "2026-12-21",
+          "summary": "游戏《Navinosuke: The Yo-kai Buster》PC试玩demo宣布将于2027年1月7日推出。",
+          "section": 3,
+          "outlet": "Gematsu",
+          "single_source_unconfirmed": false
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

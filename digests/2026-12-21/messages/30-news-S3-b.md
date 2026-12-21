@@ -1,0 +1,5 @@
+- **《生化奇兵》创作者：《GTA6》真正带来了次世代体验**（2026-12-21）— 《生化奇兵》创作者肯·莱文表示，《GTA6》真正带来了次世代级体验，而本世代其他大多数作品未能做到这一点。<https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/>
+- **爱尔兰游戏开发者协会 Imirt 选出新任理事会成员**（2026-12-21）— 爱尔兰游戏开发者协会 Imirt 宣布 Denman Rooke 和 Lorna McFall 当选为新一届理事会成员。<https://www.pocketgamer.biz/imirt-elects-denman-rooke-and-lorna-mcfall-to-its-board/>
+- **独立游戏《God Save Birmingham》将由 Devolver Digital 发行**（2026-12-21）— 独立游戏《God Save Birmingham》宣布将由 Devolver Digital 发行。<https://www.gematsu.com/2026/12/god-save-birmingham-to-be-published-by-devolver-digital>
+- **手游《ReStory》正式登陆 iOS 与 Android**（2026-12-21）— 手游《ReStory》现已正式登陆 iOS 与 Android 平台。<https://www.gematsu.com/2026/12/restory-now-available-for-ios-android>
+- **《Navinosuke: The Yo-kai Buster》PC 试玩 Demo 定档 2027 年 1 月 7 日**（2026-12-21）— 游戏《Navinosuke: The Yo-kai Buster》PC 试玩 demo 宣布将于 2027 年 1 月 7 日推出。<https://www.gematsu.com/2026/12/navinosuke-the-yo-kai-buster-demo-for-pc-launches-january-7-2027>

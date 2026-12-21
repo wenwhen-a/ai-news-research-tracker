@@ -98,15 +98,19 @@
  "https://about.roblox.com/newsroom/2026/07/build-without-limits-on-roblox": {
   "name": "Roblox Build — mobile AI creation tab (public alpha, New Zealand)",
   "company": "Roblox",
-  "tier": "Public beta/preview (public alpha)",
+  "tier": "Public beta/preview (staged rollout; not stated as GA)",
   "first_seen": "2026-09-13",
   "release_date": "2026-07-28",
   "summary": "Roblox states a mobile-first creation tab inside the Roblox app that uses its AI tools, including Cube, which \"turns a prompt into game-ready objects, from simple props to vehicles that drive and weapons that shoot,\" and already-launched Procedural Models.",
-  "last_update": "2026-11-13",
+  "last_update": "2026-12-08",
   "updates": [
    {
     "date": "2026-11-13",
     "change": "Expanded from New Zealand-only alpha to eligible users in Canada; U.S. launch stated \"later this year,\" worldwide \"early next year\"; see https://about.roblox.com/newsroom/2026/11/building-the-next-era-of-creation-on-roblox"
+   },
+   {
+    "date": "2026-12-08",
+    "change": "Began rolling out to eligible U.S. players (per https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond), expanding beyond the prior public alpha; Roblox also replaced its single general-purpose Build AI agent with specialist agents (world generation, UI, logic, assets), cutting cost per prompt by about 90% (measured 2026-09-18 to 2026-12-07)."
    }
   ]
  },
@@ -152,10 +156,17 @@
  "https://www.happyoyster.cn": {
   "name": "HappyOyster 1.0 (快乐生蚝 1.0) — real-time interactive world model",
   "company": "Alibaba (ATH Innovation Business Group)",
-  "tier": "Public beta/preview",
+  "tier": "Public beta/preview (new version 1.5 announced; API/console surface for 1.5 not yet confirmed)",
   "first_seen": "2026-09-13",
   "release_date": "2026-06-17",
-  "summary": "The product site describes \"一款实时可交互的开放世界模型产品\" (a real-time interactive open-world model product) with a 执导 (Directing) mode to steer a continuously evolving world by text, voice or image, and a 漫游 (Wandering) mode for first-person exploration."
+  "summary": "The product site describes \"一款实时可交互的开放世界模型产品\" (a real-time interactive open-world model product) with a 执导 (Directing) mode to steer a continuously evolving world by text, voice or image, and a 漫游 (Wandering) mode for first-person exploration.",
+  "last_update": "2026-12-16",
+  "updates": [
+   {
+    "date": "2026-12-16",
+    "change": "Alibaba announced HappyOyster 1.5 (per https://www.alibabacloud.com/blog/alibaba-unveils-happyoyster-1-5-world-model-and-qwen-audio-3-1-live-voice-model_603892), adding real-time text-driven control to swap characters, choreograph actions or transform the environment mid-session; Alibaba also reports session length at full quality rose to 3+ minutes, a 50% increase over the prior version. No Model Studio API/console surface for 1.5 found as of 2026-12-21."
+   }
+  ]
  },
  "https://developer.nvidia.com/blog/build-on-device-ai-companions-with-the-nvidia-ace-game-agent-sdk-and-unreal-engine-5-plugins/": {
   "name": "NVIDIA ACE Game Agent SDK (beta) and ACE plugins for Unreal Engine 5",
@@ -1185,5 +1196,22 @@
   "first_seen": "2026-12-19",
   "release_date": "2026-12-18",
   "summary": "Roblox announced a headless (windowless) Studio mode launched via a --headless flag so AI agents can open/edit/playtest/save places without a viewport, reducing memory/CPU and allowing more parallel agent sessions; survey-gated Early Access Program, Windows/Mac only."
+ },
+ "https://github.com/isaac-sim/IsaacSim/releases/tag/v6.3.0": {
+  "name": "NVIDIA Isaac Sim 6.3.0 (General Availability)",
+  "company": "NVIDIA",
+  "tier": "GA",
+  "first_seen": "2026-12-21",
+  "release_date": "2026-12-18",
+  "summary": "NVIDIA shipped Isaac Sim 6.3.0 GA (tagged 2026-12-18), updating Kit SDK to 110.4.2 and omni.physics to 110.4.8, adding Newton physics engine 1.9 with a closed-loop Kamino solver, expanded NuRec/Cosmos workflow guidance, and replacing 'Isaac Teleop' with 'Isaac Capture'.",
+  "last_update": null
+ },
+ "https://about.roblox.com/newsroom/2026/12/inside-roblox-realitys-first-player-preview": {
+  "name": "Roblox Reality (hybrid Roblox Game Engine + Video World Model, first player preview)",
+  "company": "Roblox",
+  "tier": "Announced only",
+  "first_seen": "2026-12-21",
+  "release_date": "2026-12-16",
+  "summary": "Roblox previewed Roblox Reality, a hybrid of the Roblox Game Engine and a video world model for photorealistic live multiplayer games, gated to select Roblox Plus subscribers aged 13+ in select sessions as an experimental research preview."
  }
 }

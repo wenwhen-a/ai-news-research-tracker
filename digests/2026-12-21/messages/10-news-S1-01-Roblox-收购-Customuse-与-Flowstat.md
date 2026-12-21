@@ -1,0 +1,11 @@
+**[新闻 1] Roblox 收购 Customuse 与 Flowstate，扩展 AI 能力**
+- **日期：** 2026-12-18
+- **来源链接：** <https://about.roblox.com/newsroom/2026/12/roblox-expands-ai-capabilities-through-acquisition-of-customuse-and-flowstate>
+- **核心事实：**
+  - Roblox 宣布收购 Customuse（一个通过提示词生成与编辑 3D 内容的 AI 平台）以及视频 AI 公司 Flowstate 的技术与团队。
+  - Customuse 的智能体化资产创作工作流计划接入 Roblox Studio 与 Build；Flowstate 团队并入 Roblox 的 Foundation AI 部门，负责将其评估方法应用于 Roblox 的 3D 模型。
+  - Roblox 表示，其排名前 100 的游戏中，创作者已有逾 80% 在使用 AI 工具。
+- **背景与起因：**
+  - Roblox 正在扩大其 AI 能力版图，以支持创作者更快生成与评估 3D 内容和游戏资产，契合平台"创作者 + AI 工具"的整体战略方向。
+- **结果与进展：**
+  - 两家被收购公司的技术与团队已正式并入 Roblox，相关能力将逐步整合进 Roblox Studio 与 Build，官方未公布具体上线时间表。

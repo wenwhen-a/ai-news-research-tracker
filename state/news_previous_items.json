@@ -1,54 +1,5 @@
 [
  {
-  "title": "Epic Games在《堡垒之夜》UEFN v44.00中上线AI生成工具\"Unreal Canvas\"，可一键生成可玩角色",
-  "url": "https://dev.epicgames.com/documentation/en-us/fortnite/44-00-fortnite-ecosystem-updates-and-release-notes",
-  "date": "2026-12-05",
-  "section": 1,
-  "posted": "2026-12-06"
- },
- {
-  "title": "腾讯游戏公共技术线亮相SIGGRAPH Asia 2026：发布AI原生3DGS游戏引擎MagicLomix",
-  "url": "https://news.bjd.com.cn/2026/12/04/12054761.shtml",
-  "date": "2026-12-04",
-  "section": 1,
-  "posted": "2026-12-06"
- },
- {
-  "title": "《PUBG》创作者工作室PlayerUnknown Productions确认已破产，机器学习\"地球级\"世界生成项目夭折",
-  "url": "https://kotaku.com/pubg-creators-independent-studio-has-filed-for-bankruptcy-2001003374",
-  "date": "2026-12-03",
-  "section": 2,
-  "posted": "2026-12-06"
- },
- {
-  "title": "更新】NVIDIA公布《流放之路2》12月11日正式版上线日期，新增多款游戏DLSS支持",
-  "url": "https://www.nvidia.com/en-us/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/",
-  "date": "2026-12-03",
-  "section": 2,
-  "posted": "2026-12-06"
- },
- {
-  "title": "中国新兴职业观察：\"AI陪伴游戏制作人\"浮现，预计2028年中国AI情感陪伴市场将超595亿元",
-  "url": "https://www.chinanews.com/sh/2026/12-02/10741420.shtml",
-  "date": "2026-12-02",
-  "section": 2,
-  "posted": "2026-12-06"
- },
- {
-  "title": "《桌面模拟器》开发商回应\"AI开发\"质疑：2.0版本\"零AI资产\"",
-  "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
-  "date": "2026-12-06",
-  "section": 2,
-  "posted": "2026-12-06"
- },
- {
-  "title": "Sensor Tower：2026年11月全球手游玩家消费约60亿美元，环比下降3.8%",
-  "url": "https://sensortower.com/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-november-2026",
-  "date": "2026-12-05",
-  "section": 3,
-  "posted": "2026-12-06"
- },
- {
   "title": "更新】AMD Research公布GenSS生成式超采样技术，用于实时路径追踪",
   "url": "https://gpuopen.com/learn/genss-generative-supersampling-research/",
   "date": "2026-12-04",
@@ -1762,5 +1713,222 @@
   "date": "2026-12-19",
   "section": 3,
   "posted": "2026-12-20"
+ },
+ {
+  "title": "Roblox 收购 Customuse 与 Flowstate，扩展 AI 能力",
+  "url": "https://about.roblox.com/newsroom/2026/12/roblox-expands-ai-capabilities-through-acquisition-of-customuse-and-flowstate",
+  "date": "2026-12-18",
+  "section": 1,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "Roblox 公布 AI 代码审查系统：每周处理 3 万次代码变更",
+  "url": "https://about.roblox.com/newsroom/2026/12/how-roblox-uses-ai-to-review-30000-code-changes-a-week",
+  "date": "2026-12-14",
+  "section": 1,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "Kotaku 年度盘点：2026 年 Steam 逾三分之一新游戏披露使用 AI，Next Fest 因此取消",
+  "url": "https://kotaku.com/the-state-of-steam-in-2026-2001010055",
+  "date": "2026-12-18",
+  "section": 1,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "字节跳动 Seed3D 3.0 正式发布，支持 4K 几何精度与 PBR 材质输出",
+  "url": "https://seed.bytedance.com/zh/blog/细节更清晰-生成更可控-seed3d-3-0-正式发布",
+  "date": "2026-12-14",
+  "section": 1,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "GPT-6.3 Astra 冲击游戏制作成本，心动公司股价单日大涨 17.18%",
+  "url": "https://news.10jqka.com.cn/20261215/c682878576.shtml",
+  "date": "2026-12-15",
+  "section": 1,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "AI 生成游戏《Aftershock》意外走红，开发者称单日预计 25 万人次游玩",
+  "url": "https://tech.ifeng.com/c/8ysESuY01Wg",
+  "date": "2026-12-15",
+  "section": 1,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "说明】本节按规则需至少 20 条。经过对西方与中文游戏行业媒体、各公司官方渠道的多轮检索与逐条核实后，本次仅确认 13 条符合\"games + AI\"交叉且在过去 7 天内的合格简讯，现全部列出，不作填充。",
+  "url": "https://kotaku.com/tim-sweeney-digs-himself-a-deeper-hole-attempting-to-explain-a-hypocritical-stance-on-ai-2001011653",
+  "date": "2026-12-21",
+  "section": 2,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "PS1 经典游戏未经公告上架 Steam 且未署名原开发商，引发\"AI 仿制\"质疑",
+  "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+  "date": "2026-12-21",
+  "section": 2,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "Cygames 股东大会表态：目前\"完全无意\"在创意工作中使用 AI",
+  "url": "https://kotaku.com/cygames-have-absolutely-no-intention-of-using-ai-for-its-creative-works-2001011437",
+  "date": "2026-12-21",
+  "section": 2,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "字节跳动大模型业务 ARR 突破 500 亿元，火山引擎 FORCE 大会同步发布 Seedance 2.6 等多款新模型",
+  "url": "https://www.donews.com/news/detail/1/6801552.html",
+  "date": "2026-12-16",
+  "section": 2,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "字节跳动发布 Seedance 2.6 视频生成模型，主打视频编辑与镜头延展能力",
+  "url": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/",
+  "date": "2026-12-16",
+  "section": 2,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "腾讯互娱（IEG）国内发行线重组：撤销 V7 部门，V6 明确探索「AI 创新发行」",
+  "url": "https://cj.sina.com.cn/articles/view/1750070171/684ff39b02001jbo6",
+  "date": "2026-12-15",
+  "section": 2,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "米哈游完成自研大模型「无用」官网工信部备案",
+  "url": "https://technode.com/2026/12/18/genshin-impact-developer-mihoyo-registers-website-for-in-house-ai-model-wuyong/",
+  "date": "2026-12-18",
+  "section": 2,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "AI 互动内容公司清智创游寻求天使轮融资，此前已获水木创投种子轮投资",
+  "url": "https://eu.36kr.com/zh/p/4116033336133125",
+  "date": "2026-12-17",
+  "section": 2,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "Roblox Studio 推出全新版 OBJ 导出工具（Studio Beta）",
+  "url": "https://devforum.roblox.com/t/studio-beta-export-large-scenes-to-obj-with-the-revamped-exporter/5033771",
+  "date": "2026-12-15",
+  "section": 2,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "阿里云百炼模型广场上线 PixVerse V7 视频生成模型",
+  "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+  "date": "2026-12-15",
+  "section": 2,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "Roblox 推出重建版 NPC 寻路系统「Improved Navigation」早期测试",
+  "url": "https://devforum.roblox.com/t/early-access-improved-navigation-better-pathfinding-for-npcs-of-every-size/5035446",
+  "date": "2026-12-16",
+  "section": 2,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "Roblox 推出无界面「Headless Studio」模式，便于 AI 代理操作",
+  "url": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
+  "date": "2026-12-18",
+  "section": 2,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "NVIDIA Isaac Sim 6.3.0 正式发布",
+  "url": "https://github.com/isaac-sim/IsaacSim/releases/tag/v6.3.0",
+  "date": "2026-12-18",
+  "section": 2,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "NC（NCSOFT）将收购 Scrambly，交易额 1.26 亿美元，扩张移动休闲业务",
+  "url": "https://www.pocketgamer.biz/nc-to-acquire-scrambly-for-126m-to-expand-mobile-casual-business/",
+  "date": "2026-12-21",
+  "section": 3,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "Zynga 公布 2026 年度玩家数据",
+  "url": "https://www.pocketgamer.biz/zynga-reveals-2026-player-stats-across-its-games/",
+  "date": "2026-12-21",
+  "section": 3,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "法官裁定索尼无需向 PlayStation 消费者退还美国政府关税退款",
+  "url": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
+  "date": "2026-12-21",
+  "section": 3,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "《战争机器》设计师 Cliff Bleszinski：多数同行都在用 AI，但怕被\"贴标签\"不敢承认",
+  "url": "https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/",
+  "date": "2026-12-21",
+  "section": 3,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "据报道，游戏实体光盘销量持续下滑，与其他娱乐媒介走势相反",
+  "url": "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422",
+  "date": "2026-12-20",
+  "section": 3,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "卡牌手游《命运：崛起》官宣下线，距上线不足三年",
+  "url": "https://kotaku.com/gacha-spin-off-destiny-rising-will-officially-go-offline-less-than-three-years-after-launching-2001011651",
+  "date": "2026-12-21",
+  "section": 3,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "据报道，独立开发者赛车游戏遭\"AI 仿制\"快速上架，对创作前景感到担忧",
+  "url": "https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them/",
+  "date": "2026-12-21",
+  "section": 3,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "《生化奇兵》创作者：《GTA6》真正带来了次世代体验",
+  "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
+  "date": "2026-12-21",
+  "section": 3,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "爱尔兰游戏开发者协会 Imirt 选出新任理事会成员",
+  "url": "https://www.pocketgamer.biz/imirt-elects-denman-rooke-and-lorna-mcfall-to-its-board/",
+  "date": "2026-12-21",
+  "section": 3,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "独立游戏《God Save Birmingham》将由 Devolver Digital 发行",
+  "url": "https://www.gematsu.com/2026/12/god-save-birmingham-to-be-published-by-devolver-digital",
+  "date": "2026-12-21",
+  "section": 3,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "手游《ReStory》正式登陆 iOS 与 Android",
+  "url": "https://www.gematsu.com/2026/12/restory-now-available-for-ios-android",
+  "date": "2026-12-21",
+  "section": 3,
+  "posted": "2026-12-21"
+ },
+ {
+  "title": "《Navinosuke: The Yo-kai Buster》PC 试玩 Demo 定档 2027 年 1 月 7 日",
+  "url": "https://www.gematsu.com/2026/12/navinosuke-the-yo-kai-buster-demo-for-pc-launches-january-7-2027",
+  "date": "2026-12-21",
+  "section": 3,
+  "posted": "2026-12-21"
  }
 ]
