@@ -36146,5 +36146,328 @@
   "first_seen": "2026-12-21",
   "submitted": "2026-12-09",
   "title": "PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning"
+ },
+ "2612.35528": {
+  "status": "near-miss",
+  "first_seen": "2026-12-22",
+  "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation"
+ },
+ "2612.35514": {
+  "status": "near-miss",
+  "first_seen": "2026-12-22",
+  "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots"
+ },
+ "2612.35454": {
+  "status": "near-miss",
+  "first_seen": "2026-12-22",
+  "title": "Martel: A Persistent 3D World Generator"
+ },
+ "2612.35449": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation"
+ },
+ "2612.35444": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning"
+ },
+ "2612.35354": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation"
+ },
+ "2612.35332": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Language-Reasoning JEPA: A Latent World Model for Planning over Language"
+ },
+ "2612.35304": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Do World Models Simulate Time Internally?"
+ },
+ "2612.35269": {
+  "status": "near-miss",
+  "first_seen": "2026-12-22",
+  "title": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models"
+ },
+ "2612.35256": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering"
+ },
+ "2612.35238": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery"
+ },
+ "2612.35237": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models"
+ },
+ "2612.35226": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models"
+ },
+ "2612.35193": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision"
+ },
+ "2612.35153": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation"
+ },
+ "2612.35134": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Vision-Aided IMU Calibrator: Robust On-body IMU Calibration from a Single Video"
+ },
+ "2612.35022": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "MindShape: Superquadric-Constrained High-Fidelity 3D Reconstruction from fMRI"
+ },
+ "2612.34860": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Temporal alignment of Moticon OpenGo sensor insole data in public human motion datasets"
+ },
+ "2612.34760": {
+  "status": "near-miss",
+  "first_seen": "2026-12-22",
+  "title": "Formal Theorem Proving with Lean World Models"
+ },
+ "2612.34746": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Third-Person Imitation without Paired Data via Grounded Subtasks and a Stage-Level World Model"
+ },
+ "2612.34715": {
+  "status": "near-miss",
+  "first_seen": "2026-12-22",
+  "title": "Do World Models Help Vision Language Models Anticipate Driving Risks"
+ },
+ "2612.34654": {
+  "status": "near-miss",
+  "first_seen": "2026-12-22",
+  "title": "Attention Meets Artifacts: Bi-level Temporal Re-Alignment for AIGV Detection"
+ },
+ "2612.34555": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation"
+ },
+ "2612.34419": {
+  "status": "near-miss",
+  "first_seen": "2026-12-22",
+  "title": "Sparse Hotspot Readouts for Early Seed Triage in Text-to-Video Diffusion"
+ },
+ "2612.34388": {
+  "status": "near-miss",
+  "first_seen": "2026-12-22",
+  "title": "Bidirectional Latent World Models"
+ },
+ "2612.34362": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Moonwalk: Recursive Backward Suffix Grafting in a Frozen Visual World Model"
+ },
+ "2612.34292": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM"
+ },
+ "2612.34255": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers"
+ },
+ "2612.34237": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction"
+ },
+ "2612.34196": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "DemoChain: Decoupled Motion-Chain for Multi-Action Video Generation"
+ },
+ "2612.34071": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation"
+ },
+ "2612.33991": {
+  "status": "qualified",
+  "first_seen": "2026-12-22",
+  "title": "Interpretable Dynamics for Physics-Aware Character Animation",
+  "submitted": "2026-12-16",
+  "affiliation": "Autodesk Research, Montreal — Bruno Roy",
+  "url": "https://arxiv.org/abs/2612.33991",
+  "summary": "The paper proposes a physics-based video model that recovers an interpretable representation of physical state, contact constraints, and reaction forces from video generated by a pretrained conditional video model given pose and text input."
+ },
+ "2612.33904": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian"
+ },
+ "2612.33850": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Learning Hip Moments for Exoskeletons from Simulated Muscle Forces"
+ },
+ "2612.33823": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Agentic MLLM-Centric Video Generation Operating System (Agentic Video OS): Unified Cognitive Orchestration, Composite Hidden State Trajectories, and Decoupled Projection Rendering"
+ },
+ "2612.33755": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "WalkHazard: A Benchmark for Sidewalk Hazard Reconstruction from Consumer Phone Captures"
+ },
+ "2612.33696": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera"
+ },
+ "2612.33548": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "CineDirector: Grounding Narrative Progression in Observation for Multi-Shot Video Generation"
+ },
+ "2612.33497": {
+  "status": "near-miss",
+  "first_seen": "2026-12-22",
+  "title": "PF-MPPI: A Sampling-Based Framework for Obstacle-Aware Target-Tracking in Cluttered Environments"
+ },
+ "2612.33372": {
+  "status": "qualified",
+  "first_seen": "2026-12-22",
+  "title": "FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks",
+  "submitted": "2026-12-20",
+  "affiliation": "Alibaba Group (Alibaba Token Hub) — Jiawen Qian, Chunjiang Ge, Yuchong Sun, Xuhong Huang, Hang Zhang, Shuai Bai, Que Shen",
+  "url": "https://arxiv.org/abs/2612.33372",
+  "summary": "The paper introduces FrontierAnimation, a benchmark of 115 two- and three-dimensional animation tasks spanning 14 domains, four rendering stacks, and three instruction levels, built to test coding agents that iteratively write code, render output, and inspect results."
+ },
+ "2612.33360": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "OmniCone: Beyond Dense Depth with Compact Panoramic Geometry for Lightweight Omnidirectional Autonomous Flight"
+ },
+ "2612.32980": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "RadarAgent: Agentic Tool Utilization for Radar-to-Language Understanding"
+ },
+ "2612.32905": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Mind the Space: Benchmarking Spatial State Evolution in Video World Models"
+ },
+ "2612.32888": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Code2Anything: Agent Harness and World Model Co-Evolution"
+ },
+ "2612.32781": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "ChangeJEPA: Learning and Planning in the Space of Changes"
+ },
+ "2612.32770": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "WhereNext: A Benchmark for Question-Guided 6-DoF Viewpoint Prediction"
+ },
+ "2612.32755": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "How World Models Misjudge Actions: A Case Study of LeWM"
+ },
+ "2612.32619": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "SlotWorld: A Fast Object-Centric World Model for Robot Learning"
+ },
+ "2612.32502": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Caladan: Multimodal 3D World Generation"
+ },
+ "2612.32314": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "A Place to Think: The Reasoning Workspace of Video Generators"
+ },
+ "2612.32297": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Tactile World Models for Robotic Grasping and Manipulation"
+ },
+ "2612.32280": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning"
+ },
+ "2612.32233": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Embodied Visuo-Tactile Intelligence in Robotics: From Predictive Perception and Active Learning to Robust Grasping and Manipulation"
+ },
+ "2612.32223": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Act by Drawing: Robot Actions as Pixels for World Action Models"
+ },
+ "2612.32134": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors"
+ },
+ "2612.31969": {
+  "status": "near-miss",
+  "first_seen": "2026-12-22",
+  "title": "I Feel How You See: A Dynamics Model for Predicting Forces and Kinematics for High-Touch Robotic Manipulation"
+ },
+ "2612.31964": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Demystifying Cross-Domain Policy Adaptation with World Models"
+ },
+ "2612.31771": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "CadenceKV: Efficient Long-Horizon Robotic World Modeling via Predictive KV Cache Offloading"
+ },
+ "2612.31736": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Canonical Observation Pretraining for Visuomotor Control"
+ },
+ "2612.31674": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Learning Action-Conditioned World Model through Point Trajectory Forecasting"
+ },
+ "2612.31641": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Planning with Value-Aware Learned Goals for Hierarchical Reinforcement Learning"
+ },
+ "2612.31482": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "Video KV Cache Compression via Coverage-Aware Selection"
+ },
+ "2612.28765": {
+  "status": "screened-out",
+  "first_seen": "2026-12-22",
+  "title": "MosaicPFN: Behavioral Operator Tables for Agent World Modeling"
  }
 }

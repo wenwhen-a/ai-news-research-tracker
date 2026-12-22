@@ -1,0 +1,16 @@
+**[新闻 2] Unity 发布 Unity Pipeline，让 AI 智能体无需打开编辑器即可操作游戏项目**
+- **日期：** 2026-12-17
+- **来源链接：** <https://unity.com/blog/unity-pipeline-meet-you-where-you-work>（另见 <https://www.gamebusiness.jp/article/2026/12/18/29218.html>）
+- **核心事实：**
+  - Unity 于 2026 年 12 月 17 日发布官方博客，推出 Unity Pipeline——一套 API 和工具，使开发者及其 AI 智能体无需打开 Unity 编辑器即可访问项目和编辑器功能。
+  - AI 智能体可通过 Unity Pipeline 校验资产、修复问题、保存版本并触发构建；该功能可直接对接开发者现有的 GitHub 或 Unity Version Control 仓库，无需迁移项目。
+  - 非程序员团队成员（如制作人、美术师、外部协作者）可在浏览器中查看 AI 智能体的工作成果，并针对游戏或资产的具体部分留言反馈，无需安装编辑器；开发者可自行设定每位协作者能看到和修改的范围。
+  - Unity Pipeline 目前为免费、限量申请制的封闭测试（第一阶段名额有限，需在 unity.com/features/unity-production-pipeline 申请），计划于 2027 年正式公开发布；该功能构建在已全面开放（GA）的 Unity CLI 之上。
+  - Unity 同时为 Claude Code、OpenAI Codex、Grok Build 和 Google Antigravity 四款 AI 编码智能体提供官方插件，为其提供遵循 Unity 最佳实践的开发技能，相关改动由 Unity Pipeline 负责校验、提交审核并构建。
+  - Unity CLI 还对接 Unity Asset Store 及 60 余款 AI 资产生成工具，可生成精灵图、3D 模型与音效，并支持背景移除、图像放大等编辑；新上线的 Asset Library 插件（公开测试阶段）允许只下载美术资源包中的单个资源（如从 650MB 的中世纪道具包或 2GB 的环境包中仅取所需部分），无需下载整包。
+- **背景与起因：**
+  - Unity 此前已为主流 AI 编码智能体推出官方插件（如 9 月上线的 Claude Code 插件），并于 Unite Seoul 大会发布了可供 AI 智能体通过命令行操控编辑器的 Unity CLI；Unity Pipeline 是在此基础上，将 AI 智能体工作流从单人开发扩展至整个制作团队的下一步。
+  - 游戏引擎厂商正加速布局 AI 智能体生态竞争（如 Epic 为虚幻引擎 6 集成 Claude、Codex 等 AI 编程代理），Unity 此次升级被视为对这一趋势的进一步回应。
+- **结果与进展：**
+  - 日本媒体 GameBusiness.jp 于 12 月 18 日报道了该功能，将其定位为 Unity CLI 及各 AI 智能体插件之后的新阶段工具。
+  - 截至发稿，Unity Pipeline 仍为申请制封闭测试，尚未公开发布，正式版计划于 2027 年推出。

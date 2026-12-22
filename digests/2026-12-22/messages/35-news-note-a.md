@@ -1,0 +1,2 @@
+**新闻备注**
+- 说明】本节按规则需至少 20 条。经过对西方与中文游戏行业媒体（PocketGamer.biz、Kotaku、GamesIndustry.biz、Eurogamer、IGN、GameDeveloper 等）、各公司官方渠道以及中文游戏产业年会/公益盛典相关报道的多轮检索与逐条核实后，本次仅确认 8 条符合"游戏+AI 交叉"且在过去 7 天内、未与此前报道重复的简讯——本周西方与中文主流 games+AI 重大事件（Epic/Sweeney 系列争议的主干部分、Paradox AI 披露新规、Roblox AI 代码审查、腾讯混元/字节 Seed/阿里云/快手可灵系列发布、游戏产业年会其他分论坛等）均已在 2026-12-13 至 2026-12-21 的历次简报中覆盖，为避免重复未再计入本节。部分检索结果（GamesIndustry.biz、Eurogamer、IGN、Rock Paper Shotgun、Polygon、The Verge、GamesBeat 等站点）在本次检索中返回访问错误，未能直接核实，可能导致遗漏。

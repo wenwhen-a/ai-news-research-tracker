@@ -1,0 +1,16 @@
+**[新闻 1] OpenAI 推出"Voyager"早期访问项目，开放 GPT-Ada 模型供部分游戏工作室试用**
+- **日期：** 2026-12-22
+- **来源链接：** <https://openai.com/index/voyager/>（另见 <https://pocketgamer.biz/openai-touts-game-making-tools-as-it-opens-access-to-voyager-programme-for-select-studios/>）
+- **核心事实：**
+  - OpenAI 于 2026 年 12 月 22 日宣布推出"Voyager"项目，向部分企业与研究机构开放其新兴 AI 能力的早期试用权限，首个可通过该项目获取的模型为 GPT-Ada。
+  - OpenAI 称 GPT-Ada 可搭建"完全可编辑的 3D 世界"，能承担大量技术性工作，同时让美术人员保留对场景观感、动作与声音的控制权。
+  - OpenAI 团队与动画电影项目 CRITTERZ（出自 Native Foreign 与 Amersia）的团队合作，在两周内将 CRITTERZ Island 改编为可玩的虚幻引擎游戏：GPT-Ada 依据素材与概念图重建了主角及其所在岛屿，并生成了电影中未出现的动画场景；团队在拿到地图与任务细节后一小时内即玩到一个任务，游戏文件约 1.8GB。
+  - 另一演示作品《Bite Size Town》完全从零开始、在虚幻引擎 5.9 中搭建，由 Epic Games 专家协助完成；游戏中约有 600 个物体，各自拥有独立破碎效果，一只会碎成 53 片的木鸭从制作到动画耗时 4 小时，OpenAI 称人工制作通常需要数天。
+  - 两款基于 GPT-Ada 的演示游戏均以研究预览版形式面向 Mac 和 Windows 免费提供，企业可通过表单登记申请在 Codex 中试用相关模型；OpenAI 未点名具体参与的游戏工作室。
+  - OpenAI 在页面中援引 Epic Games 首席运营官的表态："游戏开发将再也不会相同"。
+- **背景与起因：**
+  - 此举是 OpenAI 继此前推出 GPT-6 Astra 等模型支持游戏原型开发后，进一步将 AI 游戏制作能力产品化、并以早期访问项目形式向游戏行业合作伙伴开放的最新动作。
+  - 这一发布正值 12 月中旬 Epic Games 高管围绕"AI 可在数月内做出 GTA6 级游戏"言论引发行业强烈争议之后，Epic COO 的引用进一步呼应了该争议。
+- **结果与进展：**
+  - 两款基于 GPT-Ada 的演示游戏（CRITTERZ 改编游戏与《Bite Size Town》）已可免费下载试玩。
+  - OpenAI 开始通过 Voyager 项目的申请表收集企业试用意向，尚未公布具体合作工作室名单或商用计划。

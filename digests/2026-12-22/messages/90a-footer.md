@@ -1,0 +1,4 @@
+**Announced only (not yet usable)**
+- Seedance 2.6 / Seedance 2.6 Flash (video generation, flagship + Flash tiers) · ByteDance · 2026-12-16 · unveiled at Volcano Engine FORCE conference (Shanghai); trade press (新华网 <https://www.xinhuanet.com/tech/20261216/7e9247ce38114fc1bdc0d2569e20eefe/c.html>, TechNode <https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/>) reports API access described as "coming soon" / not yet open as of this check; no ByteDance primary blog post found confirming availability — not yet usable by a developer today.
+- Seed-World 1.0 (world model, preview) · ByteDance · 2026-12-16 · same FORCE conference; reported as a preview-only reveal (豆包世界模型 Seed-World 1.0预览发布), no product surface found.
+Excluded on review: 11 paper near-misses and product near-misses — details in the repository digest, not posted here.

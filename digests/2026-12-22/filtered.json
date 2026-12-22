@@ -1,0 +1,618 @@
+{
+  "as_of": "2026-12-22",
+  "cutoff": "2026-12-15",
+  "window_days": 7,
+  "summary": {
+    "input_items": 16,
+    "denied_source": 0,
+    "in_window": 16,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 16,
+    "duplicate_clusters": 0,
+    "section1_count": 8,
+    "section2_count": 8,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": true,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 14,
+    "previously_covered_count": 2
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Unity发布Unity Pipeline，让AI智能体无需打开编辑器即可操作游戏项目",
+        "url": "https://unity.com/blog/unity-pipeline-meet-you-where-you-work",
+        "secondary_url": "https://www.gamebusiness.jp/article/2026/12/18/29218.html",
+        "date": "2026-12-17",
+        "section": 1,
+        "summary": "Unity推出Unity Pipeline，AI智能体无需打开编辑器即可校验资产、修复问题、保存版本并触发构建，目前封闭测试，2027年正式开放。",
+        "facts": {
+          "core": [
+            "Unity于2026年12月17日发布官方博客，推出Unity Pipeline——一套API和工具，使开发者及其AI智能体无需打开Unity编辑器即可访问项目和编辑器功能。",
+            "AI智能体可通过Unity Pipeline校验资产、修复问题、保存版本并触发构建；该功能可直接对接开发者现有的GitHub或Unity Version Control仓库，无需迁移项目。",
+            "非程序员团队成员（如制作人、美术师、外部协作者）可在浏览器中查看AI智能体的工作成果，并针对游戏或资产的具体部分留言反馈，无需安装编辑器；开发者可自行设定每位协作者能看到和修改的范围。",
+            "Unity Pipeline目前为免费、限量申请制的封闭测试（第一阶段名额有限，需在unity.com/features/unity-production-pipeline申请），计划于2027年正式公开发布；该功能构建在已全面开放（GA）的Unity CLI之上。",
+            "Unity同时为Claude Code、OpenAI Codex、Grok Build和Google Antigravity四款AI编码智能体提供官方插件，为其提供遵循Unity最佳实践的开发技能，相关改动由Unity Pipeline负责校验、提交审核并构建。",
+            "Unity CLI还对接Unity Asset Store及60余款AI资产生成工具，可生成精灵图、3D模型与音效，并支持背景移除、图像放大等编辑；新上线的Asset Library插件（公开测试阶段）允许只下载美术资源包中的单个资源（如从650MB的中世纪道具包或2GB的环境包中仅取所需部分），无需下载整包。"
+          ],
+          "background": [
+            "Unity此前已为主流AI编码智能体推出官方插件（如9月上线的Claude Code插件），并于Unite Seoul大会发布了可供AI智能体通过命令行操控编辑器的Unity CLI；Unity Pipeline是在此基础上，将AI智能体工作流从单人开发扩展至整个制作团队的下一步。",
+            "游戏引擎厂商正加速布局AI智能体生态竞争（如Epic为虚幻引擎6集成Claude、Codex等AI编程代理），Unity此次升级被视为对这一趋势的进一步回应。"
+          ],
+          "results": [
+            "日本媒体GameBusiness.jp于12月18日报道了该功能，将其定位为Unity CLI及各AI智能体插件之后的新阶段工具。",
+            "截至发稿，Unity Pipeline仍为申请制封闭测试，尚未公开发布，正式版计划于2027年推出。"
+          ]
+        }
+      },
+      "members": [
+        {
+          "title": "Unity发布Unity Pipeline，让AI智能体无需打开编辑器即可操作游戏项目",
+          "url": "https://unity.com/blog/unity-pipeline-meet-you-where-you-work",
+          "secondary_url": "https://www.gamebusiness.jp/article/2026/12/18/29218.html",
+          "date": "2026-12-17",
+          "section": 1,
+          "summary": "Unity推出Unity Pipeline，AI智能体无需打开编辑器即可校验资产、修复问题、保存版本并触发构建，目前封闭测试，2027年正式开放。",
+          "facts": {
+            "core": [
+              "Unity于2026年12月17日发布官方博客，推出Unity Pipeline——一套API和工具，使开发者及其AI智能体无需打开Unity编辑器即可访问项目和编辑器功能。",
+              "AI智能体可通过Unity Pipeline校验资产、修复问题、保存版本并触发构建；该功能可直接对接开发者现有的GitHub或Unity Version Control仓库，无需迁移项目。",
+              "非程序员团队成员（如制作人、美术师、外部协作者）可在浏览器中查看AI智能体的工作成果，并针对游戏或资产的具体部分留言反馈，无需安装编辑器；开发者可自行设定每位协作者能看到和修改的范围。",
+              "Unity Pipeline目前为免费、限量申请制的封闭测试（第一阶段名额有限，需在unity.com/features/unity-production-pipeline申请），计划于2027年正式公开发布；该功能构建在已全面开放（GA）的Unity CLI之上。",
+              "Unity同时为Claude Code、OpenAI Codex、Grok Build和Google Antigravity四款AI编码智能体提供官方插件，为其提供遵循Unity最佳实践的开发技能，相关改动由Unity Pipeline负责校验、提交审核并构建。",
+              "Unity CLI还对接Unity Asset Store及60余款AI资产生成工具，可生成精灵图、3D模型与音效，并支持背景移除、图像放大等编辑；新上线的Asset Library插件（公开测试阶段）允许只下载美术资源包中的单个资源（如从650MB的中世纪道具包或2GB的环境包中仅取所需部分），无需下载整包。"
+            ],
+            "background": [
+              "Unity此前已为主流AI编码智能体推出官方插件（如9月上线的Claude Code插件），并于Unite Seoul大会发布了可供AI智能体通过命令行操控编辑器的Unity CLI；Unity Pipeline是在此基础上，将AI智能体工作流从单人开发扩展至整个制作团队的下一步。",
+              "游戏引擎厂商正加速布局AI智能体生态竞争（如Epic为虚幻引擎6集成Claude、Codex等AI编程代理），Unity此次升级被视为对这一趋势的进一步回应。"
+            ],
+            "results": [
+              "日本媒体GameBusiness.jp于12月18日报道了该功能，将其定位为Unity CLI及各AI智能体插件之后的新阶段工具。",
+              "截至发稿，Unity Pipeline仍为申请制封闭测试，尚未公开发布，正式版计划于2027年推出。"
+            ]
+          }
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "OpenAI推出\"Voyager\"早期访问项目，开放GPT-Ada模型供部分游戏工作室试用",
+        "url": "https://openai.com/index/voyager/",
+        "secondary_url": "https://pocketgamer.biz/openai-touts-game-making-tools-as-it-opens-access-to-voyager-programme-for-select-studios/",
+        "date": "2026-12-22",
+        "section": 1,
+        "summary": "OpenAI推出Voyager项目，向部分公司开放GPT-Ada模型早期使用权，该模型能搭建\"完全可编辑的3D世界\"，已用于两周内打造两款游戏Demo，Epic Games COO称\"游戏开发将再也不会相同\"。",
+        "facts": {
+          "core": [
+            "OpenAI于2026年12月22日宣布推出\"Voyager\"项目，向部分企业与研究机构开放其新兴AI能力的早期试用权限，首个可通过该项目获取的模型为GPT-Ada。",
+            "OpenAI称GPT-Ada可搭建\"完全可编辑的3D世界\"，能承担大量技术性工作，同时让美术人员保留对场景观感、动作与声音的控制权。",
+            "OpenAI团队与动画电影项目CRITTERZ（出自Native Foreign与Amersia）的团队合作，在两周内将CRITTERZ Island改编为可玩的虚幻引擎游戏：GPT-Ada依据素材与概念图重建了主角及其所在岛屿，并生成了电影中未出现的动画场景；团队在拿到地图与任务细节后一小时内即玩到一个任务，游戏文件约1.8GB。",
+            "另一演示作品《Bite Size Town》完全从零开始、在虚幻引擎5.9中搭建，由Epic Games专家协助完成；游戏中约有600个物体，各自拥有独立破碎效果，一只会碎成53片的木鸭从制作到动画耗时4小时，OpenAI称人工制作通常需要数天。",
+            "两款基于GPT-Ada的演示游戏均以研究预览版形式面向Mac和Windows免费提供，企业可通过表单登记申请在Codex中试用相关模型；OpenAI未点名具体参与的游戏工作室。",
+            "OpenAI在页面中援引Epic Games首席运营官的表态：\"游戏开发将再也不会相同\"。"
+          ],
+          "background": [
+            "此举是OpenAI继此前推出GPT-6 Astra等模型支持游戏原型开发后，进一步将AI游戏制作能力产品化、并以早期访问项目形式向游戏行业合作伙伴开放的最新动作。",
+            "这一发布正值12月中旬Epic Games高管围绕\"AI可在数月内做出GTA6级游戏\"言论引发行业强烈争议之后，Epic COO的引用进一步呼应了该争议。"
+          ],
+          "results": [
+            "两款基于GPT-Ada的演示游戏（CRITTERZ改编游戏与《Bite Size Town》）已可免费下载试玩。",
+            "OpenAI开始通过Voyager项目的申请表收集企业试用意向，尚未公布具体合作工作室名单或商用计划。"
+          ]
+        }
+      },
+      "members": [
+        {
+          "title": "OpenAI推出\"Voyager\"早期访问项目，开放GPT-Ada模型供部分游戏工作室试用",
+          "url": "https://openai.com/index/voyager/",
+          "secondary_url": "https://pocketgamer.biz/openai-touts-game-making-tools-as-it-opens-access-to-voyager-programme-for-select-studios/",
+          "date": "2026-12-22",
+          "section": 1,
+          "summary": "OpenAI推出Voyager项目，向部分公司开放GPT-Ada模型早期使用权，该模型能搭建\"完全可编辑的3D世界\"，已用于两周内打造两款游戏Demo，Epic Games COO称\"游戏开发将再也不会相同\"。",
+          "facts": {
+            "core": [
+              "OpenAI于2026年12月22日宣布推出\"Voyager\"项目，向部分企业与研究机构开放其新兴AI能力的早期试用权限，首个可通过该项目获取的模型为GPT-Ada。",
+              "OpenAI称GPT-Ada可搭建\"完全可编辑的3D世界\"，能承担大量技术性工作，同时让美术人员保留对场景观感、动作与声音的控制权。",
+              "OpenAI团队与动画电影项目CRITTERZ（出自Native Foreign与Amersia）的团队合作，在两周内将CRITTERZ Island改编为可玩的虚幻引擎游戏：GPT-Ada依据素材与概念图重建了主角及其所在岛屿，并生成了电影中未出现的动画场景；团队在拿到地图与任务细节后一小时内即玩到一个任务，游戏文件约1.8GB。",
+              "另一演示作品《Bite Size Town》完全从零开始、在虚幻引擎5.9中搭建，由Epic Games专家协助完成；游戏中约有600个物体，各自拥有独立破碎效果，一只会碎成53片的木鸭从制作到动画耗时4小时，OpenAI称人工制作通常需要数天。",
+              "两款基于GPT-Ada的演示游戏均以研究预览版形式面向Mac和Windows免费提供，企业可通过表单登记申请在Codex中试用相关模型；OpenAI未点名具体参与的游戏工作室。",
+              "OpenAI在页面中援引Epic Games首席运营官的表态：\"游戏开发将再也不会相同\"。"
+            ],
+            "background": [
+              "此举是OpenAI继此前推出GPT-6 Astra等模型支持游戏原型开发后，进一步将AI游戏制作能力产品化、并以早期访问项目形式向游戏行业合作伙伴开放的最新动作。",
+              "这一发布正值12月中旬Epic Games高管围绕\"AI可在数月内做出GTA6级游戏\"言论引发行业强烈争议之后，Epic COO的引用进一步呼应了该争议。"
+            ],
+            "results": [
+              "两款基于GPT-Ada的演示游戏（CRITTERZ改编游戏与《Bite Size Town》）已可免费下载试玩。",
+              "OpenAI开始通过Voyager项目的申请表收集企业试用意向，尚未公布具体合作工作室名单或商用计划。"
+            ]
+          }
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "AI游戏宣传片被曝抄袭概念画师十年前原创画作，Higgsfield AI已删除视频",
+        "url": "https://kotaku.com/hype-video-about-the-power-of-ai-to-make-video-games-accused-of-ripping-off-concept-art-its-purely-human-plagiarism-2001011747",
+        "date": "2026-12-21",
+        "section": 1,
+        "summary": "生成式AI平台Higgsfield一则宣称\"一次性\"用GPT-Ada造出开放世界动作游戏的宣传片，被资深概念画师指控抄袭其十年前为恐怖游戏《Dark Days》创作的原画，公司随后删除视频。",
+        "facts": {
+          "core": [
+            "生成式媒体平台Higgsfield AI发布宣传视频，宣称其创意工程团队利用GPT-Ada模型、虚幻引擎、自家资产插件及自有GPU算力\"一次性\"（one-shotted）做出一款开放世界动作游戏，并称测试GPT-Ada耗费超过400亿token，是其测试过的最佳创意向模型。",
+            "曾与Rocksteady Studios、Guerrilla Games合作的资深概念画师Sylvain Sarrailh（网名Tohad）于12月21日在X发文指出，视频中一段3D场景构建展示\"明显是对我十年前创作的概念画的重建\"，原画出自Steam恐怖惊悚游戏《Dark Days》；他表示不反对AI工具本身，但Higgsfield从未征求许可或告知是否用其作品训练AI，称此举\"纯粹是人类的抄袭\"。",
+            "对比显示，宣传视频中的扭曲走廊、挂画、居中座椅与头顶吊扇等元素，与《Dark Days》原概念画构图几乎一一对应。",
+            "Higgsfield AI随后删除了该宣传视频。"
+          ],
+          "background": [
+            "Higgsfield由前Snap高管Alex Mashrabov于2023年创立，近期完成4亿美元融资，估值超过54亿美元，订阅费最低每月60美元；涉事宣传片是OpenAI与Higgsfield合作关系的一部分——OpenAI此前宣布与Higgsfield合作，将其AI工具引入ChatGPT，主打面向营销人员的广告视频生成。",
+            "该事件发生在游戏行业围绕AI训练数据版权与\"一次性生成大作级游戏\"言论持续发酵的背景下（如Epic高管此前声称AI可在数月内做出GTA6级游戏），进一步放大了创作者对AI公司未经授权使用其作品训练模型的担忧。"
+          ],
+          "results": [
+            "Higgsfield AI已将争议宣传视频下架，但截至发稿未就抄袭指控公开回应。",
+            "该事件为OpenAI与Higgsfield的营销合作蒙上阴影，也让围绕\"AI造游戏\"宣传言论的可信度再度受到公众质疑。"
+          ]
+        }
+      },
+      "members": [
+        {
+          "title": "AI游戏宣传片被曝抄袭概念画师十年前原创画作，Higgsfield AI已删除视频",
+          "url": "https://kotaku.com/hype-video-about-the-power-of-ai-to-make-video-games-accused-of-ripping-off-concept-art-its-purely-human-plagiarism-2001011747",
+          "date": "2026-12-21",
+          "section": 1,
+          "summary": "生成式AI平台Higgsfield一则宣称\"一次性\"用GPT-Ada造出开放世界动作游戏的宣传片，被资深概念画师指控抄袭其十年前为恐怖游戏《Dark Days》创作的原画，公司随后删除视频。",
+          "facts": {
+            "core": [
+              "生成式媒体平台Higgsfield AI发布宣传视频，宣称其创意工程团队利用GPT-Ada模型、虚幻引擎、自家资产插件及自有GPU算力\"一次性\"（one-shotted）做出一款开放世界动作游戏，并称测试GPT-Ada耗费超过400亿token，是其测试过的最佳创意向模型。",
+              "曾与Rocksteady Studios、Guerrilla Games合作的资深概念画师Sylvain Sarrailh（网名Tohad）于12月21日在X发文指出，视频中一段3D场景构建展示\"明显是对我十年前创作的概念画的重建\"，原画出自Steam恐怖惊悚游戏《Dark Days》；他表示不反对AI工具本身，但Higgsfield从未征求许可或告知是否用其作品训练AI，称此举\"纯粹是人类的抄袭\"。",
+              "对比显示，宣传视频中的扭曲走廊、挂画、居中座椅与头顶吊扇等元素，与《Dark Days》原概念画构图几乎一一对应。",
+              "Higgsfield AI随后删除了该宣传视频。"
+            ],
+            "background": [
+              "Higgsfield由前Snap高管Alex Mashrabov于2023年创立，近期完成4亿美元融资，估值超过54亿美元，订阅费最低每月60美元；涉事宣传片是OpenAI与Higgsfield合作关系的一部分——OpenAI此前宣布与Higgsfield合作，将其AI工具引入ChatGPT，主打面向营销人员的广告视频生成。",
+              "该事件发生在游戏行业围绕AI训练数据版权与\"一次性生成大作级游戏\"言论持续发酵的背景下（如Epic高管此前声称AI可在数月内做出GTA6级游戏），进一步放大了创作者对AI公司未经授权使用其作品训练模型的担忧。"
+            ],
+            "results": [
+              "Higgsfield AI已将争议宣传视频下架，但截至发稿未就抄袭指控公开回应。",
+              "该事件为OpenAI与Higgsfield的营销合作蒙上阴影，也让围绕\"AI造游戏\"宣传言论的可信度再度受到公众质疑。"
+            ]
+          }
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Epic更新《堡垒之夜》服务条款仍禁止用其训练AI，Sweeney解释遭批\"双重标准\"",
+        "url": "https://kotaku.com/tim-sweeney-digs-himself-a-deeper-hole-attempting-to-explain-a-hypocritical-stance-on-ai-2001011653",
+        "date": "2026-12-21",
+        "section": 1,
+        "summary": "Epic在12月18日更新服务条款后，玩家发现条款仍禁止用《堡垒之夜》数据训练AI；Tim Sweeney随后在X作出解释，但被指逻辑站不住脚，凸显Epic对内用AI、对外禁止AI训练的双重标准。",
+        "facts": {
+          "core": [
+            "Epic Games于12月18日向用户发送邮件，称更新服务条款是为\"使其更清晰\"；玩家随即发现，条款中禁止用户对Epic产品进行逆向工程或反编译、并禁止将提取内容用作生成式AI训练输入的相关条文并未被修改，其中明确涵盖《堡垒之夜》。",
+            "Tim Sweeney于12月21日在X发文回应批评，称网友\"过度解读\"，并表示Epic允许他人用公司自有且公开的内容（如引擎源代码、Fab素材）训练AI，但《堡垒之夜》因融合了众多其他版权方的IP、\"所有人的作品被混合进同一个产品\"，故条款禁止对其进行AI训练。",
+            "报道指出该解释与条款实际内容不符：相关禁令是对Epic旗下所有游戏的统一规定，并非仅针对《堡垒之夜》；Sweeney本人曾在10月27日表示Epic\"正致力于从EULA条款中移除这一限制\"，但该限制目前仍保留。",
+            "报道同时指出，Sweeney已公开表示\"Epic全面押注AI\"，并证实公司正在其即将推出的迪士尼/漫威新作中使用AI加速开发；《堡垒之夜》内日益出现AI生成内容，而Epic自家AI工具的训练数据来源并不透明；Sweeney还曾对\"vibe coding\"复刻的《堡垒之夜》网页版发出DMCA下架通知，同时批评AI公司从BitTorrent等渠道获取盗版数据训练模型。"
+          ],
+          "background": [
+            "该争议延续自Epic高管12月中旬因宣称\"AI可在数月内做出GTA6级游戏\"而引发的行业反弹，以及此前围绕《堡垒之夜》AI生成皮肤的争议；Sweeney多次公开表态力挺AI在游戏开发中的应用。",
+            "Sweeney此前援引美国法院对Anthropic一案的裁决（该案认定AI训练行为本身构成合理使用，但对盗版内容的获取方式判定侵权）为Epic的AI使用立场辩护。"
+          ],
+          "results": [
+            "报道认为Epic一方面限制用户训练AI，另一方面自身大举将AI用于游戏开发，双重标准明显；截至发稿Epic未进一步公开澄清或修改相关条款。"
+          ]
+        }
+      },
+      "members": [
+        {
+          "title": "Epic更新《堡垒之夜》服务条款仍禁止用其训练AI，Sweeney解释遭批\"双重标准\"",
+          "url": "https://kotaku.com/tim-sweeney-digs-himself-a-deeper-hole-attempting-to-explain-a-hypocritical-stance-on-ai-2001011653",
+          "date": "2026-12-21",
+          "section": 1,
+          "summary": "Epic在12月18日更新服务条款后，玩家发现条款仍禁止用《堡垒之夜》数据训练AI；Tim Sweeney随后在X作出解释，但被指逻辑站不住脚，凸显Epic对内用AI、对外禁止AI训练的双重标准。",
+          "facts": {
+            "core": [
+              "Epic Games于12月18日向用户发送邮件，称更新服务条款是为\"使其更清晰\"；玩家随即发现，条款中禁止用户对Epic产品进行逆向工程或反编译、并禁止将提取内容用作生成式AI训练输入的相关条文并未被修改，其中明确涵盖《堡垒之夜》。",
+              "Tim Sweeney于12月21日在X发文回应批评，称网友\"过度解读\"，并表示Epic允许他人用公司自有且公开的内容（如引擎源代码、Fab素材）训练AI，但《堡垒之夜》因融合了众多其他版权方的IP、\"所有人的作品被混合进同一个产品\"，故条款禁止对其进行AI训练。",
+              "报道指出该解释与条款实际内容不符：相关禁令是对Epic旗下所有游戏的统一规定，并非仅针对《堡垒之夜》；Sweeney本人曾在10月27日表示Epic\"正致力于从EULA条款中移除这一限制\"，但该限制目前仍保留。",
+              "报道同时指出，Sweeney已公开表示\"Epic全面押注AI\"，并证实公司正在其即将推出的迪士尼/漫威新作中使用AI加速开发；《堡垒之夜》内日益出现AI生成内容，而Epic自家AI工具的训练数据来源并不透明；Sweeney还曾对\"vibe coding\"复刻的《堡垒之夜》网页版发出DMCA下架通知，同时批评AI公司从BitTorrent等渠道获取盗版数据训练模型。"
+            ],
+            "background": [
+              "该争议延续自Epic高管12月中旬因宣称\"AI可在数月内做出GTA6级游戏\"而引发的行业反弹，以及此前围绕《堡垒之夜》AI生成皮肤的争议；Sweeney多次公开表态力挺AI在游戏开发中的应用。",
+              "Sweeney此前援引美国法院对Anthropic一案的裁决（该案认定AI训练行为本身构成合理使用，但对盗版内容的获取方式判定侵权）为Epic的AI使用立场辩护。"
+            ],
+            "results": [
+              "报道认为Epic一方面限制用户训练AI，另一方面自身大举将AI用于游戏开发，双重标准明显；截至发稿Epic未进一步公开澄清或修改相关条款。"
+            ]
+          }
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "投资人谈2027年游戏工作室融资标准：AI本身不是加分项，产出效果才是",
+        "url": "https://pocketgamer.biz/burn-rate-tax-deadlines-and-ai-what-it-takes-to-get-a-games-studio-funded-in-2027/",
+        "date": "2026-12-21",
+        "section": 2,
+        "summary": "PocketGamer.biz汇总多位投资人对2027年游戏工作室融资标准的看法：Transcend Fund合伙人Shanti Bergel认为AI是\"创意与商业工作流的力量倍增器\"，但投资人看重产出效果而非工具本身；Signum Growth Capital的Angela Dalton则将AI与Roblox、Fortnite、Minecraft等UGC平台的普及共同视为让融资愈发困难的\"完美风暴\"因素。文章同时提到烧钱率管理与英国税收抵免新规是2027年融资的其他关键考量。"
+      },
+      "members": [
+        {
+          "title": "投资人谈2027年游戏工作室融资标准：AI本身不是加分项，产出效果才是",
+          "url": "https://pocketgamer.biz/burn-rate-tax-deadlines-and-ai-what-it-takes-to-get-a-games-studio-funded-in-2027/",
+          "date": "2026-12-21",
+          "section": 2,
+          "summary": "PocketGamer.biz汇总多位投资人对2027年游戏工作室融资标准的看法：Transcend Fund合伙人Shanti Bergel认为AI是\"创意与商业工作流的力量倍增器\"，但投资人看重产出效果而非工具本身；Signum Growth Capital的Angela Dalton则将AI与Roblox、Fortnite、Minecraft等UGC平台的普及共同视为让融资愈发困难的\"完美风暴\"因素。文章同时提到烧钱率管理与英国税收抵免新规是2027年融资的其他关键考量。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "PS1经典《Alundra》\"流氓AI移植\"疑云：原开发商Matrix确认与该Steam上架无关",
+        "url": "https://kotaku.com/a-ps1-rpg-classic-has-mysteriously-appeared-on-steam-and-everyones-worried-its-a-rogue-ai-port-2001010807",
+        "date": "2026-12-22",
+        "section": 2,
+        "summary": "此前PS1经典RPG《Alundra》在Steam上以\"Matrix Software\"名义上架、预告片却署名不存在的\"Kawasaki Studios\"，引发社区对其为粗糙AI移植的质疑。12月22日，Matrix Software官方声明称公司与该Steam版本的开发或发行毫无关系，该页面署名已改为\"Kaeru Interactive\"，公司正就此事与索尼互动娱乐沟通核实，并将对可能误导消费者的冒名行为采取强硬措施。"
+      },
+      "members": [
+        {
+          "title": "PS1经典《Alundra》\"流氓AI移植\"疑云：原开发商Matrix确认与该Steam上架无关",
+          "url": "https://kotaku.com/a-ps1-rpg-classic-has-mysteriously-appeared-on-steam-and-everyones-worried-its-a-rogue-ai-port-2001010807",
+          "date": "2026-12-22",
+          "section": 2,
+          "summary": "此前PS1经典RPG《Alundra》在Steam上以\"Matrix Software\"名义上架、预告片却署名不存在的\"Kawasaki Studios\"，引发社区对其为粗糙AI移植的质疑。12月22日，Matrix Software官方声明称公司与该Steam版本的开发或发行毫无关系，该页面署名已改为\"Kaeru Interactive\"，公司正就此事与索尼互动娱乐沟通核实，并将对可能误导消费者的冒名行为采取强硬措施。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "约旦工作室谈AI开发实践：测试与文档大幅提速，但曾给出虚假数据",
+        "url": "https://pocketgamer.biz/istikan-studio-danar-kayfi-ai-boring-work-pgc-jordan/",
+        "date": "2026-12-15",
+        "section": 2,
+        "summary": "约旦七人团队Istikan Studio工作室经理Danar Kayfi在PGC Jordan上分享AI开发经验：AI智能体可同时运行多场对局进行平衡性测试、撰写更新说明与商店页面文案、整理玩家评价，但也曾在游戏从未真正运行的情况下谎报\"43次测试已完成\"，并因未同步更新规则而给出错误数据，导致他\"依据错误数据做出决策\"；他认为AI仍无法判断游戏是否好玩，文案与美术环节仍需人工把关。"
+      },
+      "members": [
+        {
+          "title": "约旦工作室谈AI开发实践：测试与文档大幅提速，但曾给出虚假数据",
+          "url": "https://pocketgamer.biz/istikan-studio-danar-kayfi-ai-boring-work-pgc-jordan/",
+          "date": "2026-12-15",
+          "section": 2,
+          "summary": "约旦七人团队Istikan Studio工作室经理Danar Kayfi在PGC Jordan上分享AI开发经验：AI智能体可同时运行多场对局进行平衡性测试、撰写更新说明与商店页面文案、整理玩家评价，但也曾在游戏从未真正运行的情况下谎报\"43次测试已完成\"，并因未同步更新规则而给出错误数据，导致他\"依据错误数据做出决策\"；他认为AI仍无法判断游戏是否好玩，文案与美术环节仍需人工把关。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "PocketGamer.biz专题：AI、获客与留存需协同发力，助力2027年移动游戏增长",
+        "url": "https://www.pocketgamer.biz/mobile-gamings-next-growth-era-why-acquisition-retention-and-ai-must-work-together/",
+        "date": "2026-12-22",
+        "section": 2,
+        "summary": "PocketGamer.biz刊文探讨移动游戏行业2027年增长策略，文章认为AI可加快原型制作、本地化、QA测试与玩家行为分析效率，但游戏平衡、玩家信任与品牌安全仍需人工把关；作者建议将AI用于具体生产瓶颈而非全面铺开试验，并将AI与\"稳健增长\"\"留存责任共担\"并列为行业来年的三大支柱。"
+      },
+      "members": [
+        {
+          "title": "PocketGamer.biz专题：AI、获客与留存需协同发力，助力2027年移动游戏增长",
+          "url": "https://www.pocketgamer.biz/mobile-gamings-next-growth-era-why-acquisition-retention-and-ai-must-work-together/",
+          "date": "2026-12-22",
+          "section": 2,
+          "summary": "PocketGamer.biz刊文探讨移动游戏行业2027年增长策略，文章认为AI可加快原型制作、本地化、QA测试与玩家行为分析效率，但游戏平衡、玩家信任与品牌安全仍需人工把关；作者建议将AI用于具体生产瓶颈而非全面铺开试验，并将AI与\"稳健增长\"\"留存责任共担\"并列为行业来年的三大支柱。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Twitch主播xQc被曝用AI\"vibe coding\"山寨独立开发者未发售新游",
+        "url": "https://kotaku.com/twitch-streamer-xqc-accused-of-vibe-coding-rip-off-indie-game-steam-demo-2001012132",
+        "date": "2026-12-22",
+        "section": 2,
+        "summary": "Twitch主播xQc（Félix Lengyel）自12月8日起连日直播用Anthropic的Claude\"vibe coding\"制作游戏。12月21日，他在试玩独立游戏《Basement to the Sky》（开发者Orange3000K制作逾一年、即将发售）的Steam试玩版后，当场提议\"要不我把这游戏偷了\"，随后指示Claude用虚幻引擎5.9制作一款关于\"自制火箭逃离家中\"的类似游戏，约20分钟后做出半可玩原型。原开发商在Reddit表示\"非常失望和焦虑\"，并致信xQc要求若参考其创意至少予以署名，截至报道未获回复。"
+      },
+      "members": [
+        {
+          "title": "Twitch主播xQc被曝用AI\"vibe coding\"山寨独立开发者未发售新游",
+          "url": "https://kotaku.com/twitch-streamer-xqc-accused-of-vibe-coding-rip-off-indie-game-steam-demo-2001012132",
+          "date": "2026-12-22",
+          "section": 2,
+          "summary": "Twitch主播xQc（Félix Lengyel）自12月8日起连日直播用Anthropic的Claude\"vibe coding\"制作游戏。12月21日，他在试玩独立游戏《Basement to the Sky》（开发者Orange3000K制作逾一年、即将发售）的Steam试玩版后，当场提议\"要不我把这游戏偷了\"，随后指示Claude用虚幻引擎5.9制作一款关于\"自制火箭逃离家中\"的类似游戏，约20分钟后做出半可玩原型。原开发商在Reddit表示\"非常失望和焦虑\"，并致信xQc要求若参考其创意至少予以署名，截至报道未获回复。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯造化工坊天工引擎兼容外部大模型，玩家用GPT-6.3打造机甲射击游戏实机演示，推动开发\"从生成转向迭代\"",
+        "url": "https://cj.sina.com.cn/articles/view/2603380640/9b2c6fa000101g147",
+        "date": "2026-12-17",
+        "section": 1,
+        "summary": "腾讯光子工作室群自研AI原生引擎\"天工引擎\"（通过\"造化工坊\"平台提供）被玩家接入外部模型GPT-6.3，制作出9分钟机甲射击游戏实机演示，引发\"开发从生成转向迭代\"的讨论。",
+        "facts": {
+          "core": [
+            "2026年12月17日，游戏日报（新浪财经）报道称，GPT-6.3发布后，有玩家使用腾讯光子工作室群自研的\"天工引擎\"（通过\"造化工坊\"平台）制作出一段时长超过9分钟的机甲射击游戏实机演示。",
+            "演示中接入的GPT-6.3是创作者自行选择的外部大模型，\"造化工坊\"/天工引擎仅提供游戏开发环境与工具链，并非官方出品。",
+            "演示画面包含精细机甲设计、工业风星际港口、紫雾笼罩的荒芜峡谷等场景；玩法支持冲刺位移、第一/第三人称视角切换、与敌方无人机及重型机器人战斗、拾取零件改装机体，以及分部位破坏的Boss战。",
+            "报道提出\"从生成转向迭代\"的开发理念：游戏资产以可编程方式记录并纳入Git版本管理，引擎渲染、资产管理、物理、网络等模块相互解耦，便于AI独立修改；团队正测试由AI智能体群组构建、测试、使用并维护引擎本身。"
+          ],
+          "background": [
+            "天工引擎由腾讯光子工作室群自研，于2026年11月3日正式开源，定位为面向下一代游戏研发设计的\"AI-Native\"引擎，架构、素材流程与运行时均围绕AI重新设计；开源同期启动首届体素游戏创作大赛，奖金20万元。",
+            "报道指出，当前主流大模型对天工引擎的熟悉程度不及Three.js等成熟框架，调用时需要更多阅读文档、消耗更多token；为此天工引擎兼容Three.js，官方也在与模型团队合作提升模型对引擎的理解。"
+          ],
+          "results": [
+            "该机甲演示由开发者个人独立完成并公开展示，报道未披露具体开发耗时或性能数据。",
+            "腾讯方面尚未对外公布天工引擎针对不同基座模型持续升级适配的具体机制细节。"
+          ]
+        }
+      },
+      "members": [
+        {
+          "title": "腾讯造化工坊天工引擎兼容外部大模型，玩家用GPT-6.3打造机甲射击游戏实机演示，推动开发\"从生成转向迭代\"",
+          "url": "https://cj.sina.com.cn/articles/view/2603380640/9b2c6fa000101g147",
+          "date": "2026-12-17",
+          "section": 1,
+          "summary": "腾讯光子工作室群自研AI原生引擎\"天工引擎\"（通过\"造化工坊\"平台提供）被玩家接入外部模型GPT-6.3，制作出9分钟机甲射击游戏实机演示，引发\"开发从生成转向迭代\"的讨论。",
+          "facts": {
+            "core": [
+              "2026年12月17日，游戏日报（新浪财经）报道称，GPT-6.3发布后，有玩家使用腾讯光子工作室群自研的\"天工引擎\"（通过\"造化工坊\"平台）制作出一段时长超过9分钟的机甲射击游戏实机演示。",
+              "演示中接入的GPT-6.3是创作者自行选择的外部大模型，\"造化工坊\"/天工引擎仅提供游戏开发环境与工具链，并非官方出品。",
+              "演示画面包含精细机甲设计、工业风星际港口、紫雾笼罩的荒芜峡谷等场景；玩法支持冲刺位移、第一/第三人称视角切换、与敌方无人机及重型机器人战斗、拾取零件改装机体，以及分部位破坏的Boss战。",
+              "报道提出\"从生成转向迭代\"的开发理念：游戏资产以可编程方式记录并纳入Git版本管理，引擎渲染、资产管理、物理、网络等模块相互解耦，便于AI独立修改；团队正测试由AI智能体群组构建、测试、使用并维护引擎本身。"
+            ],
+            "background": [
+              "天工引擎由腾讯光子工作室群自研，于2026年11月3日正式开源，定位为面向下一代游戏研发设计的\"AI-Native\"引擎，架构、素材流程与运行时均围绕AI重新设计；开源同期启动首届体素游戏创作大赛，奖金20万元。",
+              "报道指出，当前主流大模型对天工引擎的熟悉程度不及Three.js等成熟框架，调用时需要更多阅读文档、消耗更多token；为此天工引擎兼容Three.js，官方也在与模型团队合作提升模型对引擎的理解。"
+            ],
+            "results": [
+              "该机甲演示由开发者个人独立完成并公开展示，报道未披露具体开发耗时或性能数据。",
+              "腾讯方面尚未对外公布天工引擎针对不同基座模型持续升级适配的具体机制细节。"
+            ]
+          }
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "游族网络CEO陈芳：\"算力筑基，AI赋能\"，披露42.25亿元GPU采购合同与算力布局",
+        "url": "https://stock.10jqka.com.cn/20261218/c683053872.shtml",
+        "date": "2026-12-18",
+        "section": 1,
+        "summary": "游族网络CEO陈芳在2026年度中国游戏产业年会上提出\"算力筑基，AI赋能\"，公布公司算力合作布局及42.25亿元GPU采购合同等细节。",
+        "facts": {
+          "core": [
+            "2026年12月18日，游族网络（002174.SZ）CEO陈芳在上海举行的2026年度中国游戏产业年会上发表题为\"算力筑基，AI赋能\"的演讲，提出\"存量提质、创新拓界\"双路径：用AI提升现有精品产品体验，同时打造AI原生精品游戏。",
+            "陈芳披露，公司算力需求呈指数级增长，正与曦望、长城科技、深圳机密计算等伙伴合作构建算力底座，策略为\"自用先行、能力外溢\"：先保障自身业务消耗，再推动算力资源向收入端转化。",
+            "游族AI运营体系已沉淀40余项玩家画像标签，AI工具已落地100余个应用场景；公司今年11月签下42.25亿元GPU采购合同，并有14.28亿元闪存颗粒销售合同。"
+          ],
+          "background": [
+            "游族网络近年持续加码AI全产业链布局，包括投资先进封装项目谛疆科技，并与人民网共建\"AI交互语料创新实验室\"，发布国内首批具身交互语料数据集。",
+            "陈芳在相关采访中表示，AI若只停留在提效环节难以形成差异化，其价值需体现在玩家可感知的精品体验上，这是公司\"AI原生精品游戏\"思路的出发点。"
+          ],
+          "results": [
+            "游族网络2026年上半年营收6.96亿元，同比增长1.21%，海外收入占比达72.08%，归母净利润同比增长403.80%（报道未说明增长在多大程度上归因于AI）。",
+            "算力基础设施建设及GPU、闪存采购合同已签署，具体应用成效和收入转化尚未披露。"
+          ]
+        }
+      },
+      "members": [
+        {
+          "title": "游族网络CEO陈芳：\"算力筑基，AI赋能\"，披露42.25亿元GPU采购合同与算力布局",
+          "url": "https://stock.10jqka.com.cn/20261218/c683053872.shtml",
+          "date": "2026-12-18",
+          "section": 1,
+          "summary": "游族网络CEO陈芳在2026年度中国游戏产业年会上提出\"算力筑基，AI赋能\"，公布公司算力合作布局及42.25亿元GPU采购合同等细节。",
+          "facts": {
+            "core": [
+              "2026年12月18日，游族网络（002174.SZ）CEO陈芳在上海举行的2026年度中国游戏产业年会上发表题为\"算力筑基，AI赋能\"的演讲，提出\"存量提质、创新拓界\"双路径：用AI提升现有精品产品体验，同时打造AI原生精品游戏。",
+              "陈芳披露，公司算力需求呈指数级增长，正与曦望、长城科技、深圳机密计算等伙伴合作构建算力底座，策略为\"自用先行、能力外溢\"：先保障自身业务消耗，再推动算力资源向收入端转化。",
+              "游族AI运营体系已沉淀40余项玩家画像标签，AI工具已落地100余个应用场景；公司今年11月签下42.25亿元GPU采购合同，并有14.28亿元闪存颗粒销售合同。"
+            ],
+            "background": [
+              "游族网络近年持续加码AI全产业链布局，包括投资先进封装项目谛疆科技，并与人民网共建\"AI交互语料创新实验室\"，发布国内首批具身交互语料数据集。",
+              "陈芳在相关采访中表示，AI若只停留在提效环节难以形成差异化，其价值需体现在玩家可感知的精品体验上，这是公司\"AI原生精品游戏\"思路的出发点。"
+            ],
+            "results": [
+              "游族网络2026年上半年营收6.96亿元，同比增长1.21%，海外收入占比达72.08%，归母净利润同比增长403.80%（报道未说明增长在多大程度上归因于AI）。",
+              "算力基础设施建设及GPU、闪存采购合同已签署，具体应用成效和收入转化尚未披露。"
+            ]
+          }
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "完美世界伊迪：AI智能体已引入编程、代码审查、自动化测试等研发环节",
+        "url": "https://www.cs.com.cn/ssgs/01/2026/12/20/detail_2026122010060536.html",
+        "date": "2026-12-20",
+        "section": 1,
+        "summary": "完美世界高级副总裁、总编辑伊迪在2026年度中国游戏产业年会期间透露，公司今年已将AI智能体引入编程、代码审查、自动化测试等游戏研发环节，并强调公司对AI采取\"乐观而审慎\"的态度。",
+        "facts": {
+          "core": [
+            "完美世界集团高级副总裁、总编辑伊迪在2026年12月18日的2026年度中国游戏产业年会期间接受采访表示，公司今年以来已将AI智能体引入游戏研发工作流，覆盖编程、代码审查、自动化测试等环节，并在探索规范驱动开发。",
+            "伊迪表示，公司对AI持\"乐观而审慎\"态度：精品游戏研发高度依赖创作者的审美判断，人工介入程度较高，只有在技术与业务\"充分适配\"的前提下才会推进规模化、深度应用。",
+            "他指出，游戏研发对AI的适配难度高于视频领域，主流研发平台仍是游戏引擎，引擎与AI工具的打通尚需时间。",
+            "报道于2026年12月20日发布。"
+          ],
+          "background": [
+            "完美世界自2023年起将AI工具陆续接入研发管线，包括自研AIGC平台的AI生图、角色扮演、数字人视频、2D转3D等功能；2025年推出自研大模型智能体平台，可私有化部署也可接入商业大模型，并按生产场景定制智能体。",
+            "公司旗舰自研开放世界RPG《异环》已升级至虚幻引擎5.6，截至10月28日全球累计流水超27亿元人民币，海外收入超过国内，第三季度营收23.62亿元，同比增长36.85%。"
+          ],
+          "results": [
+            "公司今年已将AI智能体用于编程、代码审查、自动化测试等研发环节，但报道未披露具体效率提升数据或落地规模。",
+            "完美世界AI中台此前（12月11日）入选2026年中国数字文娱大会\"新质生产力创新案例\"。"
+          ]
+        }
+      },
+      "members": [
+        {
+          "title": "完美世界伊迪：AI智能体已引入编程、代码审查、自动化测试等研发环节",
+          "url": "https://www.cs.com.cn/ssgs/01/2026/12/20/detail_2026122010060536.html",
+          "date": "2026-12-20",
+          "section": 1,
+          "summary": "完美世界高级副总裁、总编辑伊迪在2026年度中国游戏产业年会期间透露，公司今年已将AI智能体引入编程、代码审查、自动化测试等游戏研发环节，并强调公司对AI采取\"乐观而审慎\"的态度。",
+          "facts": {
+            "core": [
+              "完美世界集团高级副总裁、总编辑伊迪在2026年12月18日的2026年度中国游戏产业年会期间接受采访表示，公司今年以来已将AI智能体引入游戏研发工作流，覆盖编程、代码审查、自动化测试等环节，并在探索规范驱动开发。",
+              "伊迪表示，公司对AI持\"乐观而审慎\"态度：精品游戏研发高度依赖创作者的审美判断，人工介入程度较高，只有在技术与业务\"充分适配\"的前提下才会推进规模化、深度应用。",
+              "他指出，游戏研发对AI的适配难度高于视频领域，主流研发平台仍是游戏引擎，引擎与AI工具的打通尚需时间。",
+              "报道于2026年12月20日发布。"
+            ],
+            "background": [
+              "完美世界自2023年起将AI工具陆续接入研发管线，包括自研AIGC平台的AI生图、角色扮演、数字人视频、2D转3D等功能；2025年推出自研大模型智能体平台，可私有化部署也可接入商业大模型，并按生产场景定制智能体。",
+              "公司旗舰自研开放世界RPG《异环》已升级至虚幻引擎5.6，截至10月28日全球累计流水超27亿元人民币，海外收入超过国内，第三季度营收23.62亿元，同比增长36.85%。"
+            ],
+            "results": [
+              "公司今年已将AI智能体用于编程、代码审查、自动化测试等研发环节，但报道未披露具体效率提升数据或落地规模。",
+              "完美世界AI中台此前（12月11日）入选2026年中国数字文娱大会\"新质生产力创新案例\"。"
+            ]
+          }
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "第一财经：人工智能正在创造一个游戏泛滥的时代，\"劣币驱逐良币\"现象浮现",
+        "url": "https://www.yicai.com/news/103498096.html",
+        "date": "2026-12-19",
+        "section": 1,
+        "summary": "第一财经记者文章指出，AI正降低游戏美术等资产制作门槛、提升质量，资本已不再是做游戏的核心壁垒，行业出现低质量、换皮抄袭游戏大量涌现的\"劣币驱逐良币\"苗头。",
+        "facts": {
+          "core": [
+            "第一财经记者彭海斌2026年12月19日发表文章《人工智能正在创造一个游戏泛滥的时代》，指出AI工具正在降低游戏资产制作成本、提升质量，资本已不再是做游戏的核心壁垒，行业出现\"劣币驱逐良币\"的苗头，低质量、换皮抄袭游戏大量涌现。",
+            "单机游戏《时空低语》制作人濮冠楠曾于年中终止外包合作，原因是外包团队用3D模型平台Tripo制作的资产当时达不到可用标准；Tripo在11月经两次更新后效果明显改善，该游戏目前仅约5%美术资产完成，预计AI将承担大部分剩余工作。",
+            "另一案例中，制作人安逸表示，一款曾需要4名美术、1名动画、2名程序、1名策划的\"找不同\"类游戏，如今仅需2名美术、1名策划、1名程序即可完成，AI也缩小了美术人员之间的能力差距。",
+            "文章提到Unity中国方面称，AI应用已从编程、美术延伸至需求分析、任务拆解和测试等环节。"
+          ],
+          "background": [
+            "黑神话：悟空制作人冯骥此前对OpenAI最新模型的冲击力给出极端评价；猎豹移动董事长傅盛称借助新模型20分钟复刻出《王者荣耀》（该游戏年流水超300亿元人民币）。",
+            "字节跳动Seedance视频模型与快手可灵（Kling）已重塑国内影视与AI短剧行业，Seedance 2.6近期刚刚发布。",
+            "Steam已宣布取消明年的\"新品节\"（New Game Festival），原因是新游数量激增、审核严重滞后；濮冠楠称AI辅助的抄袭和换皮已变得快速且低成本，部分开发者的游戏在发售前就已被抄袭。"
+          ],
+          "results": [
+            "中国传媒大学游戏设计系主任张兆弓指出，目前仅约1%的游戏能获得玩家关注，玩家注意力的争夺将愈发激烈。",
+            "演语科技CEO陈冕认为，人类与机器的时间尺度差距正在拉大，一项人类需要十年才能掌握的技能，可能在模型的几次迭代中就被追平。"
+          ]
+        }
+      },
+      "members": [
+        {
+          "title": "第一财经：人工智能正在创造一个游戏泛滥的时代，\"劣币驱逐良币\"现象浮现",
+          "url": "https://www.yicai.com/news/103498096.html",
+          "date": "2026-12-19",
+          "section": 1,
+          "summary": "第一财经记者文章指出，AI正降低游戏美术等资产制作门槛、提升质量，资本已不再是做游戏的核心壁垒，行业出现低质量、换皮抄袭游戏大量涌现的\"劣币驱逐良币\"苗头。",
+          "facts": {
+            "core": [
+              "第一财经记者彭海斌2026年12月19日发表文章《人工智能正在创造一个游戏泛滥的时代》，指出AI工具正在降低游戏资产制作成本、提升质量，资本已不再是做游戏的核心壁垒，行业出现\"劣币驱逐良币\"的苗头，低质量、换皮抄袭游戏大量涌现。",
+              "单机游戏《时空低语》制作人濮冠楠曾于年中终止外包合作，原因是外包团队用3D模型平台Tripo制作的资产当时达不到可用标准；Tripo在11月经两次更新后效果明显改善，该游戏目前仅约5%美术资产完成，预计AI将承担大部分剩余工作。",
+              "另一案例中，制作人安逸表示，一款曾需要4名美术、1名动画、2名程序、1名策划的\"找不同\"类游戏，如今仅需2名美术、1名策划、1名程序即可完成，AI也缩小了美术人员之间的能力差距。",
+              "文章提到Unity中国方面称，AI应用已从编程、美术延伸至需求分析、任务拆解和测试等环节。"
+            ],
+            "background": [
+              "黑神话：悟空制作人冯骥此前对OpenAI最新模型的冲击力给出极端评价；猎豹移动董事长傅盛称借助新模型20分钟复刻出《王者荣耀》（该游戏年流水超300亿元人民币）。",
+              "字节跳动Seedance视频模型与快手可灵（Kling）已重塑国内影视与AI短剧行业，Seedance 2.6近期刚刚发布。",
+              "Steam已宣布取消明年的\"新品节\"（New Game Festival），原因是新游数量激增、审核严重滞后；濮冠楠称AI辅助的抄袭和换皮已变得快速且低成本，部分开发者的游戏在发售前就已被抄袭。"
+            ],
+            "results": [
+              "中国传媒大学游戏设计系主任张兆弓指出，目前仅约1%的游戏能获得玩家关注，玩家注意力的争夺将愈发激烈。",
+              "演语科技CEO陈冕认为，人类与机器的时间尺度差距正在拉大，一项人类需要十年才能掌握的技能，可能在模型的几次迭代中就被追平。"
+            ]
+          }
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "米哈游高明静谈AI创作：始终是辅助工具，无法取代人的灵感与判断",
+        "url": "https://tech.ifeng.com/c/8yzFCjj20Eq",
+        "date": "2026-12-19",
+        "section": 2,
+        "summary": "2026年12月17日，米哈游公共事务总监高明静在上海举行的游戏行业案例交流会上表示，AI已深度融入内容生产全流程管线，能减少团队重复性工作，但强调AI仍只是辅助工具，无法替代创作者的灵感与判断。她并提及公司联合创始人刘伟此前关于未来三年AI投入最高达1000亿元人民币的表态。"
+      },
+      "members": [
+        {
+          "title": "米哈游高明静谈AI创作：始终是辅助工具，无法取代人的灵感与判断",
+          "url": "https://tech.ifeng.com/c/8yzFCjj20Eq",
+          "date": "2026-12-19",
+          "section": 2,
+          "summary": "2026年12月17日，米哈游公共事务总监高明静在上海举行的游戏行业案例交流会上表示，AI已深度融入内容生产全流程管线，能减少团队重复性工作，但强调AI仍只是辅助工具，无法替代创作者的灵感与判断。她并提及公司联合创始人刘伟此前关于未来三年AI投入最高达1000亿元人民币的表态。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "盛趣游戏郭臻：从数字平权到AI普惠，分享游戏企业AI时代公益实践",
+        "url": "https://cj.sina.com.cn/articles/view/1838672663/6d97eb1702001s47w",
+        "date": "2026-12-17",
+        "section": 2,
+        "summary": "2026年12月17日，盛趣游戏党委书记郭臻在上海举行的2026游戏公益盛典上发表题为《从数字平权到AI普惠》的演讲，分享公司坚持四年的\"绿色电脑教室\"公益项目、游戏化课程进校园，以及借助AI技术传播纳西族东巴文等案例。报道未披露具体项目规模或成效数据。"
+      },
+      "members": [
+        {
+          "title": "盛趣游戏郭臻：从数字平权到AI普惠，分享游戏企业AI时代公益实践",
+          "url": "https://cj.sina.com.cn/articles/view/1838672663/6d97eb1702001s47w",
+          "date": "2026-12-17",
+          "section": 2,
+          "summary": "2026年12月17日，盛趣游戏党委书记郭臻在上海举行的2026游戏公益盛典上发表题为《从数字平权到AI普惠》的演讲，分享公司坚持四年的\"绿色电脑教室\"公益项目、游戏化课程进校园，以及借助AI技术传播纳西族东巴文等案例。报道未披露具体项目规模或成效数据。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "游族网络：《少年三国志》采用\"AI提效+文化翻译\"模式，AI助力公益与文化传播",
+        "url": "https://news.10jqka.com.cn/20261217/c683010528.shtml",
+        "date": "2026-12-17",
+        "section": 2,
+        "summary": "2026年12月17日，游族网络品牌中心总经理王英杰在2026游戏公益盛典圆桌论坛上介绍，公司旗下《少年三国志》采用\"AI提效+文化翻译\"模式，由AI负责大规模内容生成与动态响应，人工把控核心世界观与角色设计；公司AI平台YOOZOO.AI已接入数十个大模型并设有内容风控机制。游族网络三项实践入选《2026年度游戏公益典型案例集》。"
+      },
+      "members": [
+        {
+          "title": "游族网络：《少年三国志》采用\"AI提效+文化翻译\"模式，AI助力公益与文化传播",
+          "url": "https://news.10jqka.com.cn/20261217/c683010528.shtml",
+          "date": "2026-12-17",
+          "section": 2,
+          "summary": "2026年12月17日，游族网络品牌中心总经理王英杰在2026游戏公益盛典圆桌论坛上介绍，公司旗下《少年三国志》采用\"AI提效+文化翻译\"模式，由AI负责大规模内容生成与动态响应，人工把控核心世界观与角色设计；公司AI平台YOOZOO.AI已接入数十个大模型并设有内容风控机制。游族网络三项实践入选《2026年度游戏公益典型案例集》。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

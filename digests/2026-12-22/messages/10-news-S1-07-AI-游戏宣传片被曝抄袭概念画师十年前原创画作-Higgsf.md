@@ -1,0 +1,14 @@
+**[新闻 7] AI 游戏宣传片被曝抄袭概念画师十年前原创画作，Higgsfield AI 已删除视频**
+- **日期：** 2026-12-21
+- **来源链接：** <https://kotaku.com/hype-video-about-the-power-of-ai-to-make-video-games-accused-of-ripping-off-concept-art-its-purely-human-plagiarism-2001011747>
+- **核心事实：**
+  - 生成式媒体平台 Higgsfield AI 发布宣传视频，宣称其创意工程团队利用 GPT-Ada 模型、虚幻引擎、自家资产插件及自有 GPU 算力"一次性"（one-shotted）做出一款开放世界动作游戏，并称测试 GPT-Ada 耗费超过 400 亿 token，是其测试过的最佳创意向模型。
+  - 曾与 Rocksteady Studios、Guerrilla Games 合作的资深概念画师 Sylvain Sarrailh（网名 Tohad）于 12 月 21 日在 X 发文指出，视频中一段 3D 场景构建展示"明显是对我十年前创作的概念画的重建"，原画出自 Steam 恐怖惊悚游戏《Dark Days》；他表示不反对 AI 工具本身，但 Higgsfield 从未征求许可或告知是否用其作品训练 AI，称此举"纯粹是人类的抄袭"。
+  - 对比显示，宣传视频中的扭曲走廊、挂画、居中座椅与头顶吊扇等元素，与《Dark Days》原概念画构图几乎一一对应。
+  - Higgsfield AI 随后删除了该宣传视频。
+- **背景与起因：**
+  - Higgsfield 由前 Snap 高管 Alex Mashrabov 于 2023 年创立，近期完成 4 亿美元融资，估值超过 54 亿美元，订阅费最低每月 60 美元；涉事宣传片是 OpenAI 与 Higgsfield 合作关系的一部分——OpenAI 此前宣布与 Higgsfield 合作，将其 AI 工具引入 ChatGPT，主打面向营销人员的广告视频生成。
+  - 该事件发生在游戏行业围绕 AI 训练数据版权与"一次性生成大作级游戏"言论持续发酵的背景下（如 Epic 高管此前声称 AI 可在数月内做出 GTA6 级游戏），进一步放大了创作者对 AI 公司未经授权使用其作品训练模型的担忧。
+- **结果与进展：**
+  - Higgsfield AI 已将争议宣传视频下架，但截至发稿未就抄袭指控公开回应。
+  - 该事件为 OpenAI 与 Higgsfield 的营销合作蒙上阴影，也让围绕"AI 造游戏"宣传言论的可信度再度受到公众质疑。

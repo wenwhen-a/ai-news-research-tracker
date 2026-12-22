@@ -1,0 +1,312 @@
+{
+  "as_of": "2026-12-22",
+  "cutoff": "2026-12-21",
+  "window_days": 1,
+  "summary": {
+    "input_items": 14,
+    "denied_source": 0,
+    "in_window": 14,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 14,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 14,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 13,
+    "previously_covered_count": 1
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "美国联邦贸易委员会（FTC）起诉Roblox，指控其在儿童安全问题上存在欺骗性宣传",
+        "url": "https://www.pocketgamer.biz/ftc-sues-roblox-over-alleged-deception-about-child-safety/",
+        "date": "2026-12-22",
+        "section": 3,
+        "summary": "FTC于12月21日在犹他州联邦法院起诉Roblox及其CEO David Baszucki，指控公司就平台对儿童的安全性作出误导性宣传，且文字与语音聊天功能未遵守其COPPA认证相关规定。Roblox回应称不认同指控，强调自己仍持有FTC儿童隐私认证且是业内最早要求聊天前进行年龄验证的公司之一。"
+      },
+      "members": [
+        {
+          "title": "美国联邦贸易委员会（FTC）起诉Roblox，指控其在儿童安全问题上存在欺骗性宣传",
+          "url": "https://www.pocketgamer.biz/ftc-sues-roblox-over-alleged-deception-about-child-safety/",
+          "date": "2026-12-22",
+          "section": 3,
+          "summary": "FTC于12月21日在犹他州联邦法院起诉Roblox及其CEO David Baszucki，指控公司就平台对儿童的安全性作出误导性宣传，且文字与语音聊天功能未遵守其COPPA认证相关规定。Roblox回应称不认同指控，强调自己仍持有FTC儿童隐私认证且是业内最早要求聊天前进行年龄验证的公司之一。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "意大利反垄断机构调查微软Xbox Game Pass云游戏时长限制",
+        "url": "https://www.pocketgamer.biz/italy-investigates-microsoft-over-xbox-game-pass-cloud-gaming-limits/",
+        "date": "2026-12-22",
+        "section": 3,
+        "summary": "据报道，意大利竞争监管机构于12月21日宣布对微软展开调查，审查其新设的Xbox云游戏小时数上限（Ultimate每月15小时、Premium 10小时、Essential 5小时）是否违反意大利消费者保护法。"
+      },
+      "members": [
+        {
+          "title": "意大利反垄断机构调查微软Xbox Game Pass云游戏时长限制",
+          "url": "https://www.pocketgamer.biz/italy-investigates-microsoft-over-xbox-game-pass-cloud-gaming-limits/",
+          "date": "2026-12-22",
+          "section": 3,
+          "summary": "据报道，意大利竞争监管机构于12月21日宣布对微软展开调查，审查其新设的Xbox云游戏小时数上限（Ultimate每月15小时、Premium 10小时、Essential 5小时）是否违反意大利消费者保护法。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Nazara Technologies创始人兄弟Nitish与Vikash Mittersain双双退出董事会",
+        "url": "https://www.pocketgamer.biz/nitish-and-vikash-mittersain-leave-nazara-board/",
+        "date": "2026-12-22",
+        "section": 3,
+        "summary": "印度游戏公司Nazara Technologies宣布，创始人Nitish Mittersain（非执行董事）与其兄长、董事长Vikash Mittersain的辞任已于12月18日生效，双方均表示公司\"领导层交接已基本完成\"。此前Nitish已于9月卸任CEO一职。"
+      },
+      "members": [
+        {
+          "title": "Nazara Technologies创始人兄弟Nitish与Vikash Mittersain双双退出董事会",
+          "url": "https://www.pocketgamer.biz/nitish-and-vikash-mittersain-leave-nazara-board/",
+          "date": "2026-12-22",
+          "section": 3,
+          "summary": "印度游戏公司Nazara Technologies宣布，创始人Nitish Mittersain（非执行董事）与其兄长、董事长Vikash Mittersain的辞任已于12月18日生效，双方均表示公司\"领导层交接已基本完成\"。此前Nitish已于9月卸任CEO一职。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Xbox扩大与Skydance合作，推进《光环》电影与《魔兽世界》剧集",
+        "url": "https://www.pocketgamer.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series/",
+        "date": "2026-12-21",
+        "section": 3,
+        "summary": "微软、Skydance Productions与Xbox Game Studios宣布扩大合作，将把诞生25年的《光环》系列首次搬上大银幕，并由Kilter Films团队打造《魔兽世界》电视剧集，交易金额未披露。该合作延续此前双方在《我的世界2》电影与《决胜时刻：现代战争》电影上的合作关系。"
+      },
+      "members": [
+        {
+          "title": "Xbox扩大与Skydance合作，推进《光环》电影与《魔兽世界》剧集",
+          "url": "https://www.pocketgamer.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series/",
+          "date": "2026-12-21",
+          "section": 3,
+          "summary": "微软、Skydance Productions与Xbox Game Studios宣布扩大合作，将把诞生25年的《光环》系列首次搬上大银幕，并由Kilter Films团队打造《魔兽世界》电视剧集，交易金额未披露。该合作延续此前双方在《我的世界2》电影与《决胜时刻：现代战争》电影上的合作关系。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《Mortal Shell II》全球销量突破100万套",
+        "url": "https://www.gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million",
+        "date": "2026-12-21",
+        "section": 3,
+        "summary": "发行商Playstack与开发商Cold Symmetry宣布，8月20日上线的《Mortal Shell II》（PS5、Xbox Series X|S及PC平台）全球销量已突破100万套。"
+      },
+      "members": [
+        {
+          "title": "《Mortal Shell II》全球销量突破100万套",
+          "url": "https://www.gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million",
+          "date": "2026-12-21",
+          "section": 3,
+          "summary": "发行商Playstack与开发商Cold Symmetry宣布，8月20日上线的《Mortal Shell II》（PS5、Xbox Series X|S及PC平台）全球销量已突破100万套。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "韩国工作室Sile公布经营类游戏《Monsterest》，将于2027年2月16日登陆Steam抢先体验",
+        "url": "https://www.gematsu.com/2026/12/monsterest-launches-in-early-access-on-february-16-2027",
+        "date": "2026-12-21",
+        "section": 3,
+        "summary": "韩国开发商Sile公布治愈系怪物旅馆经营游戏《Monsterest》，玩家将经营旅馆、布置房间、烹饪与结交怪物房客，游戏预计2027年2月16日登陆Steam抢先体验，抢先体验阶段预计持续约一年。"
+      },
+      "members": [
+        {
+          "title": "韩国工作室Sile公布经营类游戏《Monsterest》，将于2027年2月16日登陆Steam抢先体验",
+          "url": "https://www.gematsu.com/2026/12/monsterest-launches-in-early-access-on-february-16-2027",
+          "date": "2026-12-21",
+          "section": 3,
+          "summary": "韩国开发商Sile公布治愈系怪物旅馆经营游戏《Monsterest》，玩家将经营旅馆、布置房间、烹饪与结交怪物房客，游戏预计2027年2月16日登陆Steam抢先体验，抢先体验阶段预计持续约一年。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "经典Galgame《白色相簿2》视觉增强版公布，2027年3月25日登陆Switch与PC",
+        "url": "https://www.ithome.com/1/045/902.htm",
+        "date": "2026-12-22",
+        "section": 3,
+        "summary": "AQUAPLUS公布《白色相簿2 视觉增强版》，新增剧情CG并收录此前发售的广播剧CD与小说内容，定于2027年3月25日登陆Nintendo Switch与PC（Steam）；Steam版首次支持简体中文、繁体中文、日文与英文。"
+      },
+      "members": [
+        {
+          "title": "经典Galgame《白色相簿2》视觉增强版公布，2027年3月25日登陆Switch与PC",
+          "url": "https://www.ithome.com/1/045/902.htm",
+          "date": "2026-12-22",
+          "section": 3,
+          "summary": "AQUAPLUS公布《白色相簿2 视觉增强版》，新增剧情CG并收录此前发售的广播剧CD与小说内容，定于2027年3月25日登陆Nintendo Switch与PC（Steam）；Steam版首次支持简体中文、繁体中文、日文与英文。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "真人电影《塞尔达传说》首支预告片公布",
+        "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer",
+        "date": "2026-12-22",
+        "section": 3,
+        "summary": "任天堂在此前预告的专题Direct直面会上公布了真人电影《塞尔达传说》的首支预告片。"
+      },
+      "members": [
+        {
+          "title": "真人电影《塞尔达传说》首支预告片公布",
+          "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer",
+          "date": "2026-12-22",
+          "section": 3,
+          "summary": "任天堂在此前预告的专题Direct直面会上公布了真人电影《塞尔达传说》的首支预告片。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "腾讯《王者荣耀》安全团队协助警方抓获\"miss\"外挂售卖团伙",
+        "url": "https://www.ithome.com/1/045/936.htm",
+        "date": "2026-12-22",
+        "section": 3,
+        "summary": "在《王者荣耀》安全团队协助下，警方抓获了通过境外渠道获取\"miss\"外挂一级代理权限并长期销售的犯罪团伙成员。"
+      },
+      "members": [
+        {
+          "title": "腾讯《王者荣耀》安全团队协助警方抓获\"miss\"外挂售卖团伙",
+          "url": "https://www.ithome.com/1/045/936.htm",
+          "date": "2026-12-22",
+          "section": 3,
+          "summary": "在《王者荣耀》安全团队协助下，警方抓获了通过境外渠道获取\"miss\"外挂一级代理权限并长期销售的犯罪团伙成员。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《魔兽世界》国服通报2026年打击私服情况：抓获40名嫌疑人，涉案超1287万元",
+        "url": "https://www.ithome.com/1/045/931.htm",
+        "date": "2026-12-22",
+        "section": 3,
+        "summary": "《魔兽世界》国服运营团队联合警方通报称，自2026年1月以来持续打击非法私服的搭建、运营与推广行为，已抓获犯罪嫌疑人40名，涉案金额超过1287万元人民币。"
+      },
+      "members": [
+        {
+          "title": "《魔兽世界》国服通报2026年打击私服情况：抓获40名嫌疑人，涉案超1287万元",
+          "url": "https://www.ithome.com/1/045/931.htm",
+          "date": "2026-12-22",
+          "section": 3,
+          "summary": "《魔兽世界》国服运营团队联合警方通报称，自2026年1月以来持续打击非法私服的搭建、运营与推广行为，已抓获犯罪嫌疑人40名，涉案金额超过1287万元人民币。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Xbox Live登录服务发生大规模故障，官方正抢修",
+        "url": "https://www.ithome.com/1/045/960.htm",
+        "date": "2026-12-22",
+        "section": 3,
+        "summary": "Xbox Live登录服务出现大范围故障，玩家反映无法登录或登录后短时间掉线，影响Xbox主机、云游戏、兼容性及Windows、Android、Apple设备等多端登录功能；Xbox官方在社交媒体确认正在调查并修复，北京时间10:29称修复\"即将完成\"，但截至发稿尚未恢复正常。"
+      },
+      "members": [
+        {
+          "title": "Xbox Live登录服务发生大规模故障，官方正抢修",
+          "url": "https://www.ithome.com/1/045/960.htm",
+          "date": "2026-12-22",
+          "section": 3,
+          "summary": "Xbox Live登录服务出现大范围故障，玩家反映无法登录或登录后短时间掉线，影响Xbox主机、云游戏、兼容性及Windows、Android、Apple设备等多端登录功能；Xbox官方在社交媒体确认正在调查并修复，北京时间10:29称修复\"即将完成\"，但截至发稿尚未恢复正常。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Bungie暗示《命运2》后续新作，2027年将重振该系列",
+        "url": "https://www.ithome.com/1/045/524.htm",
+        "date": "2026-12-22",
+        "section": 3,
+        "summary": "据报道，Bungie产品负责人Joshua Deane在年终声明中表示，公司2027年将从恢复此前被\"封存\"的内容入手重振《命运2》，并为该系列的\"永久家园\"规划未来，暗示可能存在后续新作，但尚未正式宣布具体项目；更多细节预计2027年2月公布。"
+      },
+      "members": [
+        {
+          "title": "Bungie暗示《命运2》后续新作，2027年将重振该系列",
+          "url": "https://www.ithome.com/1/045/524.htm",
+          "date": "2026-12-22",
+          "section": 3,
+          "summary": "据报道，Bungie产品负责人Joshua Deane在年终声明中表示，公司2027年将从恢复此前被\"封存\"的内容入手重振《命运2》，并为该系列的\"永久家园\"规划未来，暗示可能存在后续新作，但尚未正式宣布具体项目；更多细节预计2027年2月公布。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《英雄联盟》世界冠军BLG完成赛季调整：19岁韩籍新秀Diable接替Viper出任ADC",
+        "url": "https://www.ithome.com/1/045/941.htm",
+        "date": "2026-12-22",
+        "section": 3,
+        "summary": "S16世界冠军战队BLG公布阵容调整：19岁韩国选手Diable（南大根）签约三年出任ADC，原ADC Viper确认离队回归LCK；中单Sanling（廖正荣）续约，上单Keshi回归，主教练Daeny续约至2028赛季。"
+      },
+      "members": [
+        {
+          "title": "《英雄联盟》世界冠军BLG完成赛季调整：19岁韩籍新秀Diable接替Viper出任ADC",
+          "url": "https://www.ithome.com/1/045/941.htm",
+          "date": "2026-12-22",
+          "section": 3,
+          "summary": "S16世界冠军战队BLG公布阵容调整：19岁韩国选手Diable（南大根）签约三年出任ADC，原ADC Viper确认离队回归LCK；中单Sanling（廖正荣）续约，上单Keshi回归，主教练Daeny续约至2028赛季。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "据报道，Rockstar或为《GTA6》追加5个新章节DLC，初代主角Niko将回归",
+        "url": "https://www.ithome.com/1/045/776.htm",
+        "date": "2026-12-22",
+        "section": 3,
+        "summary": "据外媒CNET与PCQuest报道，有传闻称Rockstar计划为《GTA6》推出重大更新，追加5个章节使总章节数达到10个，剧情围绕角色CAL获得的神秘硬盘展开，《GTA4》主角Niko Bellic可能回归；IT之家指出Rockstar官方尚未宣布此类计划，该消息未经证实。"
+      },
+      "members": [
+        {
+          "title": "据报道，Rockstar或为《GTA6》追加5个新章节DLC，初代主角Niko将回归",
+          "url": "https://www.ithome.com/1/045/776.htm",
+          "date": "2026-12-22",
+          "section": 3,
+          "summary": "据外媒CNET与PCQuest报道，有传闻称Rockstar计划为《GTA6》推出重大更新，追加5个章节使总章节数达到10个，剧情围绕角色CAL获得的神秘硬盘展开，《GTA4》主角Niko Bellic可能回归；IT之家指出Rockstar官方尚未宣布此类计划，该消息未经证实。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

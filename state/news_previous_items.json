@@ -1,124 +1,5 @@
 [
  {
-  "title": "更新】AMD Research公布GenSS生成式超采样技术，用于实时路径追踪",
-  "url": "https://gpuopen.com/learn/genss-generative-supersampling-research/",
-  "date": "2026-12-04",
-  "section": 1,
-  "posted": "2026-12-07"
- },
- {
-  "title": "腾讯天美与混元合作开源游戏AI翻译LQA工具链，本地化成本降低约80%",
-  "url": "https://www.youxituoluo.com/535114.html",
-  "date": "2026-12-04",
-  "section": 1,
-  "posted": "2026-12-07"
- },
- {
-  "title": "AMD随DirectX12 Agility SDK 1.621同步支持Shader Model 6.10线性代数扩展，为神经渲染/AI推理铺路",
-  "url": "https://gpuopen.com/learn/amd-directx12-agility-sdk-december-2026/",
-  "date": "2026-12-02",
-  "section": 2,
-  "posted": "2026-12-07"
- },
- {
-  "title": "腾讯游戏创作大赛\"小红花\"公益赛道揭晓，免费AI工具助力48小时内做出游戏原型",
-  "url": "https://www.youxituoluo.com/535110.html",
-  "date": "2026-12-02",
-  "section": 2,
-  "posted": "2026-12-07"
- },
- {
-  "title": "零游戏经验退伍军人靠AI编程独立开发《Slotbound》，一周狂卖20万份",
-  "url": "https://www.youxituoluo.com/535122.html",
-  "date": "2026-12-07",
-  "section": 2,
-  "posted": "2026-12-07"
- },
- {
-  "title": "AI软件公司Cognition收购健身游戏开发商Talofa Games，进军游戏行业",
-  "url": "https://www.pocketgamer.biz/cognition-acquires-talofa-games-with-expansion-into-games-industry/",
-  "date": "2026-12-07",
-  "section": 3,
-  "posted": "2026-12-07"
- },
- {
-  "title": "英国政府要求游戏行业加强儿童开箱（loot box）保护措施",
-  "url": "https://www.pocketgamer.biz/uk-government-demands-stronger-loot-box-protections-for-children/",
-  "date": "2026-12-07",
-  "section": 3,
-  "posted": "2026-12-07"
- },
- {
-  "title": "Fortnite携Drake演唱会刷新平台纪录，吸引超1900万玩家",
-  "url": "https://www.pocketgamer.biz/fortnite-sets-digital-concert-record-as-drake-event-draws-over-19m-players/",
-  "date": "2026-12-07",
-  "section": 3,
-  "posted": "2026-12-07"
- },
- {
-  "title": "移动游戏奖励应用Almedia旗下Freecash年内营收突破10亿美元",
-  "url": "https://www.pocketgamer.biz/almedia-surpasses-1bn-in-revenue-for-2026/",
-  "date": "2026-12-07",
-  "section": 3,
-  "posted": "2026-12-07"
- },
- {
-  "title": "EA扩大与Coda合作，为EA App新增25种本地支付方式",
-  "url": "https://www.pocketgamer.biz/ea-expands-coda-partnership-to-bring-25-local-payment-methods-to-ea-app/",
-  "date": "2026-12-07",
-  "section": 3,
-  "posted": "2026-12-07"
- },
- {
-  "title": "《Power Rangers: Battle for the Grid》突然宣布下架，月底关闭在线服务",
-  "url": "https://www.videogameschronicle.com/news/power-rangers-battle-for-the-grid-is-being-delisted-at-short-notice-will-go-offline-later-this-month/",
-  "date": "2026-12-07",
-  "section": 3,
-  "posted": "2026-12-07"
- },
- {
-  "title": "任天堂公布Switch 2假日优惠，主机套装降价30美元",
-  "url": "https://kotaku.com/nintendo-reveals-its-holiday-deals-on-switch-games-and-hardware-2001005541",
-  "date": "2026-12-07",
-  "section": 3,
-  "posted": "2026-12-07"
- },
- {
-  "title": "Valve突然关闭《传送门2》双人合作匹配功能",
-  "url": "https://kotaku.com/valve-has-shut-down-portal-2-co-op-matchmaking-2001005522",
-  "date": "2026-12-07",
-  "section": 3,
-  "posted": "2026-12-07"
- },
- {
-  "title": "《GT赛车》制作人山内一典：新作暂无计划，《GT7》玩家数仍在增长",
-  "url": "https://kotaku.com/gran-turismo-series-producer-playstation-ps5-sony-first-party-racing-2001005467",
-  "date": "2026-12-07",
-  "section": 3,
-  "posted": "2026-12-07"
- },
- {
-  "title": "Fortnite新赛季皮肤遭\"AI生成\"质疑，Epic CEO Tim Sweeney回应强硬",
-  "url": "https://kotaku.com/fortnite-skins-ai-shakira-drake-tim-sweeney-epic-games-thor-event-2001005514",
-  "date": "2026-12-07",
-  "section": 3,
-  "posted": "2026-12-07"
- },
- {
-  "title": "NHN Techorus数据中心疑遭入侵，《赛马娘》《公主连结Re:Dive》等多款Cygames游戏紧急维护",
-  "url": "https://gamebiz.jp/news/436448",
-  "date": "2026-12-07",
-  "section": 3,
-  "posted": "2026-12-07"
- },
- {
-  "title": "Steam\"无AI游戏\"活动被曝用AI制作自己的宣传材料",
-  "url": "https://kotaku.com/games-without-ai-co-organizers-steam-event-pirate-pr-canva-2001005493",
-  "date": "2026-12-07",
-  "section": 3,
-  "posted": "2026-12-07"
- },
- {
   "title": "Roblox推出AI游戏创作工具\"Build\"美国版，多智能体系统使单次生成成本降低90%",
   "url": "https://www.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond",
   "date": "2026-12-08",
@@ -1930,5 +1811,194 @@
   "date": "2026-12-21",
   "section": 3,
   "posted": "2026-12-21"
+ },
+ {
+  "title": "OpenAI 推出\"Voyager\"早期访问项目，开放 GPT-Ada 模型供部分游戏工作室试用",
+  "url": "https://openai.com/index/voyager/（另见",
+  "date": "2026-12-22",
+  "section": 1,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "Unity 发布 Unity Pipeline，让 AI 智能体无需打开编辑器即可操作游戏项目",
+  "url": "https://unity.com/blog/unity-pipeline-meet-you-where-you-work（另见",
+  "date": "2026-12-17",
+  "section": 1,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "第一财经：人工智能正在创造一个游戏泛滥的时代，\"劣币驱逐良币\"现象浮现",
+  "url": "https://www.yicai.com/news/103498096.html",
+  "date": "2026-12-19",
+  "section": 1,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "腾讯造化工坊天工引擎兼容外部大模型，玩家用 GPT-6.3 打造机甲射击游戏实机演示，推动开发\"从生成转向迭代\"",
+  "url": "https://cj.sina.com.cn/articles/view/2603380640/9b2c6fa000101g147",
+  "date": "2026-12-17",
+  "section": 1,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "游族网络 CEO 陈芳：\"算力筑基，AI 赋能\"，披露 42.25 亿元 GPU 采购合同与算力布局",
+  "url": "https://stock.10jqka.com.cn/20261218/c683053872.shtml",
+  "date": "2026-12-18",
+  "section": 1,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "完美世界伊迪：AI 智能体已引入编程、代码审查、自动化测试等研发环节",
+  "url": "https://www.cs.com.cn/ssgs/01/2026/12/20/detail_2026122010060536.html",
+  "date": "2026-12-20",
+  "section": 1,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "AI 游戏宣传片被曝抄袭概念画师十年前原创画作，Higgsfield AI 已删除视频",
+  "url": "https://kotaku.com/hype-video-about-the-power-of-ai-to-make-video-games-accused-of-ripping-off-concept-art-its-purely-human-plagiarism-2001011747",
+  "date": "2026-12-21",
+  "section": 1,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "说明】本节按规则需至少 20 条。经过对西方与中文游戏行业媒体（PocketGamer.biz、Kotaku、GamesIndustry.biz、Eurogamer、IGN、GameDeveloper 等）、各公司官方渠道以及中文游戏产业年会/公益盛典相关报道的多轮检索与逐条核实后，本次仅确认 8 条符合\"游戏+AI 交叉\"且在过去 7 天内、未与此前报道重复的简讯——本周西方与中文主流 games+AI 重大事件（Epic/Sweeney 系列争议的主干部分、Paradox AI 披露新规、Roblox AI 代码审查、腾讯混元/字节 Seed/阿里云/快手可灵系列发布、游戏产业年会其他分论坛等）均已在 2026-12-13 至 2026-12-21 的历次简报中覆盖，为避免重复未再计入本节。部分检索结果（GamesIndustry.biz、Eurogamer、IGN、Rock Paper Shotgun、Polygon、The Verge、GamesBeat 等站点）在本次检索中返回访问错误，未能直接核实，可能导致遗漏。",
+  "url": "https://pocketgamer.biz/burn-rate-tax-deadlines-and-ai-what-it-takes-to-get-a-games-studio-funded-in-2027/",
+  "date": "2026-12-21",
+  "section": 2,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "Twitch 主播 xQc 被曝用 AI\"vibe coding\"山寨独立开发者未发售新游",
+  "url": "https://kotaku.com/twitch-streamer-xqc-accused-of-vibe-coding-rip-off-indie-game-steam-demo-2001012132",
+  "date": "2026-12-22",
+  "section": 2,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "约旦工作室谈 AI 开发实践：测试与文档大幅提速，但曾给出虚假数据",
+  "url": "https://pocketgamer.biz/istikan-studio-danar-kayfi-ai-boring-work-pgc-jordan/",
+  "date": "2026-12-15",
+  "section": 2,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "PocketGamer.biz 专题：AI、获客与留存需协同发力，助力 2027 年移动游戏增长",
+  "url": "https://www.pocketgamer.biz/mobile-gamings-next-growth-era-why-acquisition-retention-and-ai-must-work-together/",
+  "date": "2026-12-22",
+  "section": 2,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断",
+  "url": "https://tech.ifeng.com/c/8yzFCjj20Eq",
+  "date": "2026-12-17",
+  "section": 2,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "盛趣游戏郭臻：从数字平权到 AI 普惠，分享游戏企业 AI 时代公益实践",
+  "url": "https://cj.sina.com.cn/articles/view/1838672663/6d97eb1702001s47w",
+  "date": "2026-12-17",
+  "section": 2,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "游族网络：《少年三国志》采用\"AI 提效+文化翻译\"模式，AI 助力公益与文化传播",
+  "url": "https://news.10jqka.com.cn/20261217/c683010528.shtml",
+  "date": "2026-12-17",
+  "section": 2,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "美国联邦贸易委员会（FTC）起诉 Roblox，指控其在儿童安全问题上存在欺骗性宣传",
+  "url": "https://www.pocketgamer.biz/ftc-sues-roblox-over-alleged-deception-about-child-safety/",
+  "date": "2026-12-22",
+  "section": 3,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "据报道，意大利反垄断机构调查微软 Xbox Game Pass 云游戏时长限制",
+  "url": "https://www.pocketgamer.biz/italy-investigates-microsoft-over-xbox-game-pass-cloud-gaming-limits/",
+  "date": "2026-12-22",
+  "section": 3,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "Nazara Technologies 创始人兄弟 Nitish 与 Vikash Mittersain 双双退出董事会",
+  "url": "https://www.pocketgamer.biz/nitish-and-vikash-mittersain-leave-nazara-board/",
+  "date": "2026-12-22",
+  "section": 3,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "Xbox 扩大与 Skydance 合作，推进《光环》电影与《魔兽世界》剧集",
+  "url": "https://www.pocketgamer.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series/",
+  "date": "2026-12-21",
+  "section": 3,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "《Mortal Shell II》全球销量突破 100 万套",
+  "url": "https://www.gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million",
+  "date": "2026-12-21",
+  "section": 3,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "韩国工作室 Sile 公布经营类游戏《Monsterest》，将于 2027 年 2 月 16 日登陆 Steam 抢先体验",
+  "url": "https://www.gematsu.com/2026/12/monsterest-launches-in-early-access-on-february-16-2027",
+  "date": "2026-12-21",
+  "section": 3,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "经典 Galgame《白色相簿 2》视觉增强版公布，2027 年 3 月 25 日登陆 Switch 与 PC",
+  "url": "https://www.ithome.com/1/045/902.htm",
+  "date": "2026-12-22",
+  "section": 3,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "腾讯《王者荣耀》安全团队协助警方抓获\"miss\"外挂售卖团伙",
+  "url": "https://www.ithome.com/1/045/936.htm",
+  "date": "2026-12-22",
+  "section": 3,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "《魔兽世界》国服通报 2026 年打击私服情况：抓获 40 名嫌疑人，涉案超 1287 万元",
+  "url": "https://www.ithome.com/1/045/931.htm",
+  "date": "2026-12-22",
+  "section": 3,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "Xbox Live 登录服务发生大规模故障，官方正抢修",
+  "url": "https://www.ithome.com/1/045/960.htm",
+  "date": "2026-12-22",
+  "section": 3,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "Bungie 暗示《命运 2》后续新作，2027 年将重振该系列",
+  "url": "https://www.ithome.com/1/045/524.htm",
+  "date": "2026-12-22",
+  "section": 3,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "《英雄联盟》世界冠军 BLG 完成赛季调整：19 岁韩籍新秀 Diable 接替 Viper 出任 ADC",
+  "url": "https://www.ithome.com/1/045/941.htm",
+  "date": "2026-12-22",
+  "section": 3,
+  "posted": "2026-12-22"
+ },
+ {
+  "title": "据报道，Rockstar 或为《GTA6》追加 5 个新章节 DLC，初代主角 Niko 将回归",
+  "url": "https://www.ithome.com/1/045/776.htm",
+  "date": "2026-12-22",
+  "section": 3,
+  "posted": "2026-12-22"
  }
 ]
