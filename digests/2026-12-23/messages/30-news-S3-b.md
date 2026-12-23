@@ -1,0 +1,9 @@
+- **《伊纳祖玛十一人 RE》宣布延期，新发售日期待定**（2026-12-23）— 据Gematsu报道，世嘉旗下《伊纳祖玛十一人 RE》确认延期，官方暂未公布新的发售日期。 <https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date>
+- **老牌MMORPG《永恒之塔》宣布明年在北美停运**（2026-12-22）— 据PC Gamer报道，运营多年的MMORPG《永恒之塔》（Aion）北美服务器确认将于明年停止运营。 <https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/>
+- **《光环：战斗进化》开发历程将被改编为讽刺喜剧电影**（2026-12-22）— 据报道，《光环：战斗进化》的开发历程及Bungie被微软收购始末将被改编为一部讽刺喜剧电影。 <https://www.pcgamer.com/games/halo/halo-combat-evolveds-development-will-be-adapted-into-a-satirical-comedy-movie-about-how-bungie-got-swallowed-whole-by-microsoft-and-very-nearly-destroyed-themselves/>
+- **《失落的方舟》玩家将于明年1月迎来运营权交接**（2026-12-22）— 据PC Gamer报道，《失落的方舟》（Lost Ark）即将在2027年1月迎来一次重大的运营权/服务交接，玩家社区已收到相关提醒。 <https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/>
+- **微软高管回应Xbox服务大规模宕机：云端数据同步问题，已修复**（2026-12-23）— 据IT之家报道，此前Xbox登录服务发生超过6小时的大规模宕机，微软高管解释称原因为云服务器数据同步问题，团队已完成修复。 <https://www.ithome.com/1/046/574.htm>
+- **任天堂《塞尔达传说》系列全球累计销量突破1.63亿份**（2026-12-23）— 据IT之家报道，《塞尔达传说》系列问世40年之际，任天堂公布该系列全球累计销量已突破1.63亿份。 <https://www.ithome.com/1/046/090.htm>
+- **第三方数据：索尼PS5独占游戏《宇宙机器人》销量超490万份**（2026-12-23）— 据IT之家援引Alinea Analytics数据，索尼PS5独占游戏《宇宙机器人》（Astro Bot）销量已超过490万份，进入PS Plus会员库后新增47万名玩家，为第三方估算数据。 <https://www.ithome.com/1/046/218.htm>
+- **游戏陀螺：2026年全球游戏行业裁员超1.37万人，190余家工作室受影响**（2026-12-22）— 游戏陀螺统计显示，2026年全球游戏行业裁员人数超过1.37万，影响190余家工作室，被称为年度人才大清洗。 <https://www.youxituoluo.com/535178.html>
+- **游戏陀螺：2027出海风向预测，合成类游戏份额或增至20%，日韩市场负增长、德国增长68.4%**（2026-12-22）— 游戏陀螺发布2027年出海市场趋势分析，预计合成类游戏将在海外市场抢下约20%份额，日韩市场出现负增长，德国市场则录得68.4%的增幅。 <https://www.youxituoluo.com/535177.html>

@@ -1,0 +1,364 @@
+{
+  "as_of": "2026-12-23",
+  "cutoff": "2026-12-16",
+  "window_days": 7,
+  "summary": {
+    "input_items": 15,
+    "denied_source": 0,
+    "in_window": 15,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 15,
+    "duplicate_clusters": 0,
+    "section1_count": 5,
+    "section2_count": 10,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": true,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 12,
+    "previously_covered_count": 3
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Epic Games' renewed Terms of Service keep AI-training ban on Fortnite/Rocket League/Fall Guys content; Tim Sweeney defends policy amid hypocrisy accusations",
+        "url": "https://kotaku.com/tim-sweeney-digs-himself-a-deeper-hole-attempting-to-explain-a-hypocritical-stance-on-ai-2001011653",
+        "date": "2026-12-21",
+        "summary": "Epic Games emailed users an updated Terms of Service (effective Jan 21, 2027) that keeps intact its existing ban on using extracted Fortnite, Rocket League and Fall Guys content/code to train generative AI or as prompt input, plus anti-decompilation rules. Critics called it hypocritical given Epic's public 'all in on AI' stance and AI-accelerated development on an unannounced Disney/Marvel title; CEO Tim Sweeney responded that people are 'reading more into this than is there,' explaining Epic is fine with AI training on content it makes openly available (engine source, Fab assets) but not Fortnite because it mixes in third-party IP. Corroborated by Tom's Hardware and WinBuzzer coverage of the same terms update.",
+        "section": 2,
+        "source_tier": 2
+      },
+      "members": [
+        {
+          "title": "Epic Games' renewed Terms of Service keep AI-training ban on Fortnite/Rocket League/Fall Guys content; Tim Sweeney defends policy amid hypocrisy accusations",
+          "url": "https://kotaku.com/tim-sweeney-digs-himself-a-deeper-hole-attempting-to-explain-a-hypocritical-stance-on-ai-2001011653",
+          "date": "2026-12-21",
+          "summary": "Epic Games emailed users an updated Terms of Service (effective Jan 21, 2027) that keeps intact its existing ban on using extracted Fortnite, Rocket League and Fall Guys content/code to train generative AI or as prompt input, plus anti-decompilation rules. Critics called it hypocritical given Epic's public 'all in on AI' stance and AI-accelerated development on an unannounced Disney/Marvel title; CEO Tim Sweeney responded that people are 'reading more into this than is there,' explaining Epic is fine with AI training on content it makes openly available (engine source, Fab assets) but not Fortnite because it mixes in third-party IP. Corroborated by Tom's Hardware and WinBuzzer coverage of the same terms update.",
+          "section": 2,
+          "source_tier": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Epic's Tim Sweeney warns developers of 2027 layoffs if they don't adopt generative AI, despite Epic's own 2026 job cuts",
+        "url": "https://kotaku.com/tim-sweeney-whose-ai-forward-company-saw-severe-layoffs-in-2026-warns-developers-of-severe-layoffs-if-they-dont-use-ai-in-2027-2001012383",
+        "date": "2026-12-22",
+        "summary": "Replying to a tweet on Dec 21, Epic Games CEO Tim Sweeney said generative AI will be a 'job saving and growth enabling technology' for developers who adopt it successfully, predicting that 2027 industry layoffs will concentrate at companies that fail to use AI to 'make more and better stuff faster.' The claim drew scrutiny because Epic itself cut roughly 1,000 jobs earlier in 2026 (which Sweeney attributed to declining revenue, not AI), and follows Epic's recent claim that a GTA6-tier game could be AI-built in months and an 'AI-first' directive on an unannounced Disney shooter.",
+        "section": 2,
+        "source_tier": 2
+      },
+      "members": [
+        {
+          "title": "Epic's Tim Sweeney warns developers of 2027 layoffs if they don't adopt generative AI, despite Epic's own 2026 job cuts",
+          "url": "https://kotaku.com/tim-sweeney-whose-ai-forward-company-saw-severe-layoffs-in-2026-warns-developers-of-severe-layoffs-if-they-dont-use-ai-in-2027-2001012383",
+          "date": "2026-12-22",
+          "summary": "Replying to a tweet on Dec 21, Epic Games CEO Tim Sweeney said generative AI will be a 'job saving and growth enabling technology' for developers who adopt it successfully, predicting that 2027 industry layoffs will concentrate at companies that fail to use AI to 'make more and better stuff faster.' The claim drew scrutiny because Epic itself cut roughly 1,000 jobs earlier in 2026 (which Sweeney attributed to declining revenue, not AI), and follows Epic's recent claim that a GTA6-tier game could be AI-built in months and an 'AI-first' directive on an unannounced Disney shooter.",
+          "section": 2,
+          "source_tier": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "29-year-old ROM site Vimm's Lair taken offline after AI-agent-assisted malware attack seeds downloads with infostealer",
+        "url": "https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935",
+        "date": "2026-12-23",
+        "summary": "Long-running ROM repository Vimm's Lair (operating since 1997) was taken offline after attackers, on Dec 21, 2026, seeded its ROM downloads with an .EXE disguised as a .ZIP; site moderators confirmed a generative AI agent was used to carry out the attack. The payload was a variant of MopsStealer, an infostealer bundled with a remote access trojan. Anyone who downloaded and ran files between Dec 21 2:15pm and Dec 22 3:30pm CST was urged to disconnect, change passwords/API keys and reinstall Windows; similar site Ziperto was also reportedly hit. Cybersecurity researchers Andrew Northern and Mark Ellzey (Censys) published a technical writeup of the breach.",
+        "section": 2,
+        "source_tier": 2
+      },
+      "members": [
+        {
+          "title": "29-year-old ROM site Vimm's Lair taken offline after AI-agent-assisted malware attack seeds downloads with infostealer",
+          "url": "https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935",
+          "date": "2026-12-23",
+          "summary": "Long-running ROM repository Vimm's Lair (operating since 1997) was taken offline after attackers, on Dec 21, 2026, seeded its ROM downloads with an .EXE disguised as a .ZIP; site moderators confirmed a generative AI agent was used to carry out the attack. The payload was a variant of MopsStealer, an infostealer bundled with a remote access trojan. Anyone who downloaded and ran files between Dec 21 2:15pm and Dec 22 3:30pm CST was urged to disconnect, change passwords/API keys and reinstall Windows; similar site Ziperto was also reportedly hit. Cybersecurity researchers Andrew Northern and Mark Ellzey (Censys) published a technical writeup of the breach.",
+          "section": 2,
+          "source_tier": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Valve tightens Steam third-party event rules, won't approve Next Fest replacement events, as AI-driven game flood strains submission pipeline",
+        "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
+        "date": "2026-12-22",
+        "summary": "After cancelling the February 2027 Steam Next Fest over a 'substantial increase in games' on the platform, Valve announced it will not approve third-party events proposed as replacements, saying they would strain its review pipeline and repeat the same problems; new rules also require third-party events to have narrower, specific themes, though sales events remain welcome. Valve itself didn't name a cause, but the piece notes the surge in submissions driven by AI-assisted development and clones is 'possibly the major reason.' This follows up on the Next Fest cancellation already reported earlier in December.",
+        "section": 2,
+        "source_tier": 2,
+        "update_of": "Kotaku 年度盘点：2026 年 Steam 逾三分之一新游戏披露使用 AI，Next Fest 因此取消"
+      },
+      "members": [
+        {
+          "title": "Valve tightens Steam third-party event rules, won't approve Next Fest replacement events, as AI-driven game flood strains submission pipeline",
+          "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
+          "date": "2026-12-22",
+          "summary": "After cancelling the February 2027 Steam Next Fest over a 'substantial increase in games' on the platform, Valve announced it will not approve third-party events proposed as replacements, saying they would strain its review pipeline and repeat the same problems; new rules also require third-party events to have narrower, specific themes, though sales events remain welcome. Valve itself didn't name a cause, but the piece notes the surge in submissions driven by AI-assisted development and clones is 'possibly the major reason.' This follows up on the Next Fest cancellation already reported earlier in December.",
+          "section": 2,
+          "source_tier": 2,
+          "update_of": "Kotaku 年度盘点：2026 年 Steam 逾三分之一新游戏披露使用 AI，Next Fest 因此取消"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Redhill Games COO says AI will keep reshaping co-development; localization and QA testing already roughly 80% AI-driven",
+        "url": "https://www.pocketgamer.biz/redhill-games-katya-dolgova-overwatch-2-co-development/",
+        "date": "2026-12-22",
+        "summary": "In a PocketGamer.biz interview ahead of Pocket Gamer Connects London, Redhill Games COO Katya Dolgova (whose studio co-develops Blizzard's Overwatch 2 after closing its own shooter Nine to Five) said co-development will keep growing 'with AI' rather than separately from it, estimating localisation and testing are already about 80% AI-driven, with coding and concept work likely to follow. She expects both co-dev studios and the teams that hire them to shrink as AI absorbs routine work, while creative decisions stay with people, and says AI will be built so deeply into Unreal Engine that studios will have little real choice about using it.",
+        "section": 2,
+        "source_tier": 2
+      },
+      "members": [
+        {
+          "title": "Redhill Games COO says AI will keep reshaping co-development; localization and QA testing already roughly 80% AI-driven",
+          "url": "https://www.pocketgamer.biz/redhill-games-katya-dolgova-overwatch-2-co-development/",
+          "date": "2026-12-22",
+          "summary": "In a PocketGamer.biz interview ahead of Pocket Gamer Connects London, Redhill Games COO Katya Dolgova (whose studio co-develops Blizzard's Overwatch 2 after closing its own shooter Nine to Five) said co-development will keep growing 'with AI' rather than separately from it, estimating localisation and testing are already about 80% AI-driven, with coding and concept work likely to follow. She expects both co-dev studios and the teams that hire them to shrink as AI absorbs routine work, while creative decisions stay with people, and says AI will be built so deeply into Unreal Engine that studios will have little real choice about using it.",
+          "section": 2,
+          "source_tier": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "PGC London investors: AI adoption now a baseline expectation when funding game studios for 2027",
+        "url": "https://www.pocketgamer.biz/burn-rate-tax-deadlines-and-ai-what-it-takes-to-get-a-games-studio-funded-in-2027/",
+        "date": "2026-12-21",
+        "summary": "A PocketGamer.biz feature previewing Pocket Gamer Connects London (Jan 18-19, 2027) gathers investor views on studio funding; Transcend Fund's Shanti Bergel calls AI 'a force multiplier for creative and commercial workflows' but stresses investors pay for the output, not the multiplier, while Signum Growth Capital's Angela Dalton notes AI and UGC tools have put game-making in more people's hands, intensifying competition for funding. The piece argues that AI use alone, like a strong team or a good game, isn't sufficient without evidence founders understand player motivation.",
+        "section": 2,
+        "source_tier": 2
+      },
+      "members": [
+        {
+          "title": "PGC London investors: AI adoption now a baseline expectation when funding game studios for 2027",
+          "url": "https://www.pocketgamer.biz/burn-rate-tax-deadlines-and-ai-what-it-takes-to-get-a-games-studio-funded-in-2027/",
+          "date": "2026-12-21",
+          "summary": "A PocketGamer.biz feature previewing Pocket Gamer Connects London (Jan 18-19, 2027) gathers investor views on studio funding; Transcend Fund's Shanti Bergel calls AI 'a force multiplier for creative and commercial workflows' but stresses investors pay for the output, not the multiplier, while Signum Growth Capital's Angela Dalton notes AI and UGC tools have put game-making in more people's hands, intensifying competition for funding. The piece argues that AI use alone, like a strong team or a good game, isn't sufficient without evidence founders understand player motivation.",
+          "section": 2,
+          "source_tier": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "心动公司CEO黄一孟官宣海外AI游戏平台TapTap Play，团队不到一周用AI做出整个平台与首批几百款游戏",
+        "url": "http://www.gamelook.com.cn/2026/12/609239/",
+        "date": "2026-12-18",
+        "summary": "心动网络（Xindong）CEO黄一孟在海外社交平台宣布上线AI游戏平台TapTap Play，玩家可像刷短视频一样即点即玩、无需下载；黄一孟称整个平台与首批几百款游戏完全由AI创作，团队耗时不到一周完成，预告片也由GPT-6.3 Astra生成。消息带动心动公司（02400.HK）港股股价连续两个交易日（12月21、22日）大涨，分别一度涨超9%和10%。",
+        "section": 1,
+        "source_tier": "2"
+      },
+      "members": [
+        {
+          "title": "心动公司CEO黄一孟官宣海外AI游戏平台TapTap Play，团队不到一周用AI做出整个平台与首批几百款游戏",
+          "url": "http://www.gamelook.com.cn/2026/12/609239/",
+          "date": "2026-12-18",
+          "summary": "心动网络（Xindong）CEO黄一孟在海外社交平台宣布上线AI游戏平台TapTap Play，玩家可像刷短视频一样即点即玩、无需下载；黄一孟称整个平台与首批几百款游戏完全由AI创作，团队耗时不到一周完成，预告片也由GPT-6.3 Astra生成。消息带动心动公司（02400.HK）港股股价连续两个交易日（12月21、22日）大涨，分别一度涨超9%和10%。",
+          "section": 1,
+          "source_tier": "2"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "字节跳动《不问凡尘》制作人昕玠：全AI生成修仙游戏付费玩家逼近50万，好评率超90%",
+        "url": "http://www.gamelook.com.cn/2026/12/609181/",
+        "date": "2026-12-18",
+        "summary": "在2026年度中国游戏产业年会\"AI+游戏\"论坛上，字节跳动旗下朝夕光年江南工作室《不问凡尘》制作人昕玠披露，这款画面、战斗、UI全部由AI（依托火山引擎Seedance等模型）生成的修仙RPG，9月以19元低价在Steam推出EA版后，到年底付费玩家已逼近50万，好评率从上线初期88%升至90%以上，团队不到20人、开发周期约一年。该项目被视为国内大厂AI原生游戏首次跑出清晰商业化信号。",
+        "section": 1,
+        "source_tier": "2"
+      },
+      "members": [
+        {
+          "title": "字节跳动《不问凡尘》制作人昕玠：全AI生成修仙游戏付费玩家逼近50万，好评率超90%",
+          "url": "http://www.gamelook.com.cn/2026/12/609181/",
+          "date": "2026-12-18",
+          "summary": "在2026年度中国游戏产业年会\"AI+游戏\"论坛上，字节跳动旗下朝夕光年江南工作室《不问凡尘》制作人昕玠披露，这款画面、战斗、UI全部由AI（依托火山引擎Seedance等模型）生成的修仙RPG，9月以19元低价在Steam推出EA版后，到年底付费玩家已逼近50万，好评率从上线初期88%升至90%以上，团队不到20人、开发周期约一年。该项目被视为国内大厂AI原生游戏首次跑出清晰商业化信号。",
+          "section": 1,
+          "source_tier": "2"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯光子工作室群公开AI资产创作平台LAP：AI×3D场景全链路生成，强调\"可控\"而非\"炫技\"",
+        "url": "http://www.gamelook.com.cn/2026/12/609361/",
+        "date": "2026-12-23",
+        "summary": "腾讯光子工作室群技术美术专家在2026年度中国游戏产业年会\"智创游戏，协同提质\"论坛上，介绍了自研游戏资产智能创作平台LAP（Lightspeed Asset Platform，\"拉普\"），可覆盖2D、3D、音视频全品类的一站式AI资产生产管线。团队提出AI进入生产管线存在\"可控、管线接管、规模化\"三大断层，LAP选择在保留现有引擎工作流的前提下融合AI能力，强调资产\"合格优先于好看\"、可复现可验收，而非单点炫技式生成。",
+        "section": 1,
+        "source_tier": "2"
+      },
+      "members": [
+        {
+          "title": "腾讯光子工作室群公开AI资产创作平台LAP：AI×3D场景全链路生成，强调\"可控\"而非\"炫技\"",
+          "url": "http://www.gamelook.com.cn/2026/12/609361/",
+          "date": "2026-12-23",
+          "summary": "腾讯光子工作室群技术美术专家在2026年度中国游戏产业年会\"智创游戏，协同提质\"论坛上，介绍了自研游戏资产智能创作平台LAP（Lightspeed Asset Platform，\"拉普\"），可覆盖2D、3D、音视频全品类的一站式AI资产生产管线。团队提出AI进入生产管线存在\"可控、管线接管、规模化\"三大断层，LAP选择在保留现有引擎工作流的前提下融合AI能力，强调资产\"合格优先于好看\"、可复现可验收，而非单点炫技式生成。",
+          "section": 1,
+          "source_tier": "2"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "莉莉丝联合创始人胡睿：联合创始人袁帅带队研发AI原生游戏，员工用AI Demo获内部立项上线",
+        "url": "http://www.gamelook.com.cn/2026/12/609070/",
+        "date": "2026-12-18",
+        "summary": "在2026年度中国游戏产业年会上，莉莉丝联合创始人胡睿披露，公司正由联合创始人袁帅带队尝试开发一款\"AI原生游戏\"，从产品需求出发重新设计团队分工。她还分享了内部案例：资深策划Danny利用业余时间借助AI独立做出可玩版本，在内部\"爱迪生计划\"获得立项，组建四人团队耗时约一年，已于今年8月正式上线并获得不错市场反馈。",
+        "section": 1,
+        "source_tier": "2"
+      },
+      "members": [
+        {
+          "title": "莉莉丝联合创始人胡睿：联合创始人袁帅带队研发AI原生游戏，员工用AI Demo获内部立项上线",
+          "url": "http://www.gamelook.com.cn/2026/12/609070/",
+          "date": "2026-12-18",
+          "summary": "在2026年度中国游戏产业年会上，莉莉丝联合创始人胡睿披露，公司正由联合创始人袁帅带队尝试开发一款\"AI原生游戏\"，从产品需求出发重新设计团队分工。她还分享了内部案例：资深策划Danny利用业余时间借助AI独立做出可玩版本，在内部\"爱迪生计划\"获得立项，组建四人团队耗时约一年，已于今年8月正式上线并获得不错市场反馈。",
+          "section": 1,
+          "source_tier": "2"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "米哈游殷春波：AI智能体两周完成十余万行渲染管线代码迁移，联合高校推出自主游玩AI\"Gamer\"用于自动化测试",
+        "url": "http://www.gamelook.com.cn/2026/12/609118/",
+        "date": "2026-12-18",
+        "summary": "米哈游企业发展总裁殷春波在2026年度中国游戏产业年会演讲中披露，公司一个预研项目将涉及十余万行代码的核心渲染管线整体迁移至新架构，由多个AI智能体分工迁移、互相检查并自主定位修复画面偏差，原本需数月的工作两周左右完成。他还提到，公司上月联合多所高校公布了名为\"Gamer\"的研究成果——一个仅通过屏幕画面即可像人类玩家一样探索地图、推进主线的自主游玩AI，目前主要用于游戏测试。",
+        "section": 1,
+        "source_tier": "2"
+      },
+      "members": [
+        {
+          "title": "米哈游殷春波：AI智能体两周完成十余万行渲染管线代码迁移，联合高校推出自主游玩AI\"Gamer\"用于自动化测试",
+          "url": "http://www.gamelook.com.cn/2026/12/609118/",
+          "date": "2026-12-18",
+          "summary": "米哈游企业发展总裁殷春波在2026年度中国游戏产业年会演讲中披露，公司一个预研项目将涉及十余万行代码的核心渲染管线整体迁移至新架构，由多个AI智能体分工迁移、互相检查并自主定位修复画面偏差，原本需数月的工作两周左右完成。他还提到，公司上月联合多所高校公布了名为\"Gamer\"的研究成果——一个仅通过屏幕画面即可像人类玩家一样探索地图、推进主线的自主游玩AI，目前主要用于游戏测试。",
+          "section": 1,
+          "source_tier": "2"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "世纪华通总裁谢斐：AI未消灭岗位但重塑评判标准，旗下盛趣、点点互动已用AIGC提效60%-80%",
+        "url": "http://www.gamelook.com.cn/2026/12/609090/",
+        "date": "2026-12-18",
+        "summary": "世纪华通总裁谢斐在2026年度中国游戏产业年会主旨演讲中称，AI没有消灭岗位，而是把从业者推到了\"必须做判断\"的位置。她披露，集团旗下盛趣游戏自研的数字艺术资产管理平台已把资产存储、分类、权限与AIGC创作打通成闭环，原画等美术环节批量提效60%-80%；旗下点点互动的《无尽冬日》《奔奔王国》则通过\"AI生成、人工优化\"模式压缩了生产周期。",
+        "section": 2,
+        "source_tier": "2"
+      },
+      "members": [
+        {
+          "title": "世纪华通总裁谢斐：AI未消灭岗位但重塑评判标准，旗下盛趣、点点互动已用AIGC提效60%-80%",
+          "url": "http://www.gamelook.com.cn/2026/12/609090/",
+          "date": "2026-12-18",
+          "summary": "世纪华通总裁谢斐在2026年度中国游戏产业年会主旨演讲中称，AI没有消灭岗位，而是把从业者推到了\"必须做判断\"的位置。她披露，集团旗下盛趣游戏自研的数字艺术资产管理平台已把资产存储、分类、权限与AIGC创作打通成闭环，原画等美术环节批量提效60%-80%；旗下点点互动的《无尽冬日》《奔奔王国》则通过\"AI生成、人工优化\"模式压缩了生产周期。",
+          "section": 2,
+          "source_tier": "2"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "独立游戏人\"茄子\"（《太吾绘卷》制作人）谈AI协作两大致命问题：失控与趋同",
+        "url": "http://www.gamelook.com.cn/2026/12/609269/",
+        "date": "2026-12-18",
+        "summary": "在2026年度中国游戏产业年会\"游戏行业AI人才发展\"分论坛上，知名单机游戏《太吾绘卷》制作人\"茄子\"分享了自建的AI创作工作台\"意图全解析\"，并总结出AI辅助游戏开发面临的两个致命问题：一是大模型不支持长周期任务、团队式多智能体协作易\"摸鱼失控\"；二是生成内容天然向训练数据均值靠拢，难以支撑个性化、独特性强的项目，模型越强并不等同于独特项目做起来越轻松。",
+        "section": 2,
+        "source_tier": "2"
+      },
+      "members": [
+        {
+          "title": "独立游戏人\"茄子\"（《太吾绘卷》制作人）谈AI协作两大致命问题：失控与趋同",
+          "url": "http://www.gamelook.com.cn/2026/12/609269/",
+          "date": "2026-12-18",
+          "summary": "在2026年度中国游戏产业年会\"游戏行业AI人才发展\"分论坛上，知名单机游戏《太吾绘卷》制作人\"茄子\"分享了自建的AI创作工作台\"意图全解析\"，并总结出AI辅助游戏开发面临的两个致命问题：一是大模型不支持长周期任务、团队式多智能体协作易\"摸鱼失控\"；二是生成内容天然向训练数据均值靠拢，难以支撑个性化、独特性强的项目，模型越强并不等同于独特项目做起来越轻松。",
+          "section": 2,
+          "source_tier": "2"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "游戏陀螺观察：AI彻底占领2026中国游戏产业年会，Unity中国AI挑战赛与智谱GLM-5.4能力图谱成焦点",
+        "url": "http://www.gamelook.com.cn/2026/12/609064/",
+        "date": "2026-12-21",
+        "summary": "GameLook报道称，12月17日至18日在上海举行的2026年度中国游戏产业年会几乎\"无AI不欢\"：Unity中国开发挑战赛吸引1187人报名、272款参赛作品，不少入围者此前并无游戏开发经验；TapTap代表透露2026上半年平台新发行可玩游戏5002款（同比增近10倍），超4000款借助AI制作；智谱AI现场展示大模型GLM-5.4在游戏开发各环节的能力地图，部分环节已达生产级。Epic海外2026 AI MegaJam也吸引超1万人报名、提交作品逾3000款。",
+        "section": 2,
+        "source_tier": "2"
+      },
+      "members": [
+        {
+          "title": "游戏陀螺观察：AI彻底占领2026中国游戏产业年会，Unity中国AI挑战赛与智谱GLM-5.4能力图谱成焦点",
+          "url": "http://www.gamelook.com.cn/2026/12/609064/",
+          "date": "2026-12-21",
+          "summary": "GameLook报道称，12月17日至18日在上海举行的2026年度中国游戏产业年会几乎\"无AI不欢\"：Unity中国开发挑战赛吸引1187人报名、272款参赛作品，不少入围者此前并无游戏开发经验；TapTap代表透露2026上半年平台新发行可玩游戏5002款（同比增近10倍），超4000款借助AI制作；智谱AI现场展示大模型GLM-5.4在游戏开发各环节的能力地图，部分环节已达生产级。Epic海外2026 AI MegaJam也吸引超1万人报名、提交作品逾3000款。",
+          "section": 2,
+          "source_tier": "2"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "耗时5年的独立赛车游戏遭AI\"20分钟仿制\"嘲讽，开发者Rozz Games宣布退出游戏行业",
+        "url": "http://www.gamelook.com.cn/2026/12/609288/",
+        "date": "2026-12-23",
+        "summary": "独立开发者Rozz Games耗时五年多打造的低多边形复古赛车游戏《SPGP Super Polygon Grand Prix》遭他人用ChatGPT结合Blender、ElevenLabs在约30分钟、花费4.62美元生成的仿制Demo公开嘲讽\"你为什么要浪费自己五年的生命\"，该开发者在社交平台宣布将在2027年初发布1.0版本后于2月退出游戏行业。事件在Reddit等社区引发关于\"AI版权\"与\"优绩主义\"的激烈争论，涉事仿制者随后在GitHub下架了相关代码。",
+        "section": 2,
+        "source_tier": "2"
+      },
+      "members": [
+        {
+          "title": "耗时5年的独立赛车游戏遭AI\"20分钟仿制\"嘲讽，开发者Rozz Games宣布退出游戏行业",
+          "url": "http://www.gamelook.com.cn/2026/12/609288/",
+          "date": "2026-12-23",
+          "summary": "独立开发者Rozz Games耗时五年多打造的低多边形复古赛车游戏《SPGP Super Polygon Grand Prix》遭他人用ChatGPT结合Blender、ElevenLabs在约30分钟、花费4.62美元生成的仿制Demo公开嘲讽\"你为什么要浪费自己五年的生命\"，该开发者在社交平台宣布将在2027年初发布1.0版本后于2月退出游戏行业。事件在Reddit等社区引发关于\"AI版权\"与\"优绩主义\"的激烈争论，涉事仿制者随后在GitHub下架了相关代码。",
+          "section": 2,
+          "source_tier": "2"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
