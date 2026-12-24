@@ -1,0 +1,511 @@
+{
+  "as_of": "2026-12-24",
+  "cutoff": "2026-12-23",
+  "window_days": 1,
+  "summary": {
+    "input_items": 23,
+    "denied_source": 0,
+    "in_window": 23,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 17,
+    "duplicate_clusters": 6,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 17,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 14,
+    "previously_covered_count": 3
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Roblox同意向得州支付7500万美元,了结州检察长的儿童安全欺诈诉讼",
+        "url": "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/",
+        "date": "2026-12-24",
+        "summary": "得州总检察长Ken Paxton曾于2025年11月起诉Roblox,指控其违反该州《消费者欺诈行为法》,夸大平台对儿童的安全性。12月24日双方达成和解:Roblox将分五年、每年1500万美元支付共7500万美元,首笔须在2027年2月3日前到账,其中1000万美元用于补偿总检察长办公室的调查与诉讼费用;协议还设有“平价条款”,若Roblox日后与其他州达成按未成年用户计算更高金额的和解,需向得州补足差额,并由独立第三方评估其合规情况。Roblox需新增多项安全措施,包括所有用户须完成年龄验证才能使用聊天功能、成年人不得与16岁以下用户聊天(除非被标记为“信任好友”)、一次确认的严重违规(如诱拐)将导致永久封号、年底前家长可为16岁以下用户设置每日使用时长上限。Roblox否认存在不当行为,和解不包含任何过错承认;CEO David Baszucki同时也在回应联邦贸易委员会(FTC)另案诉讼时表示,限制单一平台可能会把未成年用户推向保护措施更少的其他服务。此案为得州州检方诉讼,与此前已报道的FTC联邦诉讼属不同案件。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Roblox同意向得州支付7500万美元,了结州检察长的儿童安全欺诈诉讼",
+          "url": "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/",
+          "date": "2026-12-24",
+          "summary": "得州总检察长Ken Paxton曾于2025年11月起诉Roblox,指控其违反该州《消费者欺诈行为法》,夸大平台对儿童的安全性。12月24日双方达成和解:Roblox将分五年、每年1500万美元支付共7500万美元,首笔须在2027年2月3日前到账,其中1000万美元用于补偿总检察长办公室的调查与诉讼费用;协议还设有“平价条款”,若Roblox日后与其他州达成按未成年用户计算更高金额的和解,需向得州补足差额,并由独立第三方评估其合规情况。Roblox需新增多项安全措施,包括所有用户须完成年龄验证才能使用聊天功能、成年人不得与16岁以下用户聊天(除非被标记为“信任好友”)、一次确认的严重违规(如诱拐)将导致永久封号、年底前家长可为16岁以下用户设置每日使用时长上限。Roblox否认存在不当行为,和解不包含任何过错承认;CEO David Baszucki同时也在回应联邦贸易委员会(FTC)另案诉讼时表示,限制单一平台可能会把未成年用户推向保护措施更少的其他服务。此案为得州州检方诉讼,与此前已报道的FTC联邦诉讼属不同案件。",
+          "section": 3
+        },
+        {
+          "title": "Roblox同意向得州支付7500万美元，和解儿童安全相关诉讼",
+          "url": "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/",
+          "date": "2026-12-24",
+          "summary": "Roblox与得州总检察长Ken Paxton就欺骗性宣传儿童安全问题的诉讼达成和解，同意分五年每年支付1500万美元（含首期1000万美元用于调查诉讼费用），并承诺强化聊天年龄验证、未成年人防护等措施；和解不构成对指控的承认，该协议发生在FTC起诉Roblox儿童安全问题数日之后。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 2,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "游戏艺术社区Polycount被Dardo Studios收购,创始人称意在对抗AI冲击下的行业寒冬",
+        "url": "https://www.pocketgamer.biz/dardo-studios-acquires-game-art-community-polycount/",
+        "date": "2026-12-23",
+        "summary": "由前暴雪、拳头游戏、Phoenix Labs员工Kenny Carvalho创立的Dardo Studios于12月23日宣布收购历史可追溯至1998年(最初是Planetquake/Gamespy子社区)的老牌游戏美术社区Polycount,交易金额未披露。Polycount已基于Discourse平台重新上线,Carvalho表示其校友曾参与《英雄联盟》《守望先锋》《无畏契约》《堡垒之夜》等项目的制作。Dardo计划让Polycount重新成为艺术家成长交流的场所,而非单纯展示成品以获取点赞的地方,将推广“创作过程中”讨论帖和建设性批评文化。Carvalho将此次收购与行业当前的困境——工作室倒闭、裁员以及美术从业者对AI的普遍担忧——联系起来,并呼吁资深美术师即便每周只能贡献十五分钟也来参与贡献。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "游戏艺术社区Polycount被Dardo Studios收购,创始人称意在对抗AI冲击下的行业寒冬",
+          "url": "https://www.pocketgamer.biz/dardo-studios-acquires-game-art-community-polycount/",
+          "date": "2026-12-23",
+          "summary": "由前暴雪、拳头游戏、Phoenix Labs员工Kenny Carvalho创立的Dardo Studios于12月23日宣布收购历史可追溯至1998年(最初是Planetquake/Gamespy子社区)的老牌游戏美术社区Polycount,交易金额未披露。Polycount已基于Discourse平台重新上线,Carvalho表示其校友曾参与《英雄联盟》《守望先锋》《无畏契约》《堡垒之夜》等项目的制作。Dardo计划让Polycount重新成为艺术家成长交流的场所,而非单纯展示成品以获取点赞的地方,将推广“创作过程中”讨论帖和建设性批评文化。Carvalho将此次收购与行业当前的困境——工作室倒闭、裁员以及美术从业者对AI的普遍担忧——联系起来,并呼吁资深美术师即便每周只能贡献十五分钟也来参与贡献。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Gameloft旗下手游《Gangstar Mirage City》宣布2027年2月关服",
+        "url": "https://www.pocketgamer.biz/gangstar-mirage-city-to-shut-down-in-february-2027/",
+        "date": "2026-12-24",
+        "summary": "Gameloft与Level Infinite联合开发运营的开放世界犯罪题材手游《Gangstar Mirage City》于12月24日宣布将关闭,距其上线不到一年。公告称团队认定“无法交付此前为游戏规划的长期体验”。游戏下载、新用户注册及内购已于12月22日停止,服务器将于2027年2月22日正式关闭。公告发布前已注册的玩家将获得20000颗粉钻作为最终补偿。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Gameloft旗下手游《Gangstar Mirage City》宣布2027年2月关服",
+          "url": "https://www.pocketgamer.biz/gangstar-mirage-city-to-shut-down-in-february-2027/",
+          "date": "2026-12-24",
+          "summary": "Gameloft与Level Infinite联合开发运营的开放世界犯罪题材手游《Gangstar Mirage City》于12月24日宣布将关闭,距其上线不到一年。公告称团队认定“无法交付此前为游戏规划的长期体验”。游戏下载、新用户注册及内购已于12月22日停止,服务器将于2027年2月22日正式关闭。公告发布前已注册的玩家将获得20000颗粉钻作为最终补偿。",
+          "section": 3
+        },
+        {
+          "title": "Level Infinite与Gameloft手游《极道车城：幻境》宣布2027年2月停运",
+          "url": "https://www.pocketgamer.biz/gangstar-mirage-city-to-shut-down-in-february-2027/",
+          "date": "2026-12-24",
+          "summary": "发行商Level Infinite与开发商Gameloft宣布《Gangstar Mirage City》将于2027年2月22日停运，上线不到一年；下载、新注册与内购已于12月22日关闭，官方表示未能为玩家提供期望的长期游戏体验，并向此前注册玩家发放2万颗粉钻作为补偿。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 2,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯宣布《英雄联盟:电竞经理》将于2027年1月关服",
+        "url": "https://criticalhits.com.br/games/league-of-legends-esports-manager-fecha-em-janeiro-de-2027/",
+        "date": "2026-12-23",
+        "summary": "据报道,腾讯通过微博宣布旗下《英雄联盟:电竞经理》(专注于职业战队经营模拟玩法的衍生作品)将于2027年1月26日正式关服,官方说明为开发与运营策略调整所致,但未透露具体原因。该作此前并未在中国以外地区正式上线,因此海外玩家本就无法体验到该游戏。《英雄联盟》本体仍在正常运营并有重大更新在筹备中,此次关停仅限这一衍生经理类作品。该消息目前主要见于巴西游戏媒体Critical Hits的报道,尚未见腾讯、拳头游戏官方英文公告或主流西方媒体的独立确认,读者可留意后续官方信息。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "腾讯宣布《英雄联盟:电竞经理》将于2027年1月关服",
+          "url": "https://criticalhits.com.br/games/league-of-legends-esports-manager-fecha-em-janeiro-de-2027/",
+          "date": "2026-12-23",
+          "summary": "据报道,腾讯通过微博宣布旗下《英雄联盟:电竞经理》(专注于职业战队经营模拟玩法的衍生作品)将于2027年1月26日正式关服,官方说明为开发与运营策略调整所致,但未透露具体原因。该作此前并未在中国以外地区正式上线,因此海外玩家本就无法体验到该游戏。《英雄联盟》本体仍在正常运营并有重大更新在筹备中,此次关停仅限这一衍生经理类作品。该消息目前主要见于巴西游戏媒体Critical Hits的报道,尚未见腾讯、拳头游戏官方英文公告或主流西方媒体的独立确认,读者可留意后续官方信息。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "独立发行商Devolver Digital与浏览器游戏平台Entity达成合作,探索主机级游戏网页化发行",
+        "url": "https://mobidictum.com/entity-devolver-digital-partner-console-games-web/",
+        "date": "2026-12-23",
+        "summary": "浏览器游戏初创公司Entity宣布与知名独立游戏发行商Devolver Digital签署合作协议,计划将部分受欢迎的PC/主机游戏带到其网页游戏平台上。Entity的技术基于WebGL、WebGPU和WebAssembly等现代网页标准,游戏可在Chrome、Edge、Brave等主流浏览器以及Android、Linux系统上原生运行,无需为各平台单独开发版本。此前Entity已获得500万美元(约合580万美元)种子融资,目标是在2027年正式上线平台,但本次合作涉及的具体游戏名单和上线时间尚未公布。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "独立发行商Devolver Digital与浏览器游戏平台Entity达成合作,探索主机级游戏网页化发行",
+          "url": "https://mobidictum.com/entity-devolver-digital-partner-console-games-web/",
+          "date": "2026-12-23",
+          "summary": "浏览器游戏初创公司Entity宣布与知名独立游戏发行商Devolver Digital签署合作协议,计划将部分受欢迎的PC/主机游戏带到其网页游戏平台上。Entity的技术基于WebGL、WebGPU和WebAssembly等现代网页标准,游戏可在Chrome、Edge、Brave等主流浏览器以及Android、Linux系统上原生运行,无需为各平台单独开发版本。此前Entity已获得500万美元(约合580万美元)种子融资,目标是在2027年正式上线平台,但本次合作涉及的具体游戏名单和上线时间尚未公布。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Take-Two一次性下架2441个《GTA6》民间PC移植代码仓库，开发者数小时内转移阵地更新",
+        "url": "https://www.ithome.com/1/046/808.htm",
+        "date": "2026-12-24",
+        "summary": "据TechPowerUp报道（IT之家12月24日转载），Rockstar母公司Take-Two于12月22日再次发起DMCA投诉，点名民间《GTA6》PC移植项目\"Vodka\"及其余8个代码仓库，连同分支在内共2441个仓库被GitHub下架，其中包括AMD专用版本vodka-rdna及民间多人联机项目FasterMP。移植作者SKUZA在数小时内连发0.9.1、0.9.2两个版本，改进了材质加载速度、DualSense手柄支持和帧率稳定性，并计划把项目迁移到自有服务器以规避后续下架。Take-Two自11月下旬以来已发起多轮投诉，截至12月3日累计下架的GitHub仓库已近1.4万个。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Take-Two一次性下架2441个《GTA6》民间PC移植代码仓库，开发者数小时内转移阵地更新",
+          "url": "https://www.ithome.com/1/046/808.htm",
+          "date": "2026-12-24",
+          "summary": "据TechPowerUp报道（IT之家12月24日转载），Rockstar母公司Take-Two于12月22日再次发起DMCA投诉，点名民间《GTA6》PC移植项目\"Vodka\"及其余8个代码仓库，连同分支在内共2441个仓库被GitHub下架，其中包括AMD专用版本vodka-rdna及民间多人联机项目FasterMP。移植作者SKUZA在数小时内连发0.9.1、0.9.2两个版本，改进了材质加载速度、DualSense手柄支持和帧率稳定性，并计划把项目迁移到自有服务器以规避后续下架。Take-Two自11月下旬以来已发起多轮投诉，截至12月3日累计下架的GitHub仓库已近1.4万个。",
+          "section": 3
+        },
+        {
+          "title": "Take-Two大规模下架《GTA6》民间PC移植项目相关代码仓库，开发者迅速转移至自建服务器",
+          "url": "https://www.ithome.com/1/046/808.htm",
+          "date": "2026-12-24",
+          "summary": "据报道，Take-Two近期针对民间《GTA6》PC移植项目“Vodka”及相关衍生项目发出DMCA下架通知，含分支在内共2441个代码仓库被下架（自11月底以来累计已有近1.4万个仓库被移除）；开发者SKUZA在下架后数小时内即发布新版本并计划将项目迁移至自有服务器继续更新。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 2,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Roblox同意向得州支付7500万美元和解金，承诺进行儿童安全全面改革",
+        "url": "https://www.ithome.com/1/046/770.htm",
+        "date": "2026-12-23",
+        "summary": "据IT之家12月24日报道，Roblox同意支付7500万美元，与得州总检察长Ken Paxton就一起儿童安全诉讼达成和解，该案与此前联邦贸易委员会（FTC）起诉Roblox儿童安全问题的诉讼为不同案件。Paxton此前指控Roblox自我标榜为儿童安全平台却夸大安全措施效果，未充分披露儿童接触色情内容及遭性侵犯分子接触的风险。Roblox承诺的改革包括：加强年龄验证、限制成年人与未成年人之间的通信、强化防诱拐与性剥削措施、加强对儿童接触不当内容的防护、扩大家长控制（含13岁以下用户默认屏幕时长限制）、向家长发送潜在危险互动提醒，以及加强与执法部门在儿童剥削问题上的合作。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Roblox同意向得州支付7500万美元和解金，承诺进行儿童安全全面改革",
+          "url": "https://www.ithome.com/1/046/770.htm",
+          "date": "2026-12-23",
+          "summary": "据IT之家12月24日报道，Roblox同意支付7500万美元，与得州总检察长Ken Paxton就一起儿童安全诉讼达成和解，该案与此前联邦贸易委员会（FTC）起诉Roblox儿童安全问题的诉讼为不同案件。Paxton此前指控Roblox自我标榜为儿童安全平台却夸大安全措施效果，未充分披露儿童接触色情内容及遭性侵犯分子接触的风险。Roblox承诺的改革包括：加强年龄验证、限制成年人与未成年人之间的通信、强化防诱拐与性剥削措施、加强对儿童接触不当内容的防护、扩大家长控制（含13岁以下用户默认屏幕时长限制）、向家长发送潜在危险互动提醒，以及加强与执法部门在儿童剥削问题上的合作。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "动视：《现代战争4》带动《使命召唤》系列显著增长，为近十年来口碑最佳作品",
+        "url": "https://www.ithome.com/1/047/228.htm",
+        "date": "2026-12-24",
+        "summary": "据IT之家12月24日报道，动视表示《现代战争4》为《使命召唤》系列带来了显著的同比增长，并称其为系列十多年来口碑最好的一作，但未披露具体销量数字。市场调研机构Circana数据显示，该作在美国市场表现强劲，在2026年11月美国游戏销量榜中位列第三，与《塞尔达传说》重制版及《GTA6》同台竞争。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "动视：《现代战争4》带动《使命召唤》系列显著增长，为近十年来口碑最佳作品",
+          "url": "https://www.ithome.com/1/047/228.htm",
+          "date": "2026-12-24",
+          "summary": "据IT之家12月24日报道，动视表示《现代战争4》为《使命召唤》系列带来了显著的同比增长，并称其为系列十多年来口碑最好的一作，但未披露具体销量数字。市场调研机构Circana数据显示，该作在美国市场表现强劲，在2026年11月美国游戏销量榜中位列第三，与《塞尔达传说》重制版及《GTA6》同台竞争。",
+          "section": 3
+        },
+        {
+          "title": "动视：《现代战争4》为《使命召唤》系列带来显著同比增长",
+          "url": "https://www.ithome.com/1/047/228.htm",
+          "date": "2026-12-24",
+          "summary": "动视官方表示《使命召唤：现代战争4》为系列带来“显著的同比增长”，并称其是该系列十余年来口碑最好的一作，但未公布具体销量数据；据Circana统计，该作在美国11月游戏销量榜排名第三，位列《塞尔达传说：梦境假面》重制版和《GTA6》之后。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 2,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "任天堂斥资2.1亿日元收购图像识别公司PUX股份，持股比例升至70%",
+        "url": "https://www.ithome.com/1/047/196.htm",
+        "date": "2026-12-24",
+        "summary": "据IT之家12月24日报道，任天堂宣布从Morpho手中收购图像识别技术公司PUX Corporation的374股股份，交易金额2.1亿日元（约合人民币870万元），目的是\"进一步强化软件研发能力\"。交易完成后任天堂对PUX的持股比例将从49.22%升至70%，松下控股（Panasonic Holdings）继续持有剩余30%股份。交易已于12月24日宣布，预计于2027年4月1日完成股权交割。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "任天堂斥资2.1亿日元收购图像识别公司PUX股份，持股比例升至70%",
+          "url": "https://www.ithome.com/1/047/196.htm",
+          "date": "2026-12-24",
+          "summary": "据IT之家12月24日报道，任天堂宣布从Morpho手中收购图像识别技术公司PUX Corporation的374股股份，交易金额2.1亿日元（约合人民币870万元），目的是\"进一步强化软件研发能力\"。交易完成后任天堂对PUX的持股比例将从49.22%升至70%，松下控股（Panasonic Holdings）继续持有剩余30%股份。交易已于12月24日宣布，预计于2027年4月1日完成股权交割。",
+          "section": 3
+        },
+        {
+          "title": "任天堂斥资2.1亿日元增持图像识别公司PUX股份至70%",
+          "url": "https://www.ithome.com/1/047/196.htm",
+          "date": "2026-12-24",
+          "summary": "任天堂宣布以2.1亿日元收购松下旗下Morpho持有的PUX公司20.78%股份（374股），交易完成后任天堂持股将从49.22%升至70%，松下控股仍持有剩余30%；PUX为大阪图像处理技术公司，曾参与Wii U、3DS软件开发套件的开发，交易预计2027年4月1日完成交割。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 2,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "五周而亡：Netflix移动版《怪物猎人：崛起》即将下线",
+        "url": "https://www.ithome.com/1/047/011.htm",
+        "date": "2026-12-24",
+        "summary": "据IT之家12月24日报道，Netflix与Capcom合作推出的移动版《怪物猎人：崛起》（面向Netflix订阅用户免费提供，于11月24/25日上线iOS与安卓平台）将于12月29日或30日下线，前后仅上线约5周。双方均未说明具体下线原因，IT之家推测可能与版权到期或移动端移植版表现不佳有关，但此为推测而非官方说法。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "五周而亡：Netflix移动版《怪物猎人：崛起》即将下线",
+          "url": "https://www.ithome.com/1/047/011.htm",
+          "date": "2026-12-24",
+          "summary": "据IT之家12月24日报道，Netflix与Capcom合作推出的移动版《怪物猎人：崛起》（面向Netflix订阅用户免费提供，于11月24/25日上线iOS与安卓平台）将于12月29日或30日下线，前后仅上线约5周。双方均未说明具体下线原因，IT之家推测可能与版权到期或移动端移植版表现不佳有关，但此为推测而非官方说法。",
+          "section": 3
+        },
+        {
+          "title": "Netflix移动版《怪物猎人：崛起》上线仅5周即将下线",
+          "url": "https://www.ithome.com/1/047/011.htm",
+          "date": "2026-12-24",
+          "summary": "Netflix与Capcom合作的《怪物猎人：崛起》移动版于2026年11月24日上线iOS、安卓平台供订阅用户免费游玩，据报道该版本将于12月29/30日下线，距上线仅约5周；双方均未说明具体原因，报道推测或与授权到期或移动端表现不佳有关，但未获证实。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 2,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "卡普空为《生化危机9：安魂曲》移除Denuvo，实测平均帧率仅提升约2帧",
+        "url": "https://www.ithome.com/1/047/006.htm",
+        "date": "2026-12-24",
+        "summary": "卡普空于12月23日为《生化危机9：安魂曲》PC版移除Denuvo加密保护（IT之家12月24日报道）。测试者KyoKat使用i5-13400与RTX 4060 Ti、低画质+高光追设置实测，去除Denuvo后平均帧率仅提升约2帧，1% Low提升约5-7帧，0.1% Low提升约31-35帧；另一测试者Philodox Gamer在技嘉G6 KF笔记本上测试则未发现明显平均帧率差异，部分场景下无Denuvo版本略高。两组测试均使用正版购买的Steam游戏副本进行。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "卡普空为《生化危机9：安魂曲》移除Denuvo，实测平均帧率仅提升约2帧",
+          "url": "https://www.ithome.com/1/047/006.htm",
+          "date": "2026-12-24",
+          "summary": "卡普空于12月23日为《生化危机9：安魂曲》PC版移除Denuvo加密保护（IT之家12月24日报道）。测试者KyoKat使用i5-13400与RTX 4060 Ti、低画质+高光追设置实测，去除Denuvo后平均帧率仅提升约2帧，1% Low提升约5-7帧，0.1% Low提升约31-35帧；另一测试者Philodox Gamer在技嘉G6 KF笔记本上测试则未发现明显平均帧率差异，部分场景下无Denuvo版本略高。两组测试均使用正版购买的Steam游戏副本进行。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "蔡浩宇主导的AI游戏《星之低语》正式停服，上线约16个月",
+        "url": "https://www.ithome.com/1/047/223.htm",
+        "date": "2026-12-24",
+        "summary": "米哈游联合创始人蔡浩宇创办的AI公司Anuttacon旗下首款产品《星之低语》（Whispers from the Star）已于12月24日零点（北京时间）正式永久停服，官方开放全额退款，退款申请截止至2027年2月23日；该游戏此前已于12月中旬官宣停服计划，此次为停服安排的实际执行。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "蔡浩宇主导的AI游戏《星之低语》正式停服，上线约16个月",
+          "url": "https://www.ithome.com/1/047/223.htm",
+          "date": "2026-12-24",
+          "summary": "米哈游联合创始人蔡浩宇创办的AI公司Anuttacon旗下首款产品《星之低语》（Whispers from the Star）已于12月24日零点（北京时间）正式永久停服，官方开放全额退款，退款申请截止至2027年2月23日；该游戏此前已于12月中旬官宣停服计划，此次为停服安排的实际执行。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《旧共和国武士》重制版发行商Saber CEO：内部讨论过制作《质量效应》新作",
+        "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
+        "date": "2026-12-23",
+        "summary": "据报道，Saber Interactive CEO Matthew Karch在接受Game File采访时表示，公司内部已讨论过制作《质量效应》新作的可能性，但未透露是否已与版权方EA接触；他强调若参与须“怀着敬意”进行，并会邀请原系列资深人员参与，因EA此前关闭BioWare工作室已导致大量员工失业。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《旧共和国武士》重制版发行商Saber CEO：内部讨论过制作《质量效应》新作",
+          "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
+          "date": "2026-12-23",
+          "summary": "据报道，Saber Interactive CEO Matthew Karch在接受Game File采访时表示，公司内部已讨论过制作《质量效应》新作的可能性，但未透露是否已与版权方EA接触；他强调若参与须“怀着敬意”进行，并会邀请原系列资深人员参与，因EA此前关闭BioWare工作室已导致大量员工失业。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《金币大师》开发商Moon Active推出新消除品类手游《Sort Perfect》",
+        "url": "https://www.pocketgamer.biz/moon-active-enters-sort-puzzle-genre-with-sort-perfect/",
+        "date": "2026-12-24",
+        "summary": "Moon Active推出分类消除新作《Sort Perfect》，进军“sort puzzle”品类，玩家需将场景中物品分类整理清空棋盘；据Gradient Universe数据，该品类内购收入已从2024年的1.05亿美元增长至2026年前11个月的8.68亿美元，Moon Active借此进一步拓展《金币大师》之外的产品线。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《金币大师》开发商Moon Active推出新消除品类手游《Sort Perfect》",
+          "url": "https://www.pocketgamer.biz/moon-active-enters-sort-puzzle-genre-with-sort-perfect/",
+          "date": "2026-12-24",
+          "summary": "Moon Active推出分类消除新作《Sort Perfect》，进军“sort puzzle”品类，玩家需将场景中物品分类整理清空棋盘；据Gradient Universe数据，该品类内购收入已从2024年的1.05亿美元增长至2026年前11个月的8.68亿美元，Moon Active借此进一步拓展《金币大师》之外的产品线。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《Block Blast Lite》继安卓后登陆iOS平台",
+        "url": "https://www.pocketgamer.biz/block-blast-lite-arrives-on-ios-after-google-play-debut/",
+        "date": "2026-12-24",
+        "summary": "热门消除手游《Block Blast》的轻量版《Block Blast Lite》继此前在Google Play上线后，于12月24日正式登陆iOS平台。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《Block Blast Lite》继安卓后登陆iOS平台",
+          "url": "https://www.pocketgamer.biz/block-blast-lite-arrives-on-ios-after-google-play-debut/",
+          "date": "2026-12-24",
+          "summary": "热门消除手游《Block Blast》的轻量版《Block Blast Lite》继此前在Google Play上线后，于12月24日正式登陆iOS平台。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "游戏陀螺发布2026年中国游戏行业政策年度复盘",
+        "url": "https://www.youxituoluo.com/535180.html",
+        "date": "2026-12-23",
+        "summary": "游戏陀螺梳理2026年中国游戏行业政策全年动态：未成年人保护从“防沉迷”升级为“全链路”监管，AI陪伴类服务被限制向未成年人提供；国家层面“十五五”规划及新闻出版业规划首次将网络游戏纳入并鼓励出海，北京、上海、广州、深圳等地陆续推出覆盖研发、上线、出海、电竞赛事的专项财政补贴。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "游戏陀螺发布2026年中国游戏行业政策年度复盘",
+          "url": "https://www.youxituoluo.com/535180.html",
+          "date": "2026-12-23",
+          "summary": "游戏陀螺梳理2026年中国游戏行业政策全年动态：未成年人保护从“防沉迷”升级为“全链路”监管，AI陪伴类服务被限制向未成年人提供；国家层面“十五五”规划及新闻出版业规划首次将网络游戏纳入并鼓励出海，北京、上海、广州、深圳等地陆续推出覆盖研发、上线、出海、电竞赛事的专项财政补贴。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "米哈游旗舰新作定名《雨之城》，发布首支角色Vlog短片",
+        "url": "https://www.youxituoluo.com/535181.html",
+        "date": "2026-12-23",
+        "summary": "米哈游联合创始人蔡浩宇带队研发、与HoYoverse联合开发的UE5写实都市开放世界RPG正式定中文名《雨之城》，12月23日发布首支角色Vlog短片，主角纱雪以中文配音展示城市街头风貌；该作去年11月首次曝光并放出31分钟实机演示，尚未公布发售日期与平台。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "米哈游旗舰新作定名《雨之城》，发布首支角色Vlog短片",
+          "url": "https://www.youxituoluo.com/535181.html",
+          "date": "2026-12-23",
+          "summary": "米哈游联合创始人蔡浩宇带队研发、与HoYoverse联合开发的UE5写实都市开放世界RPG正式定中文名《雨之城》，12月23日发布首支角色Vlog短片，主角纱雪以中文配音展示城市街头风貌；该作去年11月首次曝光并放出31分钟实机演示，尚未公布发售日期与平台。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [
+    [
+      {
+        "title": "Roblox同意向得州支付7500万美元,了结州检察长的儿童安全欺诈诉讼",
+        "url": "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/",
+        "date": "2026-12-24",
+        "summary": "得州总检察长Ken Paxton曾于2025年11月起诉Roblox,指控其违反该州《消费者欺诈行为法》,夸大平台对儿童的安全性。12月24日双方达成和解:Roblox将分五年、每年1500万美元支付共7500万美元,首笔须在2027年2月3日前到账,其中1000万美元用于补偿总检察长办公室的调查与诉讼费用;协议还设有“平价条款”,若Roblox日后与其他州达成按未成年用户计算更高金额的和解,需向得州补足差额,并由独立第三方评估其合规情况。Roblox需新增多项安全措施,包括所有用户须完成年龄验证才能使用聊天功能、成年人不得与16岁以下用户聊天(除非被标记为“信任好友”)、一次确认的严重违规(如诱拐)将导致永久封号、年底前家长可为16岁以下用户设置每日使用时长上限。Roblox否认存在不当行为,和解不包含任何过错承认;CEO David Baszucki同时也在回应联邦贸易委员会(FTC)另案诉讼时表示,限制单一平台可能会把未成年用户推向保护措施更少的其他服务。此案为得州州检方诉讼,与此前已报道的FTC联邦诉讼属不同案件。",
+        "section": 3
+      },
+      {
+        "title": "Roblox同意向得州支付7500万美元，和解儿童安全相关诉讼",
+        "url": "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/",
+        "date": "2026-12-24",
+        "summary": "Roblox与得州总检察长Ken Paxton就欺骗性宣传儿童安全问题的诉讼达成和解，同意分五年每年支付1500万美元（含首期1000万美元用于调查诉讼费用），并承诺强化聊天年龄验证、未成年人防护等措施；和解不构成对指控的承认，该协议发生在FTC起诉Roblox儿童安全问题数日之后。",
+        "section": 3
+      }
+    ],
+    [
+      {
+        "title": "Gameloft旗下手游《Gangstar Mirage City》宣布2027年2月关服",
+        "url": "https://www.pocketgamer.biz/gangstar-mirage-city-to-shut-down-in-february-2027/",
+        "date": "2026-12-24",
+        "summary": "Gameloft与Level Infinite联合开发运营的开放世界犯罪题材手游《Gangstar Mirage City》于12月24日宣布将关闭,距其上线不到一年。公告称团队认定“无法交付此前为游戏规划的长期体验”。游戏下载、新用户注册及内购已于12月22日停止,服务器将于2027年2月22日正式关闭。公告发布前已注册的玩家将获得20000颗粉钻作为最终补偿。",
+        "section": 3
+      },
+      {
+        "title": "Level Infinite与Gameloft手游《极道车城：幻境》宣布2027年2月停运",
+        "url": "https://www.pocketgamer.biz/gangstar-mirage-city-to-shut-down-in-february-2027/",
+        "date": "2026-12-24",
+        "summary": "发行商Level Infinite与开发商Gameloft宣布《Gangstar Mirage City》将于2027年2月22日停运，上线不到一年；下载、新注册与内购已于12月22日关闭，官方表示未能为玩家提供期望的长期游戏体验，并向此前注册玩家发放2万颗粉钻作为补偿。",
+        "section": 3
+      }
+    ],
+    [
+      {
+        "title": "Take-Two一次性下架2441个《GTA6》民间PC移植代码仓库，开发者数小时内转移阵地更新",
+        "url": "https://www.ithome.com/1/046/808.htm",
+        "date": "2026-12-24",
+        "summary": "据TechPowerUp报道（IT之家12月24日转载），Rockstar母公司Take-Two于12月22日再次发起DMCA投诉，点名民间《GTA6》PC移植项目\"Vodka\"及其余8个代码仓库，连同分支在内共2441个仓库被GitHub下架，其中包括AMD专用版本vodka-rdna及民间多人联机项目FasterMP。移植作者SKUZA在数小时内连发0.9.1、0.9.2两个版本，改进了材质加载速度、DualSense手柄支持和帧率稳定性，并计划把项目迁移到自有服务器以规避后续下架。Take-Two自11月下旬以来已发起多轮投诉，截至12月3日累计下架的GitHub仓库已近1.4万个。",
+        "section": 3
+      },
+      {
+        "title": "Take-Two大规模下架《GTA6》民间PC移植项目相关代码仓库，开发者迅速转移至自建服务器",
+        "url": "https://www.ithome.com/1/046/808.htm",
+        "date": "2026-12-24",
+        "summary": "据报道，Take-Two近期针对民间《GTA6》PC移植项目“Vodka”及相关衍生项目发出DMCA下架通知，含分支在内共2441个代码仓库被下架（自11月底以来累计已有近1.4万个仓库被移除）；开发者SKUZA在下架后数小时内即发布新版本并计划将项目迁移至自有服务器继续更新。",
+        "section": 3
+      }
+    ],
+    [
+      {
+        "title": "动视：《现代战争4》带动《使命召唤》系列显著增长，为近十年来口碑最佳作品",
+        "url": "https://www.ithome.com/1/047/228.htm",
+        "date": "2026-12-24",
+        "summary": "据IT之家12月24日报道，动视表示《现代战争4》为《使命召唤》系列带来了显著的同比增长，并称其为系列十多年来口碑最好的一作，但未披露具体销量数字。市场调研机构Circana数据显示，该作在美国市场表现强劲，在2026年11月美国游戏销量榜中位列第三，与《塞尔达传说》重制版及《GTA6》同台竞争。",
+        "section": 3
+      },
+      {
+        "title": "动视：《现代战争4》为《使命召唤》系列带来显著同比增长",
+        "url": "https://www.ithome.com/1/047/228.htm",
+        "date": "2026-12-24",
+        "summary": "动视官方表示《使命召唤：现代战争4》为系列带来“显著的同比增长”，并称其是该系列十余年来口碑最好的一作，但未公布具体销量数据；据Circana统计，该作在美国11月游戏销量榜排名第三，位列《塞尔达传说：梦境假面》重制版和《GTA6》之后。",
+        "section": 3
+      }
+    ],
+    [
+      {
+        "title": "任天堂斥资2.1亿日元收购图像识别公司PUX股份，持股比例升至70%",
+        "url": "https://www.ithome.com/1/047/196.htm",
+        "date": "2026-12-24",
+        "summary": "据IT之家12月24日报道，任天堂宣布从Morpho手中收购图像识别技术公司PUX Corporation的374股股份，交易金额2.1亿日元（约合人民币870万元），目的是\"进一步强化软件研发能力\"。交易完成后任天堂对PUX的持股比例将从49.22%升至70%，松下控股（Panasonic Holdings）继续持有剩余30%股份。交易已于12月24日宣布，预计于2027年4月1日完成股权交割。",
+        "section": 3
+      },
+      {
+        "title": "任天堂斥资2.1亿日元增持图像识别公司PUX股份至70%",
+        "url": "https://www.ithome.com/1/047/196.htm",
+        "date": "2026-12-24",
+        "summary": "任天堂宣布以2.1亿日元收购松下旗下Morpho持有的PUX公司20.78%股份（374股），交易完成后任天堂持股将从49.22%升至70%，松下控股仍持有剩余30%；PUX为大阪图像处理技术公司，曾参与Wii U、3DS软件开发套件的开发，交易预计2027年4月1日完成交割。",
+        "section": 3
+      }
+    ],
+    [
+      {
+        "title": "五周而亡：Netflix移动版《怪物猎人：崛起》即将下线",
+        "url": "https://www.ithome.com/1/047/011.htm",
+        "date": "2026-12-24",
+        "summary": "据IT之家12月24日报道，Netflix与Capcom合作推出的移动版《怪物猎人：崛起》（面向Netflix订阅用户免费提供，于11月24/25日上线iOS与安卓平台）将于12月29日或30日下线，前后仅上线约5周。双方均未说明具体下线原因，IT之家推测可能与版权到期或移动端移植版表现不佳有关，但此为推测而非官方说法。",
+        "section": 3
+      },
+      {
+        "title": "Netflix移动版《怪物猎人：崛起》上线仅5周即将下线",
+        "url": "https://www.ithome.com/1/047/011.htm",
+        "date": "2026-12-24",
+        "summary": "Netflix与Capcom合作的《怪物猎人：崛起》移动版于2026年11月24日上线iOS、安卓平台供订阅用户免费游玩，据报道该版本将于12月29/30日下线，距上线仅约5周；双方均未说明具体原因，报道推测或与授权到期或移动端表现不佳有关，但未获证实。",
+        "section": 3
+      }
+    ]
+  ],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

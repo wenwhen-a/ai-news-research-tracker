@@ -156,15 +156,19 @@
  "https://www.happyoyster.cn": {
   "name": "HappyOyster 1.0 (快乐生蚝 1.0) — real-time interactive world model",
   "company": "Alibaba (ATH Innovation Business Group)",
-  "tier": "Public beta/preview (new version 1.5 announced; API/console surface for 1.5 not yet confirmed)",
+  "tier": "GA (Open API)",
   "first_seen": "2026-09-13",
   "release_date": "2026-06-17",
   "summary": "The product site describes \"一款实时可交互的开放世界模型产品\" (a real-time interactive open-world model product) with a 执导 (Directing) mode to steer a continuously evolving world by text, voice or image, and a 漫游 (Wandering) mode for first-person exploration.",
-  "last_update": "2026-12-16",
+  "last_update": "2026-12-22",
   "updates": [
    {
     "date": "2026-12-16",
     "change": "Alibaba announced HappyOyster 1.5 (per https://www.alibabacloud.com/blog/alibaba-unveils-happyoyster-1-5-world-model-and-qwen-audio-3-1-live-voice-model_603892), adding real-time text-driven control to swap characters, choreograph actions or transform the environment mid-session; Alibaba also reports session length at full quality rose to 3+ minutes, a 50% increase over the prior version. No Model Studio API/console surface for 1.5 found as of 2026-12-21."
+   },
+   {
+    "date": "2026-12-22",
+    "change": "Alibaba Cloud Model Studio's 'newly released models' catalog added happyoyster-1.5-adventure as a live, callable Open API (Beijing and Singapore/international regions), resolving the gap flagged on 2026-12-21; versus 1.0, the update adds a choice of 480p/720p resolution at world creation, new preset interactions (wave, clap, pick up items), natural-language real-time control of scene/character behavior, and raises max session length from 2 to 10 minutes. Source: https://help.aliyun.com/zh/model-studio/newly-released-models"
    }
   ]
  },
@@ -316,15 +320,19 @@
  "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5": {
   "name": "Seedance 2.5",
   "company": "ByteDance",
-  "tier": "GA (consumer surface + API)",
+  "tier": "GA",
   "release_date": "2026-07-31",
   "summary": "ByteDance shipped Seedance 2.5, a video-generation model producing a single continuous 30-second clip, accepting up to 30 images/10 video clips/10 audio clips as reference, and adding timestamp-level regional editing.",
   "first_seen": "2026-09-21",
-  "last_update": "2026-10-17",
+  "last_update": "2026-12-16",
   "updates": [
    {
     "date": "2026-10-17",
     "change": "BytePlus ModelArk API documentation (tutorial + prompt guide) and an active pricing/plan page went live, moving the API from \"coming soon\" to developer-accessible."
+   },
+   {
+    "date": "2026-12-16",
+    "change": "Volcano Engine unveiled Seedance 2.6 (flagship + Flash) at its FORCE conference, succeeding Seedance 2.5; Volcano Engine's own Doubao product page (volcengine.com/product/doubao) now lists 'Doubao-Seedance-2.6' and 'Doubao-Seedance-2.6-flash' as live, priced models with improved reference/editing/extension performance, aesthetics and instruction-following. No official seed.bytedance.com blog post for 2.6 found as of 2026-12-24."
    }
   ]
  },
@@ -1213,5 +1221,13 @@
   "first_seen": "2026-12-21",
   "release_date": "2026-12-16",
   "summary": "Roblox previewed Roblox Reality, a hybrid of the Roblox Game Engine and a video world model for photorealistic live multiplayer games, gated to select Roblox Plus subscribers aged 13+ in select sessions as an experimental research preview."
+ },
+ "https://dev.epicgames.com/documentation/en-us/fortnite/44-10-fortnite-ecosystem-updates-and-release-notes": {
+  "name": "UEFN Markerless Motion Capture (Experimental) — full-body MetaHuman Animator capture in UEFN",
+  "company": "Epic Games",
+  "tier": "Public beta/preview (Experimental)",
+  "first_seen": "2026-12-24",
+  "release_date": "2026-12-17",
+  "summary": "A markerless motion-capture pipeline built into UEFN that generates body-only or combined face+body animation from a single-camera performance recording, extending MetaHuman Animator beyond facial-only capture; works with Fortnite and MetaHuman characters."
  }
 }

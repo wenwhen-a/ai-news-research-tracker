@@ -1,0 +1,14 @@
+**[新闻 1] Anthropic发布Claude Opus 5.6与Sonnet 5.6，新增"Claude 3D Builds"功能瞄准游戏原型设计**
+- **日期：** 2026-12-21
+- **来源链接：** <https://www.anthropic.com/news/claude-opus-5-6>
+- **核心事实：**
+  - Anthropic于12月21日发布Claude Opus 5.6和Claude Sonnet 5.6，定价与上一代持平（Opus每百万输入/输出token 4美元/20美元，Sonnet为2美元/10美元），Sonnet 5.6成为免费版默认模型
+  - 两款模型在视觉与空间推理能力上有显著提升：Opus 5.6在FrontierCode 2.0主测试中得分57.6%（前代47.3%），在Terminal-Bench 4.1测试中得分73.0%（前代69.2%）
+  - 新推出的"Claude 3D Builds"是一种新的artifact类型，用户描述需求后Claude即可生成可编辑、可导出用于建造或3D打印的三维模型
+  - Anthropic展示了Opus 5.6仅用鼠标键盘在Blender中从白天到夜晚搭建金门大桥场景，以及26个字母学习穿越房间竞速的物理模拟演示
+- **背景与起因：**
+  - 发布紧跟近期多家AI公司在"游戏原型生成"方向的竞争动作（如OpenAI同周发布的GPT-Ada）
+  - Unity首席AI工程师Maxime Plantady参与了实测，反映出模型厂商正主动寻求游戏引擎厂商的实测反馈
+- **结果与进展：**
+  - Plantady实测称Opus 5.6搭建的"美观的互动3D世界"比上一代更具空间一致性，在一次蒙特利尔办公室的实时演示中，室内外结构几乎严丝合缝
+  - 行业媒体（如InvenGlobal）将新增的3D与物理模拟能力视为对游戏原型设计和内容生成具有直接意义，但相关基准测试数据均为Anthropic自行发布，尚未经第三方独立验证
