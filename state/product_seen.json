@@ -1229,5 +1229,13 @@
   "first_seen": "2026-12-24",
   "release_date": "2026-12-17",
   "summary": "A markerless motion-capture pipeline built into UEFN that generates body-only or combined face+body animation from a single-camera performance recording, extending MetaHuman Animator beyond facial-only capture; works with Fortnite and MetaHuman characters."
+ },
+ "https://pandaily.com/tencent-hunyuan-hy-world-3-navigable-editable-3d-worlds": {
+  "name": "Hy World 3",
+  "company": "Tencent (Hunyuan)",
+  "tier": "Public beta/preview",
+  "first_seen": "2026-12-25",
+  "release_date": "2026-12-22",
+  "summary": "Tencent Hunyuan released Hy World 3, which generates an explorable, editable 3D world from text, reference images, or a panorama via a generator/reconstructor/composer pipeline."
  }
 }

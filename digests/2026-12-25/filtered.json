@@ -1,0 +1,176 @@
+{
+  "as_of": "2026-12-25",
+  "cutoff": "2026-12-18",
+  "window_days": 7,
+  "summary": {
+    "input_items": 8,
+    "denied_source": 0,
+    "in_window": 8,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 8,
+    "duplicate_clusters": 0,
+    "section1_count": 3,
+    "section2_count": 5,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 8,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Epic一边用AI加速《堡垒之夜》开发，一边封禁用AI代理代打的玩家",
+        "url": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
+        "date": "2026-12-23",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "Epic一边用AI加速《堡垒之夜》开发，一边封禁用AI代理代打的玩家",
+          "url": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
+          "date": "2026-12-23",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "更新】Tim Sweeney警告：2027年未拥抱AI的游戏公司和团队将面临严重裁员",
+        "url": "https://kotaku.com/tim-sweeney-whose-ai-forward-company-saw-severe-layoffs-in-2026-warns-developers-of-severe-layoffs-if-they-dont-use-ai-in-2027-2001012383",
+        "date": "2026-12-22",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "更新】Tim Sweeney警告：2027年未拥抱AI的游戏公司和团队将面临严重裁员",
+          "url": "https://kotaku.com/tim-sweeney-whose-ai-forward-company-saw-severe-layoffs-in-2026-warns-developers-of-severe-layoffs-if-they-dont-use-ai-in-2027-2001012383",
+          "date": "2026-12-22",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯混元发布Hy World 3：一张图即可生成可漫游、可编辑的3D世界",
+        "url": "https://tech.ifeng.com/c/8z4HLIydNC7",
+        "date": "2026-12-22",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "腾讯混元发布Hy World 3：一张图即可生成可漫游、可编辑的3D世界",
+          "url": "https://tech.ifeng.com/c/8z4HLIydNC7",
+          "date": "2026-12-22",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《土豆兄弟》(Brotato)因AI恶意Mod威胁玩家安全，暂停Steam创意工坊支持",
+        "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+        "date": "2026-12-23",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "《土豆兄弟》(Brotato)因AI恶意Mod威胁玩家安全，暂停Steam创意工坊支持",
+          "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+          "date": "2026-12-23",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Unity官方案例：AI编码代理通过Unity MCP接入编辑器，帮VR培训工具提升帧率",
+        "url": "https://unity.com/blog/elm-park-labs-vr-training",
+        "date": "2026-12-18",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Unity官方案例：AI编码代理通过Unity MCP接入编辑器，帮VR培训工具提升帧率",
+          "url": "https://unity.com/blog/elm-park-labs-vr-training",
+          "date": "2026-12-18",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Unity员工案例：零开发经验市场人员全程用Unity Spark对话式AI做出赛车游戏并直接发布",
+        "url": "https://unity.com/blog/boyoung-movie-tribute-game-unity-spark",
+        "date": "2026-12-21",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Unity员工案例：零开发经验市场人员全程用Unity Spark对话式AI做出赛车游戏并直接发布",
+          "url": "https://unity.com/blog/boyoung-movie-tribute-game-unity-spark",
+          "date": "2026-12-21",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "GPT-6.3 Astra与Ada连环冲击中国游戏业：大厂高管直呼震撼，AI或砍掉近半研发成本",
+        "url": "https://www.youxituoluo.com/535182.html",
+        "date": "2026-12-24",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "GPT-6.3 Astra与Ada连环冲击中国游戏业：大厂高管直呼震撼，AI或砍掉近半研发成本",
+          "url": "https://www.youxituoluo.com/535182.html",
+          "date": "2026-12-24",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "FunPlus高管谈2027移动游戏市场：AI已拉低开发门槛，需审慎使用方能制胜",
+        "url": "https://www.pocketgamer.biz/funplus-on-rising-ua-costs-ai-and-an-increasingly-competitive-mobile-games-market-in-2027/",
+        "date": "2026-12-23",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "FunPlus高管谈2027移动游戏市场：AI已拉低开发门槛，需审慎使用方能制胜",
+          "url": "https://www.pocketgamer.biz/funplus-on-rising-ua-costs-ai-and-an-increasingly-competitive-mobile-games-market-in-2027/",
+          "date": "2026-12-23",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

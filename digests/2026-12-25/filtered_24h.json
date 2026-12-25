@@ -1,0 +1,86 @@
+{
+  "as_of": "2026-12-25",
+  "cutoff": "2026-12-24",
+  "window_days": 1,
+  "summary": {
+    "input_items": 3,
+    "denied_source": 0,
+    "in_window": 3,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 3,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 3,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 3,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Bushiroad宣布与SBI控股达成资本业务合作，募资约23亿日元投入TCG事业",
+        "url": "https://www.sbigroup.co.jp/news/2026/1224_16815.html",
+        "date": "2026-12-24",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Bushiroad宣布与SBI控股达成资本业务合作，募资约23亿日元投入TCG事业",
+          "url": "https://www.sbigroup.co.jp/news/2026/1224_16815.html",
+          "date": "2026-12-24",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "万代与卡牌游戏合作方Next Play达成资本业务合作",
+        "url": "https://nextplay.co.jp/news/817/",
+        "date": "2026-12-24",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "万代与卡牌游戏合作方Next Play达成资本业务合作",
+          "url": "https://nextplay.co.jp/news/817/",
+          "date": "2026-12-24",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "SNK启动约200人全社招聘，推进格斗游戏之外的休眠IP复兴计划",
+        "url": "https://dengekionline.com/article/202612/98487",
+        "date": "2026-12-25",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "SNK启动约200人全社招聘，推进格斗游戏之外的休眠IP复兴计划",
+          "url": "https://dengekionline.com/article/202612/98487",
+          "date": "2026-12-25",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
