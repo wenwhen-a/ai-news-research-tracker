@@ -1,187 +1,5 @@
 [
  {
-  "title": "Unity 6.7 LTS 正式发布，引入神经纹理压缩并铺垫 Unity 7",
-  "url": "https://unity.com/blog/unity-6.7-lts-is-now-available",
-  "date": "2026-12-09",
-  "section": 1,
-  "posted": "2026-12-11"
- },
- {
-  "title": "NVIDIA 在 TGA 上公布《原子之心：魔方》将支持 DLSS 5 神经渲染",
-  "url": "https://www.nvidia.com/en-us/geforce/news/atomic-heart-the-cube-exodus-demo-geforce-rtx-geforce-now-rtx-spark-dlss/",
-  "date": "2026-12-10",
-  "section": 1,
-  "posted": "2026-12-11"
- },
- {
-  "title": "腾讯 LightSpeed Studios 推出 AI 游戏创作与社交发布平台 Kubee",
-  "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
-  "date": "2026-12-10",
-  "section": 1,
-  "posted": "2026-12-11"
- },
- {
-  "title": "腾讯混元 3D 发布智能拓扑模型 Hy3D PolyGen 3.0，15 秒生成美术级低模",
-  "url": "https://www.ithome.com/1/039/165.htm",
-  "date": "2026-12-09",
-  "section": 1,
-  "posted": "2026-12-11"
- },
- {
-  "title": "Epic 发布 Unreal Engine 5.9，原生整合 Claude Code、Codex 等 AI 编程代理",
-  "url": "https://www.gamebusiness.jp/article/2026/12/11/29104.html",
-  "date": "2026-12-11",
-  "section": 1,
-  "posted": "2026-12-11"
- },
- {
-  "title": "Nexon 旗下《冒险岛：世界》开启 AI 创作功能“휙”国内试运营",
-  "url": "https://www.inven.co.kr/webzine/news/?news=324511",
-  "date": "2026-12-11",
-  "section": 1,
-  "posted": "2026-12-11"
- },
- {
-  "title": "斯坦福与 Roblox 研究者公布 AI 测试工具，1.4 万倍速自动搜寻关卡漏洞",
-  "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
-  "date": "2026-12-09",
-  "section": 1,
-  "posted": "2026-12-11"
- },
- {
-  "title": "更新】AMD 下一代 FSR Diamond 技术曝光，或对标 NVIDIA DLSS 5 神经渲染",
-  "url": "https://www.tomshardware.com/pc-components/gpus/amds-upcoming-fsr-diamond-might-compete-with-dlss-5-amd-wants-to-give-gamers-affordable-photorealism-potentially-offering-neural-rendering-to-older-gpus",
-  "date": "2026-12-07",
-  "section": 1,
-  "posted": "2026-12-11"
- },
- {
-  "title": "NVIDIA Reflex 2 Frame Warp 技术正式登陆《THE FINALS》，延迟最高降低 74%",
-  "url": "https://www.nvidia.com/en-us/geforce/news/reflex-2-frame-warp-available-now-in-the-finals/",
-  "date": "2026-12-09",
-  "section": 2,
-  "posted": "2026-12-11"
- },
- {
-  "title": "字节跳动宣布组织架构调整，CEO 梁汝波兼任大模型部门负责人",
-  "url": "https://www.ithome.com/1/038/841.htm",
-  "date": "2026-12-08",
-  "section": 2,
-  "posted": "2026-12-11"
- },
- {
-  "title": "更新】HoYoverse《小小星球》AI 聊天 NPC 引发玩家争议",
-  "url": "https://massivelyop.com/2026/12/07/petit-planets-use-of-an-ai-chatbot-for-its-npc-conversations-gets-tested-by-players/",
-  "date": "2026-12-07",
-  "section": 2,
-  "posted": "2026-12-11"
- },
- {
-  "title": "PlayStation Studios 技术高管警告游戏预算“膨胀”已变得危险，称 AI 是解决方案",
-  "url": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
-  "date": "2026-12-10",
-  "section": 2,
-  "posted": "2026-12-11"
- },
- {
-  "title": "Com2uS Platform 旗下 AI 游戏后端 Hive Axyl 新增 HTML5 网页游戏支持",
-  "url": "https://biz.heraldcorp.com/article/10964295",
-  "date": "2026-12-09",
-  "section": 2,
-  "posted": "2026-12-11"
- },
- {
-  "title": "Krafton 论文入选 NeurIPS 2026 主赛道 9 篇，技术支撑小语言模型 Raon-1 nano",
-  "url": "https://biz.heraldcorp.com/article/10960944",
-  "date": "2026-12-07",
-  "section": 2,
-  "posted": "2026-12-11"
- },
- {
-  "title": "MaliyoCon 2 在拉各斯开幕，聚焦 AI 与非洲游戏产业发展",
-  "url": "https://www.pocketgamer.biz/maliyocon-2-kicks-off-in-lagos-with-ai-and-gaming-focus/",
-  "date": "2026-12-10",
-  "section": 2,
-  "posted": "2026-12-11"
- },
- {
-  "title": "风投人士 Mike Fischer：资本匮乏地区的小型工作室将借 AI 胜出",
-  "url": "https://www.pocketgamer.biz/small-studios-in-undercapitalised-regions-will-win-with-ai-says-firstpoint-vcs-mike-fischer/",
-  "date": "2026-12-11",
-  "section": 2,
-  "posted": "2026-12-11"
- },
- {
-  "title": "约旦两家工作室分享游戏开发中使用 AI 的经验与教训",
-  "url": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/",
-  "date": "2026-12-11",
-  "section": 2,
-  "posted": "2026-12-11"
- },
- {
-  "title": "《雨中世界》开发者谴责针对周边画师的 AI“猎巫”式网络骚扰",
-  "url": "https://kotaku.com/rain-world-dev-fans-falsely-accused-merch-artist-ai-out-2001007055",
-  "date": "2026-12-10",
-  "section": 2,
-  "posted": "2026-12-11"
- },
- {
-  "title": "《世嘉嘎嘎》制作人冈野哲全面使用生成式 AI 制作新作《緋修羅》",
-  "url": "https://www.gamebusiness.jp/article/2026/12/08/29052.html",
-  "date": "2026-12-08",
-  "section": 2,
-  "posted": "2026-12-11"
- },
- {
-  "title": "中国游戏孵化器涌入 AI 创业者，Token 成本成最大门槛",
-  "url": "http://www.chuapp.com/article/291822.html",
-  "date": "2026-12-09",
-  "section": 2,
-  "posted": "2026-12-11"
- },
- {
-  "title": "红杉投资的 Astrocade 完成 6000 万美元 B-1 轮融资，押注 AI 生成游戏",
-  "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
-  "date": "2026-12-09",
-  "section": 2,
-  "posted": "2026-12-11"
- },
- {
-  "title": "Unity 分享案例：员工用 AI 工具 Spark 为妻子做维京主题游戏表达思念",
-  "url": "https://unity.com/blog/egor-viking-game-unity-spark",
-  "date": "2026-12-08",
-  "section": 2,
-  "posted": "2026-12-11"
- },
- {
-  "title": "开发者用 Claude AI 将 1998 年老游戏机器码翻译为 C 语言，完成开源移植",
-  "url": "https://www.ithome.com/1/039/749.htm",
-  "date": "2026-12-10",
-  "section": 2,
-  "posted": "2026-12-11"
- },
- {
-  "title": "《勇者斗恶龙》之父堀井雄二谈 AI 时代创作：灵感仍需由人提出",
-  "url": "https://game.watch.impress.co.jp/docs/kikaku/2161852.html",
-  "date": "2026-12-04",
-  "section": 2,
-  "posted": "2026-12-11"
- },
- {
-  "title": "AI 在《杀戮尖塔 2》苦修 10 难度斩获 99.8% 胜率，主打“强化防御”打法",
-  "url": "https://automaton-media.com/articles/newsjp/20261209-483584/",
-  "date": "2026-12-09",
-  "section": 2,
-  "posted": "2026-12-11"
- },
- {
-  "title": "GTA VI 荣获 The Game Awards 2026\"年度游戏\"大奖",
-  "url": "https://www.gematsu.com/2026/12/the-game-awards-2026-winners",
-  "date": "2026-12-10",
-  "section": 3,
-  "posted": "2026-12-11"
- },
- {
   "title": "腾讯游戏Motus AI亮相SIGGRAPH Asia：角色绑定蒙皮动画全面AI化，绑定耗时降70%",
   "url": "https://tech.ifeng.com/c/8ygwPr2sLv2",
   "date": "2026-12-08",
@@ -2084,5 +1902,124 @@
   "date": "2026-12-25",
   "section": 3,
   "posted": "2026-12-25"
+ },
+ {
+  "title": "卡普空社长辻本春弘谈AI：角色设计等创意环节坚持由人类完成",
+  "url": "https://www.invenglobal.com/articles/30472/creative-parts-should-be-done-properly-by-humans-capcoms-tsujimoto-on-ai-in-game-development",
+  "date": "2026-12-24",
+  "section": 1,
+  "posted": "2026-12-26"
+ },
+ {
+  "title": "贝恩调查：美英玩家对AI生成游戏的拒绝率全面上升，PC/主机端升至25%",
+  "url": "https://www.ithome.com/1/047/978.htm",
+  "date": "2026-12-21",
+  "section": 1,
+  "posted": "2026-12-26"
+ },
+ {
+  "title": "《我的世界》之父Notch转向拥抱AI编程，用Vibe Coding推出圣诞小游戏《santasfactory》",
+  "url": "https://www.ithome.com/1/047/796.htm",
+  "date": "2026-12-26",
+  "section": 1,
+  "posted": "2026-12-26"
+ },
+ {
+  "title": "英伟达研究员开源AI智能体nano-code2video，可用代码生成可编辑3D场景",
+  "url": "https://www.ithome.com/1/047/775.htm",
+  "date": "2026-12-25",
+  "section": 1,
+  "posted": "2026-12-26"
+ },
+ {
+  "title": "独立工作室打造Neushade引擎，RTX 4070实现60FPS实时神经路径追踪",
+  "url": "https://www.ithome.com/1/047/778.htm",
+  "date": "2026-12-26",
+  "section": 2,
+  "posted": "2026-12-26"
+ },
+ {
+  "title": "AI视频公司Higgsfield称3小时内用Claude Opus 5.6做出网页射击游戏TORDAM",
+  "url": "https://www.invenglobal.com/articles/30491/higgsfield-releases-tordam-a-3v3-shooter-it-says-took-3-hours",
+  "date": "2026-12-26",
+  "section": 2,
+  "posted": "2026-12-26"
+ },
+ {
+  "title": "更新】OpenAI公开GPT-Ada动画案例：可逐元素编辑3D世界，曾把动画电影世界改造成游戏",
+  "url": "https://openai.com/index/animating-worlds/",
+  "date": "2026-12-23",
+  "section": 2,
+  "posted": "2026-12-26"
+ },
+ {
+  "title": "独游《CODEXIUM》放弃生成式AI配乐，转与人类音乐人合作",
+  "url": "https://www.gamespark.jp/article/2026/12/26/176567.html",
+  "date": "2026-12-26",
+  "section": 2,
+  "posted": "2026-12-26"
+ },
+ {
+  "title": "韩国无编程经验开发者3天AI\"vibe coding\"做出680种路线的首尔通勤模拟器",
+  "url": "https://www.gamespark.jp/article/2026/12/26/176554.html",
+  "date": "2026-12-26",
+  "section": 2,
+  "posted": "2026-12-26"
+ },
+ {
+  "title": "调查显示Steam Deck 2026年销量预计仅27万台，同比下降约76%",
+  "url": "https://www.ithome.com/1/047/981.htm",
+  "date": "2026-12-26",
+  "section": 3,
+  "posted": "2026-12-26"
+ },
+ {
+  "title": "Steam为开发者引入Sumsub身份验证，审核等待时间从3个月缩短至5分钟",
+  "url": "https://www.ithome.com/1/047/977.htm",
+  "date": "2026-12-26",
+  "section": 3,
+  "posted": "2026-12-26"
+ },
+ {
+  "title": "索尼PS5最新14.42固件发布约一周后遭破解，ElNino越狱工具新增支持",
+  "url": "https://www.ithome.com/1/047/983.htm",
+  "date": "2026-12-26",
+  "section": 3,
+  "posted": "2026-12-26"
+ },
+ {
+  "title": "GREE Holdings将原STRIVE投资基金两名前代表合伙人除名，披露基金治理纠纷",
+  "url": "https://gamebiz.jp/news/437263",
+  "date": "2026-12-25",
+  "section": 3,
+  "posted": "2026-12-26"
+ },
+ {
+  "title": "日本手游企业Orutoplus HD完成约8.87亿日元第三方配股融资，用于新游开发与并购",
+  "url": "https://gamebiz.jp/news/437253",
+  "date": "2026-12-25",
+  "section": 3,
+  "posted": "2026-12-26"
+ },
+ {
+  "title": "日本手游工作室1dot studio宣布解散",
+  "url": "https://gamebiz.jp/news/437215",
+  "date": "2026-12-25",
+  "section": 3,
+  "posted": "2026-12-26"
+ },
+ {
+  "title": "GENDA公布北美娃娃机业务问题详情，下财年投资策略转向\"精选\"",
+  "url": "https://gamebiz.jp/news/437254",
+  "date": "2026-12-25",
+  "section": 3,
+  "posted": "2026-12-26"
+ },
+ {
+  "title": "Famitsu发布2027年度日本游戏制作人展望系列访谈，182位创作者预告新作计划",
+  "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions",
+  "date": "2026-12-25",
+  "section": 3,
+  "posted": "2026-12-26"
  }
 ]

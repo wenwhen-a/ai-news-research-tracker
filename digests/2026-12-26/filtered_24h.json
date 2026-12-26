@@ -1,0 +1,250 @@
+{
+  "as_of": "2026-12-26",
+  "cutoff": "2026-12-25",
+  "window_days": 1,
+  "summary": {
+    "input_items": 11,
+    "denied_source": 0,
+    "in_window": 11,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 9,
+    "duplicate_clusters": 1,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 9,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 8,
+    "previously_covered_count": 1
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "调查显示Steam Deck 2026年销量预计仅27万台，同比下降约76%",
+        "url": "https://www.ithome.com/1/047/981.htm",
+        "date": "2026-12-26",
+        "summary": "据报道，受涨价与供应短缺影响，Steam Deck今年销量预计仅约27万台，较上一年下滑约76%。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "调查显示Steam Deck 2026年销量预计仅27万台，同比下降约76%",
+          "url": "https://www.ithome.com/1/047/981.htm",
+          "date": "2026-12-26",
+          "summary": "据报道，受涨价与供应短缺影响，Steam Deck今年销量预计仅约27万台，较上一年下滑约76%。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Steam为开发者引入Sumsub身份验证，审核等待时间从3个月缩短至5分钟",
+        "url": "https://www.ithome.com/1/047/977.htm",
+        "date": "2026-12-26",
+        "summary": "Valve宣布Steam开发者平台接入Sumsub身份验证服务，将原本长达3个月的开发者审核等待时间压缩至约5分钟。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Steam为开发者引入Sumsub身份验证，审核等待时间从3个月缩短至5分钟",
+          "url": "https://www.ithome.com/1/047/977.htm",
+          "date": "2026-12-26",
+          "summary": "Valve宣布Steam开发者平台接入Sumsub身份验证服务，将原本长达3个月的开发者审核等待时间压缩至约5分钟。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "索尼PS5最新14.42固件发布约一周后遭破解，ElNino越狱工具新增支持",
+        "url": "https://www.ithome.com/1/047/983.htm",
+        "date": "2026-12-26",
+        "summary": "据报道，索尼PS5新发布约一周的14.42版系统固件已被破解，ElNino越狱工具随即更新以支持该版本。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "索尼PS5最新14.42固件发布约一周后遭破解，ElNino越狱工具新增支持",
+          "url": "https://www.ithome.com/1/047/983.htm",
+          "date": "2026-12-26",
+          "summary": "据报道，索尼PS5新发布约一周的14.42版系统固件已被破解，ElNino越狱工具随即更新以支持该版本。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "GREE Holdings将原STRIVE投资基金两名前代表合伙人除名，披露基金治理纠纷",
+        "url": "https://gamebiz.jp/news/437263",
+        "date": "2026-12-25",
+        "summary": "GREE Holdings宣布以违规操作、越权执行业务及此前基金管理存在问题为由，将旗下风投子公司STRIVE运营的AT-II投资基金两名前代表合伙人除名，双方围绕基金管理权的纠纷已持续近一年。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "GREE Holdings将原STRIVE投资基金两名前代表合伙人除名，披露基金治理纠纷",
+          "url": "https://gamebiz.jp/news/437263",
+          "date": "2026-12-25",
+          "summary": "GREE Holdings宣布以违规操作、越权执行业务及此前基金管理存在问题为由，将旗下风投子公司STRIVE运营的AT-II投资基金两名前代表合伙人除名，双方围绕基金管理权的纠纷已持续近一年。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "日本手游企业Orutoplus HD完成约8.87亿日元第三方配股融资，用于新游开发与并购",
+        "url": "https://gamebiz.jp/news/437253",
+        "date": "2026-12-25",
+        "summary": "Orutoplus Holdings宣布完成向机构投资者定向增发新股及认股权证的付款手续，本轮融资总额约8.87亿日元，将用于新游戏开发运营及潜在并购。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "日本手游企业Orutoplus HD完成约8.87亿日元第三方配股融资，用于新游开发与并购",
+          "url": "https://gamebiz.jp/news/437253",
+          "date": "2026-12-25",
+          "summary": "Orutoplus Holdings宣布完成向机构投资者定向增发新股及认股权证的付款手续，本轮融资总额约8.87亿日元，将用于新游戏开发运营及潜在并购。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "日本手游工作室1dot studio宣布解散",
+        "url": "https://gamebiz.jp/news/437215",
+        "date": "2026-12-25",
+        "summary": "据日本官报解散公告，CLINKS集团旗下手游开发商1dot studio已解散，公司官网同步下线，该工作室成立于2014年，曾负责智能手机游戏的企划开发及美术制作。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "日本手游工作室1dot studio宣布解散",
+          "url": "https://gamebiz.jp/news/437215",
+          "date": "2026-12-25",
+          "summary": "据日本官报解散公告，CLINKS集团旗下手游开发商1dot studio已解散，公司官网同步下线，该工作室成立于2014年，曾负责智能手机游戏的企划开发及美术制作。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "GENDA公布北美娃娃机业务问题详情，下财年投资策略转向\"精选\"",
+        "url": "https://gamebiz.jp/news/437254",
+        "date": "2026-12-25",
+        "summary": "日本娱乐设施运营商GENDA发布说明文件，披露其北美娃娃机业务因收购NEN后整合受阻、巡检与补货跟不上导致业绩下滑是此前下调财年业绩预期的主因，并表示下一财年将从\"加速投资\"转为\"精选投资\"。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "GENDA公布北美娃娃机业务问题详情，下财年投资策略转向\"精选\"",
+          "url": "https://gamebiz.jp/news/437254",
+          "date": "2026-12-25",
+          "summary": "日本娱乐设施运营商GENDA发布说明文件，披露其北美娃娃机业务因收购NEN后整合受阻、巡检与补货跟不上导致业绩下滑是此前下调财年业绩预期的主因，并表示下一财年将从\"加速投资\"转为\"精选投资\"。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "据报道，网易全资注资的名越稔洋工作室已于10月31日经股东会决议解散",
+        "url": "https://www.inven.co.kr/webzine/news/?news=324964",
+        "date": "2026-12-26",
+        "summary": "据报道，由《如龙》系列缔造者名越稔洋领衔、网易游戏全资出资成立的Nagoshi Studio已在10月31日的股东大会上决议解散，原因是网易终止资金支持，而完成在研新作还需至少70亿日元追加投入。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "据报道，网易全资注资的名越稔洋工作室已于10月31日经股东会决议解散",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324964",
+          "date": "2026-12-26",
+          "summary": "据报道，由《如龙》系列缔造者名越稔洋领衔、网易游戏全资出资成立的Nagoshi Studio已在10月31日的股东大会上决议解散，原因是网易终止资金支持，而完成在研新作还需至少70亿日元追加投入。",
+          "section": 3
+        },
+        {
+          "title": "Take-Two在英美申请\"SixM\"商标，疑似为《GTA6》多人模组平台铺路",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324957",
+          "date": "2026-12-26",
+          "summary": "据报道，Rockstar母公司Take-Two Interactive已分别于12月21日和23日在英国、美国申请\"SixM\"商标，内容涉及多人游戏模组软件、专用服务器及地图载具等用户内容销售，与《GTA5》玩家自建RP服务器工具FiveM功能相近，但申请文件未提及具体关联游戏。",
+          "section": 3
+        },
+        {
+          "title": "韩国游戏直播平台SOOP公布2027年计划，主播内容支持预算将扩至50亿韩元",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324961",
+          "date": "2026-12-26",
+          "summary": "据报道，韩国游戏直播平台SOOP宣布将在2027年改版UX/UI并新增多视角、成就系统，同时将主播内容扶持预算提升至50亿韩元、用户活动预算提升至70亿韩元。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 3,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Famitsu发布2027年度日本游戏制作人展望系列访谈，182位创作者预告新作计划",
+        "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions",
+        "date": "2026-12-25",
+        "summary": "Famitsu年度例行企划公布对182位日本游戏制作人的采访，史克威尔艾尼克斯北濑佳范、Atlus桥野桂等多位知名制作人透露了2027年新作与IP周年纪念相关计划。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Famitsu发布2027年度日本游戏制作人展望系列访谈，182位创作者预告新作计划",
+          "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions",
+          "date": "2026-12-25",
+          "summary": "Famitsu年度例行企划公布对182位日本游戏制作人的采访，史克威尔艾尼克斯北濑佳范、Atlus桥野桂等多位知名制作人透露了2027年新作与IP周年纪念相关计划。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [
+    [
+      {
+        "title": "据报道，网易全资注资的名越稔洋工作室已于10月31日经股东会决议解散",
+        "url": "https://www.inven.co.kr/webzine/news/?news=324964",
+        "date": "2026-12-26",
+        "summary": "据报道，由《如龙》系列缔造者名越稔洋领衔、网易游戏全资出资成立的Nagoshi Studio已在10月31日的股东大会上决议解散，原因是网易终止资金支持，而完成在研新作还需至少70亿日元追加投入。",
+        "section": 3
+      },
+      {
+        "title": "Take-Two在英美申请\"SixM\"商标，疑似为《GTA6》多人模组平台铺路",
+        "url": "https://www.inven.co.kr/webzine/news/?news=324957",
+        "date": "2026-12-26",
+        "summary": "据报道，Rockstar母公司Take-Two Interactive已分别于12月21日和23日在英国、美国申请\"SixM\"商标，内容涉及多人游戏模组软件、专用服务器及地图载具等用户内容销售，与《GTA5》玩家自建RP服务器工具FiveM功能相近，但申请文件未提及具体关联游戏。",
+        "section": 3
+      },
+      {
+        "title": "韩国游戏直播平台SOOP公布2027年计划，主播内容支持预算将扩至50亿韩元",
+        "url": "https://www.inven.co.kr/webzine/news/?news=324961",
+        "date": "2026-12-26",
+        "summary": "据报道，韩国游戏直播平台SOOP宣布将在2027年改版UX/UI并新增多视角、成就系统，同时将主播内容扶持预算提升至50亿韩元、用户活动预算提升至70亿韩元。",
+        "section": 3
+      }
+    ]
+  ],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
