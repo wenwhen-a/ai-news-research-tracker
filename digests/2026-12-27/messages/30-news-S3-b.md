@@ -1,0 +1,1 @@
+- **【韩国直播平台SOOP公布2027年平台改版计划】**（2026-12-26）— 韩国直播平台SOOP公布2027年平台改版计划，包括UI/UX革新与支持多路画面同时直播的功能。 <https://www.invenglobal.com/articles/30489/soop-previews-2027-platform-overhaul-with-four-stream-multiview>

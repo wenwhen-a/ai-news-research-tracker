@@ -1,0 +1,324 @@
+{
+  "as_of": "2026-12-27",
+  "cutoff": "2026-12-26",
+  "window_days": 1,
+  "summary": {
+    "input_items": 15,
+    "denied_source": 0,
+    "in_window": 15,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 12,
+    "duplicate_clusters": 1,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 12,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 11,
+    "previously_covered_count": 1
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "索尼更新隐私政策，允许在无用户同意选项的情况下使用玩家数据训练AI",
+        "url": "https://www.ithome.com/1/048/017.htm",
+        "date": "2026-12-27",
+        "summary": "索尼更新隐私政策，允许将玩家数据用于AI模型训练，且未向用户提供选择退出的选项。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "索尼更新隐私政策，允许在无用户同意选项的情况下使用玩家数据训练AI",
+          "url": "https://www.ithome.com/1/048/017.htm",
+          "date": "2026-12-27",
+          "summary": "索尼更新隐私政策，允许将玩家数据用于AI模型训练，且未向用户提供选择退出的选项。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "华为鸿蒙PC系统开放第三方应用侧载，开源软件商店已收录《光环：战役进化》《魔兽争霸III》等经典游戏",
+        "url": "https://www.ithome.com/1/048/110.htm",
+        "date": "2026-12-27",
+        "summary": "华为鸿蒙PC操作系统现已支持第三方应用侧载安装，有开源软件商店上架了《光环：战役进化》《魔兽争霸III》等经典游戏供用户下载安装。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "华为鸿蒙PC系统开放第三方应用侧载，开源软件商店已收录《光环：战役进化》《魔兽争霸III》等经典游戏",
+          "url": "https://www.ithome.com/1/048/110.htm",
+          "date": "2026-12-27",
+          "summary": "华为鸿蒙PC操作系统现已支持第三方应用侧载安装，有开源软件商店上架了《光环：战役进化》《魔兽争霸III》等经典游戏供用户下载安装。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Retroid Pocket Flip 3翻盖式安卓掌机发布，配备6英寸120Hz AMOLED屏幕",
+        "url": "https://www.ithome.com/1/048/179.htm",
+        "date": "2026-12-27",
+        "summary": "掌机厂商Retroid公布翻盖式安卓掌机Retroid Pocket Flip 3，搭载一块6英寸120Hz刷新率AMOLED显示屏。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Retroid Pocket Flip 3翻盖式安卓掌机发布，配备6英寸120Hz AMOLED屏幕",
+          "url": "https://www.ithome.com/1/048/179.htm",
+          "date": "2026-12-27",
+          "summary": "掌机厂商Retroid公布翻盖式安卓掌机Retroid Pocket Flip 3，搭载一块6英寸120Hz刷新率AMOLED显示屏。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "任天堂欧洲开始销售Switch 2电池更换套件",
+        "url": "https://www.ithome.com/1/048/102.htm",
+        "date": "2026-12-27",
+        "summary": "任天堂欧洲官方商店上架Switch 2主机电池更换套件，供玩家自行更换老化电池。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "任天堂欧洲开始销售Switch 2电池更换套件",
+          "url": "https://www.ithome.com/1/048/102.htm",
+          "date": "2026-12-27",
+          "summary": "任天堂欧洲官方商店上架Switch 2主机电池更换套件，供玩家自行更换老化电池。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "破解版Switch 2现非官方Steam客户端，可借助Wine运行部分Windows游戏",
+        "url": "https://www.ithome.com/1/048/028.htm",
+        "date": "2026-12-27",
+        "summary": "已被破解的任天堂Switch 2主机上出现非官方Steam客户端，借助Wine兼容层可运行部分原本面向Windows平台的游戏。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "破解版Switch 2现非官方Steam客户端，可借助Wine运行部分Windows游戏",
+          "url": "https://www.ithome.com/1/048/028.htm",
+          "date": "2026-12-27",
+          "summary": "已被破解的任天堂Switch 2主机上出现非官方Steam客户端，借助Wine兼容层可运行部分原本面向Windows平台的游戏。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "失落的\"任天堂PlayStation\"原型机文件曝光，含SDK与BIOS镜像",
+        "url": "https://www.ithome.com/1/048/022.htm",
+        "date": "2026-12-27",
+        "summary": "任天堂与索尼曾合作开发但从未发售的\"任天堂PlayStation\"原型主机相关文件曝光，其中包含SDK与BIOS镜像等资料。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "失落的\"任天堂PlayStation\"原型机文件曝光，含SDK与BIOS镜像",
+          "url": "https://www.ithome.com/1/048/022.htm",
+          "date": "2026-12-27",
+          "summary": "任天堂与索尼曾合作开发但从未发售的\"任天堂PlayStation\"原型主机相关文件曝光，其中包含SDK与BIOS镜像等资料。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Entergram公布主机新作《即使是学生会也有破绽！》",
+        "url": "https://www.gematsu.com/2026/12/entergram-announces-even-the-student-council-has-its-holes-game-for-consoles",
+        "date": "2026-12-26",
+        "summary": "日本厂商Entergram宣布推出面向主机平台的新作《即使是学生会也有破绽！》。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Entergram公布主机新作《即使是学生会也有破绽！》",
+          "url": "https://www.gematsu.com/2026/12/entergram-announces-even-the-student-council-has-its-holes-game-for-consoles",
+          "date": "2026-12-26",
+          "summary": "日本厂商Entergram宣布推出面向主机平台的新作《即使是学生会也有破绽！》。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "格斗游戏《月姬格斗 一世轮回》实体与数字销量合计突破80万份",
+        "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000",
+        "date": "2026-12-26",
+        "summary": "TYPE-MOON与Arc System Works确认格斗游戏《月姬格斗 一世轮回》（Melty Blood: Type Lumina）全球实体出货与数字销量合计突破80万份。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "格斗游戏《月姬格斗 一世轮回》实体与数字销量合计突破80万份",
+          "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000",
+          "date": "2026-12-26",
+          "summary": "TYPE-MOON与Arc System Works确认格斗游戏《月姬格斗 一世轮回》（Melty Blood: Type Lumina）全球实体出货与数字销量合计突破80万份。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "美国急诊医师学会致信Rockstar，要求移除《GTA VI》中的医院暴力场景",
+        "url": "https://www.invenglobal.com/articles/30498/unacceptable-acep-asks-rockstar-to-remove-hospital-violence-from-gta-vi",
+        "date": "2026-12-26",
+        "summary": "据Inven Global报道，美国急诊医师学会（ACEP）致信Rockstar Games，要求其移除《GTA VI》中涉及医院场景的暴力内容，称相关表现\"不可接受\"。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "美国急诊医师学会致信Rockstar，要求移除《GTA VI》中的医院暴力场景",
+          "url": "https://www.invenglobal.com/articles/30498/unacceptable-acep-asks-rockstar-to-remove-hospital-violence-from-gta-vi",
+          "date": "2026-12-26",
+          "summary": "据Inven Global报道，美国急诊医师学会（ACEP）致信Rockstar Games，要求其移除《GTA VI》中涉及医院场景的暴力内容，称相关表现\"不可接受\"。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "安全研究人员提醒《胜利女神：NIKKE》PC版玩家警惕可疑启动器文件",
+        "url": "https://www.invenglobal.com/articles/30497/isnt-safe-without-it-researcher-asks-nikke-pc-players-to-check-one-launcher-file",
+        "date": "2026-12-26",
+        "summary": "据报道，一名安全研究人员提醒《胜利女神：NIKKE》PC版玩家检查启动器相关文件，警告其中可能存在安全风险。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "安全研究人员提醒《胜利女神：NIKKE》PC版玩家警惕可疑启动器文件",
+          "url": "https://www.invenglobal.com/articles/30497/isnt-safe-without-it-researcher-asks-nikke-pc-players-to-check-one-launcher-file",
+          "date": "2026-12-26",
+          "summary": "据报道，一名安全研究人员提醒《胜利女神：NIKKE》PC版玩家检查启动器相关文件，警告其中可能存在安全风险。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "韩国直播平台SOOP公布2027年平台改版计划，含UI/UX革新与多路直播功能",
+        "url": "https://www.invenglobal.com/articles/30489/soop-previews-2027-platform-overhaul-with-four-stream-multiview",
+        "date": "2026-12-26",
+        "summary": "韩国直播平台SOOP公布2027年平台改版计划，将推出UI/UX全面革新、支持四路画面的多视角直播与成就系统等新功能，并上调主播扶持与用户活动预算。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "韩国直播平台SOOP公布2027年平台改版计划，含UI/UX革新与多路直播功能",
+          "url": "https://www.invenglobal.com/articles/30489/soop-previews-2027-platform-overhaul-with-four-stream-multiview",
+          "date": "2026-12-26",
+          "summary": "韩国直播平台SOOP公布2027年平台改版计划，将推出UI/UX全面革新、支持四路画面的多视角直播与成就系统等新功能，并上调主播扶持与用户活动预算。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "据报道，Roblox同意向美国得克萨斯州支付7500万美元，和解儿童安全相关诉讼",
+        "url": "https://www.inven.co.kr/webzine/news/?news=324956",
+        "date": "2026-12-26",
+        "summary": "据报道，Roblox同意支付约7500万美元与得克萨斯州就儿童安全相关诉讼达成和解，但未承认存在过错。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "据报道，Roblox同意向美国得克萨斯州支付7500万美元，和解儿童安全相关诉讼",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324956",
+          "date": "2026-12-26",
+          "summary": "据报道，Roblox同意支付约7500万美元与得克萨斯州就儿童安全相关诉讼达成和解，但未承认存在过错。",
+          "section": 3
+        },
+        {
+          "title": "据报道，Take-Two为相关平台申请\"SixM\"商标，引发《GTA VI》\"人生模式\"玩法猜测",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324957",
+          "date": "2026-12-26",
+          "summary": "据报道，Take-Two已在英美两国申请\"SixM\"商标，该名称与《GTA V》玩家自制角色扮演模组平台FiveM相似，引发外界关于《GTA VI》相关玩法的猜测。",
+          "section": 3
+        },
+        {
+          "title": "韩国独立工作室新作《이나리》Steam愿望单数量突破30万",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324958",
+          "date": "2026-12-26",
+          "summary": "韩国独立工作室1HP Studio开发的动作平台游戏《이나리》Steam愿望单数量突破30万，试玩活动参与人数增至约14万。",
+          "section": 3
+        },
+        {
+          "title": "Atlus制作人桥野桂透露正开发新RPG，目标打造\"JRPG 3.0\"",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324967",
+          "date": "2026-12-27",
+          "summary": "Atlus制作人桥野桂（Katsura Hashino）透露正在开发一款新RPG，希望实现其所称的\"JRPG 3.0\"，但尚未公布具体发售时间等细节。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 4,
+      "previously_covered": true
+    }
+  ],
+  "duplicate_groups": [
+    [
+      {
+        "title": "据报道，Roblox同意向美国得克萨斯州支付7500万美元，和解儿童安全相关诉讼",
+        "url": "https://www.inven.co.kr/webzine/news/?news=324956",
+        "date": "2026-12-26",
+        "summary": "据报道，Roblox同意支付约7500万美元与得克萨斯州就儿童安全相关诉讼达成和解，但未承认存在过错。",
+        "section": 3
+      },
+      {
+        "title": "据报道，Take-Two为相关平台申请\"SixM\"商标，引发《GTA VI》\"人生模式\"玩法猜测",
+        "url": "https://www.inven.co.kr/webzine/news/?news=324957",
+        "date": "2026-12-26",
+        "summary": "据报道，Take-Two已在英美两国申请\"SixM\"商标，该名称与《GTA V》玩家自制角色扮演模组平台FiveM相似，引发外界关于《GTA VI》相关玩法的猜测。",
+        "section": 3
+      },
+      {
+        "title": "韩国独立工作室新作《이나리》Steam愿望单数量突破30万",
+        "url": "https://www.inven.co.kr/webzine/news/?news=324958",
+        "date": "2026-12-26",
+        "summary": "韩国独立工作室1HP Studio开发的动作平台游戏《이나리》Steam愿望单数量突破30万，试玩活动参与人数增至约14万。",
+        "section": 3
+      },
+      {
+        "title": "Atlus制作人桥野桂透露正开发新RPG，目标打造\"JRPG 3.0\"",
+        "url": "https://www.inven.co.kr/webzine/news/?news=324967",
+        "date": "2026-12-27",
+        "summary": "Atlus制作人桥野桂（Katsura Hashino）透露正在开发一款新RPG，希望实现其所称的\"JRPG 3.0\"，但尚未公布具体发售时间等细节。",
+        "section": 3
+      }
+    ]
+  ],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

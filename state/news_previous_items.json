@@ -1,166 +1,5 @@
 [
  {
-  "title": "腾讯游戏Motus AI亮相SIGGRAPH Asia：角色绑定蒙皮动画全面AI化，绑定耗时降70%",
-  "url": "https://tech.ifeng.com/c/8ygwPr2sLv2",
-  "date": "2026-12-08",
-  "section": 1,
-  "posted": "2026-12-12"
- },
- {
-  "title": "AMD研究院公布DAGS技术：用冻结扩散变换器改造为可控实时渲染器",
-  "url": "https://gpuopen.com/learn/dags-generative-rendering-research/",
-  "date": "2026-12-07",
-  "section": 1,
-  "posted": "2026-12-12"
- },
- {
-  "title": "CD Projekt Red证实在开发AI工具提升效率，强调玩家所见内容仍\"由人打造\"",
-  "url": "https://wccftech.com/cd-projekt-red-ai-tools-development-created-by-people-for-people/",
-  "date": "2026-12-09",
-  "section": 2,
-  "posted": "2026-12-12"
- },
- {
-  "title": "AMD研究院发布AF-NTC技术：为神经纹理压缩补上各向异性过滤",
-  "url": "https://gpuopen.com/learn/af-ntc-anisotropic-filtering-research/",
-  "date": "2026-12-10",
-  "section": 2,
-  "posted": "2026-12-12"
- },
- {
-  "title": "Unity展示AI智能体自动化3D资产处理流程，支持Claude Code等工具接入CLI管线",
-  "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
-  "date": "2026-12-11",
-  "section": 2,
-  "posted": "2026-12-12"
- },
- {
-  "title": "中国大厂AI游戏创作平台混战：TapTap半年新增AI游戏超4000款，Vibe Coding变现难题待解",
-  "url": "https://m.huxiu.com/article/4912266.html",
-  "date": "2026-12-09",
-  "section": 2,
-  "posted": "2026-12-12"
- },
- {
-  "title": "《GTA6》配音演员Manni Perez在TGA 2026即兴发言反对游戏业用AI，获现场起立致意",
-  "url": "https://kotaku.com/the-internet-reacts-to-the-game-awards-2026-2001007921",
-  "date": "2026-12-11",
-  "section": 2,
-  "posted": "2026-12-12"
- },
- {
-  "title": "腾讯再向育碧注资4.48亿欧元，Vantage Studios持股比例升至29.56%",
-  "url": "https://www.pocketgamer.biz/tencent-invests-another-448-million-into-assassins-creed-maker-ubisoft/",
-  "date": "2026-12-11",
-  "section": 3,
-  "posted": "2026-12-12"
- },
- {
-  "title": "《糖果粉碎传奇》开发商Moon Active今年第三次裁员，约200人受影响",
-  "url": "https://www.pocketgamer.biz/coin-master-developer-moon-active-to-lay-off-200-staff/",
-  "date": "2026-12-11",
-  "section": 3,
-  "posted": "2026-12-12"
- },
- {
-  "title": "FromSoftware公布新作《装甲核心：囚徒的守夜》",
-  "url": "https://www.videogameschronicle.com/news/fromsoftware-reveals-its-next-game-armored-core-prisoners-vigil/",
-  "date": "2026-12-11",
-  "section": 3,
-  "posted": "2026-12-12"
- },
- {
-  "title": "《生化奇兵》制作人Ken Levine新作《Judas》预告片回归",
-  "url": "https://www.videogameschronicle.com/news/judas-the-next-game-from-bioshock-creator-ken-levine-has-returned-with-a-trailer/",
-  "date": "2026-12-11",
-  "section": 3,
-  "posted": "2026-12-12"
- },
- {
-  "title": "Hazelight新作《双人成行2》在The Game Awards公布",
-  "url": "https://www.videogameschronicle.com/news/it-takes-another-two-announced-at-the-game-awards/",
-  "date": "2026-12-11",
-  "section": 3,
-  "posted": "2026-12-12"
- },
- {
-  "title": "NetherRealm公布《不义联盟3》，定档2027年4月发售",
-  "url": "https://www.videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date/",
-  "date": "2026-12-11",
-  "section": 3,
-  "posted": "2026-12-12"
- },
- {
-  "title": "卡普空确认新《逆转裁判》游戏正在开发",
-  "url": "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
-  "date": "2026-12-11",
-  "section": 3,
-  "posted": "2026-12-12"
- },
- {
-  "title": "动视确认《辛普森一家：开车撞人》重制版开发商，此前\"已取消\"传闻被否",
-  "url": "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/",
-  "date": "2026-12-11",
-  "section": 3,
-  "posted": "2026-12-12"
- },
- {
-  "title": "《星球大战：旧共和国武士》重制版预告确认将登陆Xbox与Switch 2",
-  "url": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/",
-  "date": "2026-12-11",
-  "section": 3,
-  "posted": "2026-12-12"
- },
- {
-  "title": "《斯派罗：超越之境》首曝实机演示并公布发售日期",
-  "url": "https://www.videogameschronicle.com/news/spyro-a-realm-beyond-gameplay-shown-for-the-first-time-as-release-date-also-confirmed/",
-  "date": "2026-12-11",
-  "section": 3,
-  "posted": "2026-12-12"
- },
- {
-  "title": "《王国之心4》新预告公布万圣节庄园世界与文森特·瓦伦丁",
-  "url": "https://gamesbeat.com/kingdom-hearts-iv-trailer-reveals-haunted-mansion-world-and-vincent-valentine/",
-  "date": "2026-12-11",
-  "section": 3,
-  "posted": "2026-12-12"
- },
- {
-  "title": "《007：第一道光》销量突破500万份",
-  "url": "https://gamesbeat.com/007-first-light-crosses-5m-copies-sold/",
-  "date": "2026-12-11",
-  "section": 3,
-  "posted": "2026-12-12"
- },
- {
-  "title": "ProbablyMonsters公布新作《Dawnfire》，并在TGA宣传《Nekome: Nazi Hunter》",
-  "url": "https://gamesbeat.com/probablymonsters-unveils-dawnfire-and-promos-nekome-nazi-hunter-at-the-game-awards/",
-  "date": "2026-12-11",
-  "section": 3,
-  "posted": "2026-12-12"
- },
- {
-  "title": "任天堂《The Duskbloods》推出限定版Switch 2主机、收藏版与amiibo",
-  "url": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/",
-  "date": "2026-12-11",
-  "section": 3,
-  "posted": "2026-12-12"
- },
- {
-  "title": "联合电子游戏从业者工会在The Game Awards现场展示\"游戏从业者权利法案\"",
-  "url": "https://gamesbeat.com/united-videogame-workers-union-members-display-game-workers-bill-of-rights-at-the-game-awards/",
-  "date": "2026-12-11",
-  "section": 3,
-  "posted": "2026-12-12"
- },
- {
-  "title": "前《质量效应》制作人Casey Hudson在TGA舞台回应\"拯救质量效应\"请愿活动",
-  "url": "https://www.videogameschronicle.com/news/casey-hudson-calls-out-the-save-mass-effect-campaign-on-the-game-awards-stage/",
-  "date": "2026-12-11",
-  "section": 3,
-  "posted": "2026-12-12"
- },
- {
   "title": "컴투스（Com2uS）第三届全球游戏开发大赛\"Com:On\"新增AI游戏赛道",
   "url": "https://viva100.com/article/20261211500270",
   "date": "2026-12-11",
@@ -2021,5 +1860,124 @@
   "date": "2026-12-25",
   "section": 3,
   "posted": "2026-12-26"
+ },
+ {
+  "title": "更新】心动公司AI小游戏平台TapTap Play正式上线，已实测可玩数百款AI制作小游戏",
+  "url": "https://www.ifanr.com/1704267",
+  "date": "2026-12-24",
+  "section": 1,
+  "posted": "2026-12-27"
+ },
+ {
+  "title": "Kimi举办游戏开发者活动，调研显示86%受访游戏企业已将AI用于研发",
+  "url": "https://wap.eastmoney.com/a/202612243963242954.html",
+  "date": "2026-12-24",
+  "section": 2,
+  "posted": "2026-12-27"
+ },
+ {
+  "title": "中国游戏产业年会：网易、腾讯互娱、三七互娱等高管解读AI商业化布局",
+  "url": "https://finance.eastmoney.com/a/202612233961666711.html",
+  "date": "2026-12-23",
+  "section": 2,
+  "posted": "2026-12-27"
+ },
+ {
+  "title": "中国游戏产业年会：智谱称GLM-5.4大模型已打通游戏研发全链路",
+  "url": "https://www.thepaper.cn/newsDetail_forward_34752256",
+  "date": "2026-12-22",
+  "section": 2,
+  "posted": "2026-12-27"
+ },
+ {
+  "title": "完美世界高管：AI已融入研发工作流，以《异环》为例验证\"潮流+精品\"战略",
+  "url": "https://finance.sina.com.cn/tech/roll/2026-12-21/doc-inkewzhm7610385.shtml",
+  "date": "2026-12-21",
+  "section": 2,
+  "posted": "2026-12-27"
+ },
+ {
+  "title": "更新】腾讯光子\"造化工坊\"升级AI游戏创作平台策略，自研\"天工\"引擎支持多基座模型迭代",
+  "url": "https://cj.sina.com.cn/articles/view/5952915705/162d248f906703vcum",
+  "date": "2026-12-24",
+  "section": 2,
+  "posted": "2026-12-27"
+ },
+ {
+  "title": "索尼更新隐私政策，允许在无用户同意选项的情况下使用玩家数据训练AI",
+  "url": "https://www.ithome.com/1/048/017.htm",
+  "date": "2026-12-27",
+  "section": 3,
+  "posted": "2026-12-27"
+ },
+ {
+  "title": "华为鸿蒙PC系统开放第三方应用侧载，开源软件商店已收录经典游戏",
+  "url": "https://www.ithome.com/1/048/110.htm",
+  "date": "2026-12-27",
+  "section": 3,
+  "posted": "2026-12-27"
+ },
+ {
+  "title": "Retroid Pocket Flip 3翻盖式安卓掌机发布",
+  "url": "https://www.ithome.com/1/048/179.htm",
+  "date": "2026-12-27",
+  "section": 3,
+  "posted": "2026-12-27"
+ },
+ {
+  "title": "任天堂欧洲开始销售Switch 2电池更换套件",
+  "url": "https://www.ithome.com/1/048/102.htm",
+  "date": "2026-12-27",
+  "section": 3,
+  "posted": "2026-12-27"
+ },
+ {
+  "title": "破解版Switch 2现非官方Steam客户端，可借助Wine运行部分Windows游戏",
+  "url": "https://www.ithome.com/1/048/028.htm",
+  "date": "2026-12-27",
+  "section": 3,
+  "posted": "2026-12-27"
+ },
+ {
+  "title": "失落的\"任天堂PlayStation\"原型机文件曝光",
+  "url": "https://www.ithome.com/1/048/022.htm",
+  "date": "2026-12-27",
+  "section": 3,
+  "posted": "2026-12-27"
+ },
+ {
+  "title": "Entergram公布主机新作《即使是学生会也有破绽！》",
+  "url": "https://www.gematsu.com/2026/12/entergram-announces-even-the-student-council-has-its-holes-game-for-consoles",
+  "date": "2026-12-26",
+  "section": 3,
+  "posted": "2026-12-27"
+ },
+ {
+  "title": "格斗游戏《月姬格斗 一世轮回》实体与数字销量合计突破80万份",
+  "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000",
+  "date": "2026-12-26",
+  "section": 3,
+  "posted": "2026-12-27"
+ },
+ {
+  "title": "美国急诊医师学会致信Rockstar，要求移除《GTA VI》中的医院暴力场景",
+  "url": "https://www.invenglobal.com/articles/30498/unacceptable-acep-asks-rockstar-to-remove-hospital-violence-from-gta-vi",
+  "date": "2026-12-26",
+  "section": 3,
+  "posted": "2026-12-27"
+ },
+ {
+  "title": "安全研究人员提醒《胜利女神：NIKKE》PC版玩家警惕可疑启动器文件",
+  "url": "https://www.invenglobal.com/articles/30497/isnt-safe-without-it-researcher-asks-nikke-pc-players-to-check-one-launcher-file",
+  "date": "2026-12-26",
+  "section": 3,
+  "posted": "2026-12-27"
+ },
+ {
+  "title": "韩国直播平台SOOP公布2027年平台改版计划",
+  "url": "https://www.invenglobal.com/articles/30489/soop-previews-2027-platform-overhaul-with-four-stream-multiview",
+  "date": "2026-12-26",
+  "section": 3,
+  "posted": "2026-12-27"
  }
 ]

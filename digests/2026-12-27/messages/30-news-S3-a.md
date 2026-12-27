@@ -1,0 +1,11 @@
+**第三部分：24 小时游戏与投资快讯（目标至少 10 条；不限 AI 主题）**
+- **【索尼更新隐私政策，允许在无用户同意选项的情况下使用玩家数据训练AI】**（2026-12-27）— 索尼更新隐私政策，允许将玩家数据用于AI模型训练，且未向用户提供选择退出的选项。 <https://www.ithome.com/1/048/017.htm>
+- **【华为鸿蒙PC系统开放第三方应用侧载，开源软件商店已收录经典游戏】**（2026-12-27）— 华为鸿蒙PC操作系统现已支持第三方应用侧载安装，有开源软件商店上架了《光环：战役进化》《魔兽争霸III》等经典游戏供用户下载安装。 <https://www.ithome.com/1/048/110.htm>
+- **【Retroid Pocket Flip 3翻盖式安卓掌机发布】**（2026-12-27）— 掌机厂商Retroid公布翻盖式安卓掌机Retroid Pocket Flip 3，搭载一块6英寸120Hz刷新率AMOLED显示屏。 <https://www.ithome.com/1/048/179.htm>
+- **【任天堂欧洲开始销售Switch 2电池更换套件】**（2026-12-27）— 任天堂在欧洲上架Switch 2官方电池更换套件，供用户自行更换设备电池。 <https://www.ithome.com/1/048/102.htm>
+- **【破解版Switch 2现非官方Steam客户端，可借助Wine运行部分Windows游戏】**（2026-12-27）— 已被破解的Switch 2上出现非官方Steam客户端，借助Wine兼容层可运行部分Windows平台游戏。 <https://www.ithome.com/1/048/028.htm>
+- **【失落的"任天堂PlayStation"原型机文件曝光】**（2026-12-27）— 据报道，当年索尼与任天堂合作开发、后搁置的"任天堂PlayStation"原型机相关文件曝光，包含SDK与BIOS镜像。 <https://www.ithome.com/1/048/022.htm>
+- **【Entergram公布主机新作《即使是学生会也有破绽！》】**（2026-12-26）— Entergram公布面向主机平台的新作《即使是学生会也有破绽！》。 <https://www.gematsu.com/2026/12/entergram-announces-even-the-student-council-has-its-holes-game-for-consoles>
+- **【格斗游戏《月姬格斗 一世轮回》实体与数字销量合计突破80万份】**（2026-12-26）— 格斗游戏《月姬格斗 一世轮回》（Melty Blood: Type Lumina）实体与数字版销量合计突破80万份。 <https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000>
+- **【美国急诊医师学会致信Rockstar，要求移除《GTA VI》中的医院暴力场景】**（2026-12-26）— 美国急诊医师学会（ACEP）致信Rockstar Games，要求移除《GTA VI》中涉及医院的暴力场景内容。 <https://www.invenglobal.com/articles/30498/unacceptable-acep-asks-rockstar-to-remove-hospital-violence-from-gta-vi>
+- **【安全研究人员提醒《胜利女神：NIKKE》PC版玩家警惕可疑启动器文件】**（2026-12-26）— 安全研究人员提醒《胜利女神：NIKKE》PC版玩家注意游戏启动器中的一个可疑文件，建议在确认安全前谨慎处理。 <https://www.invenglobal.com/articles/30497/isnt-safe-without-it-researcher-asks-nikke-pc-players-to-check-one-launcher-file>
