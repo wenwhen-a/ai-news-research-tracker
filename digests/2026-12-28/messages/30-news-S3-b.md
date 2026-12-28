@@ -1,0 +1,1 @@
+- **黑暗童话冒险新作《Ever Fables》公布，登陆PS5、Xbox Series、Switch 2与PC**（2026-12-27）— 开发商公布黑暗童话风格冒险新作《Ever Fables》，将登陆PS5、Xbox Series、Switch 2及PC平台，具体发售日期尚未公布。 <https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc>

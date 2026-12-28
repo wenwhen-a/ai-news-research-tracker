@@ -1,0 +1,152 @@
+{
+  "as_of": "2026-12-28",
+  "cutoff": "2026-12-21",
+  "window_days": 7,
+  "summary": {
+    "input_items": 6,
+    "denied_source": 0,
+    "in_window": 6,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 6,
+    "duplicate_clusters": 0,
+    "section1_count": 2,
+    "section2_count": 4,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 6,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "字节跳动豆包工作上线「游戏制作工作台」，对话即可生成可试玩游戏原型",
+        "url": "https://www.ithome.com/1/046/971.htm",
+        "date": "2026-12-24",
+        "summary": "豆包工作「工作台」功能升级新增游戏制作工作台，内置灵感库与试玩区，用户用自然语言描述游戏创意（如「做一个越野跑酷游戏」）即可生成可直接试玩的原型，并能继续对话调整。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "字节跳动豆包工作上线「游戏制作工作台」，对话即可生成可试玩游戏原型",
+          "url": "https://www.ithome.com/1/046/971.htm",
+          "date": "2026-12-24",
+          "summary": "豆包工作「工作台」功能升级新增游戏制作工作台，内置灵感库与试玩区，用户用自然语言描述游戏创意（如「做一个越野跑酷游戏」）即可生成可直接试玩的原型，并能继续对话调整。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "字节「抖音小站」、快手Yoola联手阿里云Meoo：中国内容平台掀起AI互动小游戏混战",
+        "url": "https://www.36kr.com/p/4124464587446146",
+        "date": "2026-12-23",
+        "summary": "36氪梳理B站Toy、字节「抖音小站」、快手AIGC互动平台Yoola、小红书「小工具」最新数据：抖音小站支持7种编程智能体一键发布互动内容，快手Yoola公测后最快2小时即可从创意到上线，小红书联合阿里云Meoo推出专属创作模式。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "字节「抖音小站」、快手Yoola联手阿里云Meoo：中国内容平台掀起AI互动小游戏混战",
+          "url": "https://www.36kr.com/p/4124464587446146",
+          "date": "2026-12-23",
+          "summary": "36氪梳理B站Toy、字节「抖音小站」、快手AIGC互动平台Yoola、小红书「小工具」最新数据：抖音小站支持7种编程智能体一键发布互动内容，快手Yoola公测后最快2小时即可从创意到上线，小红书联合阿里云Meoo推出专属创作模式。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "PocketGamer年度盘点：移动游戏高管称AI已成生产工具，但市场拒绝\"AI糟粕\"",
+        "url": "https://www.pocketgamer.biz/the-mobile-mavens-highlights-and-lowlights-of-2026-part-1/",
+        "date": "2026-12-22",
+        "summary": "多位移动游戏行业高管回顾2026年，Playducky创始人称收到的游戏原型方案大多已由AI构建，但低质量产出遭玩家拒绝；SayGames、AppAgent等公司则持续加码AI优先的产品与创意服务。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "PocketGamer年度盘点：移动游戏高管称AI已成生产工具，但市场拒绝\"AI糟粕\"",
+          "url": "https://www.pocketgamer.biz/the-mobile-mavens-highlights-and-lowlights-of-2026-part-1/",
+          "date": "2026-12-22",
+          "summary": "多位移动游戏行业高管回顾2026年，Playducky创始人称收到的游戏原型方案大多已由AI构建，但低质量产出遭玩家拒绝；SayGames、AppAgent等公司则持续加码AI优先的产品与创意服务。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "PocketGamer行业展望（上）：AI让原型开发更快更廉价，但\"是否好玩\"仍需人类判断",
+        "url": "https://www.pocketgamer.biz/the-mobile-mavens-games-industry-predictions-for-2027-part-1/",
+        "date": "2026-12-24",
+        "summary": "腾讯、King、GameFounders等公司高管预测2027年AI原生游戏数量将增加、一人游戏公司将更具可行性，但多位高管强调AI无法判断游戏是否足够有趣，游戏留存仍取决于人类创意判断。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "PocketGamer行业展望（上）：AI让原型开发更快更廉价，但\"是否好玩\"仍需人类判断",
+          "url": "https://www.pocketgamer.biz/the-mobile-mavens-games-industry-predictions-for-2027-part-1/",
+          "date": "2026-12-24",
+          "summary": "腾讯、King、GameFounders等公司高管预测2027年AI原生游戏数量将增加、一人游戏公司将更具可行性，但多位高管强调AI无法判断游戏是否足够有趣，游戏留存仍取决于人类创意判断。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "PocketGamer行业展望（下）：AI技能将成\"默认标配\"，语音与数据合规审查趋严",
+        "url": "https://www.pocketgamer.biz/the-mobile-mavens-games-industry-predictions-for-2027-part-2/",
+        "date": "2026-12-28",
+        "summary": "Zynga、King、FunPlus等公司高管预测AI将推动开发成本下降、游戏产出激增，ZiMAD高管预计围绕配音演员同意、训练数据版权及AI使用披露的监管审查将在2027年进一步加强。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "PocketGamer行业展望（下）：AI技能将成\"默认标配\"，语音与数据合规审查趋严",
+          "url": "https://www.pocketgamer.biz/the-mobile-mavens-games-industry-predictions-for-2027-part-2/",
+          "date": "2026-12-28",
+          "summary": "Zynga、King、FunPlus等公司高管预测AI将推动开发成本下降、游戏产出激增，ZiMAD高管预计围绕配音演员同意、训练数据版权及AI使用披露的监管审查将在2027年进一步加强。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "被质疑「AI双标」，Epic CEO斯威尼回应《堡垒之夜》禁止用游戏内容训练AI的争议",
+        "url": "https://www.ithome.com/1/045/553.htm",
+        "date": "2026-12-22",
+        "summary": "Epic高调宣称「全力拥抱AI」的同时，《堡垒之夜》服务条款禁止用游戏内容训练生成式AI模型，引发玩家质疑双重标准；CEO蒂姆·斯威尼回应称堡垒之夜捆绑了大量第三方IP与创作者内容，限制旨在保护这些权益，虚幻引擎代码等自有内容训练AI不受此限。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "被质疑「AI双标」，Epic CEO斯威尼回应《堡垒之夜》禁止用游戏内容训练AI的争议",
+          "url": "https://www.ithome.com/1/045/553.htm",
+          "date": "2026-12-22",
+          "summary": "Epic高调宣称「全力拥抱AI」的同时，《堡垒之夜》服务条款禁止用游戏内容训练生成式AI模型，引发玩家质疑双重标准；CEO蒂姆·斯威尼回应称堡垒之夜捆绑了大量第三方IP与创作者内容，限制旨在保护这些权益，虚幻引擎代码等自有内容训练AI不受此限。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

@@ -1,0 +1,232 @@
+{
+  "as_of": "2026-12-28",
+  "cutoff": "2026-12-27",
+  "window_days": 1,
+  "summary": {
+    "input_items": 10,
+    "denied_source": 0,
+    "in_window": 10,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 10,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 10,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 10,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "《索尼克》初代与续作源代码遭泄露，原作者直呼\"太尴尬了\"",
+        "url": "https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938",
+        "date": "2026-12-27",
+        "summary": "游戏保存组织The Hidden Palace获得《索尼克》初代、二代及《罗比特尼克的益智豆机器》早期源代码，玩家从中发现未公开角色与关卡；系列联合创作者长友勇辉确认曾计划加入动物摇滚乐队彩蛋但因工期不足未能完成。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《索尼克》初代与续作源代码遭泄露，原作者直呼\"太尴尬了\"",
+          "url": "https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938",
+          "date": "2026-12-27",
+          "summary": "游戏保存组织The Hidden Palace获得《索尼克》初代、二代及《罗比特尼克的益智豆机器》早期源代码，玩家从中发现未公开角色与关卡；系列联合创作者长友勇辉确认曾计划加入动物摇滚乐队彩蛋但因工期不足未能完成。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《GTA6》配音演员披露Rockstar严苛保密规定：被要求删除动作捕捉自拍照",
+        "url": "https://kotaku.com/cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-selfie-by-rockstar-i-took-one-picture-one-time-2001013949",
+        "date": "2026-12-27",
+        "summary": "出演《GTA6》角色Cal Hampton的演员Bobby Moynihan透露，Rockstar在动作捕捉拍摄期间要求他删除仅拍过一张的自拍照，凸显该公司在《GTA6》项目上的高强度保密文化。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《GTA6》配音演员披露Rockstar严苛保密规定：被要求删除动作捕捉自拍照",
+          "url": "https://kotaku.com/cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-selfie-by-rockstar-i-took-one-picture-one-time-2001013949",
+          "date": "2026-12-27",
+          "summary": "出演《GTA6》角色Cal Hampton的演员Bobby Moynihan透露，Rockstar在动作捕捉拍摄期间要求他删除仅拍过一张的自拍照，凸显该公司在《GTA6》项目上的高强度保密文化。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "据报道，Seagate就销毁限量版《赛博朋克2077》联名SSD一事道歉并同意补发",
+        "url": "https://www.ithome.com/1/048/529.htm",
+        "date": "2026-12-28",
+        "summary": "此前YouTuber Avrona送修的2021年Seagate与CD PROJEKT RED联名限量版FireCuda 520《赛博朋克2077》SSD（全球仅2077枚）在保修过程中被连同定制散热片一同销毁，Seagate起初拒绝赔偿，引发舆论关注后改口道歉并承诺补发新盘。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "据报道，Seagate就销毁限量版《赛博朋克2077》联名SSD一事道歉并同意补发",
+          "url": "https://www.ithome.com/1/048/529.htm",
+          "date": "2026-12-28",
+          "summary": "此前YouTuber Avrona送修的2021年Seagate与CD PROJEKT RED联名限量版FireCuda 520《赛博朋克2077》SSD（全球仅2077枚）在保修过程中被连同定制散热片一同销毁，Seagate起初拒绝赔偿，引发舆论关注后改口道歉并承诺补发新盘。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《如龙》系列前制作人名越稔洋工作室关闭后首度发声，称仍想完成未竟新作",
+        "url": "https://www.ithome.com/1/048/358.htm",
+        "date": "2026-12-28",
+        "summary": "名越稔洋在接受《Fami通》年终专访时透露，他离开世嘉后创立、获网易投资的名越工作室因网易撤资而解散，开发中新作《GANG OF DRAGON》停摆；他表示目前以近乎自由身状态工作，仍希望未来完成该作。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《如龙》系列前制作人名越稔洋工作室关闭后首度发声，称仍想完成未竟新作",
+          "url": "https://www.ithome.com/1/048/358.htm",
+          "date": "2026-12-28",
+          "summary": "名越稔洋在接受《Fami通》年终专访时透露，他离开世嘉后创立、获网易投资的名越工作室因网易撤资而解散，开发中新作《GANG OF DRAGON》停摆；他表示目前以近乎自由身状态工作，仍希望未来完成该作。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "拥有22年历史的中国有线电视游戏频道\"游戏风云\"将于12月29日永久关停",
+        "url": "https://www.ithome.com/1/048/313.htm",
+        "date": "2026-12-28",
+        "summary": "上海东方有线公告将于12月29日调整频道配置，国内历史最悠久的电子游戏付费电视频道\"游戏风云\"及其高清版将被永久关停；该频道2004年获批开播，曾主办中国最早的电竞电视联赛\"G联赛\"。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "拥有22年历史的中国有线电视游戏频道\"游戏风云\"将于12月29日永久关停",
+          "url": "https://www.ithome.com/1/048/313.htm",
+          "date": "2026-12-28",
+          "summary": "上海东方有线公告将于12月29日调整频道配置，国内历史最悠久的电子游戏付费电视频道\"游戏风云\"及其高清版将被永久关停；该频道2004年获批开播，曾主办中国最早的电竞电视联赛\"G联赛\"。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "微信小游戏\"跳一跳\"九周年：日活跃玩家仍超150万",
+        "url": "https://www.ithome.com/1/048/446.htm",
+        "date": "2026-12-28",
+        "summary": "微信官方公布，2017年12月28日上线的小游戏\"跳一跳\"迄今已运营九年，日活跃玩家仍超过150万；该游戏上线初期曾创下单日过亿DAU，被视为微信小游戏生态的奠基之作。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "微信小游戏\"跳一跳\"九周年：日活跃玩家仍超150万",
+          "url": "https://www.ithome.com/1/048/446.htm",
+          "date": "2026-12-28",
+          "summary": "微信官方公布，2017年12月28日上线的小游戏\"跳一跳\"迄今已运营九年，日活跃玩家仍超过150万；该游戏上线初期曾创下单日过亿DAU，被视为微信小游戏生态的奠基之作。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "据报道，《GTA6》日版实体包装因兑换码稀缺在二手市场加价转售",
+        "url": "https://www.ithome.com/1/048/272.htm",
+        "date": "2026-12-28",
+        "summary": "据日本媒体Automaton报道，《GTA6》PS5/Xbox日版实体版仅含数字兑换码无光盘，发售价9800日元，但发售一个多月后二手平台转售价已涨至1.5万-2万日元；兑换码将在170天后统一过期，后续补货与再发码存在不确定性。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "据报道，《GTA6》日版实体包装因兑换码稀缺在二手市场加价转售",
+          "url": "https://www.ithome.com/1/048/272.htm",
+          "date": "2026-12-28",
+          "summary": "据日本媒体Automaton报道，《GTA6》PS5/Xbox日版实体版仅含数字兑换码无光盘，发售价9800日元，但发售一个多月后二手平台转售价已涨至1.5万-2万日元；兑换码将在170天后统一过期，后续补货与再发码存在不确定性。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "\"羊了个羊\"关联公司被列为被执行人，官方回应称不涉及金钱给付义务",
+        "url": "https://www.ithome.com/1/048/610.htm",
+        "date": "2026-12-28",
+        "summary": "工商信息显示爆款小游戏《羊了个羊》关联公司北京简游科技新增被执行人记录，官方回应称该记录系案件立案阶段的程序性信息，生效判决不涉及金钱给付义务，系股东间公司治理纠纷，不影响游戏正常运营与玩家数据。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "\"羊了个羊\"关联公司被列为被执行人，官方回应称不涉及金钱给付义务",
+          "url": "https://www.ithome.com/1/048/610.htm",
+          "date": "2026-12-28",
+          "summary": "工商信息显示爆款小游戏《羊了个羊》关联公司北京简游科技新增被执行人记录，官方回应称该记录系案件立案阶段的程序性信息，生效判决不涉及金钱给付义务，系股东间公司治理纠纷，不影响游戏正常运营与玩家数据。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Epic Games Store本周限免发放解谜游戏《纪念碑谷3》",
+        "url": "https://www.ithome.com/1/048/266.htm",
+        "date": "2026-12-28",
+        "summary": "Epic Games Store推出每周限时免费活动，本期提供解谜冒险游戏《纪念碑谷3》，领取后永久保留，次期免费游戏将于12月29日公布。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Epic Games Store本周限免发放解谜游戏《纪念碑谷3》",
+          "url": "https://www.ithome.com/1/048/266.htm",
+          "date": "2026-12-28",
+          "summary": "Epic Games Store推出每周限时免费活动，本期提供解谜冒险游戏《纪念碑谷3》，领取后永久保留，次期免费游戏将于12月29日公布。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "黑暗童话冒险新作《Ever Fables》公布，登陆PS5、Xbox Series、Switch 2与PC",
+        "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc",
+        "date": "2026-12-27",
+        "summary": "开发商公布黑暗童话风格冒险新作《Ever Fables》，将登陆PS5、Xbox Series、Switch 2及PC平台，具体发售日期尚未公布。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "黑暗童话冒险新作《Ever Fables》公布，登陆PS5、Xbox Series、Switch 2与PC",
+          "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc",
+          "date": "2026-12-27",
+          "summary": "开发商公布黑暗童话风格冒险新作《Ever Fables》，将登陆PS5、Xbox Series、Switch 2及PC平台，具体发售日期尚未公布。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
