@@ -1,0 +1,312 @@
+{
+  "as_of": "2026-12-29",
+  "cutoff": "2026-12-28",
+  "window_days": 1,
+  "summary": {
+    "input_items": 14,
+    "denied_source": 0,
+    "in_window": 14,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 14,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 14,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 14,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Steam新一周销量榜公布：《流放之路2》蝉联全球榜首，国区《双人成行》靠八折优惠登顶",
+        "url": "https://www.ithome.com/1/049/425.htm",
+        "date": "2026-12-29",
+        "summary": "IT之家报道，Steam公布12月22日至29日销量榜，《流放之路2》保持全球第一，《EA SPORTS FC 27》《艾尔登法环》紧随其后；国区方面《双人成行》借八折优惠登顶，《逃离塔科夫》在全球及国区榜单均有上升。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Steam新一周销量榜公布：《流放之路2》蝉联全球榜首，国区《双人成行》靠八折优惠登顶",
+          "url": "https://www.ithome.com/1/049/425.htm",
+          "date": "2026-12-29",
+          "summary": "IT之家报道，Steam公布12月22日至29日销量榜，《流放之路2》保持全球第一，《EA SPORTS FC 27》《艾尔登法环》紧随其后；国区方面《双人成行》借八折优惠登顶，《逃离塔科夫》在全球及国区榜单均有上升。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《战锤40000：暗黑异端》延期至2027年2月25日发售",
+        "url": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027",
+        "date": "2026-12-29",
+        "summary": "开发商Owlcat Games宣布旗下战术RPG《战锤40000：暗黑异端》从原定的2027年1月28日推迟至2月25日登陆PS5、Xbox Series与PC，称游戏仍需更多打磨时间；Switch 2版本将于稍后推出。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《战锤40000：暗黑异端》延期至2027年2月25日发售",
+          "url": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027",
+          "date": "2026-12-29",
+          "summary": "开发商Owlcat Games宣布旗下战术RPG《战锤40000：暗黑异端》从原定的2027年1月28日推迟至2月25日登陆PS5、Xbox Series与PC，称游戏仍需更多打磨时间；Switch 2版本将于稍后推出。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《明日方舟：终末地》2.0版本更新「苍白的终末」定档2027年1月7日",
+        "url": "https://www.gematsu.com/2026/12/arknights-endfield-version-2-0-update-the-pallids-end-launches-january-7-2027",
+        "date": "2026-12-29",
+        "summary": "鹰角旗下《明日方舟：终末地》公布免费大版本更新「苍白的终末」，将于2027年1月7日上线，新增吉普索西亚地区地图、两名新干员以及据点3D探索、新载具穿越系统与肉鸽新玩法「破碎协议」等内容，并附带一周年纪念奖励。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《明日方舟：终末地》2.0版本更新「苍白的终末」定档2027年1月7日",
+          "url": "https://www.gematsu.com/2026/12/arknights-endfield-version-2-0-update-the-pallids-end-launches-january-7-2027",
+          "date": "2026-12-29",
+          "summary": "鹰角旗下《明日方舟：终末地》公布免费大版本更新「苍白的终末」，将于2027年1月7日上线，新增吉普索西亚地区地图、两名新干员以及据点3D探索、新载具穿越系统与肉鸽新玩法「破碎协议」等内容，并附带一周年纪念奖励。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "韩国开发商HOUND13旗下动作RPG《龙剑：觉醒》Steam销量突破50万套",
+        "url": "https://www.gematsu.com/2026/12/dragonsword-awakening-sales-top-500000",
+        "date": "2026-12-29",
+        "summary": "HOUND13在Steam官方公告中宣布，其动作RPG新作《DragonSword: Awakening》自7月23日登陆PC以来销量已突破50万套，PS5与Switch 2版本正在制作中。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "韩国开发商HOUND13旗下动作RPG《龙剑：觉醒》Steam销量突破50万套",
+          "url": "https://www.gematsu.com/2026/12/dragonsword-awakening-sales-top-500000",
+          "date": "2026-12-29",
+          "summary": "HOUND13在Steam官方公告中宣布，其动作RPG新作《DragonSword: Awakening》自7月23日登陆PC以来销量已突破50万套，PS5与Switch 2版本正在制作中。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "动作RPG《The Awakener: Battle Tendency》登陆PS5平台",
+        "url": "https://www.gematsu.com/2026/12/the-awakener-battle-tendency-now-available-for-ps5",
+        "date": "2026-12-28",
+        "summary": "土耳其开发商Taner Games打造的砍杀类动作RPG《The Awakener: Battle Tendency》于12月28日登陆PlayStation Store，定价14.49美元，此前已于5月在Steam推出。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "动作RPG《The Awakener: Battle Tendency》登陆PS5平台",
+          "url": "https://www.gematsu.com/2026/12/the-awakener-battle-tendency-now-available-for-ps5",
+          "date": "2026-12-28",
+          "summary": "土耳其开发商Taner Games打造的砍杀类动作RPG《The Awakener: Battle Tendency》于12月28日登陆PlayStation Store，定价14.49美元，此前已于5月在Steam推出。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "土耳其手游厂商Cypher Games完成7500万美元B轮融资",
+        "url": "https://www.pocketgamer.biz/trkiyes-cypher-games-raises-75-million/",
+        "date": "2026-12-29",
+        "summary": "据PocketGamer.biz报道，以解谜手游《Royal Smash》闻名的土耳其工作室Cypher Games完成由The Raine Group与MIT领投的7500万美元B轮融资，累计融资额超过1亿美元，CEO称下一步将扩大团队并推出新产品。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "土耳其手游厂商Cypher Games完成7500万美元B轮融资",
+          "url": "https://www.pocketgamer.biz/trkiyes-cypher-games-raises-75-million/",
+          "date": "2026-12-29",
+          "summary": "据PocketGamer.biz报道，以解谜手游《Royal Smash》闻名的土耳其工作室Cypher Games完成由The Raine Group与MIT领投的7500万美元B轮融资，累计融资额超过1亿美元，CEO称下一步将扩大团队并推出新产品。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "土耳其手游工作室Garawell Games获腾讯及Laton Ventures投资",
+        "url": "https://www.pocketgamer.biz/garawell-games-receives-investment-from-tencent-and-laton-ventures/",
+        "date": "2026-12-29",
+        "summary": "据PocketGamer.biz报道，伊斯坦布尔手游工作室Garawell Games（代表作《Loop Sort》《Bridge Race》，累计下载超10亿次）获得腾讯领投、Laton Ventures跟投的少数股权投资，金额未披露，资金将用于扩充团队并自主发行新作。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "土耳其手游工作室Garawell Games获腾讯及Laton Ventures投资",
+          "url": "https://www.pocketgamer.biz/garawell-games-receives-investment-from-tencent-and-laton-ventures/",
+          "date": "2026-12-29",
+          "summary": "据PocketGamer.biz报道，伊斯坦布尔手游工作室Garawell Games（代表作《Loop Sort》《Bridge Race》，累计下载超10亿次）获得腾讯领投、Laton Ventures跟投的少数股权投资，金额未披露，资金将用于扩充团队并自主发行新作。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "韩国Line Games获Kakao Games约2000万美元投资，拓展主机与PC业务",
+        "url": "https://www.pocketgamer.biz/line-games-raises-20m-from-kakao-games/",
+        "date": "2026-12-29",
+        "summary": "据PocketGamer.biz报道，Kakao Games向Line Games投资约270亿韩元（约2000万美元），双方将在全球发行、营销及IP合作上展开合作，Line Games借此加码PC与主机平台布局并拓展日本、大中华区及东南亚市场。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "韩国Line Games获Kakao Games约2000万美元投资，拓展主机与PC业务",
+          "url": "https://www.pocketgamer.biz/line-games-raises-20m-from-kakao-games/",
+          "date": "2026-12-29",
+          "summary": "据PocketGamer.biz报道，Kakao Games向Line Games投资约270亿韩元（约2000万美元），双方将在全球发行、营销及IP合作上展开合作，Line Games借此加码PC与主机平台布局并拓展日本、大中华区及东南亚市场。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "据报道，2026年Steam新游发布量同比增长69.1%，AI使用披露数量增至三倍",
+        "url": "https://www.invenglobal.com/articles/30605/steam-releases-jump-691-in-2026-as-ai-disclosures-triple",
+        "date": "2026-12-29",
+        "summary": "Inven Global援引数据称，截至12月29日Steam 2026年新游发布量约35730款，较2025年的约21130款增长69.1%；其中在商店页面披露使用生成式AI的游戏从约4680款增至约15860款，占新游比例由22.2%升至44.4%。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "据报道，2026年Steam新游发布量同比增长69.1%，AI使用披露数量增至三倍",
+          "url": "https://www.invenglobal.com/articles/30605/steam-releases-jump-691-in-2026-as-ai-disclosures-triple",
+          "date": "2026-12-29",
+          "summary": "Inven Global援引数据称，截至12月29日Steam 2026年新游发布量约35730款，较2025年的约21130款增长69.1%；其中在商店页面披露使用生成式AI的游戏从约4680款增至约15860款，占新游比例由22.2%升至44.4%。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "俄罗斯将《地铁》系列开发商4A Games列为\"不受欢迎组织\"",
+        "url": "https://www.invenglobal.com/articles/30612/russia-labels-metro-studio-4a-games-undesirable-ahead-of-metro-2039",
+        "date": "2026-12-29",
+        "summary": "俄罗斯司法部于12月29日公开将马耳他注册的《地铁》系列开发商4A Games列入\"不受欢迎组织\"名单（俄检察院12月17日作出决定），依俄法律该认定将限制其材料在俄传播及相关资金往来，但名单未说明具体理由，对《地铁2039》发售的实际影响尚不明确。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "俄罗斯将《地铁》系列开发商4A Games列为\"不受欢迎组织\"",
+          "url": "https://www.invenglobal.com/articles/30612/russia-labels-metro-studio-4a-games-undesirable-ahead-of-metro-2039",
+          "date": "2026-12-29",
+          "summary": "俄罗斯司法部于12月29日公开将马耳他注册的《地铁》系列开发商4A Games列入\"不受欢迎组织\"名单（俄检察院12月17日作出决定），依俄法律该认定将限制其材料在俄传播及相关资金往来，但名单未说明具体理由，对《地铁2039》发售的实际影响尚不明确。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "LCK战队Dplus KIA与罗技续签三年赞助合约，俱乐部席位出售问题仍悬而未决",
+        "url": "https://www.invenglobal.com/articles/30608/dplus-kia-extends-logitech-deal-as-lck-slot-sale-remains-unresolved",
+        "date": "2026-12-29",
+        "summary": "Dplus KIA与罗技韩国宣布将自2019年开始的赞助合作延长三年至2029年，但此前因运营方ADE Esports被指未履行参赛协议（含拖欠薪资）而引发的LCK席位出售问题仍未解决，12月30日为协议截止日期。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "LCK战队Dplus KIA与罗技续签三年赞助合约，俱乐部席位出售问题仍悬而未决",
+          "url": "https://www.invenglobal.com/articles/30608/dplus-kia-extends-logitech-deal-as-lck-slot-sale-remains-unresolved",
+          "date": "2026-12-29",
+          "summary": "Dplus KIA与罗技韩国宣布将自2019年开始的赞助合作延长三年至2029年，但此前因运营方ADE Esports被指未履行参赛协议（含拖欠薪资）而引发的LCK席位出售问题仍未解决，12月30日为协议截止日期。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "据报道，一名群演演员起诉Rockstar，指控《GTA6》角色Boobie Ike盗用其肖像",
+        "url": "https://www.invenglobal.com/articles/30533/who-played-boobie-ike-actor-sues-rockstar-over-gta-vi-likeness",
+        "date": "2026-12-28",
+        "summary": "据TMZ报道（Inven Global转引），演员George Anthony Richardson在纽约起诉Rockstar Games，称其自2022年6月起参与《GTA6》角色Boobie Ike的动作捕捉与配音工作，但面部及表演特征被超出合同授权范围使用，提出违约及不当得利等指控，Rockstar与Take-Two尚未回应。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "据报道，一名群演演员起诉Rockstar，指控《GTA6》角色Boobie Ike盗用其肖像",
+          "url": "https://www.invenglobal.com/articles/30533/who-played-boobie-ike-actor-sues-rockstar-over-gta-vi-likeness",
+          "date": "2026-12-28",
+          "summary": "据TMZ报道（Inven Global转引），演员George Anthony Richardson在纽约起诉Rockstar Games，称其自2022年6月起参与《GTA6》角色Boobie Ike的动作捕捉与配音工作，但面部及表演特征被超出合同授权范围使用，提出违约及不当得利等指控，Rockstar与Take-Two尚未回应。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "台北国际电玩展2027公布首批参展商及游戏阵容",
+        "url": "https://www.invenglobal.com/articles/30540/taipei-game-show-2027-reveals-its-first-exhibitor-and-game-lineup",
+        "date": "2026-12-29",
+        "summary": "台北国际电玩展2027将于2027年1月21日至24日在南港展览馆举行，首批公布的参展商包括任天堂、万代南梦宫、卡普空、Riot Games与育碧等，展出阵容涵盖《洛克人：Dual Override》《最终幻想14》繁体中文版及《明日方舟：终末地》等作品，共有27个国家和地区227家厂商参展。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "台北国际电玩展2027公布首批参展商及游戏阵容",
+          "url": "https://www.invenglobal.com/articles/30540/taipei-game-show-2027-reveals-its-first-exhibitor-and-game-lineup",
+          "date": "2026-12-29",
+          "summary": "台北国际电玩展2027将于2027年1月21日至24日在南港展览馆举行，首批公布的参展商包括任天堂、万代南梦宫、卡普空、Riot Games与育碧等，展出阵容涵盖《洛克人：Dual Override》《最终幻想14》繁体中文版及《明日方舟：终末地》等作品，共有27个国家和地区227家厂商参展。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "韩国内容振兴院：2026年国民游戏参与率首次跌破五成，建议厂商紧跟玩家需求",
+        "url": "https://www.invenglobal.com/articles/30556/kocca-urges-studios-to-track-player-demand-as-koreas-play-rate-dips",
+        "date": "2026-12-29",
+        "summary": "韩国内容振兴院（KOCCA）游戏新技术负责人金成俊在12月29日国会游戏政策论坛上表示，该机构2026年用户调查显示韩国国民游戏参与率降至48.2%，为2015年开始统计以来首次跌破五成，且已连续四年下滑，建议开发商优先响应现有玩家需求并关注海外玩家偏好差异。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "韩国内容振兴院：2026年国民游戏参与率首次跌破五成，建议厂商紧跟玩家需求",
+          "url": "https://www.invenglobal.com/articles/30556/kocca-urges-studios-to-track-player-demand-as-koreas-play-rate-dips",
+          "date": "2026-12-29",
+          "summary": "韩国内容振兴院（KOCCA）游戏新技术负责人金成俊在12月29日国会游戏政策论坛上表示，该机构2026年用户调查显示韩国国民游戏参与率降至48.2%，为2015年开始统计以来首次跌破五成，且已连续四年下滑，建议开发商优先响应现有玩家需求并关注海外玩家偏好差异。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
