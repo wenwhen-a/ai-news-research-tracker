@@ -1,0 +1,138 @@
+{
+  "as_of": "2026-12-30",
+  "cutoff": "2026-12-23",
+  "window_days": 7,
+  "summary": {
+    "input_items": 4,
+    "denied_source": 0,
+    "in_window": 4,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 4,
+    "duplicate_clusters": 0,
+    "section1_count": 1,
+    "section2_count": 3,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 4,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "谷歌DeepMind游戏设计师将在PGC London分享「AI贯穿游戏开发全流程」实践，披露内部Inception团队现状",
+        "url": "https://www.pocketgamer.biz/google-deepmind-ai-research-lab/",
+        "date": "2026-12-23",
+        "section": 2,
+        "summary": "据PocketGamer.biz报道，谷歌DeepMind旗下「Inception」团队高级设计师罗布·戴维斯（Rob Davis）将于2027年1月18日至19日的Pocket Gamer Connects London大会发表演讲，分享如何借助Claude、Gemini等工具将游戏原型开发周期从数月压缩至数周，以及NPC生成式人设、借鉴DeepMind Agent57研究的卡牌玩法系统等「游戏内AI」实践。报道披露，DeepMind内部的Inception团队正以类似初创公司的方式运作，专注打造唯有依托前沿AI才能实现的新体验。"
+      },
+      "members": [
+        {
+          "title": "谷歌DeepMind游戏设计师将在PGC London分享「AI贯穿游戏开发全流程」实践，披露内部Inception团队现状",
+          "url": "https://www.pocketgamer.biz/google-deepmind-ai-research-lab/",
+          "date": "2026-12-23",
+          "section": 2,
+          "summary": "据PocketGamer.biz报道，谷歌DeepMind旗下「Inception」团队高级设计师罗布·戴维斯（Rob Davis）将于2027年1月18日至19日的Pocket Gamer Connects London大会发表演讲，分享如何借助Claude、Gemini等工具将游戏原型开发周期从数月压缩至数周，以及NPC生成式人设、借鉴DeepMind Agent57研究的卡牌玩法系统等「游戏内AI」实践。报道披露，DeepMind内部的Inception团队正以类似初创公司的方式运作，专注打造唯有依托前沿AI才能实现的新体验。"
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "摩尔线程发布消费级AI显卡MTT S180：96GB超大显存，主打本地大模型推理与3A游戏双重场景",
+        "url": "https://www.ithome.com/1/048/936.htm",
+        "date": "2026-12-29",
+        "summary": "国产GPU厂商摩尔线程在其MUSA开发者大会（MDC 2026）上发布消费级显卡MTT S180，主打96GB超大显存，宣称渲染算力57.6 TFLOPS、密集AI算力920 TFLOPS、显存带宽920GB/s，定位\"个人AI计算\"场景；官方演示视频显示该卡可流畅运行《赛博朋克2077》《黑神话：悟空》等3A游戏大作，并称本地AI推理性能达到\"某国际旗舰\"的7倍。",
+        "section": 1,
+        "facts": [
+          "摩尔线程12月29日在MUSA开发者大会（MDC 2026）上正式发布MTT S180消费级显卡，官方将其定位为面向\"个人AI计算\"的第四代产品",
+          "核心规格：96GB显存（官方重点强调的卖点）、57.6 TFLOPS渲染算力、920 TFLOPS密集AI算力、920GB/s显存带宽",
+          "官方称对指令集进行了全面重写以提升执行与渲染效率，并采用统一任务引擎调度计算、存储、仿真、渲染及编解码等工作负载",
+          "官方演示视频显示该卡可流畅运行《赛博朋克2077》《黑神话：悟空》《影之刃》等3A游戏大作，同时宣称本地大模型推理性能达到\"某国际旗舰\"产品的7倍，并支持主流AI推理框架"
+        ],
+        "background": [
+          "摩尔线程是中国国产GPU厂商之一，长期致力于在美国对华芯片出口管制背景下推进国产图形与AI芯片自主可控",
+          "此次发布选在其自办的MUSA开发者大会（MDC 2026），体现厂商将游戏图形能力与AI算力作为同一颗芯片的两大核心卖点进行捆绑宣传"
+        ],
+        "results": [
+          "产品规格、跑分与游戏演示均为摩尔线程官方及二手媒体报道中的厂商自述数据，报道本身未附独立第三方测试结果，具体游戏性能与AI推理表现仍待后续评测验证"
+        ]
+      },
+      "members": [
+        {
+          "title": "摩尔线程发布消费级AI显卡MTT S180：96GB超大显存，主打本地大模型推理与3A游戏双重场景",
+          "url": "https://www.ithome.com/1/048/936.htm",
+          "date": "2026-12-29",
+          "summary": "国产GPU厂商摩尔线程在其MUSA开发者大会（MDC 2026）上发布消费级显卡MTT S180，主打96GB超大显存，宣称渲染算力57.6 TFLOPS、密集AI算力920 TFLOPS、显存带宽920GB/s，定位\"个人AI计算\"场景；官方演示视频显示该卡可流畅运行《赛博朋克2077》《黑神话：悟空》等3A游戏大作，并称本地AI推理性能达到\"某国际旗舰\"的7倍。",
+          "section": 1,
+          "facts": [
+            "摩尔线程12月29日在MUSA开发者大会（MDC 2026）上正式发布MTT S180消费级显卡，官方将其定位为面向\"个人AI计算\"的第四代产品",
+            "核心规格：96GB显存（官方重点强调的卖点）、57.6 TFLOPS渲染算力、920 TFLOPS密集AI算力、920GB/s显存带宽",
+            "官方称对指令集进行了全面重写以提升执行与渲染效率，并采用统一任务引擎调度计算、存储、仿真、渲染及编解码等工作负载",
+            "官方演示视频显示该卡可流畅运行《赛博朋克2077》《黑神话：悟空》《影之刃》等3A游戏大作，同时宣称本地大模型推理性能达到\"某国际旗舰\"产品的7倍，并支持主流AI推理框架"
+          ],
+          "background": [
+            "摩尔线程是中国国产GPU厂商之一，长期致力于在美国对华芯片出口管制背景下推进国产图形与AI芯片自主可控",
+            "此次发布选在其自办的MUSA开发者大会（MDC 2026），体现厂商将游戏图形能力与AI算力作为同一颗芯片的两大核心卖点进行捆绑宣传"
+          ],
+          "results": [
+            "产品规格、跑分与游戏演示均为摩尔线程官方及二手媒体报道中的厂商自述数据，报道本身未附独立第三方测试结果，具体游戏性能与AI推理表现仍待后续评测验证"
+          ]
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "AI公司元象XVERSE低调上线二次元射击游戏《Oathvara》：角色无固定剧本、可自主对话互动",
+        "url": "https://www.youxituoluo.com/535190.html",
+        "date": "2026-12-29",
+        "summary": "由前腾讯副总裁、腾讯AI Lab创始人姚星创办的AI公司元象XVERSE低调上线3D二次元掩体射击游戏《Oathvara》，玩家操作指挥官率领AI角色执行PVE关卡任务；角色对话不依赖固定脚本，会依据人设、当前状态与过往互动记忆自主生成对话、调整语气与情绪，团队称其底层模型经过SFT与DPO微调，并采用双层约束保持角色人设一致性。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "AI公司元象XVERSE低调上线二次元射击游戏《Oathvara》：角色无固定剧本、可自主对话互动",
+          "url": "https://www.youxituoluo.com/535190.html",
+          "date": "2026-12-29",
+          "summary": "由前腾讯副总裁、腾讯AI Lab创始人姚星创办的AI公司元象XVERSE低调上线3D二次元掩体射击游戏《Oathvara》，玩家操作指挥官率领AI角色执行PVE关卡任务；角色对话不依赖固定脚本，会依据人设、当前状态与过往互动记忆自主生成对话、调整语气与情绪，团队称其底层模型经过SFT与DPO微调，并采用双层约束保持角色人设一致性。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "韩国手游工作室ActionFit获政府约380万美元研发资助，用于开发AI玩家行为分析工具",
+        "url": "https://www.pocketgamer.biz/mobile-studio-actionfit-secures-38m-to-develop-ai-tools/",
+        "date": "2026-12-30",
+        "summary": "韩国中小风险企业部\"Global TIPS\"项目向手游工作室ActionFit提供50亿韩元（约380万美元）研发资金，用于开发分析和预测玩家行为的AI工具，此前该公司10月已获得约1120万美元投资，累计融资约1650万美元。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "韩国手游工作室ActionFit获政府约380万美元研发资助，用于开发AI玩家行为分析工具",
+          "url": "https://www.pocketgamer.biz/mobile-studio-actionfit-secures-38m-to-develop-ai-tools/",
+          "date": "2026-12-30",
+          "summary": "韩国中小风险企业部\"Global TIPS\"项目向手游工作室ActionFit提供50亿韩元（约380万美元）研发资金，用于开发分析和预测玩家行为的AI工具，此前该公司10月已获得约1120万美元投资，累计融资约1650万美元。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

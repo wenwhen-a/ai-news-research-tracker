@@ -38643,5 +38643,311 @@
   "affiliation": "Microsoft — Marc Pollefeys (second affiliation; primary affiliation ETH Zürich); other authors affiliated with ETH Zürich and INSAIT, Sofia University",
   "url": "https://arxiv.org/abs/2612.43189",
   "summary": "The paper introduces Splataverse, a dataset of over 2 million Gaussian splats converted directly from meshes (rather than fitted to multi-view images), covering textured objects, articulated objects with joint information, and city-scale scenes."
+ },
+ "2612.47188": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "Imagine a World with an Evolving Panoramic Memory"
+ },
+ "2612.47186": {
+  "status": "qualified",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "WorldBind",
+  "affiliation": "Tencent IEG (ARC Lab) — Zijie Wu, Wangbo Yu, Kunhao Liu, Ying Shan (listed affiliation: \"Huazhong University of Science and Technology; ARC Lab, Tencent IEG\")",
+  "url": "https://arxiv.org/abs/2612.47186",
+  "summary": "WorldBind is a memory mechanism for video world models that pairs surfel-based explicit 3D geometry with textures from historical keyframes."
+ },
+ "2612.47174": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories"
+ },
+ "2612.47147": {
+  "status": "qualified",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "PixelWorld",
+  "affiliation": "ByteDance, NVIDIA (the paper's affiliation list contains 10 institutions — CUHK, ByteDance, Westlake University, ZJU, CUHK-SZ, NEU, SCUT, UCSD, CSU, NVIDIA — but the per-author superscript mapping is broken/unrenderable in both the abs and HTML pages, so the exact author↔affiliation pairing could not be confirmed; ByteDance and NVIDIA are confirmed as genuine listed institutions, not Scholar-link artifacts)",
+  "url": "https://arxiv.org/abs/2612.47147",
+  "summary": "PixelWorld is a training-free \"pixel programming\" framework in which an LLM writes and executes Python code (NumPy, SciPy, OpenCV, Pillow) to compute scene dynamics and output raw RGB frames directly, without physics engines, 3D renderers, or diffusion models."
+ },
+ "2612.47118": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State"
+ },
+ "2612.47093": {
+  "status": "qualified",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "MixWorld",
+  "affiliation": "Toyota Research Institute (listed as one of the paper's three affiliations, alongside Princeton University and Columbia University; per-author mapping not resolvable from the HTML author block) — FLAG: borderline",
+  "url": "https://arxiv.org/abs/2612.47093",
+  "summary": "MixWorld is a family of robotic world models jointly trained on real-world (DROID, ~95k trajectories) and simulated (MolmoBot-Data, ~550k episodes) robot trajectories, built on the Ctrl-World checkpoint (Stable Video Diffusion backbone)."
+ },
+ "2612.47064": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "Discovering Efficient Formulas from Code World Models"
+ },
+ "2612.46997": {
+  "status": "qualified",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "PwP: Panoramas without Panoramas",
+  "affiliation": "Bosch Research — Xinyu Huang, Wenbin He, Hengyuan Zhang, Liu Ren — FLAG: borderline (not on the main tracked-company list)",
+  "url": "https://arxiv.org/abs/2612.46997",
+  "summary": "PwP is a two-stage camera-controlled 360° (equirectangular) video diffusion framework."
+ },
+ "2612.46967": {
+  "status": "near-miss",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "Mackey-SE(3)-RoPE"
+ },
+ "2612.46951": {
+  "status": "qualified",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "CompWorld: Compositional Action Control for Interactive Video World Models",
+  "affiliation": "Kuaishou/KlingAI Research — Xuyuan Xiong (internship at KlingAI Research), Xintao Wang, Pengfei Wan",
+  "url": "https://arxiv.org/abs/2612.46951",
+  "summary": "CompWorld maps heterogeneous action inputs (keyboard, mouse, camera pose, robot-arm trajectories) into a unified, text-aligned action space, using the pretrained text space of a video generator as the shared conditioning interface while still passing raw actions as precise inputs."
+ },
+ "2612.46933": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "Neural Network Programming Across Architectures and Modalities"
+ },
+ "2612.46760": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models"
+ },
+ "2612.46670": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling"
+ },
+ "2612.46643": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds"
+ },
+ "2612.46632": {
+  "status": "qualified",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "FlashLVSM: Towards Real-Time View Synthesis with Scalable Transformers",
+  "affiliation": "Microsoft Research — Jiaolong Yang (also listed with CJ 4DPLEX)",
+  "url": "https://arxiv.org/abs/2612.46632",
+  "summary": "FlashLVSM is a view-synthesis transformer whose rendering cost stays constant as the number of source views grows, achieved via a richer latent representation enabling a lightweight decoder, independent encoding of source-view groups with per-target-view retrieval of the most relevant group, target-"
+ },
+ "2612.46525": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving"
+ },
+ "2612.46500": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results"
+ },
+ "2612.46453": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "Obstacle Shape Optimization with Differentiable Voronoi Mesher"
+ },
+ "2612.46412": {
+  "status": "near-miss",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "BlockFit"
+ },
+ "2612.46257": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "GuideStar: Architecture-Native Spatial Guidance for Space-Time Autoregression Video Generation"
+ },
+ "2612.46247": {
+  "status": "near-miss",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "PASAR-3D"
+ },
+ "2612.46224": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications"
+ },
+ "2612.46211": {
+  "status": "qualified",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "StrokeForm: Language-Guided, Kinematics-Grounded Co-Speech Gesture Generation",
+  "affiliation": "Alibaba Group — all authors (Taobao3D Team, Alibaba Group)",
+  "url": "https://arxiv.org/abs/2612.46211",
+  "summary": "StrokeForm connects language-based gesture-form planning to kinematics-grounded motion generation via a fixed set of motion tokens representing arm positions, palm orientations, and handshapes."
+ },
+ "2612.46165": {
+  "status": "qualified",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft",
+  "affiliation": "Tencent (ARC Lab) — Xiaodong Cun (affiliation note lists Shanghai Jiao Tong University, SII, Tencent ARC Lab, Great Bay University)",
+  "url": "https://arxiv.org/abs/2612.46165",
+  "summary": "The paper proposes a shared set of discrete tokens for both visual frames and controls in Minecraft game agents, built on a pretrained visual tokenizer that modulates image features with action information before quantization so both the frame and its controls can be recovered from the same tokens."
+ },
+ "2612.46125": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "LumiField: Light Videos Like CG - Video Relighting with Surface-Aligned Irradiance Fields"
+ },
+ "2612.46121": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving"
+ },
+ "2612.46116": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "Separating Look-Alike Places and Aligning Revisits in Feed-Forward 3D Reconstruction"
+ },
+ "2612.46056": {
+  "status": "near-miss",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "Can Embodied Agents Proactively Take Socially Appropriate Actions?"
+ },
+ "2612.46049": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes"
+ },
+ "2612.46015": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "Baram Technical Report: Real-Time Audio-Driven Talking-Avatar Video Generation"
+ },
+ "2612.45978": {
+  "status": "near-miss",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "Auditing world models with limited controller access"
+ },
+ "2612.45908": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation"
+ },
+ "2612.45899": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "Solver-Free Adaptive Mesh Generation via Solution-Aware Sizing"
+ },
+ "2612.45857": {
+  "status": "near-miss",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "ActRehearse"
+ },
+ "2612.45812": {
+  "status": "qualified",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "Compile, Don't Render: Direct Video Generation from 3D Scene Code",
+  "affiliation": "Kuaishou/KlingAI Research — Yanwei Huang, Mingxuan Zhu, Minghui Guo, Xinyu Liu, Shujie Li, Shiyuan Liu, Yuanxing Zhang",
+  "url": "https://arxiv.org/abs/2612.45812",
+  "summary": "The paper introduces a method (referred to in the abstract page as PROFIT) that generates video directly from executable 3D scene code (e.g."
+ },
+ "2612.45800": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "World Models as Version Spaces: Safe Tool Use under Hidden Rules"
+ },
+ "2612.45777": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing"
+ },
+ "2612.45727": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models"
+ },
+ "2612.45693": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-29",
+  "title": "From Goal Competence to Predictive World Models in POMDPs"
+ },
+ "2612.45543": {
+  "status": "qualified",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-28",
+  "title": "FlashMimic",
+  "affiliation": "Lenovo Research — Jiangwei Zhong, Qiao Sun, Chen Zhang — FLAG: borderline (not on the main tracked-company list)",
+  "url": "https://arxiv.org/abs/2612.45543",
+  "summary": "FlashMimic is a model-free reinforcement-learning method for generalist humanoid whole-body motion tracking, trained directly in rigid-body physics (not a learned world model)."
+ },
+ "2612.45474": {
+  "status": "qualified",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-28",
+  "title": "Open-World Video World Models: A Benchmark for Novel Object Identity Consistency",
+  "affiliation": "Microsoft Research India — Vineeth N Balasubramanian",
+  "url": "https://arxiv.org/abs/2612.45474",
+  "summary": "The paper builds a benchmark pairing familiar and unfamiliar objects, where video world models must orbit 360° around an object from a single image and caption while preserving object identity as the camera moves."
+ },
+ "2612.45446": {
+  "status": "near-miss",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-28",
+  "title": "Sol-Attn2"
+ },
+ "2612.45409": {
+  "status": "qualified",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-28",
+  "title": "YiMu: Real-Time Interactive Audiovisual Avatar Generation",
+  "affiliation": "Huawei Research — Rui Liu (Project Sponsor), Yuhao Liu (Project Leader), Yanghao Wang, Hongrui Wang, Dong Liang, Yiling Kuang, Bowen Dong, Rongjin Guo, Leung Ka Chun, Yunqiao Yang, Jiale Yuan, Huankang Guan, Yuyang He, Xinyu Fu, Yang Bo, Tianyu Huang, Kien T. Pham, Chenyang Lei, Suiyun Zhang. **FLAG: borderline** (Huawei is on the borderline/flag list). Note: \"MiniMax-H3\" is used only as the backbone model being adapted, not an author affiliation.",
+  "url": "https://arxiv.org/abs/2612.45409",
+  "summary": "YiMu v1 is a real-time audiovisual avatar model that, from a reference image, a voice sample, and streamed text instructions, generates speech and video together, letting users choose the avatar's voice, direct speech/body movement, define object interactions, and edit the scene mid-generation."
+ },
+ "2612.45408": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-28",
+  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction"
+ },
+ "2612.40758": {
+  "status": "screened-out",
+  "first_seen": "2026-12-30",
+  "submitted": "2026-12-24",
+  "title": "Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning"
  }
 }

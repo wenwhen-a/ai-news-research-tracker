@@ -1,0 +1,9 @@
+**第三部分：24 小时游戏与投资快讯（目标至少 10 条；不限 AI 主题）**
+- **中国12月网络游戏版号下发：226款国产游戏及7款进口游戏获批，米哈游《雨之城》、腾讯《遗落灯塔》等在列**（2026-12-30）— 国家新闻出版署公布2026年12月游戏版号审批结果，共226款国产游戏、7款进口游戏及11项游戏信息变更获批，腾讯《遗落灯塔》、米哈游《雨之城》、网易雷火《风华决战》等重点产品在列。 <https://www.ithome.com/1/049/902.htm>
+- **传奇游戏开发商Wemade控制权今日交割，创始人朴瓘浩清仓39.33%股权予中国关联财团NeoPulse**（2026-12-30）— 韩国《传奇》系列开发商Wemade创始人朴瓘浩将其持有的39.33%股权以9200亿韩元出售给与香港资本关联的NeoPulse，交易原定12月30日交割，尾款因故延至1月8日支付，Kingnet与Longtu Korea背景的新任董事将在交易完成后就任。 <https://www.ithome.com/1/049/980.htm>
+- **腾讯宣布游戏《矩阵：零日危机》将于2027年3月2日在中国大陆停运**（2026-12-30）— 腾讯发布公告称因业务调整，协同PvE射击游戏《矩阵：零日危机》将于12月30日11点起停止充值与新注册，2027年3月2日11点正式停运关服，并为玩家提供代金券、礼包等补偿方案。 <https://www.ithome.com/1/050/056.htm>
+- **游戏行业裁员追踪者Amir Satvat预测：2027年全行业裁员或将达到2万人**（2026-12-30）— Always Supporting the Games Community创始人Amir Satvat发布预测模型，称2027年游戏行业裁员人数可能达到2万人，若成真则2022年以来累计裁员将突破7.7万人，并可能出现83起公司倒闭/关停。 <https://www.pocketgamer.biz/amir-satvat-games-industry-layoffs-could-hit-20000-in-2027/>
+- **Unity最大股东Silver Lake出售约2.07亿美元公司股份**（2026-12-29）— 据SEC文件披露，Unity最大股东Silver Lake以每股51.75美元的价格出售400万股Unity股票，套现约2.07亿美元，仍持有约8%的Unity股份。 <https://www.pocketgamer.biz/silver-lake-sells-207m-shares-in-unity/>
+- **《绝区零》3.5版本"我们的时光"定档2027年1月13日上线**（2026-12-30）— 米哈游宣布《绝区零》3.5版本"我们的时光"将于2027年1月13日正式上线，带来新内容更新。 <https://www.gematsu.com/2026/12/zenless-zone-zero-version-3-5-update-in-our-times-launches-january-13-2027>
+- **多人捉迷藏游戏《Meccha Chameleon》销量突破2209万份**（2026-12-30）— 2026年6月发售的多人捉迷藏游戏《Meccha Chameleon》官方公布销量已突破2209万份，是Steam年度"最多在玩"榜单中唯一入选白金级的2026年新游。 <https://www.gematsu.com/2026/12/meccha-chameleon-sales-top-22-09-million>
+- **韩国NEOWIZ披露旗下游戏门户Pmang发生数据泄露事件**（2026-12-29）— NEOWIZ披露，有外部人员于约12月10日利用云服务访问密钥侵入其游戏门户Pmang并窃取部分云存储文件，泄露内容包含会员编号及身份验证数据，公司已禁用相关密钥并向韩国个人信息保护委员会报告。 <https://www.invenglobal.com/articles/30632/neowiz-discloses-data-breach-at-its-pmang-game-portal>
