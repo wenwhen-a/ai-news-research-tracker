@@ -1,0 +1,72 @@
+{
+  "as_of": "2026-12-31",
+  "cutoff": "2026-12-24",
+  "window_days": 7,
+  "summary": {
+    "input_items": 2,
+    "denied_source": 0,
+    "in_window": 2,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 2,
+    "duplicate_clusters": 0,
+    "section1_count": 1,
+    "section2_count": 1,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 2,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "更新】Epic CEO Tim Sweeney称开发者适应AI\"只剩几个月，不是几年\"，Epic用AI将2万个《堡垒之夜》蓝图转换为300万行Verse代码验证UE6迁移",
+        "url": "https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years/",
+        "date": "2026-12-30",
+        "summary": "Epic Games CEO Tim Sweeney在X上发文称，AI在约三个月前已成为传统游戏开发的可行替代方案，开发者只有\"几个月而非几年\"的时间去适应；他同时预测采用AI的团队有望获得\"10倍以上\"的生产力提升，但不看好低质量\"vibe-coded\"游戏能留住玩家。文章首次披露了一项内部验证：Epic已用AI将《堡垒之夜大逃杀》中超过2万个蓝图（Blueprint）转换为约300万行Verse代码的可运行原型，用以支撑虚幻引擎6放弃蓝图与Actor Gameplay Framework、改用Verse与Scene Graph的技术路线（UE6 Early Access目标为2027年底）；Epic表示该原型仍在验证性能、内存占用与架构合理性。此事是本周内Sweeney/Epic围绕\"AI数月内可造出GTA6级游戏\"系列争议的延续，首次给出了具体的技术验证数据，此前该系列争议的主干部分已于2026-12-13至2026-12-23期间被多次报道。",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "更新】Epic CEO Tim Sweeney称开发者适应AI\"只剩几个月，不是几年\"，Epic用AI将2万个《堡垒之夜》蓝图转换为300万行Verse代码验证UE6迁移",
+          "url": "https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years/",
+          "date": "2026-12-30",
+          "summary": "Epic Games CEO Tim Sweeney在X上发文称，AI在约三个月前已成为传统游戏开发的可行替代方案，开发者只有\"几个月而非几年\"的时间去适应；他同时预测采用AI的团队有望获得\"10倍以上\"的生产力提升，但不看好低质量\"vibe-coded\"游戏能留住玩家。文章首次披露了一项内部验证：Epic已用AI将《堡垒之夜大逃杀》中超过2万个蓝图（Blueprint）转换为约300万行Verse代码的可运行原型，用以支撑虚幻引擎6放弃蓝图与Actor Gameplay Framework、改用Verse与Scene Graph的技术路线（UE6 Early Access目标为2027年底）；Epic表示该原型仍在验证性能、内存占用与架构合理性。此事是本周内Sweeney/Epic围绕\"AI数月内可造出GTA6级游戏\"系列争议的延续，首次给出了具体的技术验证数据，此前该系列争议的主干部分已于2026-12-13至2026-12-23期间被多次报道。",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "知名游戏UI资源站Game UI Database遭AI生成\"山寨\"网站模仿，创建者称这是\"行业的集结号\"",
+        "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+        "date": "2026-12-31",
+        "summary": "面向游戏开发者的知名UI设计参考资源站Game UI Database的创建者披露，网上出现了一个面向AI用户、被形容为\"vibe coded\"（氛围编程）制作的山寨替代网站，试图复制该站的核心内容与定位。创建者将此事称为行业的\"集结号\"（call to arms），呼吁游戏开发资源创作者警惕AI驱动的内容复制对原创资源站生存模式的冲击。此事反映出生成式AI工具被用于快速克隆开发者社区长期积累的专业资源库，而非仅限于克隆游戏本身，是本周围绕AI克隆/侵权话题（此前已有xQc直播用AI克隆独游演示、Steam平台AI克隆游戏争议等报道）的新发展个案。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "知名游戏UI资源站Game UI Database遭AI生成\"山寨\"网站模仿，创建者称这是\"行业的集结号\"",
+          "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+          "date": "2026-12-31",
+          "summary": "面向游戏开发者的知名UI设计参考资源站Game UI Database的创建者披露，网上出现了一个面向AI用户、被形容为\"vibe coded\"（氛围编程）制作的山寨替代网站，试图复制该站的核心内容与定位。创建者将此事称为行业的\"集结号\"（call to arms），呼吁游戏开发资源创作者警惕AI驱动的内容复制对原创资源站生存模式的冲击。此事反映出生成式AI工具被用于快速克隆开发者社区长期积累的专业资源库，而非仅限于克隆游戏本身，是本周围绕AI克隆/侵权话题（此前已有xQc直播用AI克隆独游演示、Steam平台AI克隆游戏争议等报道）的新发展个案。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

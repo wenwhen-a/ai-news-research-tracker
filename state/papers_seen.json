@@ -38949,5 +38949,347 @@
   "first_seen": "2026-12-30",
   "submitted": "2026-12-24",
   "title": "Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning"
+ },
+ "2612.49157": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence"
+ },
+ "2612.49141": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks"
+ },
+ "2612.49114": {
+  "status": "qualified",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
+  "affiliation": "Amazon — Carmelo Sferrazza; HTML author block lists his affiliation exactly as \"Amazon FAR\"",
+  "url": "https://arxiv.org/abs/2612.49114",
+  "summary": "QMimic trains a single model-free, off-policy RL policy to track a very large library of humanoid motions (129,514 clips from a dataset the authors call BONES-SEED) using a simulated Unitree G1."
+ },
+ "2612.49085": {
+  "status": "qualified",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "A Unified 3D Generation Model for the Agent Era",
+  "affiliation": "Microsoft — affiliation block lists \"Microsoft Research\" for Jianfeng Xiang, Sicheng Xu, Ruicheng Wang, Zelong Lv, Yue Dong, and Jiaolong Yang (alongside Tsinghua University and USTC for some authors); footnote states \"Work done during internship at Microsoft Research.\"",
+  "url": "https://arxiv.org/abs/2612.49085",
+  "summary": "The paper presents TRELLIS.3, described as a unified 3D generative foundation model that separates model training from downstream workflow design."
+ },
+ "2612.48844": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction"
+ },
+ "2612.48815": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation"
+ },
+ "2612.48805": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Towards Consistent Joint Visual-Trajectory Prediction for Surgical World Modeling"
+ },
+ "2612.48739": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy"
+ },
+ "2612.48734": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis"
+ },
+ "2612.48688": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Hiding in Plain Sight: Test-Time Invisible Watermark Attack in Feed-Forward 3D Gaussian Splatting"
+ },
+ "2612.48626": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Toward Faithful Surgical World Models: Co-Evolving State and Video via Bidirectional Coupling"
+ },
+ "2612.48625": {
+  "status": "near-miss",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes"
+ },
+ "2612.48619": {
+  "status": "near-miss",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed"
+ },
+ "2612.48477": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "VGGSaT: Learning Pose and Geometry in Orbit"
+ },
+ "2612.48468": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models"
+ },
+ "2612.48464": {
+  "status": "near-miss",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Successor Targets for Representation Alignment in Decoder-Free World Models"
+ },
+ "2612.48447": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "CamDoctor: Benchmarking, Diagnosing, and Correcting Failures in Camera-Controlled Video Generation"
+ },
+ "2612.48414": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Look Back, Look Ahead: Learning When to Prepare and Respond in Streaming Video"
+ },
+ "2612.48252": {
+  "status": "near-miss",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Test-Time Morphology Adaptation for Shared Model-Based Control"
+ },
+ "2612.48247": {
+  "status": "qualified",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "CodeDrive: An Agentic Code World Model for Autonomous Driving",
+  "affiliation": "Horizon Robotics — Run Wang, Qian Zhang, Guoli Wang (listed as \"Affiliation: Horizon Robotics\"); Zengmao Wang lists Horizon Robotics among three affiliations. FLAG: borderline (Horizon Robotics is not on the core tracked list but is a top-tier, publicly listed autonomous-driving/AI-chip company comparable in scale to core-list hardware/AI firms).",
+  "url": "https://arxiv.org/abs/2612.48247",
+  "summary": "CodeDrive is an editable driving world model that separates 3D scene representation (via executable \"scene code\" specifying object positions, shapes, and motion) from pixel-level video rendering."
+ },
+ "2612.48226": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Physical-Prior-Guided Camera-Sonar Fusion for Underwater Metric Depth Estimation"
+ },
+ "2612.48156": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "DriveROM: Controllable Autoregressive Driving Video Generation with Read-Only Memory"
+ },
+ "2612.48154": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Roadside-Aided Drift Correction for Streaming Visual Reconstruction"
+ },
+ "2612.48132": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "ESD: Beyond Data and Model Scaling for Embodied Self-Driving"
+ },
+ "2612.48124": {
+  "status": "qualified",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos",
+  "affiliation": "Ant Group — Yujun Shen (and co-listed for Jiahe Zhu, Boyao Zhou, Shunyuan Zheng), affiliation text \"Affiliation: Nanjing University Ant Group\"; Yujun Shen's listing carries no internship marker (the paper's internship footnote applies to a subset of authors, not to Yujun Shen). FLAG: borderline (Ant Group is not on the core tracked list but is a top-tier industrial AI research lab in the Alibaba ecosystem, comparable to core-list companies such as Alibaba).",
+  "url": "https://arxiv.org/abs/2612.48124",
+  "summary": "PHOIR reconstructs 3D hand-object interactions in world space from monocular egocentric video without the heavy test-time optimization used by prior methods."
+ },
+ "2612.48117": {
+  "status": "qualified",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "RigSDF: Real-Time Signed Distance Fields for Skinned Articulated Rigs",
+  "affiliation": "Google — Hugo Bertiche Argila and Thabo Beeler (\"Affiliation: Google Affiliation: US\"); Hunor Laczkó also lists a Google affiliation alongside Universitat Autònoma de Barcelona",
+  "url": "https://arxiv.org/abs/2612.48117",
+  "summary": "RigSDF learns a real-time signed distance field for a skinned articulated character rig, trained only on posed rig meshes sampled within per-joint angle ranges, so it needs no 3D scans, registrations, or motion capture."
+ },
+ "2612.48091": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Keep the Detail, Leave the Light: RGB-NIR Fusion for Depth at Night and under Overexposure"
+ },
+ "2612.48076": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "ChartSplat: Local Geometry from Correspondences for Feedforward Gaussian Splatting"
+ },
+ "2612.48061": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models"
+ },
+ "2612.47971": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Game as Environment: Advancing Spatial Reasoning in VLMs with a 3D Open-World Game"
+ },
+ "2612.47956": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Rethinking 4D Occupancy Forecasting as Structured Scene Evolution"
+ },
+ "2612.47945": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Multi-Light Relightable Gaussian Splatting with Phong Reflectance from in-the-wild images"
+ },
+ "2612.47900": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "HighVisc-GS: Physics-Aware Simulation of Highly Viscous Materials with 3D Gaussian Splatting"
+ },
+ "2612.47891": {
+  "status": "near-miss",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Calibration-free fabric wearable motion capture across users and body scales"
+ },
+ "2612.47825": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Raster-Free View Synthesis with Point-Anchored Geometric Embeddings"
+ },
+ "2612.47774": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Self-Supervised Object-Centric Cross-View Reasoning from a Single Image"
+ },
+ "2612.47764": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback"
+ },
+ "2612.47745": {
+  "status": "near-miss",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner"
+ },
+ "2612.47729": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting"
+ },
+ "2612.47711": {
+  "status": "near-miss",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Empowering Video Generators with High Dynamic Range via Decoupled Diffusion"
+ },
+ "2612.47680": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Arm2Body: Cross-Morphology Whole-Body Motion Retargeting from Robot Arm Demonstrations"
+ },
+ "2612.47654": {
+  "status": "near-miss",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation"
+ },
+ "2612.47620": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Learning the dynamics of clinical trajectories during hospitalization"
+ },
+ "2612.47580": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "Scale3DVG: Progressive Cross-Scale Visual-Language Alignment for Zero-Shot 3D Visual Grounding"
+ },
+ "2612.47561": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models"
+ },
+ "2612.47553": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-30",
+  "title": "What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry"
+ },
+ "2612.47450": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-29",
+  "title": "SignDiT: Hand-Faithful Pose-Guided Video Generation for Sign Language"
+ },
+ "2612.47436": {
+  "status": "near-miss",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-29",
+  "title": "Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO"
+ },
+ "2612.47408": {
+  "status": "near-miss",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-29",
+  "title": "Outcome Testing and Grounding for Action-Conditioned Video World Models"
+ },
+ "2612.47406": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-29",
+  "title": "One Trajectory, Whole-Body Control"
+ },
+ "2612.47350": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-29",
+  "title": "ShaderArt: Image-Conditioned Shader Code Generation with Vision-Language Models"
+ },
+ "2612.47329": {
+  "status": "qualified",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-29",
+  "title": "WiGS: WiFi-Informed Gaussian Splatting for Physically Grounded Reconstruction and Relighting",
+  "affiliation": "Huawei Noah's Ark Lab — Hongliang Li, Hang Li, Zhitang Chen (FLAG: borderline — Huawei is not on the core tracked-company list but is a clearly comparable top-tier industry AI lab); affiliation block verbatim from the paper's HTML: \"Hongliang Li Affiliation: University of Alberta Huawei Noah's Ark Lab, Canada\", \"Hang Li Affiliation: University of Alberta Huawei Noah's Ark Lab, Canada\", \"Zhitang Chen Affiliation: Huawei Noah's Ark Lab, Hong Kong SAR, China\"",
+  "url": "https://arxiv.org/abs/2612.47329",
+  "summary": "WiGS is a joint optical-and-radio-frequency inverse-rendering framework that reconstructs 3D scenes with Gaussian splatting while using Wi-Fi sensing to resolve material ambiguity."
+ },
+ "2612.47273": {
+  "status": "screened-out",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-29",
+  "title": "View-to-Reason: Endowing Unified Multimodal Models with 3D Geometric Awareness"
+ },
+ "2612.47265": {
+  "status": "near-miss",
+  "first_seen": "2026-12-31",
+  "submitted": "2026-12-29",
+  "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts"
  }
 }

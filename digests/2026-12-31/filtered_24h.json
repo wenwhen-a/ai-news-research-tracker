@@ -1,0 +1,352 @@
+{
+  "as_of": "2026-12-31",
+  "cutoff": "2026-12-30",
+  "window_days": 1,
+  "summary": {
+    "input_items": 16,
+    "denied_source": 0,
+    "in_window": 16,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 16,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 16,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": true,
+    "new_vs_previous": 16,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "索尼官方公布PS Plus 2027年1月会免游戏：《对马岛之魂》续作模式、《肯娜》等在列",
+        "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+        "date": "2026-12-30",
+        "summary": "索尼PlayStation官方博客公布2027年1月PS Plus会免游戏阵容，包括《幽灵之地：传说》（Ghost of Yotei Legends）、《肯娜：灵魂之桥》、《动物派对》和《铁之物语2》，1月5日起全会员可玩。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "索尼官方公布PS Plus 2027年1月会免游戏：《对马岛之魂》续作模式、《肯娜》等在列",
+          "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+          "date": "2026-12-30",
+          "summary": "索尼PlayStation官方博客公布2027年1月PS Plus会免游戏阵容，包括《幽灵之地：传说》（Ghost of Yotei Legends）、《肯娜：灵魂之桥》、《动物派对》和《铁之物语2》，1月5日起全会员可玩。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《幽灵之地：传说》仅含多人模式惹争议，玩家吐槽PS Plus 1月会免\"不送本体\"",
+        "url": "https://www.ithome.com/1/050/423.htm",
+        "date": "2026-12-31",
+        "summary": "索尼12月31日公布的PS Plus 2027年1月会免游戏《幽灵之地：传说》实为《对马岛之魂》续作的多人模式，不含单机本体，引发玩家不满；该内容1月5日至2月1日向全体会员开放。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《幽灵之地：传说》仅含多人模式惹争议，玩家吐槽PS Plus 1月会免\"不送本体\"",
+          "url": "https://www.ithome.com/1/050/423.htm",
+          "date": "2026-12-31",
+          "summary": "索尼12月31日公布的PS Plus 2027年1月会免游戏《幽灵之地：传说》实为《对马岛之魂》续作的多人模式，不含单机本体，引发玩家不满；该内容1月5日至2月1日向全体会员开放。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "韩国T1电竞俱乐部夺冠25天后解散《守望先锋》分部，中国JDG三小时后跟进退出",
+        "url": "https://www.ithome.com/1/050/590.htm",
+        "date": "2026-12-31",
+        "summary": "韩国电竞豪门T1在旗下战队夺得2026年OWCS《守望先锋》世界冠军仅25天后，于12月31日宣布解散该分部；三小时后中国战队JDG也宣布解散旗下成立不足一年的《守望先锋》分部。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "韩国T1电竞俱乐部夺冠25天后解散《守望先锋》分部，中国JDG三小时后跟进退出",
+          "url": "https://www.ithome.com/1/050/590.htm",
+          "date": "2026-12-31",
+          "summary": "韩国电竞豪门T1在旗下战队夺得2026年OWCS《守望先锋》世界冠军仅25天后，于12月31日宣布解散该分部；三小时后中国战队JDG也宣布解散旗下成立不足一年的《守望先锋》分部。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "韩国电竞公司DRX申请新加坡交易所Catalist板上市，营收增长但亏损扩大",
+        "url": "https://www.invenglobal.com/articles/30665/2022-worlds-champion-drx-files-for-a-singapore-listing-as-revenue-jumps-404-but-losses-widen",
+        "date": "2026-12-30",
+        "summary": "2022年《英雄联盟》世界冠军战队所属公司DRX于12月30日递交新加坡交易所Catalist板上市初步招股文件，截至9月30日的前九个月营收同比增长40.4%至2340万新元，但税前亏损从330万新元扩大至930万新元。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "韩国电竞公司DRX申请新加坡交易所Catalist板上市，营收增长但亏损扩大",
+          "url": "https://www.invenglobal.com/articles/30665/2022-worlds-champion-drx-files-for-a-singapore-listing-as-revenue-jumps-404-but-losses-widen",
+          "date": "2026-12-30",
+          "summary": "2022年《英雄联盟》世界冠军战队所属公司DRX于12月30日递交新加坡交易所Catalist板上市初步招股文件，截至9月30日的前九个月营收同比增长40.4%至2340万新元，但税前亏损从330万新元扩大至930万新元。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯Level Infinite旗下射击游戏《零号任务队》确认将于明年3月停运",
+        "url": "https://www.invenglobal.com/articles/30674/not-even-an-evangelion-crossover-could-save-another-live-service-shooter-terminull-brigade",
+        "date": "2026-12-30",
+        "summary": "Proxima Beta于12月30日宣布，由Pew Pew Games开发、Level Infinite发行的免费合作射击游戏《Terminull Brigade》（2025年7月登陆Steam）将于2027年3月30日停运，此前曾与《新世纪福音战士》联动亦未能挽回颓势。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "腾讯Level Infinite旗下射击游戏《零号任务队》确认将于明年3月停运",
+          "url": "https://www.invenglobal.com/articles/30674/not-even-an-evangelion-crossover-could-save-another-live-service-shooter-terminull-brigade",
+          "date": "2026-12-30",
+          "summary": "Proxima Beta于12月30日宣布，由Pew Pew Games开发、Level Infinite发行的免费合作射击游戏《Terminull Brigade》（2025年7月登陆Steam）将于2027年3月30日停运，此前曾与《新世纪福音战士》联动亦未能挽回颓势。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "知名主播Asmongold发起10万美元AI游戏开发大赛，挑战\"做出比《Concord》更好的游戏\"",
+        "url": "https://www.invenglobal.com/articles/30668/think-you-can-make-a-better-game-than-concord-asmongold-launches-100000-ai-game-jam",
+        "date": "2026-12-30",
+        "summary": "美国主播Asmongold于12月30日宣布举办\"Asmongold Initiative\"游戏开发大赛，奖金池超10万美元，参赛作品需在2027年1月1日至28日期间完成，2月1日举行决赛直播。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "知名主播Asmongold发起10万美元AI游戏开发大赛，挑战\"做出比《Concord》更好的游戏\"",
+          "url": "https://www.invenglobal.com/articles/30668/think-you-can-make-a-better-game-than-concord-asmongold-launches-100000-ai-game-jam",
+          "date": "2026-12-30",
+          "summary": "美国主播Asmongold于12月30日宣布举办\"Asmongold Initiative\"游戏开发大赛，奖金池超10万美元，参赛作品需在2027年1月1日至28日期间完成，2月1日举行决赛直播。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Riot Games《云顶之弈》电竞负责人警告：用AI代打将受\"严厉处罚\"",
+        "url": "https://www.invenglobal.com/articles/30667/expect-heavy-punishment-riots-tft-esports-head-warns-over-ai-play",
+        "date": "2026-12-30",
+        "summary": "Riot Games全球《云顶之弈》电竞负责人Bryce Blum于12月30日在X平台警告，使用AI工具代打比赛的玩家应预期受到\"严厉处罚\"；该游戏产品总监兼玩法负责人Alex随后补充称，对局内使用AI将\"零容忍\"。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Riot Games《云顶之弈》电竞负责人警告：用AI代打将受\"严厉处罚\"",
+          "url": "https://www.invenglobal.com/articles/30667/expect-heavy-punishment-riots-tft-esports-head-warns-over-ai-play",
+          "date": "2026-12-30",
+          "summary": "Riot Games全球《云顶之弈》电竞负责人Bryce Blum于12月30日在X平台警告，使用AI工具代打比赛的玩家应预期受到\"严厉处罚\"；该游戏产品总监兼玩法负责人Alex随后补充称，对局内使用AI将\"零容忍\"。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Rovio授权《愤怒的小鸟：经典归来》国服开启公测，登陆安卓、iOS与鸿蒙",
+        "url": "https://www.ithome.com/1/049/563.htm",
+        "date": "2026-12-30",
+        "summary": "由Rovio授权、金山十游代理发行的《愤怒的小鸟：经典归来》于12月30日在中国大陆开启公测，登陆安卓、iOS与鸿蒙系统，保留系列弹弓物理玩法并新增3D场景与战斗模式。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Rovio授权《愤怒的小鸟：经典归来》国服开启公测，登陆安卓、iOS与鸿蒙",
+          "url": "https://www.ithome.com/1/049/563.htm",
+          "date": "2026-12-30",
+          "summary": "由Rovio授权、金山十游代理发行的《愤怒的小鸟：经典归来》于12月30日在中国大陆开启公测，登陆安卓、iOS与鸿蒙系统，保留系列弹弓物理玩法并新增3D场景与战斗模式。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "腾讯发布2026年末全员新年内部信，马化腾、刘炽平阐述AI三大方向",
+        "url": "https://www.youxituoluo.com/535199.html",
+        "date": "2026-12-31",
+        "summary": "腾讯管理层马化腾、刘炽平12月31日发布2026年末全员内部信，回顾微信、游戏、广告、金融科技、云等核心业务及混元、元宝等AI产品进展，提出\"以人为本降低AI使用门槛\"\"核心业务做AI创业前线\"\"团结协作\"三大方向。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "腾讯发布2026年末全员新年内部信，马化腾、刘炽平阐述AI三大方向",
+          "url": "https://www.youxituoluo.com/535199.html",
+          "date": "2026-12-31",
+          "summary": "腾讯管理层马化腾、刘炽平12月31日发布2026年末全员内部信，回顾微信、游戏、广告、金融科技、云等核心业务及混元、元宝等AI产品进展，提出\"以人为本降低AI使用门槛\"\"核心业务做AI创业前线\"\"团结协作\"三大方向。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "望月工作室UE5迁移致国风开放世界新游《望月》测试再延期",
+        "url": "https://www.youxituoluo.com/535192.html",
+        "date": "2026-12-30",
+        "summary": "广州诗悦旗下二次元都市开放世界游戏《望月》12月29日宣布下次测试延期且暂未定档，团队透露正将项目从Unity引擎迁移至Unreal Engine 5以提升画面表现并支持更复杂的城市与同伴行为系统。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "望月工作室UE5迁移致国风开放世界新游《望月》测试再延期",
+          "url": "https://www.youxituoluo.com/535192.html",
+          "date": "2026-12-30",
+          "summary": "广州诗悦旗下二次元都市开放世界游戏《望月》12月29日宣布下次测试延期且暂未定档，团队透露正将项目从Unity引擎迁移至Unreal Engine 5以提升画面表现并支持更复杂的城市与同伴行为系统。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《2026年广东游戏产业数据报告》发布：营收3007.75亿元占全国逾八成",
+        "url": "https://www.youxituoluo.com/535191.html",
+        "date": "2026-12-30",
+        "summary": "2026广东游戏产业年会12月29日在广州发布年度数据报告，显示广东游戏产业营收预计达3007.75亿元、占全国80.98%，国内手游iOS收入榜前100中广东产品占60款，小游戏备案量超11万款。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《2026年广东游戏产业数据报告》发布：营收3007.75亿元占全国逾八成",
+          "url": "https://www.youxituoluo.com/535191.html",
+          "date": "2026-12-30",
+          "summary": "2026广东游戏产业年会12月29日在广州发布年度数据报告，显示广东游戏产业营收预计达3007.75亿元、占全国80.98%，国内手游iOS收入榜前100中广东产品占60款，小游戏备案量超11万款。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "塞浦路斯小团队放置RPG《Butcher Hero》杀入美区iOS畅销榜前50，单月预估吸金1400万美元",
+        "url": "https://www.youxituoluo.com/535196.html",
+        "date": "2026-12-30",
+        "summary": "据第三方数据公司GamerScroll估算，塞浦路斯工作室Multicast Games开发的放置类RPG《Butcher Hero: Idle RPG Games》12月跻身美区iOS畅销榜约第30名，当月内购收入约1400万美元，美国为其最大市场。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "塞浦路斯小团队放置RPG《Butcher Hero》杀入美区iOS畅销榜前50，单月预估吸金1400万美元",
+          "url": "https://www.youxituoluo.com/535196.html",
+          "date": "2026-12-30",
+          "summary": "据第三方数据公司GamerScroll估算，塞浦路斯工作室Multicast Games开发的放置类RPG《Butcher Hero: Idle RPG Games》12月跻身美区iOS畅销榜约第30名，当月内购收入约1400万美元，美国为其最大市场。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "游戏陀螺：腾讯、网易、米哈游、点点互动等大厂集体加码休闲游戏赛道",
+        "url": "https://www.youxituoluo.com/535193.html",
+        "date": "2026-12-30",
+        "summary": "游戏陀螺12月30日报道，腾讯、网易、米哈游、点点互动等中国大厂正在合并消除、超休闲、模拟经营、解谜等品类加大布局，其中点点互动《Tasty Travels》海外内购收入已突破4.5亿美元，米哈游生活模拟新作《星布谷地》12月4日已全球上线。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "游戏陀螺：腾讯、网易、米哈游、点点互动等大厂集体加码休闲游戏赛道",
+          "url": "https://www.youxituoluo.com/535193.html",
+          "date": "2026-12-30",
+          "summary": "游戏陀螺12月30日报道，腾讯、网易、米哈游、点点互动等中国大厂正在合并消除、超休闲、模拟经营、解谜等品类加大布局，其中点点互动《Tasty Travels》海外内购收入已突破4.5亿美元，米哈游生活模拟新作《星布谷地》12月4日已全球上线。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Epic喜加一迎圣诞15连送收官：《收获日3》开放限时领取，另送《蟹蟹寻宝奇遇》",
+        "url": "https://www.ithome.com/1/050/669.htm",
+        "date": "2026-12-31",
+        "summary": "Epic Games商城宣布2027年1月1日至8日限时免费领取原价102元的《收获日3》，为今年圣诞15连送系列（始于育碧《碧海黑帆》豪华版）画上句号；此外还同步限时24小时放送类魂冒险游戏《蟹蟹寻宝奇遇》。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Epic喜加一迎圣诞15连送收官：《收获日3》开放限时领取，另送《蟹蟹寻宝奇遇》",
+          "url": "https://www.ithome.com/1/050/669.htm",
+          "date": "2026-12-31",
+          "summary": "Epic Games商城宣布2027年1月1日至8日限时免费领取原价102元的《收获日3》，为今年圣诞15连送系列（始于育碧《碧海黑帆》豪华版）画上句号；此外还同步限时24小时放送类魂冒险游戏《蟹蟹寻宝奇遇》。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《魔法使之夜：双月轮回》角色皋月弓终之战斗预告与OP动画公开",
+        "url": "https://www.gematsu.com/2026/12/melty-blood-twi-lumina-satsuki-yumizuka-battle-trailer-opening-animation",
+        "date": "2026-12-31",
+        "summary": "Gematsu于12月31日报道，格斗游戏新作《Melty Blood: Twi-Lumina》公开角色\"弓终皋月\"（Satsuki Yumizuka）的战斗预告片及游戏开场动画。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《魔法使之夜：双月轮回》角色皋月弓终之战斗预告与OP动画公开",
+          "url": "https://www.gematsu.com/2026/12/melty-blood-twi-lumina-satsuki-yumizuka-battle-trailer-opening-animation",
+          "date": "2026-12-31",
+          "summary": "Gematsu于12月31日报道，格斗游戏新作《Melty Blood: Twi-Lumina》公开角色\"弓终皋月\"（Satsuki Yumizuka）的战斗预告片及游戏开场动画。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《Fate/EXTRA Record》正式公开游戏开场动画",
+        "url": "https://www.gematsu.com/2026/12/fate-extra-record-opening-movie",
+        "date": "2026-12-31",
+        "summary": "Gematsu于12月31日报道，《Fate/EXTRA Record》公开了正式开场动画（opening movie），该作此前已于PS5平台推出试玩版。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《Fate/EXTRA Record》正式公开游戏开场动画",
+          "url": "https://www.gematsu.com/2026/12/fate-extra-record-opening-movie",
+          "date": "2026-12-31",
+          "summary": "Gematsu于12月31日报道，《Fate/EXTRA Record》公开了正式开场动画（opening movie），该作此前已于PS5平台推出试玩版。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}

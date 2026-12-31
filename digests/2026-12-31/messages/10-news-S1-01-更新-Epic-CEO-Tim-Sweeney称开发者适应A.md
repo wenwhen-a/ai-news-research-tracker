@@ -1,0 +1,12 @@
+**[新闻 1] 更新】Epic CEO Tim Sweeney称开发者适应AI"只剩几个月，不是几年"，Epic已用AI将2万个《堡垒之夜》蓝图转换为300万行Verse代码验证UE6迁移**
+- **日期：** 2026-12-30
+- **来源链接：** <https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years/>
+- **核心事实：**
+  - Epic Games CEO Tim Sweeney在X平台发文称，AI大约三个月前已成为传统游戏开发的可行替代方案，开发者只剩"几个月而非几年"的时间去适应。
+  - 他预测采用AI的团队有望获得"10倍以上"的生产力提升，但认为低质量的"vibe-coded"游戏难以留住玩家。
+  - 报道首次披露了一项Epic内部验证：团队已用AI将《堡垒之夜大逃杀》中超过2万个蓝图（Blueprint）转换为约300万行Verse代码的可运行原型。
+- **背景与起因：**
+  - 该原型用于支撑虚幻引擎6放弃蓝图与Actor Gameplay Framework、转向Verse与Scene Graph的技术路线，UE6 Early Access目标定于2027年底。
+  - 此事是本周内Sweeney/Epic围绕"AI数月内可造出GTA6级游戏"系列争议的延续，此前该争议的主干部分已于2026-12-13至2026-12-23期间被多次报道，本次首次给出具体的技术验证数据。
+- **结果与进展：**
+  - Epic表示该AI转换原型仍在验证性能、内存占用与架构合理性，尚未公布完成时间表或进一步测试数据。

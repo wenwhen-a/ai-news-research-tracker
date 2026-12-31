@@ -1,0 +1,1 @@
+- **《Fate/EXTRA Record》正式公开游戏开场动画**（2026-12-31）— Gematsu报道，《Fate/EXTRA Record》公开了正式开场动画（opening movie），该作此前已于PS5平台推出试玩版。 <https://www.gematsu.com/2026/12/fate-extra-record-opening-movie>

@@ -1,0 +1,27 @@
+## WiGS: WiFi-Informed Gaussian Splatting for Physically Grounded Reconstruction and Relighting
+- **arXiv:** 2612.47329 · https://arxiv.org/abs/2612.47329
+- **Submitted:** 2026-12-29
+- **Authors:** Weiying Chen, Hongliang Li, Hang Li, Zhitang Chen
+- **Qualifying affiliation(s):** Huawei Noah's Ark Lab — Hongliang Li, Hang Li, Zhitang Chen (FLAG: borderline — Huawei is not on the core tracked-company list but is a clearly comparable top-tier industry AI lab); affiliation block verbatim from the paper's HTML: "Hongliang Li Affiliation: University of Alberta Huawei Noah's Ark Lab, Canada", "Hang Li Affiliation: University of Alberta Huawei Noah's Ark Lab, Canada", "Zhitang Chen Affiliation: Huawei Noah's Ark Lab, Hong Kong SAR, China"
+- **Categories:** cs.CV (Computer Vision and Pattern Recognition), cs.GR (Graphics)
+- **Open release:** none found (no project page, code repository, or demo link found on the arXiv abstract or HTML pages)
+- **Shipped counterpart:** none found
+
+**Summary (≤3 sentences):** WiGS is a joint optical-and-radio-frequency inverse-rendering framework that reconstructs 3D scenes with Gaussian splatting while using Wi-Fi sensing to resolve material ambiguity. It combines a conductor-aware Gaussian surfel renderer with a differentiable Wi-Fi forward model, and optionally uses polarization data to gate supervision on conductive vs. dielectric surfaces. The authors report evaluation on three datasets.
+
+**Purpose (≤3 sentences):** Physically based inverse rendering with Gaussian splatting estimates geometry, materials, and lighting for relighting, but conductors and dielectrics can look visually similar under limited illumination, making material (e.g., metalness) estimates ambiguous from optical data alone. The paper's purpose is to add a complementary, non-visual signal — Wi-Fi radio-frequency scattering, which depends on electromagnetic material properties rather than appearance — to disambiguate these cases.
+
+**Breakthrough (≤3 sentences):** The authors report that WiGS, by coupling a conductor-aware Gaussian surfel renderer with a differentiable Wi-Fi forward model and (when available) RF-gated polarization supervision, achieves better material discrimination and more balanced relighting under novel illumination than baselines on three datasets. This is presented as among the first approaches to fuse Wi-Fi radio signals with Gaussian-splatting-based inverse rendering for material estimation.
+
+**Tools & method (≤3 sentences):** The method is built on Gaussian splatting (surfel-based) for geometry/appearance, extended with a differentiable forward model that simulates Wi-Fi RF scattering from the same scene representation. RF-derived conductor scores are aligned with optical metalness estimates, and where polarization (Stokes) data is available, an RF-based gating mechanism selectively applies polarization supervision to reduce conflicting constraints on conductive surfaces.
+
+**Limitation (≤3 sentences):** (observed, not stated) The approach depends on having co-located Wi-Fi sensing hardware alongside the optical capture rig, which is not standard equipment for typical 3D-capture setups and limits easy reproducibility or adoption. No code, trained models, or project page were found, so independent verification of the reported results is not currently possible.
+
+# Near-misses
+- 2612.47891 · Calibration-free fabric wearable motion capture across users and body scales · off-topic (wearable fabric motion-capture hardware for HCI/body-sensing use, not 3D content, world models, character animation, or game engines) and no industry affiliation found (authors from Yale and collaborating academic institutions)
+- 2612.47745 · IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner · off-topic (robot-manipulation inverse-dynamics learning for Meta-World/LIBERO robotics tasks, not 3D/world-model/animation/game-engine content as scoped)
+- 2612.47711 · Empowering Video Generators with High Dynamic Range via Decoupled Diffusion · off-topic (general SDR-to-HDR video generation/enhancement, not 3D content, world models, character animation, or game engines); note a genuine Huawei Technologies Ltd. affiliation was confirmed (Yong Li, Zhiqiang Lang, Ruikang Xu, Chang Chen, Dehua Song, Fenglong Song) but the paper was excluded on topic grounds, not affiliation
+- 2612.47654 · Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation · off-topic (humanoid robot whole-body manipulation/locomotion policy, unrelated robotics, not 3D/world-model/animation/game-engine content)
+- 2612.47436 · Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO · off-topic (evaluates robot VLA policy reliability on LIBERO manipulation tasks; robotics-focused rather than 3D content, world models for games/animation, or game engines)
+- 2612.47408 · Outcome Testing and Grounding for Action-Conditioned Video World Models · no industry affiliation found (all authors affiliated with Virginia Tech and United International University; on-topic subject matter but purely academic)
+- 2612.47265 · Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts · off-topic (recursive self-improvement of AI agent populations, not 3D content, world models, character animation, or game engines)
