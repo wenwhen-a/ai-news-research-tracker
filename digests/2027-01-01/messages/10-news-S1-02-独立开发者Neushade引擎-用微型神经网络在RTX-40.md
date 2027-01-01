@@ -1,0 +1,11 @@
+**[新闻 2] 独立开发者Neushade引擎：用微型神经网络在RTX 4070上实现60FPS实时路径追踪**
+- **日期：** 2026-12-27
+- **来源链接：** <https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks>
+- **核心事实：**
+  - 独立工作室FrostPunchGames展示了其从零开发的实验性渲染引擎Neushade，该引擎使用仅约1万个权重的微型神经网络处理实时着色。
+  - 据开发者介绍，该引擎在单张NVIDIA RTX 4070（中端GPU）上实现了包含折射与路径追踪反射在内的完整路径追踪效果，帧率达60FPS。
+  - 开发者未披露具体分辨率、是否使用了超分辨率技术，也未公开源代码；60FPS数据为开发者自述，尚未经独立验证。
+- **背景与起因：**
+  - 该方法在理念上与NVIDIA的RTX神经辐射缓存（Neural Radiance Cache）及AMD的FSR辐射缓存等神经着色/辐射缓存研究方向相似，但由一个独立于主要引擎厂商的个人/小团队独立开发完成。
+- **结果与进展：**
+  - 该演示被视为神经网络驱动图形技术从大厂研究实验室"下沉"到独立小团队的一个值得关注的基层案例，可能预示着更廉价、不绑定特定GPU厂商的神经渲染工具的出现。

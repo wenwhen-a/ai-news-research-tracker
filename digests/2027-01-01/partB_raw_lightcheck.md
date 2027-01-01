@@ -1,0 +1,35 @@
+# Part B — Light Check (2027-01-01)
+
+**Window checked:** 2026-12-25 to 2027-01-01 (last 7 days). Today is Friday 2027-01-01; per instructions this was a light check of ~10 primary surfaces, not a full sweep.
+
+**Topics in scope:** 3D content/assets, world models, character animation/mocap, game engines.
+
+**Surfaces checked:**
+1. NVIDIA developer blog (developer.nvidia.com/blog) and GeForce news (nvidia.com/en-us/geforce/news) — fetched both listing pages directly plus a page-2 archive and targeted searches; most recent dev-blog post found dated Dec 18, 2026, most recent GeForce news post dated Dec 10, 2026 (Reflex 2 with Frame Warp / Atomic Heart DLSS 5). One Dec 25 item found — a "Where Winds Meet" update adding ray tracing + Ray Reconstruction (nvidia.com/en-us/geforce/news/where-winds-meet-ray-tracing-geforce-now-spark-dlss-ray-reconstruction/) — evaluated and excluded (see near-misses). No other post dated 12-25 to 01-01.
+2. Unreal Engine news (unrealengine.com/en-US/news — blocked 403, substituted with search) and forums.unrealengine.com announcements (forum listing fetched directly) — four threads active in window ("Meet the 2026 Epic AI MegaJam partners" Dec 30, "Unreal Engine 5.9 Released" reshared Dec 28, Unreal Fest Seattle CFP Dec 27, "Fortnite Ecosystem v44.10" Dec 26 per last-activity date); verified UE 5.9 and v44.10 both actually released Dec 10 and Dec 17 respectively (outside window, already recorded) — the in-window dates were forum bump/reply activity, not new releases.
+3. Unity blog (unity.com/blog) and release notes (unity.com/releases/editor/whats-new) — no post with a visible date in window; Unity 6.7 LTS (Dec 9) and Unity 7 beta preview (~Dec 14) both already recorded and predate the window; no January 2027 Unity 7 GA found.
+4. Roblox newsroom (about.roblox.com/newsroom) — fetched listing directly; most recent posts are "Scaling Build for the U.S. and Beyond" (Dec 8, already recorded), "Roblox Expands AI Capabilities Through Acquisition of Customuse and Flowstate" (Dec 18, announced-only, outside window), and "Inside Roblox Reality's First Player Preview" (Dec 16, already recorded); nothing dated 12-25 to 01-01.
+5. Adobe blog (blog.adobe.com) — fetched directly; most recent post shown is Dec 16, 2026; search for Substance 3D/Firefly 3D turned up only a minor Substance 3D Sampler 6.1 patch reported in early December, outside window.
+6. Tencent Hunyuan (hunyuan.tencent.com, 3d.hunyuan.tencent.com) — searched in Chinese directly; most recent on-topic release is Hy World 3 (released 2026-12-22, already in product_seen.json with first_seen 2026-12-25); no further update found through Jan 1.
+7. ByteDance Volcano Engine / Seed (seed.bytedance.com, volcengine.com) — searched directly; most recent releases are Seed3D 3.0 (Dec 14) and Seedance 2.6 (Dec 16), both already recorded (last_update 2026-12-16 / 2026-12-28); FORCE conference also previewed an unreleased "Seed-World 1.0" world model (announced-only, Dec 16, outside window) and said Seedance 3.0 is expected around Chinese New Year — both future/not-yet-shippable, no in-window action needed.
+8. Alibaba Model Studio / Bailian (alibabacloud.com/blog, help.aliyun.com/zh/model-studio) — fetched the blog listing directly; in-window posts (Dec 25, Dec 30–31) cover Qwen-Image-3.5 editing, a Qoder decision model, and HappyWan integration/cost-planning guides — none is a material new tier/version for a 3D, world-model, character-animation, or game-engine product (HappyWan itself last shipped Dec 10, already recorded).
+9. Kuaishou Kling (klingai.com) — direct fetch of the release-notes page returned only a title with no content; substituted with Chinese-language search; most recent shipped item remains Kling 4.5 Preview (Dec 14, already recorded, last_update 2026-12-28); no later update found.
+10. PlayStation Blog (blog.playstation.com) — fetched directly; only two posts fall in window ("How modern indie games are channeling the original PlayStation era," Dec 28; "14 most-wanted PS5 games of early 2027," Jan 1), neither is an AI/graphics/tech piece.
+
+## Result
+
+**Zero new products and zero material updates** found in the 2026-12-25 to 2027-01-01 window across these 10 surfaces, after verification against primary sources (with search substituted where a page blocked direct fetch, as noted above).
+
+## Near-misses excluded (and why)
+
+- **"Where Winds Meet" ray tracing + DLSS Ray Reconstruction update** (nvidia.com/en-us/geforce/news/where-winds-meet-ray-tracing-geforce-now-spark-dlss-ray-reconstruction/, shipped 2026-12-25) — Where Winds Meet already gained DLSS 5 with 3D-Guided Neural Rendering on 2026-11-23 (recorded under the NVIDIA DLSS 5 entry's updates). This Dec 25 change adds ray-traced lighting/shadows/reflections to the same already-tracked game; NVIDIA's own article does not state a new DLSS/Ray-Reconstruction model version, so under the tracker's "one more game/feature add-on to an already-tracked product" exclusion this is not logged as a separate material update.
+- **Roblox "Expands AI Capabilities Through Acquisition of Customuse and Flowstate"** (about.roblox.com, published 2026-12-18) — outside the 7-day window regardless; also the Studio/Build integration of Customuse's 3D-asset tools is explicitly described as upcoming ("Soon, Customuse's agentic creation and editing workflows will come to Studio and Build"), so even an in-window version would be announced-only, not yet usable.
+- **Alibaba Cloud blog, HappyWan posts (Dec 30)** ("Integrating HappyWan via API," "Budgeting HappyWan Video by the Second," etc.) — developer/marketing guides for the already-recorded HappyWan (shipped 2026-12-10/processed standard+prime); no version bump, tier change, or new platform stated.
+- **Alibaba Cloud blog, Qwen-Image-3.5 (Dec 31) and Qoder decision model (Dec 25)** — out of topic scope (general image editing and coding-agent benchmarking, not 3D/world-model/character-animation/game-engine).
+- **ByteDance "Seed-World 1.0"** (previewed at Volcano Engine FORCE conference, Dec 16) — announced/previewed only, no public access found, and dated outside the 7-day window in any case.
+- **Unreal Engine forum thread activity (Dec 26–30)** — all four active threads trace back to releases or events already dated outside the window (UE 5.9 full release Dec 10, Fortnite v44.10 Dec 17) or are non-product posts (MegaJam partner announcement, Unreal Fest CFP); no new release content.
+- **Hy World 3, Seed3D 3.0, Seedance 2.6, HappyOyster 1.5/HappyWan, Kling 4.5 Preview, Unity 6.7 LTS** — all already present in state/product_seen.json with first_seen or last_update on or before 2026-12-28; no further material change found for any of them inside the 12-25–01-01 window.
+
+No fabricated items; everything above was checked against each surface's own primary page (or, where a page blocked direct fetch — unrealengine.com/en-US/news, 403; klingai.com/release-notes, empty content — a targeted web search substitute) as of 2027-01-01.
+
+Products: 0 new, 0 updated.

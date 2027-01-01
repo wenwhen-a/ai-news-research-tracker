@@ -1,180 +1,5 @@
 [
  {
-  "title": "Epic COO称AI数月内即可做出《GTA6》级游戏，CEO Sweeney力挺引发业界强烈反弹",
-  "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
-  "date": "2026-12-15",
-  "section": 1,
-  "posted": "2026-12-17"
- },
- {
-  "title": "乌克兰RetroStyle Games裁撤全部内部开发与QA团队，改由AI智能体写代码、测试与上线",
-  "url": "https://dev.ua/en/news/retrostyle-games-zaminyla-rozrobnykiv-shi-ahentamy-1797241376",
-  "date": "2026-12-14",
-  "section": 1,
-  "posted": "2026-12-17"
- },
- {
-  "title": "Krafton收紧内部游戏项目\"栏杆审查\"，AI优先战略下淘汰项目重组为5人以下小队",
-  "url": "https://news.mtn.co.kr/article/2026121414423141199",
-  "date": "2026-12-14",
-  "section": 1,
-  "posted": "2026-12-17"
- },
- {
-  "title": "Riot反作弊负责人警告：使用OpenAI新Agent \"Skydive\" 代打排位将被封号",
-  "url": "https://x.com/deteccphilippe/status/2132684901287874584",
-  "date": "2026-12-17",
-  "section": 1,
-  "posted": "2026-12-17"
- },
- {
-  "title": "Unity内部黑客松展示Spark AI工具成果：5名非程序员员工各自独立做出一款完整游戏",
-  "url": "https://unity.com/blog/unity-spark-internal-game-jam-2026",
-  "date": "2026-12-15",
-  "section": 2,
-  "posted": "2026-12-17"
- },
- {
-  "title": "《星球大战：旧共和国武士》重制版开发者称连编程环节都未使用AI",
-  "url": "https://www.pcgamer.com/software/ai/kotor-remake-devs-say-they-arent-using-ai-even-for-coding/",
-  "date": "2026-12-15",
-  "section": 2,
-  "posted": "2026-12-17"
- },
- {
-  "title": "Xbox Labs首个项目：Rust重写PC客户端启动仅1.7秒，官方只字不提AI引发玩家猜测",
-  "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/",
-  "date": "2026-12-15",
-  "section": 2,
-  "posted": "2026-12-17"
- },
- {
-  "title": "索尼公布两项面向次世代主机的AI图形技术专利：GAN降噪与全局光照风格迁移",
-  "url": "https://patents.google.com/patent/US20260398177A1",
-  "date": "2026-12-10",
-  "section": 2,
-  "posted": "2026-12-17"
- },
- {
-  "title": "心动公司（TapTap母公司）港股单日暴涨17%，市场归因于AI做游戏能力突破",
-  "url": "https://wap.stockstar.com/detail/IG2026121400032569",
-  "date": "2026-12-14",
-  "section": 2,
-  "posted": "2026-12-17"
- },
- {
-  "title": "腾讯应用宝推出网吧AI产品\"游游多\"与\"Marvis网吧版\"，与微软、英特尔共研端侧模型",
-  "url": "https://www.youxituoluo.com/535158.html",
-  "date": "2026-12-16",
-  "section": 2,
-  "posted": "2026-12-17"
- },
- {
-  "title": "三七互娱连续七年登创业邦企业创投100强，披露已建600余个AI智能体、整合超240种模型工具",
-  "url": "https://stock.10jqka.com.cn/20261215/c682905032.shtml",
-  "date": "2026-12-15",
-  "section": 2,
-  "posted": "2026-12-17"
- },
- {
-  "title": "Liftoff旗下GameRefinery推出\"Creative Intelligence\"，用AI打通玩家动机数据与广告素材策略",
-  "url": "https://www.globenewswire.com/news-release/2026/12/15/3421676/0/en/liftoff-s-gamerefinery-launches-creative-intelligence-to-close-the-gap-between-user-motivations-and-ad-strategy.html",
-  "date": "2026-12-15",
-  "section": 2,
-  "posted": "2026-12-17"
- },
- {
-  "title": "Com2uS Holdings为MMORPG《ASVALD: THE UNSEEN》开启全球预约，AI伙伴\"Echo\"可离线自动养成角色长达8小时",
-  "url": "https://holdings.com2us.com/en",
-  "date": "2026-12-16",
-  "section": 2,
-  "posted": "2026-12-17"
- },
- {
-  "title": "AppLovin出价15亿美元收购广告技术公司Criteo",
-  "url": "https://www.pocketgamer.biz/applovin-makes-15bn-offer-to-acquire-criteo/",
-  "date": "2026-12-16",
-  "section": 3,
-  "posted": "2026-12-17"
- },
- {
-  "title": "沙特PIF正式成立Savvy Entertainment，EA CEO安德鲁·威尔逊兼任CEO",
-  "url": "https://www.pocketgamer.biz/pif-launches-savvy-entertainment-with-eas-andrew-wilson-as-ceo/",
-  "date": "2026-12-16",
-  "section": 3,
-  "posted": "2026-12-17"
- },
- {
-  "title": "欧盟放宽游戏产业国家援助审批，2027年起成员国可直接拨款",
-  "url": "https://www.pocketgamer.biz/eu-opens-door-to-faster-state-aid-for-game-studios/",
-  "date": "2026-12-17",
-  "section": 3,
-  "posted": "2026-12-17"
- },
- {
-  "title": "Circana：GTA6刷新美国游戏史上最大规模首发，推动11月行业收入创纪录",
-  "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
-  "date": "2026-12-17",
-  "section": 3,
-  "posted": "2026-12-17"
- },
- {
-  "title": "初代《光环》主创加盟动视新设Halo工作室，助力系列重振",
-  "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
-  "date": "2026-12-16",
-  "section": 3,
-  "posted": "2026-12-17"
- },
- {
-  "title": "《铁拳》角色King与Nike推出低多边形风格Air Max 1联名球鞋",
-  "url": "https://www.videogameschronicle.com/news/tekkens-king-gets-a-nike-sneaker-collab-with-low-poly-air-max-1-trainers/",
-  "date": "2026-12-17",
-  "section": 3,
-  "posted": "2026-12-17"
- },
- {
-  "title": "街机经典《山脊赛车2》首次推出家用主机版本",
-  "url": "https://www.gematsu.com/2026/12/arcade-archives-ridge-racer-2-launches-december-17",
-  "date": "2026-12-16",
-  "section": 3,
-  "posted": "2026-12-17"
- },
- {
-  "title": "《洛克人：Dual Override》公布2027年4月发售日及新配音阵容",
-  "url": "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027",
-  "date": "2026-12-16",
-  "section": 3,
-  "posted": "2026-12-17"
- },
- {
-  "title": "小岛秀夫：新作《OD》已进入打磨与完善阶段",
-  "url": "https://www.ithome.com/1/043/773.htm",
-  "date": "2026-12-17",
-  "section": 3,
-  "posted": "2026-12-17"
- },
- {
-  "title": "米哈游子公司申请\"61号行动组\"商标，疑似指向UE5硬核射击新项目",
-  "url": "https://www.ithome.com/1/043/709.htm",
-  "date": "2026-12-17",
-  "section": 3,
-  "posted": "2026-12-17"
- },
- {
-  "title": "《马拉松》将推出免费入门版以庆祝上线一周年",
-  "url": "https://kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008",
-  "date": "2026-12-16",
-  "section": 3,
-  "posted": "2026-12-17"
- },
- {
-  "title": "据报道，TGA主办方曾要求Saber付费以保留《旧共和国武士》重制版预告泄露后的颁奖礼曝光环节",
-  "url": "https://kotaku.com/star-wars-knights-of-the-old-republic-remake-game-awards-saber-geoff-keighley-2001009926",
-  "date": "2026-12-16",
-  "section": 3,
-  "posted": "2026-12-17"
- },
- {
   "title": "更新】Paradox将AI使用从各工作室自愿披露升级为公司层面硬性要求",
   "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
   "date": "2026-12-17",
@@ -2035,5 +1860,110 @@
   "date": "2026-12-31",
   "section": 3,
   "posted": "2026-12-31"
+ },
+ {
+  "title": "索尼更新PlayStation隐私政策，允许将用户数据用于AI训练且无法选择退出",
+  "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+  "date": "2026-12-29",
+  "section": 1,
+  "posted": "2027-01-01"
+ },
+ {
+  "title": "独立开发者Neushade引擎：用微型神经网络在RTX 4070上实现60FPS实时路径追踪",
+  "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+  "date": "2026-12-27",
+  "section": 1,
+  "posted": "2027-01-01"
+ },
+ {
+  "title": "米哈游自建AI创作平台HoYoArc，开放《雨之城》《星布谷地》《绝区零》素材供玩家二创",
+  "url": "https://news.bjd.com.cn/2026/12/30/12086591.shtml",
+  "date": "2026-12-30",
+  "section": 1,
+  "posted": "2027-01-01"
+ },
+ {
+  "title": "《天国：拯救》系列导演Daniel Vávra独自用AI和虚幻引擎开发开放世界RPG原型",
+  "url": "https://www.invenglobal.com/articles/30532/i-am-the-studio-now-kingdom-come-deliverance-2-director-builds-his-next-game-alone-with-ai",
+  "date": "2026-12-28",
+  "section": 1,
+  "posted": "2027-01-01"
+ },
+ {
+  "title": "蔡浩宇旗下AI对话游戏《星之低语》停服退款，引发对AI原生游戏商业模式的质疑",
+  "url": "https://www.huxiu.com/article/4917751.html",
+  "date": "2026-12-28",
+  "section": 1,
+  "posted": "2027-01-01"
+ },
+ {
+  "title": "移动游戏智囊团（Mobile Mavens）发布2027年新年展望：AI成为行业竞争焦点",
+  "url": "https://www.pocketgamer.biz/the-mobile-mavens-new-years-resolutions-for-2027-part-2/",
+  "date": "2027-01-01",
+  "section": 2,
+  "posted": "2027-01-01"
+ },
+ {
+  "title": "AI互动影游工作室\"背后工作室\"获阅文集团Pre-A轮投资，联手打造IP改编新作",
+  "url": "https://www.36kr.com/p/4127139571833353",
+  "date": "2026-12-30",
+  "section": 2,
+  "posted": "2027-01-01"
+ },
+ {
+  "title": "Capcom社长再度表态：生成式AI立场不变，创意核心部分仍须由人完成",
+  "url": "https://www.inside-games.jp/article/2026/12/25/193336.html",
+  "date": "2026-12-25",
+  "section": 2,
+  "posted": "2027-01-01"
+ },
+ {
+  "title": "学术研究显示：披露生成式AI使用的Steam游戏好评率显著低于程序化生成游戏",
+  "url": "https://www.gamespark.jp/article/2026/12/25/176537.html",
+  "date": "2026-12-25",
+  "section": 2,
+  "posted": "2027-01-01"
+ },
+ {
+  "title": "Twitch联动游戏《Marbles on Stream》因披露AI使用遭遇评价崩盘，主播发起抵制",
+  "url": "https://kotaku.com/twitch-racing-game-plummets-to-just-11-percent-positive-rating-on-steam-after-embracing-ai-i-wont-abandon-tools-that-help-our-team-2001014500",
+  "date": "2026-12-29",
+  "section": 2,
+  "posted": "2027-01-01"
+ },
+ {
+  "title": "韩国京畿道内容振兴院发布四份AI游戏开发指南，总结四家中小工作室实践经验",
+  "url": "https://www.invenglobal.com/articles/30513/gyeonggi-content-agency-publishes-four-guides-to-ai-in-game-development",
+  "date": "2026-12-27",
+  "section": 2,
+  "posted": "2027-01-01"
+ },
+ {
+  "title": "Square Enix披露AI测试工具运作细节：测试岗位职责转变而非消失",
+  "url": "https://ixbt.games/en/news/2026/12/26/square-enix-implements-ai-in-game-testing-developers-reveal-details.html",
+  "date": "2026-12-26",
+  "section": 2,
+  "posted": "2027-01-01"
+ },
+ {
+  "title": "商汤科技开源4B参数决策模型SenseNova-Decision-4B，演示实时操作赛车与射击类游戏",
+  "url": "https://www.gamebusiness.jp/article/2026/12/25/29334.html",
+  "date": "2026-12-25",
+  "section": 2,
+  "posted": "2027-01-01"
+ },
+ {
+  "title": "Embracer旗下DECA Games完成对Stillfront旗下BitLife系列3000万美元收购",
+  "url": "https://www.pocketgamer.biz/stillfront-divests-north-american-games-in-30m-sale-to-deca-games/",
+  "date": "2026-12-31",
+  "section": 3,
+  "posted": "2027-01-01"
+ },
+ {
+  "title": "《绝区零》Kafka限定召唤1月1日开启，同步推出新年登录活动",
+  "url": "https://dotesports.com/zzz/news/zenless-zone-zero-x-honkai-star-rail-collab-brings-robin-and-kafka-to-new-eridu",
+  "date": "2027-01-01",
+  "section": 3,
+  "posted": "2027-01-01"
  }
 ]

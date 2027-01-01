@@ -1,0 +1,154 @@
+{
+  "as_of": "2027-01-01",
+  "cutoff": "2026-12-31",
+  "window_days": 1,
+  "summary": {
+    "input_items": 12,
+    "denied_source": 1,
+    "in_window": 2,
+    "out_of_window": 9,
+    "invalid_date": 0,
+    "unique_after_dedup": 2,
+    "duplicate_clusters": 0,
+    "section1_count": 0,
+    "section2_count": 0,
+    "section3_count": 2,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": false,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 2,
+    "previously_covered_count": 0
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Embracer旗下DECA Games将于12月31日完成对Stillfront旗下BitLife系列游戏组合的3000万美元收购",
+        "url": "https://www.pocketgamer.biz/stillfront-divests-north-american-games-in-30m-sale-to-deca-games/",
+        "date": "2026-12-31",
+        "summary": "Embracer旗下DECA Games同意以3000万美元收购Stillfront旗下以《BitLife》为核心的北美游戏资产组合(含Battle Pirates、War Commander等),交易预计不晚于2026年12月31日完成;Stillfront方面称此举是为退出北美业务、精简公司结构。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "Embracer旗下DECA Games将于12月31日完成对Stillfront旗下BitLife系列游戏组合的3000万美元收购",
+          "url": "https://www.pocketgamer.biz/stillfront-divests-north-american-games-in-30m-sale-to-deca-games/",
+          "date": "2026-12-31",
+          "summary": "Embracer旗下DECA Games同意以3000万美元收购Stillfront旗下以《BitLife》为核心的北美游戏资产组合(含Battle Pirates、War Commander等),交易预计不晚于2026年12月31日完成;Stillfront方面称此举是为退出北美业务、精简公司结构。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《绝区零》Kafka限定召唤1月1日开启,同步推出新年登录活动",
+        "url": "https://dotesports.com/zzz/news/zenless-zone-zero-x-honkai-star-rail-collab-brings-robin-and-kafka-to-new-eridu",
+        "date": "2027-01-01",
+        "summary": "米哈游旗下《绝区零》于1月1日服务器时间12点开启限定S级代理人Kafka的池子(持续至1月21日),并同步上线“惊喜在路上”登录活动,玩家1月1日至1月12日间登录7天即可获得1600星琼(约10抽)。",
+        "section": 3
+      },
+      "members": [
+        {
+          "title": "《绝区零》Kafka限定召唤1月1日开启,同步推出新年登录活动",
+          "url": "https://dotesports.com/zzz/news/zenless-zone-zero-x-honkai-star-rail-collab-brings-robin-and-kafka-to-new-eridu",
+          "date": "2027-01-01",
+          "summary": "米哈游旗下《绝区零》于1月1日服务器时间12点开启限定S级代理人Kafka的池子(持续至1月21日),并同步上线“惊喜在路上”登录活动,玩家1月1日至1月12日间登录7天即可获得1600星琼(约10抽)。",
+          "section": 3
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [
+    {
+      "title": "索尼公布2027年1月PS Plus会免游戏阵容",
+      "url": "https://gematsu.com/2026/12/playstation-plus-monthly-games-lineup-for-january-2027-announced",
+      "date": "2026-12-30",
+      "summary": "索尼于12月30日公布2027年1月PlayStation Plus会免游戏,包括《对马岛之魂:传奇》《Kena: Bridge of Spirits》《Party Animals》和《Tails of Iron 2》,1月5日起可供Essential、Extra、Premium全档会员领取;同时宣布1月19日将有6款游戏从Extra/Premium阵容下架。",
+      "section": 3,
+      "_date_parsed": "2026-12-30"
+    },
+    {
+      "title": "GSC Game World发布《S.T.A.L.K.E.R. 2》新年2027预告片",
+      "url": "https://gameluster.com/stalker-2-new-year-teaser-gsc-game-world/",
+      "date": "2026-12-30",
+      "summary": "乌克兰开发商GSC Game World于12月30日发布一段气氛向的新年预告片,画面结尾出现“2027”字样并暗示普里皮亚季及修道士派系相关内容,外界猜测可能指向游戏第二个剧情资料片或2.2版本更新,官方未正式说明具体内容。",
+      "section": 3,
+      "_date_parsed": "2026-12-30"
+    },
+    {
+      "title": "中国国家新闻出版署公布12月游戏版号:226款国产、7款进口游戏获批",
+      "url": "https://m.gelonghui.com/p/3444680",
+      "date": "2026-12-30",
+      "summary": "国家新闻出版署公布2026年12月国产网络游戏审批信息,共226款国产游戏、7款进口游戏获批(批准日期为12月29日),另有11款游戏提交信息变更,腾讯《遗落灯塔》、米哈游《雨之城》、网易雷火《风华决战》等均在获批名单中。",
+      "section": 3,
+      "_date_parsed": "2026-12-30"
+    },
+    {
+      "title": "《Fami通》年末特别企划刊登182位游戏制作人对2027年的展望",
+      "url": "https://www.famitsu.com/article/202612/97305",
+      "date": "2026-12-30",
+      "summary": "日本游戏杂志《Fami通》年末年初恒例特别企划采访182位一线游戏创作者,征集其对2027年的抱负、行业趋势预测及新作预告,较去年171人的规模进一步扩大,具体采访内容发布日期据报道约在12月底。",
+      "section": 3,
+      "_date_parsed": "2026-12-30"
+    },
+    {
+      "title": "腾讯与Laton Ventures投资伊斯坦布尔手游工作室Garawell Games",
+      "url": "https://www.pocketgamer.biz/garawell-games-receives-investment-from-tencent-and-laton-ventures/",
+      "date": "2026-12-29",
+      "summary": "土耳其手游开发商Garawell Games于12月29日宣布获得由腾讯领投、游戏风投Laton Ventures跟投的少数股权投资,具体金额未披露;创始人Nebih Başaran继续保持公司控股权,资金将用于团队扩张及新作从原型到上线运营的全流程推进。",
+      "section": 3,
+      "_date_parsed": "2026-12-29"
+    },
+    {
+      "title": "Kakao Games向韩国LINE Games投资约2000万美元布局主机与PC游戏",
+      "url": "https://www.pocketgamer.biz/line-games-raises-20m-from-kakao-games/",
+      "date": "2026-12-29",
+      "summary": "据报道,韩国LINE Games通过定向增发向Kakao Games募资约270亿韩元(约2000万美元),Kakao Games借此成为其第二大股东,资金将用于PC和主机游戏开发,后续全球发行、营销与运营则交由Kakao Games负责。",
+      "section": 3,
+      "_date_parsed": "2026-12-29"
+    },
+    {
+      "title": "Silver Lake抛售价值2.07亿美元Unity股票,引发收购传闻降温",
+      "url": "https://gameworldobserver.com/2026/12/29/silver-lake-sold-unity-shares-worth-207-million",
+      "date": "2026-12-29",
+      "summary": "Unity最大股东兼潜在收购方Silver Lake通过旗下两个实体减持约400万股Unity股票,套现约2.07亿美元,SEC文件显示交易价格为每股51.75美元;此前市场曾传出Silver Lake与沙特PIF考虑以约250亿美元私有化Unity的消息,Unity方面称相关报道属推测。",
+      "section": 3,
+      "_date_parsed": "2026-12-29"
+    },
+    {
+      "title": "InvestGame年末周报:圣诞周游戏行业披露交易总额8210万美元",
+      "url": "https://investgame.net/news/digest/52-2026/",
+      "date": "2026-12-27",
+      "summary": "据InvestGame第52期周报(覆盖12月21日至27日),当周游戏行业共追踪到10笔已宣布交易,披露金额合计约8210万美元,其中9笔已完成交割,反映年末投融资活动虽放缓但仍保持一定活跃度。",
+      "section": 3,
+      "_date_parsed": "2026-12-27"
+    },
+    {
+      "title": "Valve公布Steam 2027年上半年促销与Next Fest完整日程",
+      "url": "https://www.pcgamer.com/games/steam-reveals-all-the-sale-dates-and-themed-events-for-the-first-half-of-2027/",
+      "date": "2026-12-30",
+      "summary": "据报道,Valve近期在Steamworks公布2027年上半年促销安排,包括2月22日至3月1日、6月14日至21日两场Steam Next Fest,以及3月18日至25日春季促销、6月24日至7月8日夏季促销;当前的2026冬季促销将持续至2027年1月4日结束。",
+      "section": 3,
+      "_date_parsed": "2026-12-30"
+    }
+  ],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": [
+    {
+      "title": "第三方分析机构Alinea:《GTA 6》圣诞周在PS5/Xbox进账超2亿美元,累计销量达6540万套",
+      "url": "https://www.gtaboom.com/alinea-estimates-gta-6-made-2039-million-on-ps5-and-xbox-over-christmas-week-bcab",
+      "date": "2026-12-29",
+      "summary": "市场分析机构Alinea Analytics于12月29日发布报告称,《GTA 6》在12月22日至28日圣诞周于PS5和Xbox平台约售出250万套,进账约2.039亿美元,游戏全球(仅统计PS5/Xbox)累计销量据估算已达6540万套、总营收约57亿美元;该数据为第三方估算,Rockstar及Take-Two尚未公布官方销量。",
+      "section": 3,
+      "_denied_host": "gtaboom.com"
+    }
+  ]
+}

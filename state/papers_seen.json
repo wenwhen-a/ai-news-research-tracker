@@ -39291,5 +39291,94 @@
   "first_seen": "2026-12-31",
   "submitted": "2026-12-29",
   "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts"
+ },
+ "2612.51197": {
+  "status": "qualified",
+  "first_seen": "2027-01-01",
+  "submitted": "2026-12-31",
+  "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+  "affiliation": "Google — Shuai Tang (listed affiliation); Jiahua Dong (UIUC, work done during a Google internship per footnote)",
+  "url": "https://arxiv.org/abs/2612.51197",
+  "summary": "Video world models can extend a single image into a long, camera-controlled exploration, but keeping the generated scene consistent over long ranges is hard because existing memories either lack an explicit 3D scene or accumulate early errors that are rarely corrected."
+ },
+ "2612.51192": {
+  "status": "qualified",
+  "first_seen": "2027-01-01",
+  "submitted": "2026-12-31",
+  "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+  "affiliation": "Amazon — \"Amazon FAR\" listed among the affiliations for Runpei Dong / Xialin He / Jiayuan Mao (per-author superscript mapping was lost in HTML extraction, but \"Amazon FAR\" appears as one of the stated author affiliations)",
+  "url": "https://arxiv.org/abs/2612.51192",
+  "summary": "The paper targets getting world-action models to transfer their video-based knowledge of physical interactions and language to robot actions, especially on unseen tasks, without new action demonstrations."
+ },
+ "2612.50153": {
+  "status": "qualified",
+  "first_seen": "2027-01-01",
+  "submitted": "2026-12-31",
+  "title": "The Next Step in 3D Generation Post-Training",
+  "affiliation": "Qualcomm — all four authors listed as Qualcomm AI Research (an initiative of Qualcomm Technologies, Inc., per footnote)",
+  "url": "https://arxiv.org/abs/2612.50153",
+  "summary": "Post-training alignment (with human preferences/task goals) is widely used in language and image models but underexplored for 3D generation, where existing methods mostly target text-to-3D only, are architecture-specific, and use weakly justified reward/rendering designs."
+ },
+ "2612.49893": {
+  "status": "qualified",
+  "first_seen": "2027-01-01",
+  "submitted": "2026-12-31",
+  "title": "One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models",
+  "affiliation": "Meta — Vinija Jain (footnote: \"Work done outside role at Meta\"); Apple — Aman Chadha (footnote: \"Work done outside role at Apple\"). Note: both carry an explicit disclaimer that the work was done outside their company role, so treat as a borderline qualification — **FLAG: borderline**",
+  "url": "https://arxiv.org/abs/2612.49893",
+  "summary": "The paper is a diagnostic benchmark plus a controlled multi-objective training framework for studying whether world models can ignore nuisance scene changes (e.g., lighting) while still detecting real changes."
+ },
+ "2612.49472": {
+  "status": "qualified",
+  "first_seen": "2027-01-01",
+  "submitted": "2026-12-30",
+  "title": "ScoutNVS: Learning Where to Look for Long-Context Real-Time View Synthesis",
+  "affiliation": "Google — Srinivas Kaza, Stephen Lombardi, Tiancheng Sun, Kathryn Heal, Xuan Luo (all listed with Google affiliation); Youngrae Kim jointly USC/Google",
+  "url": "https://arxiv.org/abs/2612.49472",
+  "summary": "The paper tackles online novel view synthesis, where a scene must be rendered from new viewpoints using only the frames a moving camera has seen so far, and where growing context typically causes existing methods to lose detail or slow down."
+ },
+ "2612.49288": {
+  "status": "qualified",
+  "first_seen": "2027-01-01",
+  "submitted": "2026-12-30",
+  "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+  "affiliation": "NVIDIA — Miloš Hašan",
+  "url": "https://arxiv.org/abs/2612.49288",
+  "summary": "MatDuet turns an image of a material, a text prompt, or both into an executable procedural shader program rather than a flat texture."
+ },
+ "2612.51096": {
+  "status": "near-miss",
+  "first_seen": "2027-01-01",
+  "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer"
+ },
+ "2612.51054": {
+  "status": "near-miss",
+  "first_seen": "2027-01-01",
+  "title": "PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting"
+ },
+ "2612.50274": {
+  "status": "near-miss",
+  "first_seen": "2027-01-01",
+  "title": "TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion"
+ },
+ "2612.50024": {
+  "status": "near-miss",
+  "first_seen": "2027-01-01",
+  "title": "STGSD: Street Gaussians with DIFIX for High-Quality Novel View Synthesis"
+ },
+ "2612.49567": {
+  "status": "near-miss",
+  "first_seen": "2027-01-01",
+  "title": "StageDraft: A Stage-Wise Planning-Guided 2D Drafting Framework for Physical Video Generation"
+ },
+ "2612.49493": {
+  "status": "near-miss",
+  "first_seen": "2027-01-01",
+  "title": "Physics Shaped by Loss: Learning and Using Physical Representations under Flow Matching and Noise Prediction"
+ },
+ "2612.49308": {
+  "status": "near-miss",
+  "first_seen": "2027-01-01",
+  "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control"
  }
 }

@@ -1,0 +1,11 @@
+**[新闻 4] 《天国：拯救》系列导演Daniel Vávra独自用AI和虚幻引擎开发开放世界RPG原型**
+- **日期：** 2026-12-28
+- **来源链接：** <https://www.invenglobal.com/articles/30532/i-am-the-studio-now-kingdom-come-deliverance-2-director-builds-his-next-game-alone-with-ai>
+- **核心事实：**
+  - 《天国：拯救》与《黑手党》系列导演Daniel Vávra在X（原Twitter）上公布截图，称自己用约三周时间，借助Claude与虚幻引擎独自搭建了一个以英格兰湖区为背景的开放世界RPG原型。
+  - Vávra在相关表态中称"现在我自己就是工作室"。
+  - 他表示开发过程并非一帆风顺：AI一度无视其指令，自行生成了岩石与草地素材。
+- **背景与起因：**
+  - Vávra表示，AI辅助开发的可能性是他离开此前所在的Warhorse Studios、转向个人项目的原因之一。
+- **结果与进展：**
+  - 消息公布后社交媒体反响两极分化，既有对AI辅助独立开发潜力的关注，也有对其可行性与质量的质疑；截至报道发布，该原型尚未进入正式开发或公开发行阶段。

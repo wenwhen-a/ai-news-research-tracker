@@ -1,0 +1,492 @@
+{
+  "as_of": "2027-01-01",
+  "cutoff": "2026-12-25",
+  "window_days": 7,
+  "summary": {
+    "input_items": 23,
+    "denied_source": 0,
+    "in_window": 23,
+    "out_of_window": 0,
+    "invalid_date": 0,
+    "unique_after_dedup": 23,
+    "duplicate_clusters": 0,
+    "section1_count": 6,
+    "section2_count": 17,
+    "section3_count": 0,
+    "unclassified_count": 0,
+    "section1_floor": 5,
+    "section2_floor": 20,
+    "section3_target": 10,
+    "section1_floor_met": true,
+    "section2_floor_met": false,
+    "section3_target_met": false,
+    "new_vs_previous": 13,
+    "previously_covered_count": 10
+  },
+  "unique_items": [
+    {
+      "representative": {
+        "title": "Sony updates PlayStation privacy policy to allow AI training on user data, with no way to opt out",
+        "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+        "date": "2026-12-29",
+        "summary": "Sony has been emailing PlayStation account holders about a 'GLOBAL PRIVACY POLICY UPDATE' to its privacy policy, which now states Sony may use users' personal information to 'develop, enhance, and optimize new technologies, such as AI powered tools and capabilities.' The change is applied retroactively (to data from more than three months before the update) and the report found no mechanism for users to opt out. Sony has not specified which AI models or PlayStation features the harvested data will feed into. The move lands alongside Sony's broader push to position AI as 'a core part' of PlayStation Studios' development strategy (generative AI for prototyping, QA, 3D modeling and placeholder voice/animation work via tools like 'Mockingbird'), and fits a wider platform-holder trend of quietly expanding data-for-AI-training rights without clear consumer consent mechanisms — a contrast with the explicit opt-in/consent requirements unions have won for performers under the 2025 SAG-AFTRA video game agreement.",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "Sony updates PlayStation privacy policy to allow AI training on user data, with no way to opt out",
+          "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+          "date": "2026-12-29",
+          "summary": "Sony has been emailing PlayStation account holders about a 'GLOBAL PRIVACY POLICY UPDATE' to its privacy policy, which now states Sony may use users' personal information to 'develop, enhance, and optimize new technologies, such as AI powered tools and capabilities.' The change is applied retroactively (to data from more than three months before the update) and the report found no mechanism for users to opt out. Sony has not specified which AI models or PlayStation features the harvested data will feed into. The move lands alongside Sony's broader push to position AI as 'a core part' of PlayStation Studios' development strategy (generative AI for prototyping, QA, 3D modeling and placeholder voice/animation work via tools like 'Mockingbird'), and fits a wider platform-holder trend of quietly expanding data-for-AI-training rights without clear consumer consent mechanisms — a contrast with the explicit opt-in/consent requirements unions have won for performers under the 2025 SAG-AFTRA video game agreement.",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Paradox Interactive reportedly mandates generative AI usage in game development, staff fear career consequences",
+        "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+        "date": "2026-12-29",
+        "summary": "According to a report by Vertical Slice (corroborated by attendees), Paradox Interactive — developer of Crusader Kings and Europa Universalis — told staff at an internal town hall that using generative AI in development is now 'company direction, not a personal choice,' with employees who refuse reportedly warned they could face consequences such as being passed over for raises/promotions or placed on performance improvement plans. The town hall followed several public incidents involving AI use in Paradox games (including the Europa Universalis 5 director's and other developers' public defenses of using Claude). A Paradox spokesperson said some of the presentation's language was 'unnecessarily aggressive' and not appropriate, but confirmed the studio wants all teams to actively use AI and have a plan for it, illustrating how a major Western publisher is moving from optional AI experimentation to top-down mandated adoption, with direct implications for studio culture, labor relations and potential unionization pressure.",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "Paradox Interactive reportedly mandates generative AI usage in game development, staff fear career consequences",
+          "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+          "date": "2026-12-29",
+          "summary": "According to a report by Vertical Slice (corroborated by attendees), Paradox Interactive — developer of Crusader Kings and Europa Universalis — told staff at an internal town hall that using generative AI in development is now 'company direction, not a personal choice,' with employees who refuse reportedly warned they could face consequences such as being passed over for raises/promotions or placed on performance improvement plans. The town hall followed several public incidents involving AI use in Paradox games (including the Europa Universalis 5 director's and other developers' public defenses of using Claude). A Paradox spokesperson said some of the presentation's language was 'unnecessarily aggressive' and not appropriate, but confirmed the studio wants all teams to actively use AI and have a plan for it, illustrating how a major Western publisher is moving from optional AI experimentation to top-down mandated adoption, with direct implications for studio culture, labor relations and potential unionization pressure.",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Indie developer's 'Neushade' engine claims real-time neural path tracing at 60 FPS on an RTX 4070 using tiny neural networks",
+        "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+        "date": "2026-12-27",
+        "summary": "Indie studio FrostPunchGames showed off Neushade, an experimental rendering engine built from scratch that uses tiny neural networks — each with only around 10,000 weights — to handle real-time shading, reportedly achieving full path tracing (including refraction and path-traced reflections) at 60 FPS on a single Nvidia RTX 4070, a midrange GPU. The approach is conceptually similar to neural shading/radiance-cache research from both Nvidia (RTX Neural Radiance Cache) and AMD (FSR Radiance Cache), but built independently by a solo/small team outside the major engine vendors. The developer has not disclosed resolution, upscaling use, or released source code, and the 60 FPS figure is self-reported and not yet independently verified, but the demo is a notable grassroots example of neural-network-driven graphics techniques trickling down from research labs to small indie teams, potentially foreshadowing cheaper, GPU-vendor-agnostic neural rendering tools.",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "Indie developer's 'Neushade' engine claims real-time neural path tracing at 60 FPS on an RTX 4070 using tiny neural networks",
+          "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+          "date": "2026-12-27",
+          "summary": "Indie studio FrostPunchGames showed off Neushade, an experimental rendering engine built from scratch that uses tiny neural networks — each with only around 10,000 weights — to handle real-time shading, reportedly achieving full path tracing (including refraction and path-traced reflections) at 60 FPS on a single Nvidia RTX 4070, a midrange GPU. The approach is conceptually similar to neural shading/radiance-cache research from both Nvidia (RTX Neural Radiance Cache) and AMD (FSR Radiance Cache), but built independently by a solo/small team outside the major engine vendors. The developer has not disclosed resolution, upscaling use, or released source code, and the 60 FPS figure is self-reported and not yet independently verified, but the demo is a notable grassroots example of neural-network-driven graphics techniques trickling down from research labs to small indie teams, potentially foreshadowing cheaper, GPU-vendor-agnostic neural rendering tools.",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "\"In the Hot Seat\": 15 games industry leaders reflect on AI's disruptive role in 2026",
+        "url": "https://www.pocketgamer.biz/in-the-hot-seat-2026-what-15-games-industry-leaders-taught-us/",
+        "date": "2026-12-31",
+        "summary": "PocketGamer.biz's year-end roundup of games industry executives devotes a dedicated section, 'AI and the people behind the games,' to AI's impact in 2026. Redhill Games COO Katya Dolgova says she expects AI to shrink teams like hers; former Take-Two AI chief Dr Luke Dicken, whose AI team was cut in April 2026, warns studios are undermining junior-to-senior talent pipelines ('You hire juniors because you want seniors'); Wooga's Holger Wurst says AI now builds June's Journey prototypes about 70% faster but that he won't replace real players with synthetic ones; Unreal Engine instructor Sandra Kawar argues 'AI can generate possibilities, it cannot replace creative intention'; and Geogrify CEO Kate Edwards warns that widespread reliance on the same AI tools risks cultural homogenization in games ('We need to remain the authors of our culture, including games'). Collectively the piece captures how deeply — and unevenly — AI reshaped hiring, prototyping speed, and creative authorship across Western/global studios over the year.",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "\"In the Hot Seat\": 15 games industry leaders reflect on AI's disruptive role in 2026",
+          "url": "https://www.pocketgamer.biz/in-the-hot-seat-2026-what-15-games-industry-leaders-taught-us/",
+          "date": "2026-12-31",
+          "summary": "PocketGamer.biz's year-end roundup of games industry executives devotes a dedicated section, 'AI and the people behind the games,' to AI's impact in 2026. Redhill Games COO Katya Dolgova says she expects AI to shrink teams like hers; former Take-Two AI chief Dr Luke Dicken, whose AI team was cut in April 2026, warns studios are undermining junior-to-senior talent pipelines ('You hire juniors because you want seniors'); Wooga's Holger Wurst says AI now builds June's Journey prototypes about 70% faster but that he won't replace real players with synthetic ones; Unreal Engine instructor Sandra Kawar argues 'AI can generate possibilities, it cannot replace creative intention'; and Geogrify CEO Kate Edwards warns that widespread reliance on the same AI tools risks cultural homogenization in games ('We need to remain the authors of our culture, including games'). Collectively the piece captures how deeply — and unevenly — AI reshaped hiring, prototyping speed, and creative authorship across Western/global studios over the year.",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Tabletop Simulator developer admits 'AI-assisted programming,' denies AI-generated art amid continued backlash",
+        "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+        "date": "2026-12-28",
+        "summary": "Following its buggy Tabletop Simulator 2.0 overhaul, developer Berserk Games confirmed it uses AI-assisted programming (to write code more efficiently, build automated tests and investigate bugs, especially while migrating old systems off Unity) but continued to deny any generative AI was used for in-game art. The studio said it omitted an AI disclosure from its Steam page because Valve's AI guidelines cover player-visible generated content rather than AI-assisted coding. Community members remained unconvinced, noting the statement only addressed art/assets and not coding, and creator Jason Henry acknowledged the studio's PR response had been poor. The episode is a concrete example of the ambiguity in Steam's AI disclosure rules, which distinguish between AI used behind the scenes (coding tools, not required to disclose) versus AI-generated content players directly see or hear (disclosure required).",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Tabletop Simulator developer admits 'AI-assisted programming,' denies AI-generated art amid continued backlash",
+          "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+          "date": "2026-12-28",
+          "summary": "Following its buggy Tabletop Simulator 2.0 overhaul, developer Berserk Games confirmed it uses AI-assisted programming (to write code more efficiently, build automated tests and investigate bugs, especially while migrating old systems off Unity) but continued to deny any generative AI was used for in-game art. The studio said it omitted an AI disclosure from its Steam page because Valve's AI guidelines cover player-visible generated content rather than AI-assisted coding. Community members remained unconvinced, noting the statement only addressed art/assets and not coding, and creator Jason Henry acknowledged the studio's PR response had been poor. The episode is a concrete example of the ambiguity in Steam's AI disclosure rules, which distinguish between AI used behind the scenes (coding tools, not required to disclose) versus AI-generated content players directly see or hear (disclosure required).",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "AI-generated copycat site scrapes six years of work from the beloved 'Game UI Database'",
+        "url": "https://kotaku.com/vibe-coded-website-steals-6-years-of-work-from-beloved-game-ui-database-i-wont-lie-this-felt-like-a-knife-in-my-chest-2001014812",
+        "date": "2026-12-30",
+        "summary": "OpenGame, an AI-focused platform for hosting web games, launched a vibe-coded 'OpenGame Game UI Database' that scraped the original Game UI Database — a free reference tool creator Edd Coates has maintained for six years cataloguing UI/UX screenshots and videos from thousands of games — and used AI to alter the screenshots under a near-identical name. Its AI-edited entries are poorly tagged, include fictitious games, and misdescribe real ones (e.g., mischaracterizing Balatro's art style). Coates called the theft deeply painful on Bluesky; OpenGame has not responded. The case illustrates a recurring 2026 pattern of AI-era platforms scraping and re-skinning community-built creative/developer resources faster than their original maintainers can respond.",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "AI-generated copycat site scrapes six years of work from the beloved 'Game UI Database'",
+          "url": "https://kotaku.com/vibe-coded-website-steals-6-years-of-work-from-beloved-game-ui-database-i-wont-lie-this-felt-like-a-knife-in-my-chest-2001014812",
+          "date": "2026-12-30",
+          "summary": "OpenGame, an AI-focused platform for hosting web games, launched a vibe-coded 'OpenGame Game UI Database' that scraped the original Game UI Database — a free reference tool creator Edd Coates has maintained for six years cataloguing UI/UX screenshots and videos from thousands of games — and used AI to alter the screenshots under a near-identical name. Its AI-edited entries are poorly tagged, include fictitious games, and misdescribe real ones (e.g., mischaracterizing Balatro's art style). Coates called the theft deeply painful on Bluesky; OpenGame has not responded. The case illustrates a recurring 2026 pattern of AI-era platforms scraping and re-skinning community-built creative/developer resources faster than their original maintainers can respond.",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Mobile studio ActionFit secures $3.8m in South Korean government funding to build AI player-behavior tools",
+        "url": "https://www.pocketgamer.biz/mobile-studio-actionfit-secures-38m-to-develop-ai-tools/",
+        "date": "2026-12-30",
+        "summary": "South Korean mobile studio ActionFit (maker of Drop the Cat, ~$17m net revenue) received roughly $3.8m (₩5bn) through the Korean government's 2026 Global TIPS program to build AI tools analyzing player behavior — playstyles, content preferences and session length — drawn from six years of data across its 150+ released titles. The grant follows an $11.2m private round in October 2026 from Atinum, Kolon and HB Investment, bringing total funding to about $16.5m. CEO Park In-hoo framed the company's years of accumulated gameplay data as its core strategic asset for building proprietary predictive AI, reflecting a broader mobile-games trend of monetizing historical player data through AI-driven retention and personalization tools.",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Mobile studio ActionFit secures $3.8m in South Korean government funding to build AI player-behavior tools",
+          "url": "https://www.pocketgamer.biz/mobile-studio-actionfit-secures-38m-to-develop-ai-tools/",
+          "date": "2026-12-30",
+          "summary": "South Korean mobile studio ActionFit (maker of Drop the Cat, ~$17m net revenue) received roughly $3.8m (₩5bn) through the Korean government's 2026 Global TIPS program to build AI tools analyzing player behavior — playstyles, content preferences and session length — drawn from six years of data across its 150+ released titles. The grant follows an $11.2m private round in October 2026 from Atinum, Kolon and HB Investment, bringing total funding to about $16.5m. CEO Park In-hoo framed the company's years of accumulated gameplay data as its core strategic asset for building proprietary predictive AI, reflecting a broader mobile-games trend of monetizing historical player data through AI-driven retention and personalization tools.",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Mobile games executives' 2027 resolutions spotlight AI's growing — and contested — role in prototyping and competition",
+        "url": "https://www.pocketgamer.biz/the-mobile-mavens-new-years-resolutions-for-2027-part-2/",
+        "date": "2027-01-01",
+        "summary": "In PocketGamer.biz's 'Mobile Mavens' New Year's resolutions series, multiple mobile-games executives singled out AI as the defining factor for 2027. Zynga's Yaron Leyvand said AI is 'significantly reducing the time it takes to write code, prototype and test new ideas' and argued that should raise creative ambition rather than just content volume; Utmost Games' Vladimir Nikolsky said new game ideas at Top App Games now start as AI prototypes that only get a full team after player voting; FunPlus's Bob Slinn urged studios to 'use AI to unlock new kinds of experiences rather than flood stores with low-quality games'; and GameMasters' Jakub Remiar argued Western studios must lean harder into AI or keep losing ground to larger, cheaper Asian teams. A companion piece (Part 1, Dec 31) quoted PlayDucky's Alisher Yakubov warning that AI has made cloning existing games 'nearly free.' Together the pieces show AI dominating how Western/global mobile studio leaders are framing competitive strategy heading into 2027.",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Mobile games executives' 2027 resolutions spotlight AI's growing — and contested — role in prototyping and competition",
+          "url": "https://www.pocketgamer.biz/the-mobile-mavens-new-years-resolutions-for-2027-part-2/",
+          "date": "2027-01-01",
+          "summary": "In PocketGamer.biz's 'Mobile Mavens' New Year's resolutions series, multiple mobile-games executives singled out AI as the defining factor for 2027. Zynga's Yaron Leyvand said AI is 'significantly reducing the time it takes to write code, prototype and test new ideas' and argued that should raise creative ambition rather than just content volume; Utmost Games' Vladimir Nikolsky said new game ideas at Top App Games now start as AI prototypes that only get a full team after player voting; FunPlus's Bob Slinn urged studios to 'use AI to unlock new kinds of experiences rather than flood stores with low-quality games'; and GameMasters' Jakub Remiar argued Western studios must lean harder into AI or keep losing ground to larger, cheaper Asian teams. A companion piece (Part 1, Dec 31) quoted PlayDucky's Alisher Yakubov warning that AI has made cloning existing games 'nearly free.' Together the pieces show AI dominating how Western/global mobile studio leaders are framing competitive strategy heading into 2027.",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "字节跳动Seed团队发布SeedWorld世界模型，支持游戏场景生成与交互控制",
+        "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+        "date": "2026-12-29",
+        "summary": "ByteDance's Seed team officially launched SeedWorld and opened a 1.0 Preview to invited enterprise partners. It introduces a 'Programmable World Model' paradigm: users can build 4D scenes from a prompt, image, video, sketch, or 3D layout, control cameras and freeze time, move characters via keyboard/mouse/natural language, and drag objects to set motion paths, with simulated physics (gravity, inertia, collisions) and synchronized ambient sound, dialogue and music. ByteDance explicitly frames gaming (alongside design and AR) as a target creative use case, with a gaming-scene demo included, and says the model beat previously published best results on five public benchmarks (self-reported, not independently verified) as of Dec 15, 2026. The same underlying tech is also used to train robot VLA policies via reinforcement learning. This is a notable Tier-1 case of a Chinese AI giant positioning a general world model explicitly for game content creation, distinct from narrower 3D-asset or video tools.",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "字节跳动Seed团队发布SeedWorld世界模型，支持游戏场景生成与交互控制",
+          "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+          "date": "2026-12-29",
+          "summary": "ByteDance's Seed team officially launched SeedWorld and opened a 1.0 Preview to invited enterprise partners. It introduces a 'Programmable World Model' paradigm: users can build 4D scenes from a prompt, image, video, sketch, or 3D layout, control cameras and freeze time, move characters via keyboard/mouse/natural language, and drag objects to set motion paths, with simulated physics (gravity, inertia, collisions) and synchronized ambient sound, dialogue and music. ByteDance explicitly frames gaming (alongside design and AR) as a target creative use case, with a gaming-scene demo included, and says the model beat previously published best results on five public benchmarks (self-reported, not independently verified) as of Dec 15, 2026. The same underlying tech is also used to train robot VLA policies via reinforcement learning. This is a notable Tier-1 case of a Chinese AI giant positioning a general world model explicitly for game content creation, distinct from narrower 3D-asset or video tools.",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "米哈游自建AI创作平台HoYoArc，开放《雨之城》《星布谷地》《绝区零》素材供玩家二创",
+        "url": "https://news.bjd.com.cn/2026/12/30/12086591.shtml",
+        "date": "2026-12-30",
+        "summary": "miHoYo is running a four-week, 100,000-yuan fan-creation contest for its unreleased game Rain City (雨之城) using HoYoArc, an in-house, browser-based AI creation platform that gives creators access to official characters, scenes, and real-gameplay-level assets to build derivative stories or short films. The platform is also open for the already-live Star Rail Valley (星布谷地, global beta since Dec 4) and Zenless Zone Zero. Works are published on players' own accounts (no guaranteed off-platform traffic boost), and miHoYo says it is exploring an 'AI-native' marketing model, potentially folding authorized creator works into official promotion later. Coverage ties the move to rising user-acquisition costs across the industry (37 Interactive's sales expenses were ~56.7% of revenue, Gibit's ~35.3%, in the first three quarters) and notes miHoYo's public-affairs director separately said AI 'is always an auxiliary tool' that cannot replace human inspiration and judgment. Sourced solely from Beijing Daily's tech desk; no corroborating report found on this outlet's exact platform name, so some detail should be treated as single-sourced.",
+        "section": 1
+      },
+      "members": [
+        {
+          "title": "米哈游自建AI创作平台HoYoArc，开放《雨之城》《星布谷地》《绝区零》素材供玩家二创",
+          "url": "https://news.bjd.com.cn/2026/12/30/12086591.shtml",
+          "date": "2026-12-30",
+          "summary": "miHoYo is running a four-week, 100,000-yuan fan-creation contest for its unreleased game Rain City (雨之城) using HoYoArc, an in-house, browser-based AI creation platform that gives creators access to official characters, scenes, and real-gameplay-level assets to build derivative stories or short films. The platform is also open for the already-live Star Rail Valley (星布谷地, global beta since Dec 4) and Zenless Zone Zero. Works are published on players' own accounts (no guaranteed off-platform traffic boost), and miHoYo says it is exploring an 'AI-native' marketing model, potentially folding authorized creator works into official promotion later. Coverage ties the move to rising user-acquisition costs across the industry (37 Interactive's sales expenses were ~56.7% of revenue, Gibit's ~35.3%, in the first three quarters) and notes miHoYo's public-affairs director separately said AI 'is always an auxiliary tool' that cannot replace human inspiration and judgment. Sourced solely from Beijing Daily's tech desk; no corroborating report found on this outlet's exact platform name, so some detail should be treated as single-sourced.",
+          "section": 1
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "AI互动影游工作室「背后工作室」获阅文集团Pre-A轮投资，联手打造IP改编新作",
+        "url": "https://www.36kr.com/p/4127139571833353",
+        "date": "2026-12-30",
+        "summary": "Shanghai-based AI interactive-film-game studio Mystery Crown (背后工作室, operating entity 上海溢位网络) closed a Pre-A round led by China Literature (阅文集团, Tencent-affiliated), per 36Kr's funding-exclusive report. Yuewen supplies IP and mobile distribution channels; the 10-person studio handles content production and Steam publishing/operations. Its AI interactive film-game Survivor's Notes (《幸存者笔记》), launched on Steam in September, reportedly generated over 1.5 million yuan and turned profitable within two months, averaging 11+ hours of playtime per user. The studio has shipped 16 AI-made and 5 live-action interactive titles this year on roughly flat headcount, with revenue said to have doubled; it plans two IP-based AI interactive titles in H1 2027 (a mecha ARPG and an MMORPG-style open-world project) and intends to hire staff who understand both games and AI.",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "AI互动影游工作室「背后工作室」获阅文集团Pre-A轮投资，联手打造IP改编新作",
+          "url": "https://www.36kr.com/p/4127139571833353",
+          "date": "2026-12-30",
+          "summary": "Shanghai-based AI interactive-film-game studio Mystery Crown (背后工作室, operating entity 上海溢位网络) closed a Pre-A round led by China Literature (阅文集团, Tencent-affiliated), per 36Kr's funding-exclusive report. Yuewen supplies IP and mobile distribution channels; the 10-person studio handles content production and Steam publishing/operations. Its AI interactive film-game Survivor's Notes (《幸存者笔记》), launched on Steam in September, reportedly generated over 1.5 million yuan and turned profitable within two months, averaging 11+ hours of playtime per user. The studio has shipped 16 AI-made and 5 live-action interactive titles this year on roughly flat headcount, with revenue said to have doubled; it plans two IP-based AI interactive titles in H1 2027 (a mecha ARPG and an MMORPG-style open-world project) and intends to hire staff who understand both games and AI.",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "36氪年终观察：游戏公司把AI能力带出游戏之外，腾讯、网易、游戏科学成样本",
+        "url": "https://www.36kr.com/p/4132926415759105",
+        "date": "2026-12-29",
+        "summary": "A 36Kr year-end feature argues Chinese game companies are exporting AI capabilities built for games into adjacent businesses. It cites a 2026 industry report finding ~80% of China's top-50 game companies by revenue have disclosed AI initiatives, and gives examples: NetEase's Justice Mobile (逆水寒) has generated over 40 million AI companion characters ('门客'); Tencent's Motus animation-rigging pipeline cut character rigging/skinning from days to hours, and its 游点灵 (YouDianLing) platform lets players create games via conversation; NetEase's Fuxi lab transferred imitation-learning techniques from its Naraka: Bladepoint bot work to excavator-operating robots. It also profiles Qu Wan Technology (趣丸科技, maker of the TT语音 voice app) expanding from game voice chat into AI dubbing, AI music, and AI guitar hardware.",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "36氪年终观察：游戏公司把AI能力带出游戏之外，腾讯、网易、游戏科学成样本",
+          "url": "https://www.36kr.com/p/4132926415759105",
+          "date": "2026-12-29",
+          "summary": "A 36Kr year-end feature argues Chinese game companies are exporting AI capabilities built for games into adjacent businesses. It cites a 2026 industry report finding ~80% of China's top-50 game companies by revenue have disclosed AI initiatives, and gives examples: NetEase's Justice Mobile (逆水寒) has generated over 40 million AI companion characters ('门客'); Tencent's Motus animation-rigging pipeline cut character rigging/skinning from days to hours, and its 游点灵 (YouDianLing) platform lets players create games via conversation; NetEase's Fuxi lab transferred imitation-learning techniques from its Naraka: Bladepoint bot work to excavator-operating robots. It also profiles Qu Wan Technology (趣丸科技, maker of the TT语音 voice app) expanding from game voice chat into AI dubbing, AI music, and AI guitar hardware.",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Capcom社长对生成式AI立场再表态：创意部分必须由人完成",
+        "url": "https://www.inside-games.jp/article/2026/12/25/193336.html",
+        "date": "2026-12-25",
+        "summary": "Capcom社长辻本春弘接受共同社采访时重申公司立场：角色设计、操作手感等创意部分必须由人来完成,AI只用于查错等效率类工作,且不会在产品中使用AI生成的素材。该表态与公司今年6月财报问答会上公布的方针一致,是在AI争议持续发酵背景下的再次确认。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Capcom社长对生成式AI立场再表态：创意部分必须由人完成",
+          "url": "https://www.inside-games.jp/article/2026/12/25/193336.html",
+          "date": "2026-12-25",
+          "summary": "Capcom社长辻本春弘接受共同社采访时重申公司立场：角色设计、操作手感等创意部分必须由人来完成,AI只用于查错等效率类工作,且不会在产品中使用AI生成的素材。该表态与公司今年6月财报问答会上公布的方针一致,是在AI争议持续发酵背景下的再次确认。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "学术研究:Steam评测显示披露生成式AI使用的游戏好评率显著低于程序化生成游戏",
+        "url": "https://www.gamespark.jp/article/2026/12/25/176537.html",
+        "date": "2026-12-25",
+        "summary": "研究者Mahsa Bazzaz与Seth Cooper分析超50万条英文Steam评测,发现披露生成式AI使用的游戏好评率为68.4%,低于程序化生成(PCG)游戏的86.3%,差距近18个百分点;免费游戏和正式版游戏的差评更集中,玩家不满主因是质量不足与被认为偷工减料,但用于对话、动态叙事等新体验的AI应用评价相对正面。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "学术研究:Steam评测显示披露生成式AI使用的游戏好评率显著低于程序化生成游戏",
+          "url": "https://www.gamespark.jp/article/2026/12/25/176537.html",
+          "date": "2026-12-25",
+          "summary": "研究者Mahsa Bazzaz与Seth Cooper分析超50万条英文Steam评测,发现披露生成式AI使用的游戏好评率为68.4%,低于程序化生成(PCG)游戏的86.3%,差距近18个百分点;免费游戏和正式版游戏的差评更集中,玩家不满主因是质量不足与被认为偷工减料,但用于对话、动态叙事等新体验的AI应用评价相对正面。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "《天国:拯救》系列导演Daniel Vávra独自用AI和虚幻引擎开发开放世界RPG原型",
+        "url": "https://www.invenglobal.com/articles/30532/i-am-the-studio-now-kingdom-come-deliverance-2-director-builds-his-next-game-alone-with-ai",
+        "date": "2026-12-28",
+        "summary": "《天国:拯救》与《黑手党》系列导演Daniel Vávra在X上公布截图,称其用约三周时间,依靠Claude与虚幻引擎独自搭建了一个以英格兰湖区为背景的开放世界RPG原型,并称\"现在我自己就是工作室\"。他表示这也是离开华沙马工作室(Warhorse Studios)转向AI辅助开发的原因之一,过程并非完美(AI一度无视指令自行生成岩石与草地素材),社交媒体反响两极分化。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "《天国:拯救》系列导演Daniel Vávra独自用AI和虚幻引擎开发开放世界RPG原型",
+          "url": "https://www.invenglobal.com/articles/30532/i-am-the-studio-now-kingdom-come-deliverance-2-director-builds-his-next-game-alone-with-ai",
+          "date": "2026-12-28",
+          "summary": "《天国:拯救》与《黑手党》系列导演Daniel Vávra在X上公布截图,称其用约三周时间,依靠Claude与虚幻引擎独自搭建了一个以英格兰湖区为背景的开放世界RPG原型,并称\"现在我自己就是工作室\"。他表示这也是离开华沙马工作室(Warhorse Studios)转向AI辅助开发的原因之一,过程并非完美(AI一度无视指令自行生成岩石与草地素材),社交媒体反响两极分化。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "数据统计:2026年Steam新游戏发布量增长69%,披露生成式AI使用的游戏数量增至三倍",
+        "url": "https://www.invenglobal.com/articles/30605/steam-releases-jump-691-in-2026-as-ai-disclosures-triple",
+        "date": "2026-12-28",
+        "summary": "据SteamDB数据,2026年Steam新游戏发布量达约35730款,较2025年的约21130款增长69.1%,首次突破3万款;其中披露使用生成式AI的游戏从约4680款增至约15860款,增长超两倍,占新增发布总量的76.5%,在新发布游戏中的占比从22.2%升至44.4%。波士顿咨询集团的分析还发现,售价低于5美元的游戏中46%披露使用AI,而售价20美元以上的游戏中这一比例仅为26%。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "数据统计:2026年Steam新游戏发布量增长69%,披露生成式AI使用的游戏数量增至三倍",
+          "url": "https://www.invenglobal.com/articles/30605/steam-releases-jump-691-in-2026-as-ai-disclosures-triple",
+          "date": "2026-12-28",
+          "summary": "据SteamDB数据,2026年Steam新游戏发布量达约35730款,较2025年的约21130款增长69.1%,首次突破3万款;其中披露使用生成式AI的游戏从约4680款增至约15860款,增长超两倍,占新增发布总量的76.5%,在新发布游戏中的占比从22.2%升至44.4%。波士顿咨询集团的分析还发现,售价低于5美元的游戏中46%披露使用AI,而售价20美元以上的游戏中这一比例仅为26%。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Twitch联动游戏《Marbles on Stream》因披露AI使用遭遇评价崩盘,主播发起抵制",
+        "url": "https://kotaku.com/twitch-racing-game-plummets-to-just-11-percent-positive-rating-on-steam-after-embracing-ai-i-wont-abandon-tools-that-help-our-team-2001014500",
+        "date": "2026-12-29",
+        "summary": "运营近九年、六人团队开发的Twitch互动弹珠游戏《Marbles on Stream》于12月23日在Steam页面披露使用生成式AI制作赛季美术、加载画面与宣传图后,短时间内遭遇大量差评,好评率跌至11%;主播MurphObv等人发起抵制并呼吁转向无AI的同类游戏,主创\"Unknown Marbler\"12月28日发文拒绝放弃AI工具,称其为小团队赋能,但承认这一问题值得讨论。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Twitch联动游戏《Marbles on Stream》因披露AI使用遭遇评价崩盘,主播发起抵制",
+          "url": "https://kotaku.com/twitch-racing-game-plummets-to-just-11-percent-positive-rating-on-steam-after-embracing-ai-i-wont-abandon-tools-that-help-our-team-2001014500",
+          "date": "2026-12-29",
+          "summary": "运营近九年、六人团队开发的Twitch互动弹珠游戏《Marbles on Stream》于12月23日在Steam页面披露使用生成式AI制作赛季美术、加载画面与宣传图后,短时间内遭遇大量差评,好评率跌至11%;主播MurphObv等人发起抵制并呼吁转向无AI的同类游戏,主创\"Unknown Marbler\"12月28日发文拒绝放弃AI工具,称其为小团队赋能,但承认这一问题值得讨论。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "韩国京畿道内容振兴院发布四份AI游戏开发指南,总结四家中小工作室实践经验",
+        "url": "https://www.invenglobal.com/articles/30513/gyeonggi-content-agency-publishes-four-guides-to-ai-in-game-development",
+        "date": "2026-12-27",
+        "summary": "韩国京畿道与京畿内容振兴院(GCA)基于2026年AI融合扶持项目中四家工作室(Mongaaa、JAMSTREE、Easy Fox、EXLIX)的实践,发布四份面向中小开发商的AI游戏开发指南,内容涵盖开发环境搭建、各阶段AI应用场景、具体提示词与效果评估等;其中Mongaaa称借助NC AI的VARCO模型生成了其动作游戏中439个3D模型里的364个,估计节省约64%的制作时间。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "韩国京畿道内容振兴院发布四份AI游戏开发指南,总结四家中小工作室实践经验",
+          "url": "https://www.invenglobal.com/articles/30513/gyeonggi-content-agency-publishes-four-guides-to-ai-in-game-development",
+          "date": "2026-12-27",
+          "summary": "韩国京畿道与京畿内容振兴院(GCA)基于2026年AI融合扶持项目中四家工作室(Mongaaa、JAMSTREE、Easy Fox、EXLIX)的实践,发布四份面向中小开发商的AI游戏开发指南,内容涵盖开发环境搭建、各阶段AI应用场景、具体提示词与效果评估等;其中Mongaaa称借助NC AI的VARCO模型生成了其动作游戏中439个3D模型里的364个,估计节省约64%的制作时间。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "Square Enix在CEDEC+KYUSHU披露AI测试工具细节,称测试岗位不会消失而是转型",
+        "url": "https://ixbt.games/en/news/2026/12/26/square-enix-implements-ai-in-game-testing-developers-reveal-details.html",
+        "date": "2026-12-26",
+        "summary": "Square Enix工程师岩崎浩在此前CEDEC+KYUSHU 2026演讲内容的后续报道中披露其AI测试工具运作方式:由人用自然语言描述测试任务,能力更强的模型拆解出具体操作步骤,再交由更廉价、更快速的模型大规模重复执行;岩崎表示AI仍缺乏\"常识\"、偶尔会给出不合理操作,因此不会完全取代QA人员,测试岗位的职责正在转变而非消失。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Square Enix在CEDEC+KYUSHU披露AI测试工具细节,称测试岗位不会消失而是转型",
+          "url": "https://ixbt.games/en/news/2026/12/26/square-enix-implements-ai-in-game-testing-developers-reveal-details.html",
+          "date": "2026-12-26",
+          "summary": "Square Enix工程师岩崎浩在此前CEDEC+KYUSHU 2026演讲内容的后续报道中披露其AI测试工具运作方式:由人用自然语言描述测试任务,能力更强的模型拆解出具体操作步骤,再交由更廉价、更快速的模型大规模重复执行;岩崎表示AI仍缺乏\"常识\"、偶尔会给出不合理操作,因此不会完全取代QA人员,测试岗位的职责正在转变而非消失。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "蔡浩宇旗下AI游戏《星之低语》停服退款,引发对AI原生游戏商业模式的质疑",
+        "url": "https://www.huxiu.com/article/4917751.html",
+        "date": "2026-12-28",
+        "summary": "虎嗅（转自壹娱观察）报道，miHoYo创始人蔡浩宇团队开发的AI对话游戏《星之低语》于12月24日零点正式停服并向玩家全额退款，上线16个月、最后两个月平均同时在线仅约4人，不足6%玩家与AI角色对话达500轮。文章借此质疑当前AI生成内容游戏（如被称为“红果游戏”的TapTap Play模式）存在同质化、缺乏创意的结构性问题。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "蔡浩宇旗下AI游戏《星之低语》停服退款,引发对AI原生游戏商业模式的质疑",
+          "url": "https://www.huxiu.com/article/4917751.html",
+          "date": "2026-12-28",
+          "summary": "虎嗅（转自壹娱观察）报道，miHoYo创始人蔡浩宇团队开发的AI对话游戏《星之低语》于12月24日零点正式停服并向玩家全额退款，上线16个月、最后两个月平均同时在线仅约4人，不足6%玩家与AI角色对话达500轮。文章借此质疑当前AI生成内容游戏（如被称为“红果游戏”的TapTap Play模式）存在同质化、缺乏创意的结构性问题。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "SenseTime开源4B决策模型SenseNova-Decision-4B,演示实时操作赛车与射击类游戏",
+        "url": "https://www.gamebusiness.jp/article/2026/12/25/29334.html",
+        "date": "2026-12-25",
+        "summary": "日本GameBusiness.jp报道，商汤科技（SenseTime）在Hugging Face以Apache 2.0协议开源了40亿参数的多模态决策模型SenseNova-Decision-4B，该模型不生成文本而是直接输出结构化判断（坐标、概率、时间区间等）。官方演示显示该模型在开源赛车游戏SuperTuxKart中从第4名反超至第1名，并能在第一人称射击类场景中跟踪瞄准移动目标，模型还提供约6GB显存即可运行的量化版本。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "SenseTime开源4B决策模型SenseNova-Decision-4B,演示实时操作赛车与射击类游戏",
+          "url": "https://www.gamebusiness.jp/article/2026/12/25/29334.html",
+          "date": "2026-12-25",
+          "summary": "日本GameBusiness.jp报道，商汤科技（SenseTime）在Hugging Face以Apache 2.0协议开源了40亿参数的多模态决策模型SenseNova-Decision-4B，该模型不生成文本而是直接输出结构化判断（坐标、概率、时间区间等）。官方演示显示该模型在开源赛车游戏SuperTuxKart中从第4名反超至第1名，并能在第一人称射击类场景中跟踪瞄准移动目标，模型还提供约6GB显存即可运行的量化版本。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": false
+    },
+    {
+      "representative": {
+        "title": "PocketGamer移动游戏智囊团发布2027年预测:多数高管认为生成式AI将重塑产量与营销,但也加剧同质化",
+        "url": "https://www.pocketgamer.biz/the-mobile-mavens-games-industry-predictions-for-2027-part-2/",
+        "date": "2026-12-28",
+        "summary": "PocketGamer.biz《Mobile Mavens》栏目第二部分汇集King、FunPlus、SayGames、AviaGames等公司高管对2027年行业预测，多数人认为AI将使游戏制作更快更便宜、推高低质量内容产量并持续引发裁员，同时加速广告素材生成；部分受访者强调AI会放大而非取代人才技能，差异化和原创性将成为竞争关键。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "PocketGamer移动游戏智囊团发布2027年预测:多数高管认为生成式AI将重塑产量与营销,但也加剧同质化",
+          "url": "https://www.pocketgamer.biz/the-mobile-mavens-games-industry-predictions-for-2027-part-2/",
+          "date": "2026-12-28",
+          "summary": "PocketGamer.biz《Mobile Mavens》栏目第二部分汇集King、FunPlus、SayGames、AviaGames等公司高管对2027年行业预测，多数人认为AI将使游戏制作更快更便宜、推高低质量内容产量并持续引发裁员，同时加速广告素材生成；部分受访者强调AI会放大而非取代人才技能，差异化和原创性将成为竞争关键。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    },
+    {
+      "representative": {
+        "title": "Riot Games《云顶之弈》电竞负责人警告将严惩使用AI代打行为",
+        "url": "https://www.invenglobal.com/articles/30667/expect-heavy-punishment-riots-tft-esports-head-warns-over-ai-play",
+        "date": "2026-12-30",
+        "summary": "Inven Global报道，Riot Games云顶之弈（TFT）电竞全球负责人Bryce Blum在X上警告，使用AI工具代打的电竞选手将面临“严厉处罚”，起因是一段疑似AI实时操作走位的高分段对局录像、以及腾讯代理的《黄金铲铲之弈》手游疑似AI账号登顶排行榜的传闻；Riot方面回应称对现场比赛中使用AI代打“零容忍”，此前12月14日Riot已因使用OpenAI的Skydive代打封禁过一个《英雄联盟》账号。",
+        "section": 2
+      },
+      "members": [
+        {
+          "title": "Riot Games《云顶之弈》电竞负责人警告将严惩使用AI代打行为",
+          "url": "https://www.invenglobal.com/articles/30667/expect-heavy-punishment-riots-tft-esports-head-warns-over-ai-play",
+          "date": "2026-12-30",
+          "summary": "Inven Global报道，Riot Games云顶之弈（TFT）电竞全球负责人Bryce Blum在X上警告，使用AI工具代打的电竞选手将面临“严厉处罚”，起因是一段疑似AI实时操作走位的高分段对局录像、以及腾讯代理的《黄金铲铲之弈》手游疑似AI账号登顶排行榜的传闻；Riot方面回应称对现场比赛中使用AI代打“零容忍”，此前12月14日Riot已因使用OpenAI的Skydive代打封禁过一个《英雄联盟》账号。",
+          "section": 2
+        }
+      ],
+      "duplicate_count": 1,
+      "previously_covered": true
+    }
+  ],
+  "duplicate_groups": [],
+  "dropped_out_of_window": [],
+  "dropped_invalid_date": [],
+  "dropped_denied_source": []
+}
